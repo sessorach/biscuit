@@ -1354,3 +1354,110 @@ BANNER: New: A teacher at the Guild Hall - Tobin's cousin Hob has turned up at t
 Dungeon cleared | Back to town | Reached floor 28 · 372 kills · 8844 XP earned (kept) | Banked 286 gold, 28 Peat, 28 catches from the water (4 for your creel) and brought home 31 items (see your cottage). | Lowest Health: 171 of 203 | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your farm made 4 Vegetables. | The storehouse sent 4 Vegetables to your supplies. | The pet house is filthy. No stray will move in until you muck it out. | There's room for 500 pieces in your stash, so Peg bought the 31 worth least for 925 gold. | Helped the Nervous Cartographer done. Hand it in at the job board. | Patient Short Sword | Dusk Leather Cap | Proud Staff | Moonlit Leather Cap | Hunter's Hand Axe | Bow of Precision | Short Sword of Precision | Buckler of Embers | Greataxe of the Fox | Short Sword of Vigor | Buckler of the Fox | and 20 more | What did the work | Damage Sic 'Em 56%, Rat 26%, Cast 13%, Holy Strike 4%, Your weapon 1% | Healing Stairs 72%, Leech Ring 28% | Mana Catch Breath 51%, On the Hook 38%, Stairs 11% | Hits taken by Rat 59%, Guard 36%, you 5% | Hurt most by Drowned 89%, Mire Mother 11% | Also used Net 40 times
 BUTTONS: [1] Back to town
 ```
+
+### 69
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "press Back to town; go Guild Hall; press Utility; press Fieldhand"
+```
+
+```text
+Call 47 of 82, run 48 of 160, about 17.7 hours played
+Guild Hall | 72203 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | learned | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Marla Tillwright · Fieldhand | "I've seen your rows. They're straight enough. You'd be amazed what won't cross a field if you put a coat on a stick, and that goes for more than birds. Bring me the wheat, for the stuffing, and I'll show you how to stand one up so it stays up." | First | ✓ Clear Cinderdeep | · Bring in 25 harvests from your farm, by hand or by Thresher (8 so far) | Payment | ✓ 7,000 gold (you have 72,203) | ✓ 50 Cinderstone (you have 411) | · 30 Wheat (you have 0) | Learn the Fieldhand | You don't get the payment back. | Fieldhand 1 Utility | 0 of 25 XP | Puts up scarecrows, and grows brambles where people are trying to walk. It buys you time, and whoever you've brought along does something with it. Marla Tillwright teaches it at the Guild Hall, when the weeding's done. | Passive: When there's a fight on, a scarecrow goes up beside you, and enemies within 4 tiles go for it instead of you. It's got 30% of your max Health. A new one goes up every 12 turns. | Stat growth | Health · first point at ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand* [7] Beastmaster learned [8] Clockmaker [9] Goose Herder [10] Bard (greyed: Learn the Fieldhand)
+```
+
+### 70
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "key Escape; go Crop Plot; more"
+```
+
+```text
+Call 48 of 82, run 48 of 160, about 17.7 hours played
+... level 10 | Mana · first point at level 31 | Weapon damage · first point at level 61 | Spell power | Pitchfork 2 mana · 3 turn cooldown | Stab an adjacent enemy, and the one behind it, for 110% of your weapon damage or your spell power, whichever's bigger, and shove them back a tile. | STILL TO COME | Sow at level 10 | Muck at level 25 | Harvest at level 40 | Bumper Crop from a quest
+Crop Plot | 72203 gold | Leave Esc | You pick the wheat: 4 Wheat. What's going in next? | A Thresher next to it does the picking and replanting for you. | Wheat | The easy one. Four sheaves of Wheat for the Mill. | Seed: 15 gold · grows in 6 floors · gives 4 Wheat | Plant | Wild Herbs | Sage, feverfew and something Hilde won't name. The Apothecary brews them into potions. | Seed: 20 gold · grows in 7 floors · gives 3 Herbs | Plant | Turnips | Quick and forgiving. Vegetables for the tavern. | Seed: 25 gold · grows in 6 floors · gives 3 Vegetables | Plant | Briar Mushrooms | A log of spores from the Briarwood. Mushrooms for the tavern, or bait. | Seed: 30 gold, 1 Timber · grows in 8 floors · gives 3 Briar Mushrooms | Plant | Healroot | A red root that brews itself into a Health Potion if you leave it long enough. | Seed: 60 gold, 2 Ore · grows in 10 floors · gives a Health Potion | Plant | Thornberry Bush | A cutting from Thornwick Grove. It bites, but the berries are worth it. | Seed: 50 gold, 2 Heartwood · grows in 12 floors · gives 3 Thornberries | Plant | Manabloom | A blue flower that hums at night. It ripens into a Mana Potion. | Seed: 90 gold, 3 Heartwood · grows in 14 floors · gives a Mana Potion | Plant | Fire Peppers | Planted in a pinch of Cinderstone. Peppers, and the salt that crusts on them. | Seed: 70 gold, 2 Cinderstone · grows in 10 floors · gives 3 Goblin Pepper ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Plant (Wheat) [3] Plant (Wild Herbs) [4] Plant (Turnips) [5] Plant (Briar Mushrooms) (greyed: Plant) [6] Plant (Thornberry Bush) [7] Plant (Manabloom) [8] Plant (Fire Peppers) [9] Plant (Sewer Cress) [10] Plant (Wayfern)
+```
+
+### 71
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "press Plant (Wheat); key Escape; go Crop Plot 2; press Plant (Wheat); key Escape; go Crop Plot 3; press Plant (Wheat); key Escape; go Thresher"
+```
+
+```text
+Call 49 of 82, run 48 of 160, about 17.7 hours played
+Millbrook | Hobnob | 72158 gold | Character level 76 | 25 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Thresher says: "You take out 24 Vegetables."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Your buildings: 2 Sawmill (!), Herbalist (!), Smelter (?), Handcart, 6 Storehouse, Toolworks (!), Fitter (?), Vegetable Patch (!), Vegetable Patch, 3 Crop Plot, Thresher, 3 Crab Pot
+Bottom of the screen: Next: hand in your 23 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and that takes 8 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 1287 Scrap, 7 Timber, 3 Heartwood, 5 Planks, 1 Contraband, 411 Cinderstone, 12 Tools, 465 Steel, 52 Fittings, 216 Vegetables, 186 Fire Salt, 389 Goblin Peppers, 305 Peat, 588 Fish, 4 Wheat
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 72
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "key Escape; go Sawmill; press Take what's ready and fill it up; key Escape; go Sawmill 2; press Take what's ready and fill it up; key Escape; go Workshop; press Around town; more"
+```
+
+```text
+Call 50 of 82, run 48 of 160, about 17.7 hours played
+...s and 1 Fire Salt | Plant | Sewer Cress | It grows anywhere it's damp and dark, and Sewer Snails love it. So do you, once it's cooked. | Seed: 60 gold, 1 Contraband · grows in 9 floors · gives 2 Sewer Snails and 1 Vegetables | Plant | Wayfern | Its fronds curl into the shape of the way home. Hilde's cousin presses them into Escape Scrolls. | Seed: 110 gold, 2 Peat · grows in 16 floors · gives a Escape Scroll | Plant | LATER: GOLDEN WHEAT (AFTER GALECROWN SPIRE), FROST MELONS (AFTER FROSTFANG PASS). | Things grow faster next to Wells, Beehives and Scarecrows, and later Compost Heaps and Greenhouses.
+Workshop | 72158 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 2 | Adventuring | Around town 1 | Your cottage | Built 22 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 0 Timber, 0 Ore, 72158 gold) | Timber comes from The Briarwood. Ore comes from Greyvein Mine. | 15 Timber to go: about 2 more clears of the Briarwood, going by your last few. 10 Ore to go: about 2 more clears of Greyvein Mine, going by your last few. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 3 Heartwood, 23 Planks, 72158 gold) | 17 Heartwood to go: about 3 more clears of Thornwick Grove, going by your last few. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 465 Steel, 52 Fittings, 23 Planks, 72158 gold) | Build it | Build ledge ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 2 [3] Adventuring [4] Around town 1* [5] Your cottage [6] Built 22 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) [7] Build it (Pet house, grand)
+```
+
+### 73
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "key Escape; build Kiln next to Handcart; go Kiln"
+```
+
+```text
+Call 51 of 82, run 48 of 160, about 17.7 hours played
+There's no free spot for a Kiln there. The game says: Something already stands there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | Hobnob | 72158 gold | Character level 76 | 25 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Your buildings: Sawmill, Herbalist (!), Smelter (?), Sawmill (?), Handcart, 6 Storehouse, Toolworks (!), Fitter (?), Vegetable Patch (!), Vegetable Patch, 3 Crop Plot, Thresher, 3 Crab Pot
+Bottom of the screen: Next: hand in your 23 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 1287 Scrap, 3 Heartwood, 23 Planks, 1 Contraband, 411 Cinderstone, 12 Tools, 465 Steel, 52 Fittings, 216 Vegetables, 186 Fire Salt, 389 Goblin Peppers, 305 Peat, 588 Fish, 4 Wheat
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 74
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "build Kiln; go Kiln"
+```
+
+```text
+Call 52 of 82, run 48 of 160, about 17.7 hours played
+You put up a Kiln.
+Kiln | 72158 gold | Leave Esc | Waiting. It needs 2 Peat, 2 Timber to start a batch. | Each batch turns 2 Peat, 2 Timber into 3 Bricks, and takes about 4 floors of dungeon. It only works while you're in a dungeon. | Goes in | Peat 0 of 6 · you have 285 | Put in 2 | Fill | Take back | Timber 0 of 6 · you have 0, from The Briarwood | Put in 2 | Fill | Take back | Comes out | Bricks 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you. | To keep it going through a long Idle: put a Handcart next to it to load it from your supplies, and face it into a Storehouse.
+BUTTONS: [1] Leave Esc [2] Put in 2 (Peat) [3] Fill (Peat) (greyed: Take back) (greyed: Put in 2) (greyed: Fill) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+```
+
+### 75
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "press 3; key Escape; go Trader; press Crates; press 7; press 7; press 7; press 7; key Escape; go Kiln; press Take what's ready and fill it up; key Escape; go Workshop; press Around town; more"
+```
+
+```text
+Call 53 of 82, run 48 of 160, about 17.7 hours played
+That was all of it.
+Workshop | 71198 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 2 | Adventuring | Around town 1 | Your cottage | Built 22 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 14 Timber, 0 Ore, 71198 gold) | Ore comes from Greyvein Mine. | 10 Ore to go: about 2 more clears of Greyvein Mine, going by your last few. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 3 Heartwood, 15 Planks, 71198 gold) | 17 Heartwood to go: about 3 more clears of Thornwick Grove, going by your last few. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 465 Steel, 48 Fittings, 15 Planks, 71198 gold) | Build it | Build ledger | Save and load builds (your classes, bar and talents) at the training hall. | 25 Ore, 1200 gold (you have 0  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 2 [3] Adventuring [4] Around town 1* [5] Your cottage [6] Built 22 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) [7] Build it (Pet house, grand)
+```
+
+### 76
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "key Escape; enter Sallow Fen; idle"
+```

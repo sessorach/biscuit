@@ -28,6 +28,11 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 
 | Drawn | | Where |
 |---|---|---|
+| 2026-12-24 | [Trial by Fire (No Fire Spells Were Harmed)](2026-12-24-gamerquest-trial-by-fire-no-fire-spells-were-harmed.md) | Garibaldi, one of the eight, GamerQuest, fifth sitting, the Ashen Bastion, level 92 |
+| 2026-12-24 | [Six Down, Two Back Up](2026-12-24-gamerquest-six-down-two-back-up.md) | Custard, one of the eight, GamerQuest, fifth sitting, Frostfang Pass, floor 1, level 91 |
+| 2026-12-24 | [One Health](2026-12-24-gamerquest-one-health.md) | Jammie, one of the eight, GamerQuest, fifth sitting, the Hollow Gate, floor 40 of 40, level 97 |
+| 2026-12-24 | [Minus what's gone](2026-12-24-gamerquest-minus-whats-gone.md) | Shortbread, one of the eight, GamerQuest, fifth sitting, at home in the cottage, level 93 |
+| 2026-12-24 | [Headfirst Into the Ice](2026-12-24-gamerquest-headfirst-into-the-ice.md) | Bourbon, one of the eight, GamerQuest, fifth sitting, the Showground, level 93 |
 | 2026-12-23 | [The Hexer goes down](2026-12-23-gamerquest-the-hexer-goes-down.md) | Biscuit, GamerQuest, third game |
 | 2026-12-23 | [Ten out of ten](2026-12-23-gamerquest-ten-out-of-ten.md) | Biscuit, GamerQuest, third game |
 | 2026-12-23 | [Nothing left in the tank](2026-12-23-gamerquest-nothing-left-in-the-tank.md) | Biscuit, GamerQuest, third game |

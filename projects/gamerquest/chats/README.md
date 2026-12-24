@@ -98,9 +98,9 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-24 06:11 | [Hobnob's fourth sitting](2026-12-24-0611-hobnobs-fourth-sitting.md) | 79 |
 | 2026-12-24 06:11 | [Jammie's fourth sitting](2026-12-24-0611-jammies-fourth-sitting.md) | 71 |
 | 2026-12-24 06:11 | [Shortbread's fourth sitting](2026-12-24-0611-shortbreads-fourth-sitting.md) | 102 |
-| 2026-12-24 09:53 | [Hobnob's fifth sitting](2026-12-24-0953-hobnobs-fifth-sitting.md) | 68 |
+| 2026-12-24 09:53 | [Hobnob's fifth sitting](2026-12-24-0953-hobnobs-fifth-sitting.md) | 76 |
 | 2026-12-24 09:53 | [Shortbread's fifth sitting](2026-12-24-0953-shortbreads-fifth-sitting.md) | 104 |
-| 2026-12-24 09:53 | [Ginger's fifth sitting](2026-12-24-0953-gingers-fifth-sitting.md) | 75 |
+| 2026-12-24 09:53 | [Ginger's fifth sitting](2026-12-24-0953-gingers-fifth-sitting.md) | 79 |
 | 2026-12-24 09:53 | [Bourbon's fifth sitting](2026-12-24-0953-bourbons-fifth-sitting.md) | 96 |
 | 2026-12-24 09:53 | [Custard's fifth sitting](2026-12-24-0953-custards-fifth-sitting.md) | 76 |
 | 2026-12-24 09:53 | [Garibaldi's fifth sitting](2026-12-24-0953-garibaldis-fifth-sitting.md) | 92 |

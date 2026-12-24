@@ -1564,3 +1564,58 @@ BUTTONS: [1] Leave Esc [2] Muck out (greyed: Feed (1 Eggs)) (greyed: Brushed) (g
 ```text
 /tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "key Escape; go Fisher; press Lucky float; key Escape; go Your cottage; go Creel and trophies; press Cave Crabs · 188; key Escape; key Escape; go pond; fish 6; look"
 ```
+
+```text
+Call 71 of 93, run 3 of 160, about 15.1 hours played
+You catch a 0.8 lb Pond Perch. (+1 Fish) | You catch a 1.2 lb Pond Perch. (+1 Fish) | You pull up an Old Boot. Someone wore it a long way before they lost it. | You catch a 4 lb Bronze Bream. (+1 Fish) | You pull up an Old Boot. Someone wore it a long way before they lost it. | You catch a 0.8 lb Mill Roach. (+1 Fish)
+Millbrook | 92419 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Message: You catch a 0.8 lb Mill Roach. (+1 Fish)
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill (?), Smelter (?), Toolworks (?), 2 Handcart, 4 Storehouse, Shipping Bin, Fitter (?), Herbalist (!)
+Bottom of the screen: Next: the town hall has 5 pieces of town business waiting for you. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and that takes 8 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 260 Scrap, 10 Timber, 48 Ore, 9 Heartwood, 516 Fish, 322 Contraband, 825 Cinderstone, 182 Cave Crabs, 356 Briar Mushrooms, 41 Tools, 209 Goblin Peppers, 426 Fire Salt, 288 Steel, 34 Fittings, 66 Peat
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 76
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "go Town Hall; more; more"
+```
+
+```text
+Call 72 of 93, run 3 of 160, about 15.1 hours played
+That was all of it.
+That was all of it.
+Town Hall | 92419 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | The desk is full: 5 things waiting. Nothing new comes in until you clear some. | Wolves at the flock · waiting 176 trips | Something's been at Marla's sheep at night. The tracks lead back towards the Briarwood. | Why now? Word is your purse is full. | Pay the watch for night patrols | Costs 504 gold. | Marla Tillwright +10, Guard Captain +10 | Do it | Hand Marla some potions for the shepherd | Costs 2 Health Potions. | Marla Tillwright +15 | Do it | The sheep are on their own · this will come back | Costs nothing. | Marla Tillwright -15 | Do it | A cracked millstone · waiting 173 trips | Garrick's millstone has a crack right through it. No stone, no flour, no bread, and then things get unpleasant. | Why now? Word is your purse is full. | Pay for a new stone | Costs 630 gold, 20 Ore. | Garrick +20 | Do it | Ask Tobin to patch it | Costs 8 Planks. | Garrick +10, Tobin -5 | Do it | Buy up his flour while it's cheap | Costs nothing. You get 10 Flour. | Garrick -12 | Do it | Peg's storeroom · waiting 170 trips | Peg's out of room. Her potions are stacked on the stairs, and she's already lost one customer down them. | Send Tobin with planks | Costs 15 Planks. | Peg +15, Tobin +5  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (5)* [3] Townsfolk [4] Settlers (3) [5] Deputy [6] Ledger [7] Do it (Pay the watch for night patrols) [8] Do it (Hand Marla some potions for the shepherd) [9] Do it (The sheep are on their own) [10] Do it (Pay for a new stone) (greyed: Do it) [11] Do it (Buy up his flour while it's cheap) (greyed: Do it) [12] Do it (She'll have to manage) [13] Do it (Spend a night there yourself) [14] Do it (Pay Agnes to light it up) [15] Do it (Charge people to see the ghost) [16] Do it (Pay for it yourself) [17] Do it (The town pays) [18] Do it (No statue, thank you)
+```
+
+### 77
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "press Deputy; more; more" | grep -o 'Town Hall |.*\|BUTTONS.*'
+```
+
+```text
+Town Hall | 92419 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | The clerk knows someone: a sharp young deputy who'll deal with town business while you're out, as generously or as tightly as you like. | Hire a deputy | Costs 4000 gold, 30 Planks, 10 Bread. You've decided 0 of the 8 pieces of business the clerk wants to see first. | Hire | The clerk wants to see you decide 8 more pieces of business yourself first.
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3) [5] Deputy* [6] Ledger (greyed: Hire)
+```
+
+### 78
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "press Settlers (3); more; more" | grep -o 'Town Hall |.*\|BUTTONS.*'
+```
+
+```text
+Town Hall | 92419 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 3 of 3 | Ysolde Marsh · herbalist · applied trip 68 | Smells strongly of mint. On purpose. | Trained under the chapel sisters at Fenbridge. | Can set a bone. | Would bring: +2% Health | Ask Widow Fenwick Let them in Turn them away | Maud Fairweather · beekeeper · applied trip 72 | Wears the veil indoors. Just in case. | Kept bees at Thornwick for twenty years. | Her bees once fought off a bear. | Would bring: +1.5% supplies | Ask Widow Fenwick Let them in Turn them away | Odo Pell · pedlar · applied trip 76 | Has never once paid full price for anything. | Walks the forest road twice a year. | Sabine owes him money. A lot of it. | Would bring: +2% gold found | Ask Widow Fenwick Let them in Turn them away | Residents · 0 of 4 homes | Nobody new has moved in yet.
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3)* [5] Deputy [6] Ledger [7] Ask Widow Fenwick (Ysolde Marsh) [8] Let them in (Ysolde Marsh) [9] Turn them away (Ysolde Marsh) [10] Ask Widow Fenwick (Maud Fairweather) [11] Let them in (Maud Fairweather) [12] Turn them away (Maud Fairweather) [13] Ask Widow Fenwick (Odo Pell) [14] Let them in (Odo Pell) [15] Turn them away (Odo Pell)
+```
+
+### 79
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "key Escape; go Your cottage; go Creel and trophies; press 7; press 7; press 7; press 7; more; more; more" | grep -o 'Trophy wall.\{0,500\}' | tail -1
+```

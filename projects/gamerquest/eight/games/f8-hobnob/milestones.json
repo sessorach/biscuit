@@ -57,5 +57,7 @@
   {"what":"upgrade wayfen","hours":11.8,"runs":270,"level":72,"falls":11},
   {"what":"class angler","hours":14.5,"runs":285,"level":74,"falls":15},
   {"what":"upgrade pethouse2","hours":14.5,"runs":285,"level":74,"falls":15},
-  {"what":"class beastmaster","hours":15.8,"runs":297,"level":74,"falls":15}
+  {"what":"class beastmaster","hours":15.8,"runs":297,"level":74,"falls":15},
+  {"what":"clear fen","hours":17.7,"runs":319,"level":74,"falls":15},
+  {"what":"build kiln","hours":17.7,"runs":319,"level":76,"falls":15}
 ]
