@@ -1,0 +1,3 @@
+- Jammie the farmer, 2.0h, level 39, Warrior Priest Mage. Plan: Sawmill needs a Hopper and Storage Crate of Timber behind it, Storehouse in front, then Tactics board and Smelter.
+- Next time: spend 5 talent points, hand in all jobs (build Captains stamp), buy the forge, check Ability bar after adding a class.
+- Equipping a shield takes off a two-handed staff. Briarwood for Timber before Repeat on Thornwick.

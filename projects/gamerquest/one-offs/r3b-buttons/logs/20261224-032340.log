@@ -1,0 +1,186 @@
+
+>>> notes; look
+Call 1 of 75, run 0 of 20, about 0.0 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+Millbrook | Biscuit | 258386 gold | Character level 100 | 21 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Guild Hall, Kennel, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Chapterhouse, Library, Chapel, Barracks, Card den, Museum
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Orrin Gale, Ilse, Brenna
+Your buildings: Handcart, 6 Storehouse, Glassblower (?), 4 Crop Plot (!), Icehouse (?), 3 Crab Pot, Smelter (?), Thresher (!), Restorer (?), Toolworks (!)
+Bottom of the screen: Next: hand in your 27 finished jobs at the job board. Then equip the better gear in your cottage (1 piece, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 39 Scrap, 318 Timber, 13 Heartwood, 73 Contraband, 18 Cinderstone, 90 Planks, 124 Steel, 11 Fittings, 60 Peat, 40 Bricks, 275 Stormglass, 29 Lenses, 384 Rime, 55 Cold Stores, 6 Goblin Peppers, 284 Relics, 228 Briar Mushrooms, 56 Void Shards
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Training hall
+Call 2 of 75, run 0 of 20, about 0.0 hours played
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 100 | Rogue 100 | Esotericist 100 | Cartographer 100POINTS | slot 2 | Angler 100POINTS | slot 1 | Gambler 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Take Angler out | Its talent points come back to you to spend again. | Angler 100 Engine | Max level | Makes mana out of company. It's got a hook for anyone who'd rather stand at the back and shoot, so fights come to you, all of them, at once. Bring something that hits a crowd, and something to live through it. The Fisher teaches it at the Guild Hall. | Passive: On the Hook gives you 6 mana the first time an enemy gets next to you, and every time you drag one there. A boss gives you 2 a turn for as long as it's beside you. | Stat growth | +6 Health | +1 mana | +3 weapon damage | +2 spell power | Cast ON YOUR BAR 2 mana · 2 turn cooldown | Hook an enemy up to 6 til ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 100 [19] Rogue 100 [20] Esotericist 100 [21] Cartographer 100POINTS slot 2 [22] Angler 100POINTS slot 1* [23] Gambler 100 [24] Take Angler out
+
+>>> press Damage; press Ability bar; more; press Last run
+Call 3 of 75, run 0 of 20, about 0.0 hours played
+...es away for 120% of your weapon damage or your spell power, whichever's bigger, and drag it over to you. Bosses don't budge, so you go to them. | Damage 49–58 (120% of your weapon's 41–48) | Net 5 mana · 8 turn cooldown | Throw a net at an enemy up to 6 tiles away. Everything within 1 tile of it is Rooted for 3 turns. | Chum ON YOUR BAR 4 mana · 14 turn cooldown | Everything you can see comes 3 tiles closer, whether it wants to or not. Not bosses. | Gaff 5 mana · 5 turn cooldown | Hit an adjacent enemy for 200% of your weapon damage or your spell power, whichever's bigger. It's half as much again if you've hooked it, or if it's Rooted. | Damage 82–96 (200% of your weapon's 41–48) | The Big One 8 mana · 30 turn cooldown | Old Gnasher comes up through the floor, bites everything within 2 tiles of you for 300% of your weapon damage or your spell power, whichever's bigger, and goes home. | Damage 123–144 (300% of your weapon's 41–48)
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Your last run | The Delve, floor 195. You fell. | Damage 17,465 | Cast | 6,442 · 37% | Throw Goose | 4,499 · 26% | Your weapon | 3,745 · 21% | Burning | 1,968 · 11% | Goose | 811 · 5% | Healing 1,209 | Potions | 642 · 53% | Stairs | 567 · 47% | Mana 994 | New ground | 517 · 52% | On the Hook | 448 · 45% | Potions | 15 · 2% | Stairs | 14 · 1% | Hits taken by 8,204 | Goose | 5,245 · 64% | You | 1,497 · 18% | Guard | 1,462 · 18% | Hurt most by 1,497 | White Stag | 563 · 38% | Frost Wolf | 155 · 10% | Fence | 150 · 10% | Cutpurse | 105 · 7% | Crossbowman | 99 · 7% | Vault Guardian | 71 · 5% | Drowned | 69 · 5% | Patron's Keeper | 47 · 3% | Ghoul | 31 · 2% | Initiate | 29 · 2% | Siege Archer | 23 · 2% | Bodyguard | 19 · 1% | Animated Armor | 16 · 1% | Bramble Crawler | 15 · 1% | Bandit Archer | 15 · 1% | Marsh Lurker | 14 · 1% | Crow | 14 · 1% | Wolf | 14 · 1% | Fallen Knight | 13 · 1% | Hollow Knight | 10 · 1% | Voidling | 9 · 1% | Also used: Bread 39 times, Chum 52 times, Honk 52 times.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 21 [12] Last run*
+
+>>> press Ability bar; more
+Call 4 of 75, run 0 of 20, about 0.0 hours played
+That was all of it.
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Ability bar · 5 / 5 | 1 | Bread | 2 mp | ✕ | 2 | Chum | 4 mp | ✕ | 3 | Throw Goose | 5 mp | ✕ | 4 | Honk | 3 mp | ✕ | 5 | Cast | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Angler | 5 Cast 2 mp | + Net 5 mp | 2 Chum 4 mp | + Gaff 5 mp | + The Big One 8 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Goose Herder | 4 Honk 3 mp | + Pinch 3 mp | 1 Bread 2 mp | 3 Throw Goose 5 mp | + The Rest of Them 10 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Nothing on your bar heals you. Bandage would. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Bread Goose Herder | When: Always | ↑ | ↓ | On | Chum Angler | When: Always | ↑ | ↓ | On | Honk Goose Herder | When: Al ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 21 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] + Catch Breath 0 mp [21] + Power Strike 3 mp [22] 5 Cast 2 mp [23] + Net 5 mp [24] 2 Chum 4 mp [25] + Gaff 5 mp [26] + The Big One 8 mp [27] + Here Be Monsters 3 mp [28] + Survey 0 mp [29] + Shortcut 3 mp [30] + Know the Ground 5 mp [31] + X Marks the Spot 0 mp [32] 4 Honk 3 mp [33] + Pinch 3 mp [34] 1 Bread 2 mp [35] 3 Throw Goose 5 mp [36] + The Rest of Them 10 mp [37] Sort it for me [38] When: Always (Bread) [39] ↓ (Bread) [40] On (Bread)* [41] When: Always (Chum) [42] ↑ (Chum) [43] ↓ (Chum) [44] On (Chum)* [45] When: Always (Honk) [46] ↑ (Honk) [47] ↓ (Honk) [48] On (Honk)* [49] When: Always (Throw Goose) [50] ↑ (Throw Goose) [51] ↓ (Throw Goose) [52] On (Throw Goose)* [53] When: Always (Cast) [54] ↑ (Cast) [55] On (Cast)*
+
+>>> press Classes; press Damage; press Ranger 100; more
+Call 5 of 75, run 0 of 20, about 0.0 hours played
+...ways | ↑ | ↓ | On | Throw Goose Goose Herder | When: Always | ↑ | ↓ | On | Cast Angler | When: Always | ↑ | ↓ | On
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 100 | Mage 100 | Necromancer 100 | Ranger 100 | Hexbow 100 | Paymaster 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Angler (3 points) | Cartographer | Goose Herder | Whoever you take out, their talent points come back to you to spend again. | Ranger 100 Damage | Max level | Kills things before they reach you, with aimed shots, traps and a jump back when they get close. Likes a bow, and a class that can take the hits that get through anyway. | Passive: Anything 3 or more tiles away takes 15% more damage from you, and does 30% less to you. | Stat growth | +3 weapon damage | +0.1% crit per level (+5.5% for you) | +0% dodge per level (+2.8% for you) | Aimed Shot 2 mana · 2 turn cooldown | Shoot an enemy up to 6 tiles away for 220% weapon damage. It finds the gaps in armor,  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 100 [19] Mage 100 [20] Necromancer 100 [21] Ranger 100* [22] Hexbow 100 [23] Paymaster 100 [24] Angler (3 points) [25] Cartographer [26] Goose Herder
+
+>>> more; press Classes; press Resilient; press Paladin 100; more
+Call 6 of 75, run 0 of 20, about 0.0 hours played
+...so armor doesn't help them. | Snare Trap 3 mana · 3 turn cooldown | Set a trap on your tile. The first enemy to step on it takes 100% weapon damage and is Rooted for 3 turns. You can have 3 out at once. | Volley 5 mana · 6 turn cooldown | Arrows come down on an enemy up to 6 tiles away and everything in the 3x3 area around it, for 150% weapon damage each. | Disengage 3 mana · 10 turn cooldown | Jump up to 3 tiles away from the nearest enemy. Anything that was next to you is dazed for 1 turn. | Call the Hounds 6 mana · 30 turn cooldown | Brenna's three hounds come running and fight beside you for 15 turns, or until they die.
+That was all of it.
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 100 | Paladin 100 | Apothecary 100 | Publican 100 | Mason 100 | Beekeeper 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Angler (3 points) | Cartographer | Goose Herder | Whoever you take out, their talent points come back to you to spend again. | Paladin 100 Resilient | Max level | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +6 Health | +2 armor | +2 mana | +1 weapon damage | +1 spell power | Holy Strike 2 mana · 2 turn cooldown | Hit an adjacent enemy for 180% weapon damage and add half the damage to y ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 100 [19] Paladin 100* [20] Apothecary 100 [21] Publican 100 [22] Mason 100 [23] Beekeeper 100 [24] Angler (3 points) [25] Cartographer [26] Goose Herder
+
+>>> more; press Classes; press Engine; press Rogue 100; more; more
+Call 7 of 75, run 0 of 20, about 0.0 hours played
+...our Guard, which takes hits before your Health does. It piles up as far as Overflow goes. | Lay on Hands 6 mana · 15 turn cooldown | Heal 40% of your max Health, plus your spell power. | Shield Slam 4 mana · 6 turn cooldown | Spend 50% of your Guard to hit an adjacent enemy for 100% weapon damage plus the Guard you spent. It's stunned for 1 turn. | Holy Wrath Spell 6 mana · 10 turn cooldown | Holy light hits every enemy you can see within 2 tiles, and heals you 2 for each one. Your spell power counts half as much again. | Damage 6–10, plus your spell power | Divine Shield 6 mana · 40 turn cooldown | For 3 turns, nothing can hurt you.
+That was all of it.
+That was all of it.
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 100 | Rogue 100 | Esotericist 100 | Cartographer 100POINTS | slot 2 | Angler 100POINTS | slot 1 | Gambler 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Angler (3 points) | Cartographer | Goose Herder | Whoever you take out, their talent points come back to you to spend again. | Rogue 100 Engine | Max level | Gets in close, kills things and gets mana for it. Its critical hits pay from any distance, so it can keep a caster going too. It has nothing to heal or protect itself with, so bring a class that does, or kill fast enough that it doesn't matter. | Passive: Cutthroat gives you 4 mana when an enemy dies next to you, and dazes the others next to you for a turn (but not bosses). A dazed enemy isn't paying attention, so Backstab does double on it. Your critical hits give you 3  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 100 [19] Rogue 100* [20] Esotericist 100 [21] Cartographer 100POINTS slot 2 [22] Angler 100POINTS slot 1 [23] Gambler 100 [24] Angler (3 points) [25] Cartographer [26] Goose Herder
+
+>>> press Classes; press Utility
+Call 8 of 75, run 0 of 20, about 0.0 hours played
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 100 | Goose Herder 100POINTS | slot 3 | Fieldhand 100 | Bard 100 | Beastmaster 100 | Clockmaker 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Angler (3 points) | Cartographer | Goose Herder | Whoever you take out, their talent points come back to you to spend again. | Rogue 100 Engine | Max level | Gets in close, kills things and gets mana for it. Its critical hits pay from any distance, so it can keep a caster going too. It has nothing to heal or protect itself with, so bring a class that does, or kill fast enough that it doesn't matter. | Passive: Cutthroat gives you 4 mana when an enemy dies next to you, and dazes the others next to you for a turn (but not bosses). A dazed enemy isn't paying attention, so Backstab does double on it. Your critical hits  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 100 [19] Goose Herder 100POINTS slot 3 [20] Fieldhand 100 [21] Bard 100 [22] Beastmaster 100 [23] Clockmaker 100 [24] Angler (3 points) [25] Cartographer [26] Goose Herder
+
+>>> press Engine; press Esotericist 100; more; more
+Call 9 of 75, run 0 of 20, about 0.0 hours played
+...give you 3 mana too, from any distance. | Stat growth | +4 weapon damage | +0.1% crit per level (+5.5% for you) | +1 mana | Backstab 2 mana · no cooldown | Hit an adjacent enemy for 160% weapon damage, or double that if it isn't paying attention to you, which means asleep, stunned, Rooted or busy with one of your summons. | Shadowstep 3 mana · 8 turn cooldown | Step behind an enemy up to 5 tiles away. It loses track of you until your next hit, so a Backstab does double damage. | Mark for Death 3 mana · 10 turn cooldown | Mark an enemy up to 7 tiles away for 8 turns. It takes 25% more damage from you, and if it dies while marked, Cutthroat counts it wherever it is. | Killing Spree 6 mana · 20 turn cooldown | For 8 turns, you hit 20% harder, Cutthroat counts every kill wherever it happens, and each kill brings Shadowstep back. | Execute 3 mana · no cooldown | Finish off an adjacent enemy below 40% Health, for 400% weapon damage. If it dies, you get the mana back.
+That was all of it.
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 100 | Rogue 100 | Esotericist 100 | Cartographer 100POINTS | slot 2 | Angler 100POINTS | slot 1 | Gambler 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Angler (3 points) | Cartographer | Goose Herder | Whoever you take out, their talent points come back to you to spend again. | Esotericist 100 Engine | Max level | Makes mana out of variety. Every ability you haven't used lately pays you back, so it wants a full bar and a different button every turn. | Passive: Fresh Mind gives you 2 mana for using an ability that isn't one of the last 3 you used. Abilities that cost nothing don't count. | Stat growth | +1 spell power | +3 mana | Recollection Spell 3 mana · no cooldown | Hit an enemy up to 6 tiles away. It does 1 more damage for every turn since you last used it, up to 6 more. ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 100 [19] Rogue 100 [20] Esotericist 100* [21] Cartographer 100POINTS slot 2 [22] Angler 100POINTS slot 1 [23] Gambler 100 [24] Angler (3 points) [25] Cartographer [26] Goose Herder
+
+>>> press Classes; press Resilient; press Priest 100; more; more
+Call 10 of 75, run 0 of 20, about 0.0 hours played
+... | Damage 2–4, plus your spell power | Reprise 4 mana · 8 turn cooldown | Your next ability costs no mana and doesn't go on cooldown. | Litany Spell 6 mana · 5 turn cooldown | Hit an enemy up to 6 tiles away once for each different ability among the last 3 you used. | Damage 3–4, plus your spell power | Forgotten Rite Spell 8 mana · 12 turn cooldown | Hit every enemy you can see. It does 1 more damage for each different ability you've used on this floor, up to 10 more. Your spell power counts half as much again. | Damage 3–5, plus your spell power | Perfect Recall 4 mana · 30 turn cooldown | For 8 turns, every ability you use counts as fresh. Doesn't take a turn.
+That was all of it.
+Training hall | Character level 100 | 21 talent points to spend | 258386 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Angler 100 | ✕ | Slot 2 | Cartographer 100 | ✕ | Slot 3 | Goose Herder 100 | ✕ | Classes | Ability bar | Talents and builds 21 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 100 | Paladin 100 | Apothecary 100 | Publican 100 | Mason 100 | Beekeeper 100 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Angler (3 points) | Cartographer | Goose Herder | Whoever you take out, their talent points come back to you to spend again. | Priest 100 Resilient | Max level | Keeps you alive with heals, Guard, healing over time and a spirit that catches you when you fall. It has no damage of its own, so pair it with something that does. Spell power from any class makes its heals bigger. | Passive: Your abilities heal 35% more. | Stat growth | +4 Health | +3 mana | +2 spell power | Mend 4 mana · no cooldown | Heal 8 Health, plus your spell power. | Heals 8 | Blessing 4 mana · 8 turn cooldown | Gain 10 Guard, plus your spell power, and your next ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Angler 100 [4] ✕ [5] Slot 2 Cartographer 100 [6] ✕ [7] Slot 3 Goose Herder 100 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 21 [12] Last run [13] Adventurer 100POINTS always [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 100* [19] Paladin 100 [20] Apothecary 100 [21] Publican 100 [22] Mason 100 [23] Beekeeper 100 [24] Angler (3 points) [25] Cartographer [26] Goose Herder

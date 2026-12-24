@@ -1,0 +1,7 @@
+- Clumsy sitting 1 (Garibaldi): level 29, Warrior/Mage/Priest slotted but BAR HAS NO SPELLS OR MEND (put Magic Missile and Mend on first). Idle bought (Waymarkers), no Practice dummy or Potion belt yet (they need Timber). Emberwood Staff equipped, Pyromancer job reported.
+- Next time: fix the bar, clear Thornwick (26+) by hand, try Build and takedown, the Old Ridge (opened, unused), and keep playing clumsy: sell quest items, spend all on a forge gamble, go too early.
+- Sitting 2 (Garibaldi): 5.8 h, level 65, 6 dungeons, Signal bell + Sawmill + Trader bought. Old Molar on. Next road is Siege ladders (90 Planks, 36 Tools, Tobin Around town). Pyromancer unlocked, not slotted.
+- Plan: clumsy has run out (nothing gets stuck now). Next time feed Sawmill and build a Toolworks, open Ashen Bastion, and see what Delve gear does to it. Sell stash and spend talent points first. Ridge Sheep Lane level 1 pays 8 Scrap per Try again.
+- Sitting 3 (Garibaldi): 12.3 h, level 76. Ladders and Causeway built, Bastion and Fen cleared. Handcart works. Next: Stair irons (Kiln, 400 Peat, have 228, Fitter for 30 Fittings). Priest, Pyromancer, Druid slotted; Paladin and Druid both unlocked.
+- Bank finished jobs and hand in with a new class slotted: it jumps to level 33 to 46. Repeat is Off in the Menu right now.
+- Sitting 4 (Garibaldi): 23.9h, lvl 92. Built Stair irons, Sledge, Vault lift; cleared Spire and Frostfang. Deepvault fell 23, 30, 25 of 40. Next: Ranger for one big hit plus War Cry, then Hollow Gate. Repeat is Off in the Menu. Pyro 85, Druid 84, Paladin 84.

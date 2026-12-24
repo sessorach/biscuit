@@ -1,0 +1,1 @@
+- Old well: Esotericist trios go deepest (104 with Paladin and Pyromancer). A caster trio without Rogue, Warrior or rotation runs out of mana.

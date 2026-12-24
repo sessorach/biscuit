@@ -1,0 +1,2 @@
+- Clumsy sitting 1 (Garibaldi): level 29, Warrior/Mage/Priest slotted but BAR HAS NO SPELLS OR MEND (put Magic Missile and Mend on first). Idle bought (Waymarkers), no Practice dummy or Potion belt yet (they need Timber). Emberwood Staff equipped, Pyromancer job reported.
+- Next time: fix the bar, clear Thornwick (26+) by hand, try Build and takedown, the Old Ridge (opened, unused), and keep playing clumsy: sell quest items, spend all on a forge gamble, go too early.

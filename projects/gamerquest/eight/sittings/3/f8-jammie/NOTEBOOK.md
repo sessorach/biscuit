@@ -1,0 +1,8 @@
+- Jammie the farmer, 2.0h, level 39, Warrior Priest Mage. Plan: Sawmill needs a Hopper and Storage Crate of Timber behind it, Storehouse in front, then Tactics board and Smelter.
+- Next time: spend 5 talent points, hand in all jobs (build Captains stamp), buy the forge, check Ability bar after adding a class.
+- Equipping a shield takes off a two-handed staff. Briarwood for Timber before Repeat on Thornwick.
+- Jammie sitting 2: 18h, level 77, Fen cleared 10 of 10. Farm chain works: Sawmill, Smelter, Toolworks, Fitter, each facing a Storehouse, one Handcart. Next road from Tobin, then Galecrown.
+- Spend talents first (Priest Martyr for the curse). 4 points left unspent. Delve press = 2 descents, +2 to 4 levels. Trader restock: enter Warren, T, back.
+- Jammie sitting 3: 28h, level 89, Frostfang cleared 12 times. Sledge built. Next: Vault lift, needs Icehouse for Cold Stores (Fish, Crab Pots). Out of runs.
+- Job bank: finished jobs pay XP to whatever is slotted at Hand in all. Priest talents (Greater Mend, Devotion, Martyr) turned Galecrown from falls to 10 of 10.
+- Crop plots near a Handcart feed the Glassblower; harvest by walking into each plot.

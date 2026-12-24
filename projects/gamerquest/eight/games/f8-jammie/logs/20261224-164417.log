@@ -1,0 +1,563 @@
+
+>>> look
+Call 1 of 40, run 0 of 148, about 34.3 hours played
+Millbrook | Jammie | 244189 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+Empty lots (listed once): Kennel, Chapel, Barracks, Museum, Tavern, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter, Glassblower (?), Thresher (!)
+Bottom of the screen: Next: the town hall has 5 pieces of town business waiting for you. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. You need a Restorer to make Restored Relics, and that takes 6 Lenses. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 50 Timber, 20 Wheat, 3 Vegetables, 213 Ore, 31 Planks, 33 Heartwood, 361 Contraband, 107 Cinderstone, 9 Ingots, 83 Tools, 156 Steel, 28 Fittings, 110 Peat, 41 Bricks, 68 Stormglass, 3 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 430 Relics
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Thresher; more; key Escape; go Glassblower
+Call 2 of 40, run 0 of 148, about 34.3 hours played
+That was all of it.
+Glassblower | 244189 gold | Leave Esc | Waiting. It needs 1 Herb more to start a batch. | Each batch turns 2 Stormglass, 1 Herb into 2 Lenses, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Stormglass 6 of 6 · you have 68 | Put in 2 | Fill | Take back | Herbs 0 of 3 · you have 0, from Wild Herbs in Crop Plots | Put in 1 | Fill | Take back | Comes out | Lenses 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) [2] Take back (Stormglass) (greyed: Put in 1) (greyed: Fill) (greyed: Take back) (greyed: Take) [3] Take what's ready and fill it up
+THE HUDDLE: BROKEN? Bourbon (28.3 h, level 93): Underways floor 4 by hand (Wren's Dare): walk on says Somebody's close and you don't move, every time, 16+ times in a row, so map play can't finish the floor or find Wren
+
+>>> key Escape; go Thresher
+Call 3 of 40, run 0 of 148, about 34.3 hours played
+Millbrook | Jammie | 244189 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Thresher says: "Nothing in it yet."
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter, Glassblower (?), Thresher
+Bottom of the screen: (same as before)
+Supplies: 297 Scrap, 50 Timber, 44 Wheat, 3 Vegetables, 213 Ore, 31 Planks, 33 Heartwood, 361 Contraband, 107 Cinderstone, 9 Ingots, 83 Tools, 156 Steel, 28 Fittings, 110 Peat, 41 Bricks, 68 Stormglass, 3 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 430 Relics
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Crop Plot 1; key Escape; go Crop Plot 4; key Escape; go Crop Plot 5; key Escape; go Crop Plot 6
+Call 4 of 40, run 0 of 148, about 34.3 hours played
+Crop Plot | 244189 gold | Leave Esc | You pick the wild herbs: 3 Herbs. What's going in next? | A Thresher next to it does the picking and replanting for you. | Wheat | The easy one. Four sheaves of Wheat for the Mill. | Seed: 15 gold · grows in 6 floors · gives 4 Wheat | Plant | Wild Herbs | Sage, feverfew and something Hilde won't name. The Apothecary brews them into potions. | Seed: 20 gold · grows in 7 floors · gives 3 Herbs | Plant | Turnips | Quick and forgiving. Vegetables for the tavern. | Seed: 25 gold · grows in 6 floors · gives 3 Vegetables | Plant | Briar Mushrooms | A log of spores from the Briarwood. Mushrooms for the tavern, or bait. | Seed: 30 gold, 1 Timber · grows in 8 floors · gives 3 Briar Mushrooms | Plant | Healroot | A red root that brews itself into a Health Potion if you leave it long enough. | Seed: 60 gold, 2 Ore · grows in 10 floors · gives a Health Potion | Plant | Thornberry Bush | A cutting from Thornwick Grove. It bites, but the berries are worth it. | Seed: 50 gold, 2 Heartwood · grows in 12 floors · gives 3 Thornberries | Plant | Manabloom | A blue flower that hums at night. It ripens into a Mana Potion. | Seed: 90 gold, 3 Heartwood · grows in 14 floors · gives a Mana Potion | Plant | Fire Peppers | Planted in a pinch of Cinderstone. Peppers, and the salt that crusts on them. | Seed: 70 gold, 2 Cinderstone · grows in 10 floors · gives 3 Goblin  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Plant (Wheat) [3] Plant (Wild Herbs) [4] Plant (Turnips) [5] Plant (Briar Mushrooms) [6] Plant (Healroot) [7] Plant (Thornberry Bush) [8] Plant (Manabloom) [9] Plant (Fire Peppers) [10] Plant (Sewer Cress) [11] Plant (Golden Wheat) [12] Plant (Wayfern) [13] Plant (Frost Melons)
+THE HUDDLE: BROKEN? Garibaldi (24.3 h, level 92): Ilse quest The Unrepeated Climb (clear Galecrown never using the same ability twice in a row) completes with Menu, Abilities Off, then Idle: nothing is ever pressed, it counts, and I got the Esotericist class from it. Expected it to need abilities.
+BROKEN? Garibaldi (24.3 h, level 92): A class that presses nothing still levels: slotted a level 1 Necromancer, took Raise Dead off the bar, one Idle press of Galecrown: end card never used its ability, Necromancer 1 to 22.
+Garibaldi (24.3 h, level 92): Try wrong way round: Abilities Off then Idle completes Ilses no-repeat climb and gives Esotericist. I am testing the other class quests with gear only.
+
+>>> press 3; key Escape; go Crop Plot 1; press Plant (Wild Herbs); key Escape; go Crop Plot 4; press Plant (Wild Herbs); key Escape; go Crop Plot 5; press Plant (Wild Herbs); key Escape; go Marla Tillwright; more
+Call 5 of 40, run 0 of 148, about 34.3 hours played
+...Peppers and 1 Fire Salt | Plant | Sewer Cress | It grows anywhere it's damp and dark, and Sewer Snails love it. So do you, once it's cooked. | Seed: 60 gold, 1 Contraband · grows in 9 floors · gives 2 Sewer Snails and 1 Vegetables | Plant | Golden Wheat | It grows best in a lightning storm. The miller pays in gold. | Seed: 150 gold, 2 Stormglass · grows in 20 floors · gives 600 gold | Plant | Wayfern | Its fronds curl into the shape of the way home. Hilde's cousin presses them into Escape Scrolls. | Seed: 110 gold, 2 Peat · grows in 16 floors · gives a Escape Scroll | Plant | Frost Melons | They're crunchy and cold all the way through, and somehow sweeter than honey. One patch keeps a whole kitchen in vegetables. | Seed: 160 gold, 2 Rime · grows in 18 floors · gives 8 Vegetables and 1 Honey | Plant | Things grow faster next to Wells, Beehives and Scarecrows, and later Compost Heaps and Greenhouses.
+Millbrook | Jammie | 244109 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Marla Tillwright says: "The east fields grow turnips and complaints. Mostly turnips."
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 4 Crop Plot, 2 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter, Glassblower (?), Thresher
+Bottom of the screen: (same as before)
+Supplies: 297 Scrap, 50 Timber, 48 Wheat, 3 Vegetables, 213 Ore, 31 Planks, 33 Heartwood, 361 Contraband, 107 Cinderstone, 9 Ingots, 83 Tools, 156 Steel, 28 Fittings, 110 Peat, 41 Bricks, 68 Stormglass, 9 Herbs, 3 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 430 Relics
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Glassblower; press Fill; press Take what's ready and fill it up; key Escape; go Crop Plot 2; press Plant (Wild Herbs); key Escape; go Crop Plot 3; press Plant (Wild Herbs); key Escape; go Guild Hall; press Utility; press Fieldhand
+Call 6 of 40, run 0 of 148, about 34.3 hours played
+Guild Hall | 244069 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | ready | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Marla Tillwright · Fieldhand | "I've seen your rows. They're straight enough. You'd be amazed what won't cross a field if you put a coat on a stick, and that goes for more than birds. Bring me the wheat, for the stuffing, and I'll show you how to stand one up so it stays up." | First | ✓ Clear Cinderdeep | ✓ Bring in 25 harvests from your farm, by hand or by Thresher (25 so far) | Payment | ✓ 7,000 gold (you have 244,069) | ✓ 50 Cinderstone (you have 107) | ✓ 30 Wheat (you have 56) | Learn the Fieldhand | You don't get the payment back. | Fieldhand 1 Utility | 0 of 25 XP | Puts up scarecrows, and grows brambles where people are trying to walk. It buys you time, and whoever you've brought along does something with it. Marla Tillwright teaches it at the Guild Hall, when the weeding's done. | Passive: When there's a fight on, a scarecrow goes up beside you, and enemies within 4 tiles go for it instead of you. It's got 30% of your max Health. A new one goes up every 12 turns. | Stat growth | Health · first point  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand ready* [7] Beastmaster [8] Clockmaker [9] Goose Herder [10] Bard [11] Learn the Fieldhand
+
+>>> press Learn the Fieldhand; key Escape; go Training hall; press 8; press Utility; press Fieldhand; press Put Fieldhand in slot 3; press Ability bar; say Jammie learned Fieldhand: 25 harvests done mostly by the Thresher.; look
+Call 7 of 40, run 0 of 148, about 34.3 hours played
+Noted.
+BANNER: New class: Fieldhand - Set it up at the training hall.
+Training hall | Character level 97 | 2 talent points to spend | 237069 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 97 | Slot 1 | Warrior 92 | ✕ | Slot 2 | Priest 92 | ✕ | Slot 3 | Fieldhand 1 | ✕ | Classes | Ability bar 2 | Talents and builds 2 | Last run | Ability bar · 3 / 5 | 1 | Mend | 3 mp | ✕ | 2 | Pitchfork | 2 mp | ✕ | 3 | Empty | 4 | Empty | 5 | Payback | 3 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Warrior | 5 Payback 3 mp | + War Cry 4 mp | + Charge 4 mp | + Cleave 3 mp | Priest | 1 Mend 3 mp | + Blessing 3 mp | + Guardian Spirit 7 mp | + Radiance 5 mp | + Consecrate 8 mp | Fieldhand | 2 Pitchfork 2 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Mend Priest | When: Once you need the Health | ↑ | ↓ | On | Pitchfork Fieldhand | When: Always | ↑ | ↓ | On | Payback Warrior | When: Always | ↑ | ↓ | On
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 97 [3] Slot 1 Warrior 92 [4] ✕ [5] Slot 2 Priest 92 [6] ✕ [7] Slot 3 Fieldhand 1 [8] ✕ [9] Classes [10] Ability bar 2* [11] Talents and builds 2 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] + Throw Rock 2 mp [17] + Bandage 3 mp [18] + Catch Breath 0 mp [19] + Power Strike 3 mp [20] 5 Payback 3 mp [21] + War Cry 4 mp [22] + Charge 4 mp [23] + Cleave 3 mp [24] 1 Mend 3 mp [25] + Blessing 3 mp [26] + Guardian Spirit 7 mp [27] + Radiance 5 mp [28] + Consecrate 8 mp [29] 2 Pitchfork 2 mp (greyed: Sorted already) [30] When: Once you need the Health (Mend) [31] ↓ (Mend) [32] On (Mend)* [33] When: Always (Pitchfork) [34] ↑ (Pitchfork) [35] ↓ (Pitchfork) [36] On (Pitchfork)* [37] When: Always (Payback) [38] ↑ (Payback) [39] On (Payback)*
+
+>>> press 23; press 26; key Escape; go Dungeons; press 3; use Pitchfork; fight; look
+Call 8 of 40, run 1 of 148, about 34.3 hours played
+Nothing next to you for Pitchfork.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The Briarwood, floor 1
+    0    5    10   15
+ 5   #.......
+ 6   #.........
+ 7   #.........
+ 8   #......A...
+ 9   #..........
+10   #.........
+11   #.......#
+12   #..@....#
+13   #.......#
+14   #......##
+15   #....#.###
+16   #....##..
+17   #....  ...
+18   #.....  .*
+19   #.....
+@ you at 4,12. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 8,8 (100%)
+You: 213/213 Health, 24/24 mana. Your bar: Mend (ready, 3 mana), Pitchfork (ready, 2 mana), Cleave (ready, 3 mana), Guardian Spirit (ready, 7 mana), Payback (ready, 3 mana).
+Log: You enter The Briarwood.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+THE HUDDLE: BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+
+>>> walk 7,9; map
+Call 9 of 40, run 1 of 148, about 34.3 hours played
+They've noticed you.
+The Briarwood, floor 1
+    0    5    10   15
+ 3   #...#..
+ 4   #........
+ 5   #..........
+ 6   #..........###
+ 7   #............
+ 8   #.............
+ 9   #.............
+10   #....@A.......
+11   #...+...#..A..
+12   #.......#
+13   #.......#
+14   #......##
+15   #....#.###
+16   #....##..
+17   #....  ...
+@ you at 6,10. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 7,10 (100%), Bandit Thug at 12,11 (100%)
+With you: Scarecrow (+ on a map), 64/64 Health, 29 turns left, beside you.
+You: 213/213 Health, 24/24 mana. Your bar: Mend (ready, 3 mana), Pitchfork (ready, 2 mana), Cleave (ready, 3 mana), Guardian Spirit (ready, 7 mana), Payback (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Pitchfork; walk on; use Pitchfork; map
+Call 10 of 40, run 1 of 148, about 34.3 hours played
+1 more after you.
+The Briarwood, floor 1
+    0    5    10   15
+ 3   #...#..
+ 4   #........
+ 5   #..........
+ 6   #..........###
+ 7   #............
+ 8   #.............
+ 9   #.............
+10   #....@....A...
+11   #...+...#.....
+12   #.......#
+13   #.......#
+14   #......##
+15   #....#.###
+16   #....##..
+17   #....  ...
+@ you at 6,10. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 11,10 (100%)
+With you: Scarecrow (+ on a map), 64/64 Health, 28 turns left, beside you.
+You: 213/213 Health, 22/24 mana, 18 Guard. Your bar: Mend (ready, 3 mana), Pitchfork (ready in 3, 2 mana), Cleave (ready, 3 mana), Guardian Spirit (ready, 7 mana), Payback (ready, 3 mana).
+Log: You hit the Bandit Thug for 87. / The Bandit Thug dies. (+1 XP)
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> fight; say Jammie took Fieldhand out by hand: scarecrow pops beside me, Pitchfork drags a thug in one hit - felt cosy and solid.; key Enter; fight; look
+Call 11 of 40, run 1 of 148, about 34.3 hours played
+Floor explored, 9 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Gloves of the Fox.
+Noted.
+Floor explored, 17 kills. You stand on the stairs (key Enter uses it). Gear found: Buckler, Buckler of the Fox, Border Amulet.
+Guard 53 | Health 213 / 213 | Mana 6 / 24 | The Briarwood · floor 2 / 4 | Menu O
+No enemies in sight.
+Log: The Wolf dies. (+1 XP) / Critical! You hit the Wolf for 156. / The Wolf dies. (+1 XP) / You hit the Wolf for 50. / The Wolf dies. (+1 XP) / You hit the Bandit Thug for 87. / The Bandit Thug dies. (+1 XP) / You pick up a Health Potion. / You pick up 10 gold. / Your Scarecrow slips away. / You pick up 7 gold. / Your Scarecrow slips away. / Stairs down. Press Enter to take them. / Stairs down. Press Enter to take them.
+Objectives: Objectives ▾ J | Opened the Smuggler's Strongbox Ready for turn-in
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Mend 3 mp [12] 2 Pitchfork 2 mp [13] 3 Cleave 3 mp [14] 4 Guardian Spirit 7 mp [15] 5 Payback 3 mp [16] H 8 [17] M 3 [18] T 1 [19] B Bag 4 [20] Spc Wait [21] Enter Descend
+
+>>> idle; press Back to town; look
+Call 12 of 40, run 10 of 148, about 34.5 hours played
+Dungeon cleared! The run is over: 53 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 63 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 54 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 64 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 56 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 44 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 59 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 52 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 53 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 57 kills in all.
+THE WHOLE STRETCH: 10 runs of The Briarwood. 10 cleared. 2,885 gold, 555 XP and 128 items. Gained 96 Timber, 42 Planks, 20 Fittings, 8 Ingots. Used 24 Ore, 20 Steel, 12 Stormglass, 6 Herbs. Workshops that ran dry or filled up: Glassblower (full).
+Millbrook | Jammie | 239954 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill, Smelter, 6 Storehouse, 2 Handcart, Herbalist (!), Fitter, Glassblower (!), Thresher (!)
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. You need a Restorer to make Restored Relics, and that takes 6 Lenses. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 146 Timber, 26 Wheat, 3 Vegetables, 189 Ore, 73 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 17 Ingots, 83 Tools, 136 Steel, 48 Fittings, 110 Peat, 41 Bricks, 56 Stormglass, 3 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 430 Relics
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Glassblower; press Take what's ready and fill it up; key Escape; go Crop Plot 1; press Plant (Wild Herbs); key Escape; go Crop Plot 2; press Plant (Wild Herbs); key Escape; go Crop Plot 3; press Plant (Wild Herbs); look
+Call 13 of 40, run 10 of 148, about 34.5 hours played
+Millbrook | Jammie | 239894 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Message: You plant the wild herbs. Clear some dungeon floors and it'll be ready.
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 3 Crop Plot, Sawmill, Smelter, 6 Storehouse, 2 Handcart, Herbalist (!), 3 Crop Plot (!), Fitter, Glassblower, Thresher (!)
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. You need a Restorer to make Restored Relics, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 146 Timber, 26 Wheat, 3 Vegetables, 189 Ore, 73 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 17 Ingots, 83 Tools, 136 Steel, 48 Fittings, 110 Peat, 41 Bricks, 56 Stormglass, 9 Herbs, 15 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 430 Relics
+BUTTONS: [1] Build B [2] Menu O
+
+>>> build Restorer; go Crop Plot 4; press Plant (Wild Herbs); key Escape; go Crop Plot 5; press Plant (Wild Herbs); key Escape; go Crop Plot 6; press Plant (Wild Herbs); key Escape; go Restorer
+Call 14 of 40, run 10 of 148, about 34.5 hours played
+You put up a Restorer.
+Restorer | 239834 gold | Leave Esc | Waiting. It needs 2 Relics, 1 Tool to start a batch. | Each batch turns 2 Relics, 1 Tool into 2 Restored Relics, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Relics 0 of 6 · you have 410 | Put in 2 | Fill | Take back | Tools 0 of 3 · you have 83 | Put in 1 | Fill | Take back | Comes out | Restored Relics 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you. | To keep it going through a long Idle: put a Handcart next to it to load it from your supplies, and face it into a Storehouse.
+BUTTONS: [1] Leave Esc [2] Put in 2 (Relics) [3] Fill (Relics) (greyed: Take back) [4] Put in 1 (Tools) [5] Fill (Tools) (greyed: Take back) (greyed: Take) [6] Take what's ready and fill it up
+
+>>> press Fill (Relics); press Fill (Tools); key Escape; go Glassblower; press Fill (Stormglass); press Fill (Herbs); key Escape; go Dungeons; press 12; idle; press Back to town; look
+Call 15 of 40, run 10 of 148, about 34.5 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Glassblower | 239834 gold | Leave Esc | Working. Makes 2 Lenses in 1 floor of dungeon. It has enough for 3 batches. | Each batch turns 2 Stormglass, 1 Herb into 2 Lenses, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Stormglass 6 of 6 · you have 56 | Put in 2 | Fill | Take back | Herbs 3 of 3 · you have 18 | Put in 1 | Fill | Take back | Comes out | Lenses 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) [2] Take back (Stormglass) (greyed: Put in 1) (greyed: Fill) [3] Take back (Herbs) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> key Escape; go Dungeons; press Set out (Galecrown Spire, 1 job here); idle; press Back to town; look
+Call 16 of 40, run 20 of 148, about 35.3 hours played
+(The dungeon list says: Most of the order fights from range, and half of them blink away when you get close. Bring some range of your own, or something to send in after them.)
+Dungeon cleared! The run is over: 227 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 252 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 243 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 241 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 264 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 241 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 254 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 244 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 241 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 242 kills in all.
+THE WHOLE STRETCH: 10 runs of Galecrown Spire. 10 cleared. 12,833 gold, 24,044 XP and 226 items. Gained 188 Stormglass, 92 Fittings, 69 Planks. Used 96 Timber, 86 Steel, 45 Ore, 17 Ingots, 6 Herbs. Workshops that ran dry or filled up: Sawmill (leaving you your Timber), Smelter (leaving you your Timber), Fitter (leaving you your Steel), Glassblower (full), Restorer (out of Relics and Tools).
+Millbrook | Jammie | 252667 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Glassblower (!), Thresher (!), Restorer (!)
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. Your Glassblower's full, so it's stopped. Empty it, or point it at a Storehouse. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 50 Timber, 26 Wheat, 3 Vegetables, 144 Ore, 142 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 80 Tools, 50 Steel, 134 Fittings, 110 Peat, 41 Bricks, 244 Stormglass, 12 Herbs, 9 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 404 Relics
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+
+>>> go Glassblower; press Take what's ready and fill it up; key Escape; go Restorer; press Take what's ready and fill it up; look; key Escape; move Glassblower in front of Storehouse; look
+Call 17 of 40, run 20 of 148, about 35.3 hours played
+You moved the Glassblower. It costs nothing.
+Millbrook | Jammie | 252667 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Glassblower, Thresher (!), Restorer
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. It'll take about 30 more Relics, from the Deepvault. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 50 Timber, 26 Wheat, 3 Vegetables, 144 Ore, 142 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 77 Tools, 50 Steel, 134 Fittings, 110 Peat, 41 Bricks, 244 Stormglass, 12 Herbs, 21 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 398 Relics, 6 Restored Relics
+BUTTONS: [1] Build B [2] Menu O
+
+>>> move Restorer next to Handcart 2; go Restorer; key Escape; go Handcart; more
+Call 18 of 40, run 20 of 148, about 35.3 hours played
+You moved the Restorer. It costs nothing.
+That was all of it.
+Handcart | 252667 gold | Leave Esc | Loads the Sawmill, the Smelter, the Fitter and the Glassblower from your supplies, up to 6 things a floor. | How much to leave you | Timber you have 50, none to spare | Auto: keep 50 | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Ore you have 144, 94 to spare | Auto: keep 50 | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Steel you have 50, none to spare | Auto: keep 50 | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Ingots you have 0, none to spare | Auto: use it all | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Stormglass you have 244, all of it for the Glassblower | Auto: keep 50 | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Herbs you have 12, all of it for the Glassblower | Auto: use it all | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Auto keeps what Tobin's next road costs, and at least 50 of anything that drops in a dungeon. The Gate wards needs what the Glassblower makes too, so until there's enough of that, it gets all it needs. Face these workshops into a Storehouse and what th ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Auto: keep 50 Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000 Don (Timber) = Auto: keep 50 of {Auto: keep 50 / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use any} [3] Auto: keep 50 Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000 Don (Ore) = Auto: keep 50 of {Auto: keep 50 / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use any} [4] Auto: keep 50 Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000 Don (Steel) = Auto: keep 50 of {Auto: keep 50 / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use any} [5] Auto: use it all Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000  (Ingots) = Auto: use it all of {Auto: use it all / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use an} [6] Auto: keep 50 Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000 Don (Stormglass) = Auto: keep 50 of {Auto: keep 50 / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use any} [7] Auto: use it all Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000  (Herbs) = Auto: use it all of {Auto: use it all / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use an}
+
+>>> key Escape; go Trader; press Crates; press Buy 5 (Relics); press Buy 5 (Relics); press Buy 5 (Relics); press Buy 5 (Relics); key Escape; go Restorer
+Call 19 of 40, run 20 of 148, about 35.3 hours played
+Restorer | 250267 gold | Leave Esc | Working. Makes 2 Restored Relics in 1 floor of dungeon. It has enough for 3 batches. | Each batch turns 2 Relics, 1 Tool into 2 Restored Relics, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Relics 6 of 6 · you have 418 | Put in 2 | Fill | Take back | Tools 3 of 3 · you have 77 | Put in 1 | Fill | Take back | Comes out | Restored Relics 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) [2] Take back (Relics) (greyed: Put in 1) (greyed: Fill) [3] Take back (Tools) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> key Escape; move Restorer in front of Storehouse; go Crop Plot 1; press Plant (Wild Herbs); key Escape; go Crop Plot 2; press Plant (Wild Herbs); key Escape; go Crop Plot 3; press Plant (Wild Herbs); key Escape; go Restorer
+Call 20 of 40, run 20 of 148, about 35.3 hours played
+You moved the Restorer. It costs nothing.
+Restorer | 250207 gold | Leave Esc | Working. Makes 2 Restored Relics in 1 floor of dungeon. It has enough for 3 batches. | Each batch turns 2 Relics, 1 Tool into 2 Restored Relics, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Relics 6 of 6 · you have 418 | Put in 2 | Fill | Take back | Tools 3 of 3 · you have 77 | Put in 1 | Fill | Take back | Comes out | Restored Relics 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) [2] Take back (Relics) (greyed: Put in 1) (greyed: Fill) [3] Take back (Tools) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> key Escape; go Dungeons; press Set out (Galecrown Spire, 1 job here); idle; press Back to town; look
+Call 21 of 40, run 30 of 148, about 36.1 hours played
+(The dungeon list says: Most of the order fights from range, and half of them blink away when you get close. Bring some range of your own, or something to send in after them.)
+Dungeon cleared! The run is over: 235 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 255 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 245 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 239 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 239 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 239 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 230 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 242 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 244 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 230 kills in all.
+THE WHOLE STRETCH: 10 runs of Galecrown Spire. 10 cleared. 11,678 gold, 23,331 XP and 202 items. Gained 138 Stormglass, 48 Lenses. Used 21 Herbs. Workshops that ran dry or filled up: Sawmill (leaving you your Timber), Smelter (leaving you your Timber), Fitter (leaving you your Steel), Glassblower (out of Herbs), Restorer (out of Relics and Tools).
+Millbrook | Jammie | 261885 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Glassblower (?), Thresher (!), Restorer (!)
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. It'll take about 10 more Relics, from the Deepvault. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 50 Timber, 26 Wheat, 3 Vegetables, 144 Ore, 142 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 77 Tools, 50 Steel, 134 Fittings, 110 Peat, 41 Bricks, 382 Stormglass, 69 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 418 Relics, 6 Restored Relics
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+
+>>> go Restorer; press Take what's ready and fill it up; look
+Call 22 of 40, run 30 of 148, about 36.1 hours played
+Restorer | 261885 gold | Leave Esc | Working. Makes 2 Restored Relics in 1 floor of dungeon. It has enough for 3 batches. | Each batch turns 2 Relics, 1 Tool into 2 Restored Relics, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Relics 6 of 6 · you have 412 | Put in 2 | Fill | Take back | Tools 3 of 3 · you have 74 | Put in 1 | Fill | Take back | Comes out | Restored Relics 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) [2] Take back (Relics) (greyed: Put in 1) (greyed: Fill) [3] Take back (Tools) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> key Escape; takedown Glassblower; move Restorer next to Handcart 2; face Restorer to Storehouse; go Restorer
+Call 23 of 40, run 30 of 148, about 36.1 hours played
+You took the Glassblower down and got back 20 Stormglass, 10 Bricks, 4 Fittings.
+You moved the Restorer. It costs nothing.
+There's no "storehouse" right beside the Restorer (up, right, down or left of it, not a corner). Try: move storehouse in front of Restorer.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | Jammie | 261885 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer
+Bottom of the screen: (same as before)
+Supplies: 297 Scrap, 50 Timber, 26 Wheat, 3 Vegetables, 144 Ore, 142 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 74 Tools, 50 Steel, 138 Fittings, 110 Peat, 51 Bricks, 408 Stormglass, 69 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 412 Relics, 12 Restored Relics
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+
+>>> move Storehouse 6 in front of Restorer; go Restorer
+Call 24 of 40, run 30 of 148, about 36.1 hours played
+You moved the Storehouse, and turned the Restorer to face it. It costs nothing.
+Restorer | 261885 gold | Leave Esc | Working. Makes 2 Restored Relics in 1 floor of dungeon. It has enough for 3 batches. | Each batch turns 2 Relics, 1 Tool into 2 Restored Relics, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Relics 6 of 6 · you have 412 | Put in 2 | Fill | Take back | Tools 3 of 3 · you have 74 | Put in 1 | Fill | Take back | Comes out | Restored Relics 0 ready | Take | Take what's ready and fill it up | Each floor it passes what it makes to the Storehouse it faces. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) [2] Take back (Relics) (greyed: Put in 1) (greyed: Fill) [3] Take back (Tools) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> key Escape; go Trader; press Crates; press Buy 5 (Relics); press Buy 5 (Relics); press Buy 5 (Relics); press Buy 5 (Relics); key Escape; go Dungeons; press Set out (Galecrown Spire, 1 job here); idle; press Back to town; look
+Call 25 of 40, run 40 of 148, about 36.9 hours played
+(The dungeon list says: Most of the order fights from range, and half of them blink away when you get close. Bring some range of your own, or something to send in after them.)
+Dungeon cleared! The run is over: 248 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 240 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 240 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 241 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 223 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 241 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 237 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 250 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 227 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 235 kills in all.
+THE WHOLE STRETCH: 10 runs of Galecrown Spire. 10 cleared. 11,042 gold, 23,182 XP and 190 items. Gained 180 Stormglass, 38 Restored Relics. Used 32 Relics, 19 Tools. Workshops that ran dry or filled up: Sawmill (leaving you your Timber), Smelter (leaving you your Timber), Fitter (leaving you your Steel), Restorer (saving Relics for the Gate wards).
+Millbrook | Jammie | 270527 gold | Character level 97 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer (?)
+Bottom of the screen: Next: hand in your 18 finished jobs at the job board. Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 297 Scrap, 50 Timber, 26 Wheat, 3 Vegetables, 144 Ore, 142 Planks, 33 Heartwood, 361 Contraband, 57 Cinderstone, 55 Tools, 50 Steel, 138 Fittings, 110 Peat, 51 Bricks, 588 Stormglass, 69 Lenses, 400 Rime, 24 Fish, 27 Cave Crabs, 15 Cold Stores, 400 Relics, 50 Restored Relics
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+
+>>> go Workshop; press Around town; press Build it (Gate wards); key Escape; go Dungeons; more; huddle Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+Call 26 of 40, run 40 of 148, about 36.9 hours played
+That was all of it.
+Said.
+Dungeons | 205527 gold | Leave Esc | The road out of Millbrook. Pick where you're headed. | There's better gear in your cottage than what you've got on: Ring of Spite (level 87), Cobbler's Last Hope (level 80). | The Goblin Warren | Set out | Levels 1-6, well under you, kills pay under 10% XP · 3 floors · cleared 22× · drops Scrap (you have 297) | Three floors of tunnels under the old mill. The Goblin Chief lives at the bottom and keeps sending goblins up for the flour. Start here. | The Briarwood | Set out | Levels 6-16, well under you, kills pay under 10% XP · 4 floors · cleared 95× · drops Timber (you have 50) | Four floors of forest road that the bandits have decided is theirs now, wolves included. The Bandit Captain is at the far end, collecting tolls. | Greyvein Mine1 JOB HERE | Set out | Levels 16-26, well under you, kills pay under 10% XP · 5 floors · cleared 52× · drops Ore (you have 144) | Five floors down an old copper mine in the hills. Somebody's been paying kobolds to dig it out again, and two floors down they broke into the catacombs of a buried abbey. The dead have been up ever since. | Thornwick Grove1 JOB HERE | Set out | Levels 26-37, well under you, kills pay under 10% XP · 12 floors · cleared 25× · drops Heartwood (you have 33) | An old grove north of the Briarwood that's grown wrong. The trees have started moving, and the deer don't run any more. Something ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Set out (The Goblin Warren) [3] Set out (The Briarwood) [4] Set out (Greyvein Mine, 1 job here) [5] Set out (Thornwick Grove, 1 job here) [6] Set out (The Underways) [7] Set out (Cinderdeep) [8] Set out (The Ashen Bastion) [9] checkbox (The Ashen Bastion) [10] Set out (Sallow Fen) [11] checkbox (Sallow Fen) [12] Set out (Galecrown Spire, 1 job here) [13] checkbox (Galecrown Spire, 1 job here) [14] Set out (Frostfang Pass) [15] checkbox (Frostfang Pass) [16] Set out (The Deepvault, Hard) [17] checkbox (The Deepvault, Hard)* [18] Set out (The Hollow Gate, Next) [19] checkbox (The Hollow Gate, Next)
+
+>>> key Escape; go Training hall; press 8; press Resilient; press Mason 85; press Put Mason in slot 3; press Ability bar; look
+Call 27 of 40, run 40 of 148, about 36.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 97 | 2 talent points to spend | 205527 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 97 | Slot 1 | Warrior 92 | ✕ | Slot 2 | Priest 92 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 1 | Talents and builds 2 | Last run | Ability bar · 4 / 5 | 1 | Mend | 3 mp | ✕ | 2 | Empty | 3 | Cleave | 3 mp | ✕ | 4 | Guardian Spirit | 7 mp | ✕ | 5 | Payback | 3 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Warrior | 5 Payback 3 mp | + War Cry 4 mp | + Charge 4 mp | 3 Cleave 3 mp | Priest | 1 Mend 3 mp | + Blessing 3 mp | 4 Guardian Spirit 7 mp | + Radiance 5 mp | + Consecrate 8 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Mend Priest | When: Once you need the Health | ↑ | ↓ | On | Guardian Spirit Priest | When: Always | ↑ | ↓ | On | Cleave Warrior | When: Always | ↑ | ↓ | On | Payback Warrior | When: Always | ↑ | ↓ | On
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 97 [3] Slot 1 Warrior 92 [4] ✕ [5] Slot 2 Priest 92 [6] ✕ [7] Classes [8] Ability bar 1* [9] Talents and builds 2 [10] Last run [11] ✕ [12] ✕ [13] ✕ [14] ✕ [15] + Throw Rock 2 mp [16] + Bandage 3 mp [17] + Catch Breath 0 mp [18] + Power Strike 3 mp [19] 5 Payback 3 mp [20] + War Cry 4 mp [21] + Charge 4 mp [22] 3 Cleave 3 mp [23] 1 Mend 3 mp [24] + Blessing 3 mp [25] 4 Guardian Spirit 7 mp [26] + Radiance 5 mp [27] + Consecrate 8 mp [28] Sort it for me [29] When: Once you need the Health (Mend) [30] ↓ (Mend) [31] On (Mend)* [32] When: Always (Guardian Spirit) [33] ↑ (Guardian Spirit) [34] ↓ (Guardian Spirit) [35] On (Guardian Spirit)* [36] When: Always (Cleave) [37] ↑ (Cleave) [38] ↓ (Cleave) [39] On (Cleave)* [40] When: Always (Payback) [41] ↑ (Payback) [42] On (Payback)*
+
+>>> press Classes; press Resilient; press Mason 85; press Put Mason in slot 3; press Ability bar; look
+Call 28 of 40, run 40 of 148, about 36.9 hours played
+Training hall | Character level 97 | 2 talent points to spend | 205527 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 97 | Slot 1 | Warrior 92 | ✕ | Slot 2 | Priest 92 | ✕ | Slot 3 | Mason 85 | ✕ | Classes | Ability bar | Talents and builds 2 | Last run | Ability bar · 5 / 5 | 1 | Mend | 3 mp | ✕ | 2 | Brick | 2 mp | ✕ | 3 | Cleave | 3 mp | ✕ | 4 | Guardian Spirit | 7 mp | ✕ | 5 | Payback | 3 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Warrior | 5 Payback 3 mp | + War Cry 4 mp | + Charge 4 mp | 3 Cleave 3 mp | Priest | 1 Mend 3 mp | + Blessing 3 mp | 4 Guardian Spirit 7 mp | + Radiance 5 mp | + Consecrate 8 mp | Mason | 2 Brick 2 mp | + Mortar 4 mp | + Buttress 5 mp | + Bring the House Down 6 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Mend Priest | When: Once you need the Health | ↑ | ↓ | On | Guardian Spirit Priest | When: Always | ↑ | ↓ | On | Cleave Warrior | When: Always | ↑ | ↓ | On | Payback Warrior | When: Always | ↑ | ↓ | On | Brick Mason | When: Alwa ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 97 [3] Slot 1 Warrior 92 [4] ✕ [5] Slot 2 Priest 92 [6] ✕ [7] Slot 3 Mason 85 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 2 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] + Catch Breath 0 mp [21] + Power Strike 3 mp [22] 5 Payback 3 mp [23] + War Cry 4 mp [24] + Charge 4 mp [25] 3 Cleave 3 mp [26] 1 Mend 3 mp [27] + Blessing 3 mp [28] 4 Guardian Spirit 7 mp [29] + Radiance 5 mp [30] + Consecrate 8 mp [31] 2 Brick 2 mp [32] + Mortar 4 mp [33] + Buttress 5 mp [34] + Bring the House Down 6 mp [35] Sort it for me [36] When: Once you need the Health (Mend) [37] ↓ (Mend) [38] On (Mend)* [39] When: Always (Guardian Spirit) [40] ↑ (Guardian Spirit) [41] ↓ (Guardian Spirit) [42] On (Guardian Spirit)* [43] When: Always (Cleave) [44] ↑ (Cleave) [45] ↓ (Cleave) [46] On (Cleave)* [47] When: Always (Payback) [48] ↑ (Payback) [49] ↓ (Payback) [50] On (Payback)* [51] When: Always (Brick) [52] ↑ (Brick) [53] On (Brick)*
+
+>>> press 25; press + Bring the House Down 6 mp; press Sort it for me; key Escape; go Dungeons; press 18; idle; look
+Call 29 of 40, run 40 of 148, about 36.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 97 | 2 talent points to spend | 205527 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 97 | Slot 1 | Warrior 92 | ✕ | Slot 2 | Priest 92 | ✕ | Slot 3 | Mason 85 | ✕ | Classes | Ability bar | Talents and builds 2 | Last run | Ability bar · 5 / 5 | 1 | Mend | 3 mp | ✕ | 2 | Brick | 2 mp | ✕ | 3 | Bring the House Down | 6 mp | ✕ | 4 | Guardian Spirit | 7 mp | ✕ | 5 | Payback | 3 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Warrior | 5 Payback 3 mp | + War Cry 4 mp | + Charge 4 mp | + Cleave 3 mp | Priest | 1 Mend 3 mp | + Blessing 3 mp | 4 Guardian Spirit 7 mp | + Radiance 5 mp | + Consecrate 8 mp | Mason | 2 Brick 2 mp | + Mortar 4 mp | + Buttress 5 mp | 3 Bring the House Down 6 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Mend Priest | When: Once you need the Health | ↑ | ↓ | On | Guardian Spirit Priest | When: Always | ↑ | ↓ | On | Bring the House Down Mason | When: Would hit 2+, or a boss | ↑ | ↓ | On | Payback Warrior | When: Alw ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 97 [3] Slot 1 Warrior 92 [4] ✕ [5] Slot 2 Priest 92 [6] ✕ [7] Slot 3 Mason 85 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 2 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] + Catch Breath 0 mp [21] + Power Strike 3 mp [22] 5 Payback 3 mp [23] + War Cry 4 mp [24] + Charge 4 mp [25] + Cleave 3 mp [26] 1 Mend 3 mp [27] + Blessing 3 mp [28] 4 Guardian Spirit 7 mp [29] + Radiance 5 mp [30] + Consecrate 8 mp [31] 2 Brick 2 mp [32] + Mortar 4 mp [33] + Buttress 5 mp [34] 3 Bring the House Down 6 mp (greyed: Sorted already) [35] When: Once you need the Health (Mend) [36] ↓ (Mend) [37] On (Mend)* [38] When: Always (Guardian Spirit) [39] ↑ (Guardian Spirit) [40] ↓ (Guardian Spirit) [41] On (Guardian Spirit)* [42] When: Would hit 2+, or a boss (Bring the House Down) [43] ↑ (Bring the House Down) [44] ↓ (Bring the House Down) [45] On (Bring the House Down)* [46] When: Always (Payback) [47] ↑ (Payback) [48] ↓ (Payback) [49] On (Payback)* [50] When: Always (Brick) [51] ↑ (Brick) [52] On (Brick)*
+
+>>> key Escape; go Dungeons; press 18; idle; look
+Call 30 of 40, run 41 of 148, about 37.0 hours played
+(The dungeon list says: You get a bit of everything here: swarms first, then plate armor, then seers that blink away and wraiths that curse you.)
+Idle stops here: the Patron is on this floor, and the first time you have to fight them yourself (by hand, or with "fight"). Floor 40, 218 of 218 Health.
+Payback +125% | Guard 76 | Health 218 / 218 | Mana 23 / 25 | The Hollow Gate · floor 40 / 40 | Menu O
+No enemies in sight.
+Log: You hit the Hollow Seer for 59. / The Hollow Seer dies. (+365 XP) / Mend. / Stairs down. Press Enter to take them. / Floor 40. You catch your breath.
+Objectives: Objectives ▾ J | Helped the Fretful Herbalist Ready for turn-in
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Mend 3 mp [12] 2 Brick 2 mp [13] 3 Bring the House Down 6 mp [14] 4 Guardian Spirit 7 mp [15] 5 Payback 3 mp [16] H 1 [17] M 9 [18] T 1 [19] B Bag 35 [20] Spc Wait (greyed: Enter Use)
+
+>>> say Jammie at the Patron door: Idle took me through 39 floors of the Gate unhurt. Saved potions for the boss worked - one left.; map
+Call 31 of 40, run 41 of 148, about 37.0 hours played
+Noted.
+The Hollow Gate, floor 40
+    0    5    10   15
+20    ####.####
+21   #####.######
+22   #####.######
+23   #####.#######
+24   #####.#######
+25   #####.########
+26   ##....#.######
+27   ##..#@..######
+28   ##......######
+29   ##############
+30   #############
+31   #############
+32   ############
+33
+@ you at 6,27. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 218/218 Health, 23/25 mana, 76 Guard. Your bar: Mend (ready, 3 mana), Brick (ready, 2 mana), Bring the House Down (ready, 6 mana), Guardian Spirit (ready, 7 mana), Payback (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> walk on; map
+Call 32 of 40, run 41 of 148, about 37.0 hours played
+Somebody comes into view.
+The Hollow Gate, floor 40
+        10   15   20   25
+ 5  ##.....######...
+ 6  ##..#...#####.....
+ 7  ##..#...#####..##.
+ 8  #####..######.###..
+ 9  #####...#####.####.
+10  #####.#.#####.####A#
+11  #####.#..##...####..
+12  #####.##...@#######.
+13  ####..####..#######.
+14  ####.#####..########
+15  ###..#####..#######
+16  ....######..#######
+17  .#########..######
+18  .#########.#######
+19  .#######....#####
+@ you at 17,12. a Hollow Knight. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Hollow Knight at 24,10 (100%)
+You: 218/218 Health, 23/25 mana, 76 Guard. Your bar: Mend (ready, 3 mana), Brick (ready, 2 mana), Bring the House Down (ready, 6 mana), Guardian Spirit (ready, 7 mana), Payback (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> fight; look
+Call 33 of 40, run 41 of 148, about 37.0 hours played
+You stop: Health is low (58 of 218), no Health Potions left, enemies in sight. "fight" again carries on. Gear found: Bow of Embers.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Payback +125% | Health 58 / 218 | Mana 25 / 25 | The Hollow Gate · floor 40 / 40 | Menu O
+Enemies in sight: patron, hknight, hknight
+Log: The Patron blasts you for 14. / The Hollow Knight hits you for 32. / Mend. / The Patron blasts you for 24. / The Hollow Knight hits you for 30. / You drink a Health Potion. It doesn't take a turn. / You hit the Hollow Knight for 18. Its armor stopped 41. / The Patron blasts you for 33. / The Hollow Knight hits you for 33. / Mend. / The Patron blasts you for 28. / The Hollow Knight dies. (+447 XP) / The Patron blasts you for 20. / The Hollow Knight hits you for 34.
+Objectives: Objectives ▾ J | Helped the Fretful Herbalist Ready for turn-in
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Mend 3 mp [12] 2 Brick 2 mp [13] 3 Bring the House Down 6 mp [14] 4 Guardian Spirit 7 mp [15] 5 Payback 3 mp [16] H 0 [17] M 9 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 36 [20] Spc Wait (greyed: Enter Use)
+
+>>> use Guardian Spirit; use Mend; map
+Call 34 of 40, run 41 of 148, about 37.0 hours played
+3 more after you.
+The Hollow Gate, floor 40
+       30   35   40   45
+ 5  ..##############
+ 6  #..###############
+ 7  ##.###############
+ 8  ##.################
+ 9  ##..############...
+10  ###..#..*######....#
+11  ###......######.....
+12  ###........@BB......
+13  ###......#####A.####
+14  ###......#####.#####
+15  ####.#..######.####
+16  ####.##.....#..####
+17  .###.######...####
+18  .##..#######.#####
+19  ....#####......#
+@ you at 38,12. a Patron, b Hollow Knight. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Hollow Knight at 39,12 (54%), Hollow Knight at 40,12 (100%), Patron at 41,13 (100%, shoots)
+You: 12/218 Health, 25/25 mana. Your bar: Mend (ready, 3 mana), Brick (ready, 2 mana), Bring the House Down (ready, 6 mana), Guardian Spirit (ready in 25, 7 mana), Payback (ready, 3 mana).
+Log: Guardian Spirit. / The Patron blasts you for 21. / The Hollow Knight hits you for 25.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Mend; look
+Call 35 of 40, run 41 of 148, about 37.0 hours played
+The Hollow Gate, floor 40
+       30   35   40   45
+ 5  ..##############
+ 6  #..###############
+ 7  ##.###############
+ 8  ##.################
+ 9  ##..############...
+10  ###..#..*######....#
+11  ###......######.....
+12  ###........@BB......
+13  ###......#####A.####
+14  ###......#####.#####
+15  ####.#..######.####
+16  ####.##.....#..####
+17  .###.######...####
+18  .##..#######.#####
+19  ....#####......#
+@ you at 38,12. a Patron, b Hollow Knight. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Hollow Knight at 39,12 (31%), Hollow Knight at 40,12 (100%), Patron at 41,13 (100%, shoots)
+You: 1/218 Health, 25/25 mana. Your bar: Mend (ready, 3 mana), Brick (ready, 2 mana), Bring the House Down (ready, 6 mana), Guardian Spirit (ready in 24, 7 mana), Payback (ready, 3 mana).
+Log: Mend. / The Patron blasts you for 27. / Last Stand: you stay on your feet with 1 Health. / The Hollow Knight hits you for 22.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Payback at 39,12; look
+Call 36 of 40, run 41 of 148, about 37.0 hours played
+The Hollow Gate, floor 40
+       30   35   40   45
+ 5  ..##############
+ 6  #..###############
+ 7  ##.###############
+ 8  ##.################
+ 9  ##..############...
+10  ###..#..*######....#
+11  ###......######.....
+12  ###........@B.......
+13  ###......#####A.####
+14  ###......#####.#####
+15  ####.#..######.####
+16  ####.##.....#..####
+17  .###.######...####
+18  .##..#######.#####
+19  ....#####......#
+@ you at 38,12. a Patron, b Hollow Knight. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Hollow Knight at 39,12 (100%), Patron at 41,13 (100%, shoots)
+You: 3/218 Health, 25/25 mana, 6 Guard. Your bar: Mend (ready, 3 mana), Brick (ready, 2 mana), Bring the House Down (ready, 6 mana), Guardian Spirit (ready in 23, 7 mana), Payback (ready in 2, 3 mana).
+Log: You hit the Hollow Knight for 174. Its armor stopped 198. / The Hollow Knight dies. (+447 XP) / The Patron blasts you for 28.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Bring the House Down; look
+Call 37 of 40, run 41 of 148, about 37.0 hours played
+The Hollow Gate, floor 40
+       30   35   40   45
+ 5  ..##############
+ 6  #..###############
+ 7  ##.###############
+ 8  ##.################
+ 9  ##..############...
+10  ###..#..*######....#
+11  ###......######.....
+12  ###........@B.......
+13  ###......#####A.####
+14  ###......#####.#####
+15  ####.#..######.####
+16  ####.##.....#..####
+17  .###.######...####
+18  .##..#######.#####
+19  ....#####......#
+@ you at 38,12. a Patron, b Hollow Knight. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Hollow Knight at 39,12 (49%), Patron at 41,13 (100%, shoots)
+You: 79/218 Health, 25/25 mana, 6 Guard. Your bar: Mend (ready, 3 mana), Brick (ready, 2 mana), Bring the House Down (ready in 10, 6 mana), Guardian Spirit (ready in 22, 7 mana), Payback (ready in 1, 3 mana).
+Log: Down it comes. / You hit the Hollow Knight for 51. / The Patron blasts you for 26. / Your Guardian Spirit catches you. / The Hollow Knight hits you for 30.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Mend; use Payback at 39,12; use Brick at 41,13; look
+Call 38 of 40, run 41 of 148, about 37.0 hours played
+The Hollow Gate, floor 40
+       30   35   40   45
+ 5  ..##############
+ 6  #..###############
+ 7  ##.###############
+ 8  ##.################
+ 9  ##..############...
+10  ###..#..*######....#
+11  ###......######.....
+12  ###........@........
+13  ###......#####A.####
+14  ###......#####.#####
+15  ####.#..######.####
+16  ####.##.....#..####
+17  .###.######...####
+18  .##..#######.#####
+19  ....#####......#
+@ you at 38,12. a Patron. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Patron at 41,13 (64%, shoots)
+You: 67/218 Health, 25/25 mana, 6 Guard. Your bar: Mend (ready, 3 mana), Brick (ready in 2, 2 mana), Bring the House Down (ready in 7, 6 mana), Guardian Spirit (ready in 19, 7 mana), Payback (ready in 1, 3 mana).
+Log: Mend. / The Patron blasts you for 24. / The Hollow Knight hits you for 31. / You hit the Hollow Knight for 168. Its armor stopped 191. / The Hollow Knight dies. (+447 XP) / The Patron blasts you for 32. / You hit the Patron for 201. / The Patron blasts you for 12.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> remember Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.; journal Fifth sitting: the farm paid for the Gate wards and I got to the Patron himself with one potion left. Guardian Spirit is why I was still standing. The farm never lost me a thing when I tore buildings down.; fight; look
+Call 39 of 40, run 41 of 148, about 37.0 hours played
+Written in your notebook.
+Written in your journal.
+Floor explored, 6 kills. You stand on the way home (key Enter uses it). Gear found: Moonlit Chain Shirt, Mace of the Mind.
+Payback +25% | Guard 13 | Health 166 / 218 | Mana 17 / 25 | The Hollow Gate · floor 40 / 40 | Menu O
+No enemies in sight.
+Log: The Patron dies. (+98556 XP) / A way home opens where the Patron fell. It's cleared once you're through it. / You find Moonlit Chain Shirt (rare). / You find Mace of the Mind (magic). / You pick up 4 gold. / You hit the Hollow Knight for 33. Its armor stopped 57. / Critical! You hit the Hollow Knight for 68. Its armor stopped 92. / The Hollow Knight hits you for 24. / You hit the Hollow Knight for 20. Its armor stopped 43. / The Hollow Knight dies. (+447 XP) / You pick up 4 gold. / You pick up 4 gold. / You pick up 4 gold. / The way home. Press Enter to leave with your loot.
+Objectives: Objectives ▾ J | Helped the Fretful Herbalist Ready for turn-in
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Mend 3 mp [12] 2 Brick 2 mp [13] 3 Bring the House Down 6 mp [14] 4 Guardian Spirit 7 mp [15] 5 Payback 3 mp [16] H 0 [17] M 9 [18] T 1 [19] B Bag 38 [20] Spc Wait [21] Enter Go home
+
+>>> key Enter; look; huddle Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.; say Jammie cleared the Hollow Gate! Guardian Spirit caught me at the end. What a fight.
+Call 40 of 40, run 41 of 148, about 37.0 hours played
+Said.
+Noted.
+You cleared the Hollow Gate | Back to town | That's the deepest there is. The Patron's dead, and Tobin's out of roads to build. | It took you 488 runs, 9,712 floors, 157,770 monsters and 560 potions. | Millbrook's already heard. Go and say hello, then see what's left: every class still has one last talent to earn. | Reached floor 40 · 1034 kills · 251855 XP earned (kept) | Banked 632 gold, 21 Void Shards and brought home 38 items (see your cottage). | Lowest Health: 0 of 218 · 7 Health Potions used | 5 pieces of town business waiting at the town hall. | 7 things waiting on the notice board. | There's room for 500 pieces in your stash, so Peg bought the 38 worth least for 1,634 gold. | Helped the Fretful Herbalist done. Hand it in at the job board. | Kindling Band | Moonlit Chain Shirt | Restless Amulet | Restless Hand Axe | Nameless Bow | Stubborn Jerkin | Gallows Chain Shirt | Nameless Staff | Restless Buckler | Mace of the Mind | Amulet of the Mind | and 27 more | What did the work | Damage Brick 41%, Payback 20%, Hedgehog Hauberk 15%, Bring the House Down 10%, Ring of Spite 9% | Healing Hungering Edge 30%, Lifebond 26%, Mend 23%, Kills 10%, Stairs 6% | Mana Getting hit 89%, Stairs 11% | Hits taken by Guard 60%, you 40% | Hurt most by Hollow Seer 75%, Hollow Knight 13%, Patron 10%
+BUTTONS: [1] Back to town

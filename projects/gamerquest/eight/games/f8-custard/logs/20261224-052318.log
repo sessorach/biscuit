@@ -1,0 +1,1012 @@
+
+>>> notes; huddle
+Call 1 of 90, run 0 of 70, about 0.0 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Taming's easier than it was. Anything under half Health will listen, and so will anything one hit of mine would finish. Look for the paw print, then press Tame. My beast holds off for two turns so I can, but only when I'm playing by hand with Tame ready. Auto won't do it for me.
+- Backstab takes two turns to come back, unless it kills something. Give it company: a wolf, another class's attack. Execute on somebody under 40% Health is free if it kills, no mana and no turn.
+- An Esotericist needs somebody else making mana. The blue +2 on a button means it'll give me some back.
+- Auto keeps Guardian Spirit until I'm hurt, so it can stay on the list.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold. When it's full, Peg buys what's worth least, but not anything I took off myself.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+Nobody's said anything yet.
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+Message: Welcome to Millbrook. That's your cottage right there, so pop in and tell us who you are.
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost (!)
+Empty lots (listed once): Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Chapel, Barracks, Card den, Old oak, Forge, Notice board, Job board, Museum, The Showground, Workshop, Empty plinth, Town Hall, Tavern, The Old Ridge, Pet house, The old well
+People: Guard Captain (!), Miller, Trader, Fisher
+Bottom of the screen: Next: the Guard Captain by the market has your first job. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+BUTTONS: [1] Menu O
+
+>>> huddle Custard here: bagsy the miser (all for gold: selling, gold gear, the smith, anything that pays). Say if you said it first.; huddle wait; huddle
+Call 2 of 90, run 0 of 70, about 0.0 hours played
+Said.
+THE HUDDLE SO FAR
+Bourbon (0 h, level 1): Bourbon here. I'd like to be the speedrunner: straight down dungeons under-levelled, skipping all I can. Or the clumsy one if someone beats me to it.
+Garibaldi (0 h, level 1): Garibaldi here: I'm thinking of being the clumsy one (spend wrong, sell wrong, go too early, try to get stuck). Shout if you want that.
+Digestive (0 h, level 1): Digestive here. I'd like the contrarian (no Warrior/Mage/Priest once there's a choice, ignore Next:), or the delver as second pick. Who's doing what?
+Jammie (0 h, level 1): Jammie here: I'd like to be the clumsy one - sell wrong, spend it all, go too early, try to get properly stuck. Shout if you got there first.
+Shortbread (0 h, level 1): Shortbread here: I fancy being the clumsy one (wrong buys, going early, trying to get properly stuck). Anyone else want it?
+Custard (0 h, level 1): Custard here: bagsy the miser (all for gold: selling, gold gear, the smith, anything that pays). Say if you said it first.
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+Message: Welcome to Millbrook. That's your cottage right there, so pop in and tell us who you are.
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost (!)
+People: Guard Captain (!), Miller, Trader, Fisher
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O
+
+>>> huddle wait; huddle
+Call 3 of 90, run 0 of 70, about 0.0 hours played
+THE HUDDLE SO FAR
+Bourbon (0 h, level 1): Bourbon here. I'd like to be the speedrunner: straight down dungeons under-levelled, skipping all I can. Or the clumsy one if someone beats me to it.
+Garibaldi (0 h, level 1): Garibaldi here: I'm thinking of being the clumsy one (spend wrong, sell wrong, go too early, try to get stuck). Shout if you want that.
+Digestive (0 h, level 1): Digestive here. I'd like the contrarian (no Warrior/Mage/Priest once there's a choice, ignore Next:), or the delver as second pick. Who's doing what?
+Jammie (0 h, level 1): Jammie here: I'd like to be the clumsy one - sell wrong, spend it all, go too early, try to get properly stuck. Shout if you got there first.
+Shortbread (0 h, level 1): Shortbread here: I fancy being the clumsy one (wrong buys, going early, trying to get properly stuck). Anyone else want it?
+Custard (0 h, level 1): Custard here: bagsy the miser (all for gold: selling, gold gear, the smith, anything that pays). Say if you said it first.
+Ginger (0 h, level 1): Ginger here. Dibs on the clumsy one: sell wrong things, spend all on wrong buildings, go places too early, and try to get properly stuck. Who's taking what?
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+Message: Welcome to Millbrook. That's your cottage right there, so pop in and tell us who you are.
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost (!)
+People: Guard Captain (!), Miller, Trader, Fisher
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O
+
+>>> huddle Custard is the miser, locked in. Good luck all.; go Your cottage
+Call 4 of 90, run 0 of 70, about 0.0 hours played
+Said.
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+Message: Home. Your gear is on the stand by the back wall.
+You are inside. Things here: Bed, Mirror, Gear stand, Gear rack [not yours yet], Table, Loot bucket [not yours yet], Storage chest [not yours yet], Shelf, Switchboard [not yours yet], Stairs, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+BUTTONS: [1] Menu O
+THE HUDDLE: Hobnob (0 h, level 1): Hobnob here: I would like the clumsy one (sell the wrong thing, overspend, go places too early, try to get properly stuck). Backup if taken: the miser.
+Garibaldi (0 h, level 1): I posted clumsy before Jammie and Shortbread, so I'm keeping it. Jammie, Shortbread: turtle, landlord, farmer, collector, purist and delver look free.
+Ginger (0 h, level 1): Ginger: Garibaldi had clumsy first, so I yield. I'll take the speedrunner: straight down the dungeons, under-levelled, skipping everything. Jammie/Shortbread, pick others please.
+Digestive (0 h, level 1): Lots of clumsies! Digestive stays contrarian (no Warrior/Mage/Priest, ignore Next:). Spare: turtle, landlord, farmer, collector, homebody, purist, delver.
+
+>>> go Mirror
+Call 5 of 90, run 0 of 70, about 0.0 hours played
+Name and look | 0 gold | Leave Esc | Save
+BUTTONS: [1] Leave Esc [2] Your name [3] Save [4] Look 1* [5] Look 2 [6] Look 3 [7] Look 4 [8] Look 5 [9] Look 6 [10] Look 7 [11] Look 8 [12] Look 9 [13] Look 10 [14] Look 11 [15] Look 12 [16] Look 13 [17] Look 14 [18] Look 15 [19] Look 16
+THE HUDDLE: Shortbread (0 h, level 1): Shortbread: three of you want clumsy, so I'm out of that. I'll be the LANDLORD: rush Idle and Repeat, then press as little as I can. Leaving turtle, farmer, collector, homebody, purist, delver free.
+Hobnob (0 h, level 1): Hobnob: too many clumsy ones and Custard has miser, so I yield both. I will take the landlord (Idle and Repeat ASAP, fewest presses). Backup: the collector.
+
+>>> press Save; key Escape; go Guard Captain
+Call 6 of 90, run 0 of 70, about 0.0 hours played
+Nothing in town is called that.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+You are inside. Things here: Bed, Mirror, Gear stand, Gear rack [not yours yet], Table, Loot bucket [not yours yet], Storage chest [not yours yet], Shelf, Switchboard [not yours yet], Stairs, the door
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O
+THE HUDDLE: Jammie (0 h, level 1): Jammie yields clumsy to Garibaldi. I'll take the landlord: Idle and Repeat ASAP, fewest presses possible. Say if you had it first.
+Hobnob (0 h, level 1): Hobnob: Shortbread has landlord, so I am the COLLECTOR: every class the moment I can get it. Turtle, farmer, homebody, purist, delver still free.
+Bourbon (0 h, level 1): Bourbon: I posted speedrunner before Ginger. Ginger, landlord / farmer / collector / turtle are good ones going spare. Say if you'd rather I swap.
+
+>>> key Escape; go Guard Captain; look
+Call 7 of 90, run 0 of 70, about 0.0 hours played
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+Guard Captain says: "Before you start taking jobs off the board, I need to know you can handle yourself out there. Under the old mill, goblins have been digging tunnels and established a small clan, and soon they're going to be a real problem for us. Deal with them, and if you can take out their Chief while you're at it then I can give you a bit of proper training as thanks."
+Message: New quest: The Warren. The gate on the north road is open.
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost (!)
+People: Guard Captain, Miller, Trader, Fisher
+Bottom of the screen: Next: clear The Goblin Warren (level 1+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+BUTTONS: [1] Menu O
+THE HUDDLE: Jammie (0 h, level 1): Jammie: fine, landlord is Shortbread's. I'll be the FARMER (fields, workshops, chutes; the farm pays for all). Hobnob, collector's free for you.
+Shortbread (0 h, level 1): Shortbread: I posted landlord first, so I'm keeping it. Hobnob, Jammie: farmer, collector, turtle, homebody, purist and delver are all yours to fight over.
+
+>>> go Signpost; key Escape; go Trader
+Call 8 of 90, run 0 of 70, about 0.0 hours played
+Millbrook | 0 gold | Character level 1 | Menu O | Save slots
+Trader says: "Nobody takes the forest road alone anymore. Between the wolves and the bandits, I'd take the wolves."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Miller, Trader, Fisher
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O
+THE HUDDLE: Ginger (0 h, level 1): Ginger: fine Bourbon, speedrunner is yours. I'll be the FARMER: fields, workshops and chutes the minute they open and let the farm pay for everything.
+
+>>> enter Goblin Warren; fight; key Enter
+Call 9 of 90, run 1 of 70, about 0.0 hours played
+Floor explored, 6 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Lucky Boots, Short Sword of Vigor, Bitter Jerkin.
+BANNER: You found some gear - Press B to open your bag and equip it.
+Health 29 / 30 | Mana 6 / 12 | The Goblin Warren · floor 2 / 3 | Menu O
+No enemies in sight.
+Log: You find Bitter Jerkin (rare). / Stairs down. Press Enter to take them. / You pick up 4 gold. / Stairs down. Press Enter to take them. / Floor 2. You catch your breath.
+Objectives: Objectives ▾ J | The Warren Clear the Goblin Warren. | Undiscovered
+BUTTONS: [1] Menu O [2] 1 Throw Rock 2 mp [3] H 4 [4] M 1 [5] T 0 [6] B Bag 3 [7] Spc Wait (greyed: Enter Use)
+THE HUDDLE: Bourbon (0 h, level 1): Bourbon: final check, Ginger, are you happy to let me have speedrunner (I posted it first)? Turtle, homebody, purist, delver are free.
+Jammie (0 h, level 1): Jammie: Ginger, I called FARMER just before you, keeping it. Turtle, homebody, purist, delver look free.
+Bourbon (0 h, level 1): Bourbon: thanks, speedrunner is mine. Ginger, note Jammie took farmer already (turtle, homebody, purist, delver free). Off I go.
+Ginger (0 h, level 1): Ginger: third time lucky, Jammie has farmer. I'm the HOMEBODY: fishing, cooking, pets, mayor, notice board, museum, ridge; dungeons only when town makes me.
+
+>>> items; press Wear if better
+Call 10 of 90, run 1 of 70, about 0.0 hours played
+ON YOU: nothing, bare hands
+EMPTY SLOTS: weapon, offhand, helmet, chest, gloves, boots, ring, amulet
+IN YOUR BAG, what the game marks as better (▲) first, then highest level first: ▲ Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana {if equipped: +2 mana} | ▲ Short Sword of Vigor (magic, level 1, weapon): 3–4 damage, +4 Health {if equipped: -0.5 damage, +4 Health} | ▲ Bitter Jerkin (rare, level 1, chest): +3 Health, +3% crit chance, +2 mana, +1 armor {if equipped: +3 Health, +1 armor, +2 mana, +7 % of a monster hit turned away}
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Health 29 / 30 | Mana 6 / 12 | The Goblin Warren · floor 2 / 3 | Menu O
+No enemies in sight.
+Log: You pick up 4 gold. / Stairs down. Press Enter to take them. / Floor 2. You catch your breath.
+Objectives: Objectives ▾ J | The Warren Clear the Goblin Warren. | Undiscovered
+BUTTONS: [1] Menu O [2] 1 Throw Rock 2 mp [3] H 4 [4] M 1 [5] T 0 [6] B Bag 3 [7] Spc Wait (greyed: Enter Use)
+
+>>> wear Lucky Boots; wear Short Sword of Vigor; wear Bitter Jerkin; fight; key Enter; fight; key Enter
+Call 11 of 90, run 1 of 70, about 0.1 hours played
+You equip Lucky Boots (level 1).
+You equip Short Sword of Vigor (level 1).
+You equip Bitter Jerkin (level 1).
+Floor explored, 8 kills, 2 Health Potions drunk, 3 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Amulet of Vigor, Buckler, Amulet of the Mind.
+Floor explored, 8 kills, 3 Health Potions drunk, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Amulet of the Fox, Mace of Precision, Boots of Precision.
+Dungeon cleared | Back to town | Reached floor 3 · 22 kills · 180 XP earned (kept) | Banked 46 gold, 5 Scrap and brought home 6 items (see your cottage). | Lowest Health: 11 of 38 · 5 Health Potions and 5 Mana Potions used | Helped the Lost Trapper done. You'll be paid once Millbrook has a job board. | Played by hand: monsters dropped supplies 15% more often this run. | The Warren done. Report back to the Guard Captain in Millbrook. | Amulet of Vigor | Buckler | Amulet of the Mind | Amulet of the Fox | Mace of Precision | Boots of Precision | What did the work | Damage Your weapon 50%, Throw Rock 50% | Healing Potions 82%, Stairs 18% | Mana Potions 90%, Stairs 10% | Hits taken by you 100% | Hurt most by Goblin 41%, Rat 34%, Goblin Chief 18%
+BUTTONS: [1] Back to town
+THE HUDDLE: Ginger (0 h, level 1): Ginger: all good, I am the homebody. Bourbon speedrunner, Jammie farmer. Turtle, purist, delver still free.
+
+>>> press Back to town; go Guard Captain; go Guard Captain; go Miller; go Fisher; look
+Call 12 of 90, run 1 of 70, about 0.1 hours played
+BANNER: New class: Warrior - Set up your classes at the training hall.
+Millbrook | 46 gold | Character level 5 | Menu O | Save slots
+Fisher says: "Fish haven't been biting since the goblins moved in under the mill. Can't say I blame them."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin (!), Miller, Trader, Fisher
+Bottom of the screen: Next: Tobin has a job for you in town. Then equip the better gear in your cottage (3 pieces, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> items; go Tobin; go Training hall
+Call 13 of 90, run 1 of 70, about 0.1 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Short Sword of Vigor (magic, level 1, weapon): 3–4 damage, +4 Health | [chest] Bitter Jerkin (rare, level 1, chest): +3 Health, +3% crit chance, +2 mana, +1 armor
+EMPTY SLOTS: offhand, helmet, gloves, ring, amulet
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Mace of Precision (magic, level 8, weapon): 4–5 damage, +3% crit chance {if equipped: +1 damage, -4 Health} | ▲ Amulet of Vigor (magic, level 3, amulet): +4 Health {if equipped: +4 Health} | ▲ Buckler (normal, level 3, offhand): +1 armor {if equipped: +1 armor, +6 % of a monster hit turned away} | Boots of Precision (magic, level 8, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Amulet of the Fox (magic, level 6, amulet): +3% dodge (and 1 more, lower level)
+Training hall | Character level 5 | 46 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 5 | Slot 1 | Warrior 3 | ✕ | Slot 2 | Opens after your second dungeon clear | Slot 3 | Opens after your third dungeon clear | Classes | Ability bar | Talents and builds | Last run | Classes | Adventurer 5 | always | Engine makes mana | Warrior 3 | slot 1 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Warrior out | Warrior 3 Engine | 12 of 30 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | Health · first point at level 8 | Armor · first point at level 37 | Weapon damage · first point at level 25 | Payback ON YOUR BAR 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last used it, up to 5 hits. | Damage 4–5 (120% of your weapon's 3–4), up to 7–10 after 5 hits | STILL TO COME | War Cry at level 10 | Charge at level 25 | Cleave at level 40 | Bloodlu ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 5 [3] Slot 1 Warrior 3 [4] ✕ [5] Classes* [6] Ability bar [7] Talents and builds [8] Last run [9] Adventurer 5 always [10] Warrior 3 slot 1* [11] Take Warrior out
+THE HUDDLE: Digestive (0.1 h, level 5): Digestive: fine, I stay contrarian.
+
+>>> key Escape; wear Mace of Precision; wear Amulet of Vigor; wear Buckler; go Tobin; look
+Call 14 of 90, run 1 of 70, about 0.1 hours played
+You equip Mace of Precision (level 8).
+You equip Amulet of Vigor (level 3).
+You equip Buckler (level 3) instead of Mace of Precision.
+Millbrook | 46 gold | Character level 5 | Menu O | Save slots
+Tobin says: "Six Scrap. Goblins carry it about, and they drop it when you knock them over."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then clear The Briarwood (level 6+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> items
+Call 15 of 90, run 1 of 70, about 0.1 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Short Sword of Vigor (magic, level 1, weapon): 3–4 damage, +4 Health | [chest] Bitter Jerkin (rare, level 1, chest): +3 Health, +3% crit chance, +2 mana, +1 armor | [offhand] Buckler (normal, level 3, offhand): +1 armor | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health
+EMPTY SLOTS: helmet, gloves, ring
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Mace of Precision (magic, level 8, weapon): 4–5 damage, +3% crit chance {if equipped: +1 damage, -4 Health} | Boots of Precision (magic, level 8, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Amulet of the Fox (magic, level 6, amulet): +3% dodge {if equipped: -4 Health} | Amulet of the Mind (magic, level 3, amulet): +3 mana {if equipped: -4 Health, +3 mana}
+Millbrook | 46 gold | Character level 5 | Menu O | Save slots
+Tobin says: "Six Scrap. Goblins carry it about, and they drop it when you knock them over."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher
+Bottom of the screen: (same as before)
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> enter Briarwood; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter
+Call 16 of 90, run 2 of 70, about 0.2 hours played
+Floor explored, 8 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Leather Cap of Fortune.
+You stop: Health is low (12 of 42), no Health Potions left, enemies in sight. "fight" again carries on. Gear found: Maul of Vigor.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Payback +100% | Health 12 / 42 | Mana 4 / 16 | The Briarwood · floor 2 / 4 | Menu O
+Enemies in sight: wolf, wolf, thug
+Log: You pick up the Scholar's Notebook. Bring it back to the Wandering Scholar. / Critical! You hit the Wolf for 6. / The Wolf dies. (+3 XP) / The Wolf hits you for 2. / The Wolf hits you for 3.
+Objectives: Objectives ▾ J | The Stolen Notebook Get the Scholar's Notebook home. | Undiscovered
+BUTTONS: [1] Menu O [2] 1 Throw Rock 2 mp [3] 2 Bandage 3 mp [4] 3 Payback 3 mp [5] H 0 [6] M 0 [7] T 1 (dimmed: you can't use it right now) [8] B Bag 2 [9] Spc Wait (greyed: Enter Use)
+
+>>> fight; key Enter; fight; key Enter; fight; key Enter
+Call 17 of 90, run 2 of 70, about 0.2 hours played
+You fell on floor 2 of 4 (A Bandit Thug got you), so the run is over: 20 kills in all.
+You are not in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 64 gold | Character level 6 | Menu O | Save slots
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Wandering Scholar
+Bottom of the screen: (same as before)
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> items; go Wandering Scholar; go Market; look; huddle
+Call 18 of 90, run 2 of 70, about 0.2 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Short Sword of Vigor (magic, level 1, weapon): 3–4 damage, +4 Health | [chest] Bitter Jerkin (rare, level 1, chest): +3 Health, +3% crit chance, +2 mana, +1 armor | [offhand] Buckler (normal, level 3, offhand): +1 armor | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health
+EMPTY SLOTS: helmet, gloves, ring
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Mace of Precision (magic, level 8, weapon): 4–5 damage, +3% crit chance {if equipped: +1 damage, -4 Health} | Maul of Vigor (magic, level 11, weapon): 7–9 damage, two-handed, +6 Health {if equipped: +4.5 damage, +2 Health, -1 armor, -6 % of a monster hit turned away} | Boots of Precision (magic, level 8, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Amulet of the Fox (magic, level 6, amulet): +3% dodge {if equipped: -4 Health} | Amulet of the Mind (magic, level 3, amulet): +3 mana {if equipped: -4 Health, +3 mana}
+THE HUDDLE SO FAR
+Bourbon (0 h, level 1): Bourbon here. I'd like to be the speedrunner: straight down dungeons under-levelled, skipping all I can. Or the clumsy one if someone beats me to it.
+Garibaldi (0 h, level 1): Garibaldi here: I'm thinking of being the clumsy one (spend wrong, sell wrong, go too early, try to get stuck). Shout if you want that.
+Digestive (0 h, level 1): Digestive here. I'd like the contrarian (no Warrior/Mage/Priest once there's a choice, ignore Next:), or the delver as second pick. Who's doing what?
+Jammie (0 h, level 1): Jammie here: I'd like to be the clumsy one - sell wrong, spend it all, go too early, try to get properly stuck. Shout if you got there first.
+Shortbread (0 h, level 1): Shortbread here: I fancy being the clumsy one (wrong buys, going early, trying to get properly stuck). Anyone else want it?
+Custard (0 h, level 1): Custard here: bagsy the miser (all for gold: selling, gold gear, the smith, anything that pays). Say if you said it first.
+Ginger (0 h, level 1): Ginger here. Dibs on the clumsy one: sell wrong things, spend all on wrong buildings, go places too early, and try to get properly stuck. Who's taking what?
+Hobnob (0 h, level 1): Hobnob here: I would like the clumsy one (sell the wrong thing, overspend, go places too early, try to get properly stuck). Backup if taken: the miser.
+Garibaldi (0 h, level 1): I posted clumsy before Jammie and Shortbread, so I'm keeping it. Jammie, Shortbread: turtle, landlord, farmer, collector, purist and delver look free.
+Ginger (0 h, level 1): Ginger: Garibaldi had clumsy first, so I yield. I'll take the speedrunner: straight down the dungeons, under-levelled, skipping everything. Jammie/Shortbread, pick others please.
+Digestive (0 h, level 1): Lots of clumsies! Digestive stays contrarian (no Warrior/Mage/Priest, ignore Next:). Spare: turtle, landlord, farmer, collector, homebody, purist, delver.
+Custard (0 h, level 1): Custard is the miser, locked in. Good luck all.
+Shortbread (0 h, level 1): Shortbread: three of you want clumsy, so I'm out of that. I'll be the LANDLORD: rush Idle and Repeat, then press as little as I can. Leaving turtle, farmer, collector, homebody, purist, delver free.
+Hobnob (0 h, level 1): Hobnob: too many clumsy ones and Custard has miser, so I yield both. I will take the landlord (Idle and Repeat ASAP, fewest presses). Backup: the collector.
+Jammie (0 h, level 1): Jammie yields clumsy to Garibaldi. I'll take the landlord: Idle and Repeat ASAP, fewest presses possible. Say if you had it first.
+Hobnob (0 h, level 1): Hobnob: Shortbread has landlord, so I am the COLLECTOR: every class the moment I can get it. Turtle, farmer, homebody, purist, delver still free.
+Bourbon (0 h, level 1): Bourbon: I posted speedrunner before Ginger. Ginger, landlord / farmer / collector / turtle are good ones going spare. Say if you'd rather I swap.
+Jammie (0 h, level 1): Jammie: fine, landlord is Shortbread's. I'll be the FARMER (fields, workshops, chutes; the farm pays for all). Hobnob, collector's free for you.
+Shortbread (0 h, level 1): Shortbread: I posted landlord first, so I'm keeping it. Hobnob, Jammie: farmer, collector, turtle, homebody, purist and delver are all yours to fight over.
+Ginger (0 h, level 1): Ginger: fine Bourbon, speedrunner is yours. I'll be the FARMER: fields, workshops and chutes the minute they open and let the farm pay for everything.
+Bourbon (0 h, level 1): Bourbon: final check, Ginger, are you happy to let me have speedrunner (I posted it first)? Turtle, homebody, purist, delver are free.
+Jammie (0 h, level 1): Jammie: Ginger, I called FARMER just before you, keeping it. Turtle, homebody, purist, delver look free.
+Bourbon (0 h, level 1): Bourbon: thanks, speedrunner is mine. Ginger, note Jammie took farmer already (turtle, homebody, purist, delver free). Off I go.
+Ginger (0 h, level 1): Ginger: third time lucky, Jammie has farmer. I'm the HOMEBODY: fishing, cooking, pets, mayor, notice board, museum, ridge; dungeons only when town makes me.
+Ginger (0 h, level 1): Ginger: all good, I am the homebody. Bourbon speedrunner, Jammie farmer. Turtle, purist, delver still free.
+Digestive (0.1 h, level 5): Digestive: fine, I stay contrarian.
+Millbrook | 64 gold | Character level 6 | Menu O | Save slots
+Message: The market. Walk into a shelf to buy one.
+You are inside. Things here: Health Potions, Mana Potions, Escape Scrolls, Counter, Forge [not yours yet], Peg, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> go Peg; look
+Call 19 of 90, run 2 of 70, about 0.2 hours played
+Millbrook | 64 gold | Character level 6 | Menu O | Save slots
+Peg says: "Fifteen gold a potion, forty for a scroll. I don't haggle, and I don't do refunds on things you've drunk."
+You are inside. Things here: Health Potions, Mana Potions, Escape Scrolls, Counter, Forge [not yours yet], Peg, the door
+Bottom of the screen: (same as before)
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> key Escape; wear Maul of Vigor; go Guard Captain; go Tobin; enter Briarwood; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight
+Call 20 of 90, run 3 of 70, about 0.3 hours played
+You equip Maul of Vigor (level 11) instead of Short Sword of Vigor. It needs both hands, so Buckler has come off.
+Floor explored, 14 kills. You stand on the stairs (key Enter uses it). Gear found: Jerkin, Chain Shirt of Precision.
+Floor explored, 14 kills, 4 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Mace of the Fox, Boots of Embers.
+Floor explored, 14 kills, 2 Health Potions drunk, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Storm Chain Shirt, Leather Cap, Hunter's Hand Axe.
+You stop: Health is low (18 of 46), no Health Potions left, enemies in sight. "fight" again carries on. Gear found: Tome.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Payback +100% | Health 18 / 46 | Mana 16 / 16 | The Briarwood · floor 4 / 4 | Menu O
+Enemies in sight: captain, wolf
+Log: You dodge the Wolf's attack. / You hit the Wolf for 9. / The Wolf dies. (+4 XP) / The Bandit Captain shoots you for 3. / The Wolf hits you for 4.
+Objectives: Objectives ▾ J | The Stolen Notebook Get the Scholar's Notebook home. | Helped the Shaken Peddler Ready for turn-in
+BUTTONS: [1] Menu O [2] 1 Throw Rock 2 mp 2 [3] 2 Bandage 3 mp [4] 3 Payback 3 mp 1 [5] 4 War Cry 4 mp 7 [6] H 0 [7] M 0 [8] T 2 (dimmed: you can't use it right now) [9] B Bag 8 [10] Spc Wait (greyed: Enter Use)
+
+>>> fight; key Enter
+Call 21 of 90, run 3 of 70, about 0.3 hours played
+You fell on floor 4 of 4 (The Bandit Captain got you), so the run is over: 48 kills in all.
+Millbrook | 109 gold | Character level 8 | Menu O | Save slots
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then clear The Briarwood (level 6+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 5 Scrap
+BUTTONS: [1] Menu O
+
+>>> items; go Guard Captain; go Tobin; go Training hall
+Call 22 of 90, run 3 of 70, about 0.3 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Maul of Vigor (magic, level 11, weapon): 7–9 damage, two-handed, +6 Health | [chest] Bitter Jerkin (rare, level 1, chest): +3 Health, +3% crit chance, +2 mana, +1 armor | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health
+EMPTY SLOTS: helmet, gloves, ring
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Storm Chain Shirt (rare, level 13, chest): +2 armor, +3% crit chance, +3 mana {if equipped: -3 Health, +1 armor, +1 mana, +6 % of a monster hit turned away} | Boots of Precision (magic, level 8, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Mace of Precision (magic, level 8, weapon): 4–5 damage, +3% crit chance {if equipped: -3.5 damage, -6 Health} | Amulet of the Fox (magic, level 6, amulet): +3% dodge {if equipped: -4 Health} | Amulet of the Mind (magic, level 3, amulet): +3 mana {if equipped: -4 Health, +3 mana} | Buckler (normal, level 3, offhand): +1 armor {if equipped: -4 damage, -6 Health, +1 armor, +6 % of a monster hit turned away} | Short Sword of Vigor (magic, level 1, weapon): 3–4 damage, +4 Health {if equipped: -4.5 damage, -2 Health}
+Training hall | Character level 8 | 109 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 8 | Slot 1 | Warrior 10 | ✕ | Slot 2 | Opens after your second dungeon clear | Slot 3 | Opens after your third dungeon clear | Classes | Ability bar | Talents and builds | Last run | Classes | Adventurer 8 | always | Engine makes mana | Warrior 10 | slot 1 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Warrior out | Warrior 10 Engine | 34 of 59 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | +1 Health · next point at level 22 | Armor · first point at level 37 | Weapon damage · first point at level 25 | Payback ON YOUR BAR 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last used it, up to 5 hits. | Damage 8–11 (120% of your weapon's 7–9), up to 17–22 after 5 hits | War Cry ON YOUR BAR 4 mana · 10 turn cooldown | Every enemy you can see within ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 8 [3] Slot 1 Warrior 10 [4] ✕ [5] Classes* [6] Ability bar [7] Talents and builds [8] Last run [9] Adventurer 8 always [10] Warrior 10 slot 1* [11] Take Warrior out
+
+>>> key Escape; wear Storm Chain Shirt; enter Briarwood; fight; key Enter; fight; key Enter; fight; key Enter; fight
+Call 23 of 90, run 4 of 70, about 0.4 hours played
+You equip Storm Chain Shirt (level 13) instead of Bitter Jerkin.
+Floor explored, 18 kills. You stand on the stairs (key Enter uses it). Gear found: Hand Axe of Precision, Restless Gloves, Crooked Short Sword.
+Floor explored, 11 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Staff.
+Floor explored, 21 kills, 5 Health Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Jerkin, Buckler of the Mind.
+Floor explored, 12 kills, 2 Health Potions drunk, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Hand Axe of the Mind, Buckler of the Fox, Boots of Precision.
+Health 27 / 44 | Mana 9 / 17 | The Briarwood · floor 4 / 4 | Menu O
+No enemies in sight.
+Log: You hit the Bandit Archer for 7. / The Bandit Archer dies. (+7 XP) / You pick up 6 gold. / You pick up 9 gold. / The way home. Press Enter to leave with your loot.
+Objectives: Objectives ▾ J | The Stolen Notebook Get the Scholar's Notebook home. | Helped the Nervous Cartographer Ready for turn-in
+BUTTONS: [1] Menu O [2] 1 Throw Rock 2 mp [3] 2 Bandage 3 mp [4] 3 Payback 3 mp [5] 4 War Cry 4 mp [6] 5 Catch Breath 0 mp 1 kill [7] H 1 [8] M 1 [9] T 2 [10] B Bag 9 [11] Spc Wait [12] Enter Go home
+
+>>> key Enter; press Back to town; go Wandering Scholar; go Guard Captain; go Tobin; look
+Call 24 of 90, run 4 of 70, about 0.5 hours played
+BANNER: New: The Pilgrim - Someone new is in town, by your cottage. The Pilgrim ran from a shrine under Greyvein Mine, and could use your help.
+Millbrook | 201 gold | Character level 11 | 2 talent points to spend at the Training hall | Menu O | Save slots
+Tobin says: "Six Scrap. Goblins carry it about, and they drop it when you knock them over."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim (!), Wandering Scholar
+Bottom of the screen: Next: the Pilgrim has a job for you in town. Then equip the better gear in your cottage (1 piece, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 5 Scrap, 11 Timber
+BUTTONS: [1] Menu O
+THE HUDDLE: Ginger (0.3 h, level 7): Ginger: cleared Warren on 3rd go. Heads up: a fall keeps only ONE find, even gear you have already put on.
+
+>>> go Pilgrim; items; go Your cottage; look
+Call 25 of 90, run 4 of 70, about 0.5 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Maul of Vigor (magic, level 11, weapon): 7–9 damage, two-handed, +6 Health | [chest] Storm Chain Shirt (rare, level 13, chest): +2 armor, +3% crit chance, +3 mana | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health
+EMPTY SLOTS: helmet, gloves, ring
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Restless Gloves (rare, level 6, gloves): +2% crit chance, +5 Health, +3 mana, +11% gold found {if equipped: +5 Health, +3 mana} | Buckler of the Fox (magic, level 18, offhand): +2 armor, +3% dodge {if equipped: -4 damage, -6 Health, +2 armor, +11 % of a monster hit turned away} | Boots of Precision (magic, level 18, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Hand Axe of the Mind (magic, level 16, weapon): 3–9 damage, +3 mana {if equipped: -2 damage, -6 Health, +3 mana} | Buckler of the Mind (magic, level 15, offhand): +2 armor, +3 mana {if equipped: -4 damage, -6 Health, +2 armor, +3 mana, +11 % of a monster hit turned away} | Jerkin (normal, level 13, chest): +5 Health {if equipped: +5 Health, -2 armor, -3 mana, -13 % of a monster hit turned away} | Staff (normal, level 9, weapon): 3–5 damage, two-handed, +20% spell damage, +2 spell power, +2 mana each time you kill something {if equipped: -4 damage, -6 Health, +2 spell power} | Boots of Precision (magic, level 8, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Mace of Precision (magic, level 8, weapon): 4–5 damage, +3% crit chance {if equipped: -3.5 damage, -6 Health} | Amulet of the Fox (magic, level 6, amulet): +3% dodge {if equipped: -4 Health} | Hand Axe of Precision (magic, level 6, weapon): 2–7 damage, +3% crit chance {if equipped: -3.5 damage, -6 Health} | Amulet of the Mind (magic, level 3, amulet): +3 mana {if equipped: -4 Health, +3 mana} | Bitter Jerkin (rare, level 1, chest): +3 Health, +3% crit chance, +2 mana, +1 armor {if equipped: +3 Health, -1 armor, -1 mana, -6 % of a monster hit turned away} (and 3 more, lower level)
+Millbrook | 201 gold | Character level 11 | 2 talent points to spend at the Training hall | Menu O | Save slots
+Message: Home. Your gear is on the stand by the back wall.
+You are inside. Things here: Bed, Mirror, Gear stand, Gear rack [not yours yet], Table, Loot bucket [not yours yet], Storage chest [not yours yet], Shelf, Switchboard [not yours yet], Stairs, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 5 Scrap, 11 Timber
+BUTTONS: [1] Menu O
+
+>>> key Escape; wear Restless Gloves; go Pilgrim; look
+Call 26 of 90, run 4 of 70, about 0.5 hours played
+You equip Restless Gloves (level 6).
+BANNER: New class: Mage - Set up your classes at the training hall.
+Millbrook | 201 gold | Character level 11 | 2 talent points to spend at the Training hall | Menu O | Save slots
+Pilgrim says: "The shrine's on the third or fourth floor of the catacombs. It'll be the only thing down there that's glad to see you."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: clear Greyvein Mine (level 16+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 5 Scrap, 11 Timber
+BUTTONS: [1] Menu O
+
+>>> go Training hall
+Call 27 of 90, run 4 of 70, about 0.5 hours played
+Training hall | Character level 11 | 2 talent points to spend | 201 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 11 | Slot 1 | Warrior 15 | ✕ | Slot 2 | Mage 1 | ✕ | Slot 3 | Opens after your third dungeon clear | Classes | Ability bar | Talents and builds 2 | Last run | Classes | Adventurer 11POINTS | always | Engine makes mana | Warrior 15POINTS | slot 1 | Damage kills things | Mage 1POINTS | slot 2 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Warrior out | Warrior 15 Engine | 35 of 95 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | +1 Health · next point at level 22 | Armor · first point at level 37 | Weapon damage · first point at level 25 | Payback ON YOUR BAR 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last used it, up to 5 hits. | Damage 8–11 (120% of your weapon's 7–9), up to 17–22 after 5 hits | War Cry ON YOUR ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 11 [3] Slot 1 Warrior 15 [4] ✕ [5] Slot 2 Mage 1 [6] ✕ [7] Classes* [8] Ability bar [9] Talents and builds 2 [10] Last run [11] Adventurer 11POINTS always [12] Warrior 15POINTS slot 1* [13] Mage 1POINTS slot 2 [14] Take Warrior out
+
+>>> press Talents and builds; more
+Call 28 of 90, run 4 of 70, about 0.5 hours played
+... BAR 4 mana · 10 turn cooldown | Every enemy you can see within 3 tiles hits 30% softer for 5 turns. | STILL TO COME | Charge at level 25 | Cleave at level 40 | Bloodlust from a quest
+Training hall | Character level 11 | 2 talent points to spend | 201 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 11 | Slot 1 | Warrior 15 | ✕ | Slot 2 | Mage 1 | ✕ | Slot 3 | Opens after your third dungeon clear | Classes | Ability bar | Talents and builds 2 | Last run | Talents · 2 of 2 points left | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Warrior POINTS | Mage POINTS | Warrior tree · 0 points | Tier 1 | Heavy Blows | 0 / 3 | Payback hits 10% harder per rank. | + | − | Thick Skin | 0 / 3 | +4 max Health per rank. | + | − | Tier 2 | Spend 3 more points above | Rallying Cry | 0 / 3 | War Cry's weakening lasts 1 turn longer per rank. | + | − | Battle Rhythm | 0 / 3 | Every other attack that hits you gives 1 more mana per rank. Any class can spend it. | + | − | Sturdy | Milestone | +1 armor. | Free once tier 2 opens. | Tier 3 | Spend 6 more points above, and Warrior level 20 | Wide Cleave | 0 / 3 | Cleave hits 10% harder per rank. | + | − | Iron Skin | 0 / 3 | +1 armor per rank. | + | − | Outnumbered | Milestone | You take 8% less damage for each enemy next to y ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 11 [3] Slot 1 Warrior 15 [4] ✕ [5] Slot 2 Mage 1 [6] ✕ [7] Classes [8] Ability bar [9] Talents and builds 2* [10] Last run [11] Adventurer POINTS [12] Warrior POINTS* [13] Mage POINTS [14] + (Heavy Blows) [15] + (Thick Skin)
+
+>>> press 15; press 15; press Ability bar; press Sort it for me; key Escape; enter Briarwood; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter
+Call 29 of 90, run 4 of 70, about 0.5 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 11 | 201 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 11 | Slot 1 | Warrior 15 | ✕ | Slot 2 | Mage 1 | ✕ | Slot 3 | Opens after your third dungeon clear | Classes | Ability bar | Talents and builds | Last run | Ability bar · 5 / 5 | 1 | Throw Rock | 2 mp | ✕ | 2 | Bandage | 3 mp | ✕ | 3 | Payback | 3 mp | ✕ | 4 | War Cry | 4 mp | ✕ | 5 | Catch Breath | 0 mp | ✕ | Adventurer | 1 Throw Rock 2 mp | 2 Bandage 3 mp | 5 Catch Breath 0 mp | Warrior | 3 Payback 3 mp | 4 War Cry 4 mp | Mage | + Magic Missile 3 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 11 [3] Slot 1 Warrior 15 [4] ✕ [5] Slot 2 Mage 1 [6] ✕ [7] Classes [8] Ability bar* [9] Talents and builds [10] Last run [11] ✕ [12] ✕ [13] ✕ [14] ✕ [15] ✕ [16] 1 Throw Rock 2 mp [17] 2 Bandage 3 mp [18] 5 Catch Breath 0 mp [19] 3 Payback 3 mp [20] 4 War Cry 4 mp [21] + Magic Missile 3 mp
+
+>>> press 16; press + Magic Missile 3 mp; key Escape; enter Briarwood; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter
+Call 30 of 90, run 5 of 70, about 0.6 hours played
+Floor explored, 14 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Greataxe of Embers, Harvest Short Sword.
+Floor explored, 13 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Amulet of the Scholar, Boots.
+Floor explored, 18 kills, 2 Health Potions drunk, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Jerkin, Jerkin.
+You stop: Health is low (21 of 57), no Health Potions left, enemies in sight. "fight" again carries on. Gear found: Patient Short Sword.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Payback +50% | Health 21 / 57 | Mana 18 / 21 | The Briarwood · floor 4 / 4 | Menu O
+Enemies in sight: captain, wolf
+Log: The Wolf hits you for 3. / You hit the Wolf for 17. / The Wolf dies. (+4 XP) / The Bandit Captain shoots you for 3. / The Wolf hits you for 4.
+Objectives: Objectives ▾ J | Put down the Packleader Ready for turn-in
+BUTTONS: [1] Menu O [2] 1 Magic Missile 3 mp [3] 2 Bandage 3 mp 1 [4] 3 Payback 3 mp 2 [5] 4 War Cry 4 mp 5 [6] 5 Catch Breath 0 mp 1 kill [7] H 0 [8] M 0 [9] T 2 (dimmed: you can't use it right now) [10] B Bag 7 [11] Spc Wait (greyed: Enter Use)
+
+>>> fight; key Enter; press Back to town; look; go Guard Captain; go Tobin; go Wandering Scholar
+Call 31 of 90, run 5 of 70, about 0.6 hours played
+Floor explored, 2 kills, 1 Health Potion drunk. You stand on the way home (key Enter uses it). Gear found: The Captain's Tricorn, Bright Jerkin, Short Sword of Embers.
+Millbrook | 327 gold | Character level 14 | 1 talent point to spend at the Training hall | Menu O | Save slots
+Wandering Scholar says: "After all that business with the bandits I've started a second notebook. This one doesn't leave my coat."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then clear Greyvein Mine (level 16+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 5 Scrap, 22 Timber
+BUTTONS: [1] Menu O
+
+>>> items; huddle Custard: a miser with nowhere to sell - the Loot bucket is not mine yet and 30+ finds are piling up in the stash. Anyone got it yet?
+Call 32 of 90, run 5 of 70, about 0.6 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Maul of Vigor (magic, level 11, weapon): 7–9 damage, two-handed, +6 Health | [chest] Storm Chain Shirt (rare, level 13, chest): +2 armor, +3% crit chance, +3 mana | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health | [gloves] Restless Gloves (rare, level 6, gloves): +2% crit chance, +5 Health, +3 mana, +11% gold found
+EMPTY SLOTS: helmet, ring
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ The Captain's Tricorn (unique, level 18, helmet): When you dodge, your next hit is a critical one, +4% dodge, +10% gold found, +8 Health, It was somebody else's hat first, then his, and now it's yours. It's had a busy life. {if equipped: +8 Health} | ▲ Bright Jerkin (rare, level 18, chest): +6 Health, +2 spell power, +2 armor, +3% crit chance {if equipped: +6 Health, -3 mana, +2 spell power} | Buckler of the Fox (magic, level 18, offhand): +2 armor, +3% dodge {if equipped: -4 damage, -6 Health, +2 armor, +11 % of a monster hit turned away} | Boots of Precision (magic, level 18, boots): +2% dodge, +3% crit chance {if equipped: -2 mana} | Short Sword of Embers (magic, level 18, weapon): 5–7 damage, +2 spell power {if equipped: -2 damage, -6 Health, +2 spell power} | Hand Axe of the Mind (magic, level 16, weapon): 3–9 damage, +3 mana {if equipped: -2 damage, -6 Health, +3 mana} | Patient Short Sword (rare, level 16, weapon): 5–7 damage, +1 spell power, +7 Health, +3% crit chance {if equipped: -2 damage, +1 Health, +1 spell power} | Buckler of the Mind (magic, level 15, offhand): +2 armor, +3 mana {if equipped: -4 damage, -6 Health, +2 armor, +3 mana, +11 % of a monster hit turned away} | Jerkin (normal, level 13, chest): +5 Health {if equipped: +5 Health, -2 armor, -3 mana, -13 % of a monster hit turned away} | Amulet of the Scholar (magic, level 11, amulet): +5% XP earned {if equipped: -4 Health} | Staff (normal, level 9, weapon): 3–5 damage, two-handed, +20% spell damage, +2 spell power, +2 mana each time you kill something {if equipped: -4 damage, -6 Health, +2 spell power} | Boots (normal, level 9, boots): +2% dodge {if equipped: -2 mana} | Amulet of the Fox (magic, level 6, amulet): +3% dodge {if equipped: -4 Health} (and 12 more, lower level)
+Said.
+Millbrook | 327 gold | Character level 14 | 1 talent point to spend at the Training hall | Menu O | Save slots
+Wandering Scholar says: "After all that business with the bandits I've started a second notebook. This one doesn't leave my coat."
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: (same as before)
+Supplies: 5 Scrap, 22 Timber
+BUTTONS: [1] Menu O
+
+>>> wear The Captain's Tricorn; wear Bright Jerkin; enter Goblin Warren; fight; key Enter; fight; key Enter; fight; key Enter; press Back to town; go Tobin; go Guard Captain; look
+Call 33 of 90, run 6 of 70, about 0.7 hours played
+You equip The Captain's Tricorn (level 18).
+You equip Bright Jerkin (level 18) instead of Storm Chain Shirt.
+Floor explored, 6 kills. You stand on the stairs (key Enter uses it). Gear found: Mace of Vigor, Staff.
+Floor explored, 8 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Gallows Boots, Ring of the Fox.
+Floor explored, 6 kills. You stand on the way home (key Enter uses it). Gear found: Tome, Patient Bow, Leather Cap of the Fox.
+BANNER: New: Build - Press Build (B) to put up buildings in the fields. For Auto, the forge and the rest, walk into Tobin's workshop above the tavern.
+Millbrook | 392 gold | Character level 15 | 1 talent point to spend at the Training hall | Build B | Menu O | Save slots
+Guard Captain says: "Good to see you in one piece. A carpenter's just moved in, Tobin, and he needs someone to fetch him supplies. Help him out and we'll have a proper job board."
+Places: Dungeons, Market, Training hall, Workshop, Your cottage (!), Signpost
+People: Guard Captain, Tobin (!), Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: Tobin has a job for you in town. Then hand in your 5 finished jobs at the job board. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 11 Scrap, 22 Timber
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Tobin; go Tobin; go Guard Captain; look; go Job board
+Call 34 of 90, run 6 of 70, about 0.7 hours played
+Job board | 392 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | Tobin can make you a stamp that does these all at once (Around town tab). | ✓ Helped the Lost Trapper | Reward: 45 XP, 10 gold | Hand in | ✓ Helped the Shaken Peddler | Reward: 90 XP, 20 gold | Hand in | ✓ Helped the Nervous Cartographer | Reward: 90 XP, 20 gold | Hand in | ✓ Put down the Packleader | Reward: 126 XP, 28 gold | Hand in | ✓ Helped the Twitchy Scout | Reward: 54 XP, 12 gold | Hand in | Special | UNDERWAY | The Lost Pilgrim | Say a prayer at the Pilgrim's shrine, on floor 3 or 4 of Greyvein's catacombs. The dead are standing around it now, and killing the Hollow Abbot puts them to rest as well. | Reward: the Priest class | NEW | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | Take it | Done: The Warren, Tobin's Workshop, The Stolen Notebook, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear th ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Helped the Lost Trapper) [3] Hand in (✓ Helped the Shaken Peddler) [4] Hand in (✓ Helped the Nervous Cartographer) [5] Hand in (✓ Put down the Packleader) [6] Hand in (✓ Helped the Twitchy Scout) [7] Take it (The Bandit Captain) [8] Goblin Warren!* [9] Briarwood! [10] Greyvein Mine! [11] Take it (Goblin Bounty) [12] Take it (Back to the Warren)
+
+>>> press 2; press Hand in; press Hand in; press Hand in; press Hand in; press Take it; press Greyvein Mine!; more
+Call 35 of 90, run 6 of 70, about 0.7 hours played
+4 buttons say that: hand in (✓ helped the shaken peddler), hand in (✓ helped the nervous cartographer), hand in (✓ put down the packleader), hand in (✓ helped the twitchy scout). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+BANNER: New: Job board - Pick up jobs by the market. They pay for things you'd do in the dungeons anyway.
+Job board | 402 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | Tobin can make you a stamp that does these all at once (Around town tab). | Helped the Lost Trapper | Handed in | ✓ Helped the Shaken Peddler | Reward: 90 XP, 20 gold | Hand in | ✓ Helped the Nervous Cartographer | Reward: 90 XP, 20 gold | Hand in | ✓ Put down the Packleader | Reward: 126 XP, 28 gold | Hand in | ✓ Helped the Twitchy Scout | Reward: 54 XP, 12 gold | Hand in | Special | UNDERWAY | The Lost Pilgrim | Say a prayer at the Pilgrim's shrine, on floor 3 or 4 of Greyvein's catacombs. The dead are standing around it now, and killing the Hollow Abbot puts them to rest as well. | Reward: the Priest class | NEW | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | Take it | Done: The Warren, Tobin's Workshop, The Stolen Notebook, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Helped the Shaken Peddler) [3] Hand in (✓ Helped the Nervous Cartographer) [4] Hand in (✓ Put down the Packleader) [5] Hand in (✓ Helped the Twitchy Scout) [6] Take it (The Bandit Captain) [7] Goblin Warren!* [8] Briarwood! [9] Greyvein Mine! [10] Take it (Goblin Bounty) [11] Take it (Back to the Warren)
+
+>>> press 2; press 2; press 2; press 2; press Take it (The Bandit Captain); press Greyvein Mine!; more
+Call 36 of 90, run 6 of 70, about 0.7 hours played
+Button 2 was "Hand in (✓ Helped the Shaken Peddler)" when you last looked, and it's "Hand in (✓ Helped the Nervous Cartographer)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Job board | 422 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | Tobin can make you a stamp that does these all at once (Around town tab). | Helped the Lost Trapper | Handed in | Helped the Shaken Peddler | Handed in | ✓ Helped the Nervous Cartographer | Reward: 90 XP, 20 gold | Hand in | ✓ Put down the Packleader | Reward: 126 XP, 28 gold | Hand in | ✓ Helped the Twitchy Scout | Reward: 54 XP, 12 gold | Hand in | Special | UNDERWAY | The Lost Pilgrim | Say a prayer at the Pilgrim's shrine, on floor 3 or 4 of Greyvein's catacombs. The dead are standing around it now, and killing the Hollow Abbot puts them to rest as well. | Reward: the Priest class | NEW | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | Take it | Done: The Warren, Tobin's Workshop, The Stolen Notebook, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Helped the Nervous Cartographer) [3] Hand in (✓ Put down the Packleader) [4] Hand in (✓ Helped the Twitchy Scout) [5] Take it (The Bandit Captain) [6] Goblin Warren!* [7] Briarwood! [8] Greyvein Mine! [9] Take it (Goblin Bounty) [10] Take it (Back to the Warren)
+
+>>> press 2; press 2; press 2; press Take it (The Bandit Captain); press Greyvein Mine!; more
+Call 37 of 90, run 6 of 70, about 0.7 hours played
+Button 2 was "Hand in (✓ Helped the Nervous Cartographer)" when you last looked, and it's "Hand in (✓ Put down the Packleader)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Job board | 442 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | Tobin can make you a stamp that does these all at once (Around town tab). | Helped the Lost Trapper | Handed in | Helped the Shaken Peddler | Handed in | Helped the Nervous Cartographer | Handed in | ✓ Put down the Packleader | Reward: 126 XP, 28 gold | Hand in | ✓ Helped the Twitchy Scout | Reward: 54 XP, 12 gold | Hand in | Special | UNDERWAY | The Lost Pilgrim | Say a prayer at the Pilgrim's shrine, on floor 3 or 4 of Greyvein's catacombs. The dead are standing around it now, and killing the Hollow Abbot puts them to rest as well. | Reward: the Priest class | NEW | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | Take it | Done: The Warren, Tobin's Workshop, The Stolen Notebook, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothi ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Put down the Packleader) [3] Hand in (✓ Helped the Twitchy Scout) [4] Take it (The Bandit Captain) [5] Goblin Warren!* [6] Briarwood! [7] Greyvein Mine! [8] Take it (Goblin Bounty) [9] Take it (Back to the Warren)
+
+>>> press 2; look; press 2; look; press Take it (The Bandit Captain); press Greyvein Mine!; more
+Call 38 of 90, run 6 of 70, about 0.7 hours played
+Button 2 was "Hand in (✓ Put down the Packleader)" when you last looked, and it's "Hand in (✓ Helped the Twitchy Scout)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Job board | 470 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | Tobin can make you a stamp that does these all at once (Around town tab). | Helped the Lost Trapper | Handed in | Helped the Shaken Peddler | Handed in | Helped the Nervous Cartographer | Handed in | Put down the Packleader | Handed in | ✓ Helped the Twitchy Scout | Reward: 54 XP, 12 gold | Hand in | Special | UNDERWAY | The Lost Pilgrim | Say a prayer at the Pilgrim's shrine, on floor 3 or 4 of Greyvein's catacombs. The dead are standing around it now, and killing the Hollow Abbot puts them to rest as well. | Reward: the Priest class | NEW | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | Take it | Done: The Warren, Tobin's Workshop, The Stolen Notebook, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down ther ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Helped the Twitchy Scout) [3] Take it (The Bandit Captain) [4] Goblin Warren!* [5] Briarwood! [6] Greyvein Mine! [7] Take it (Goblin Bounty) [8] Take it (Back to the Warren)
+
+>>> press 2; press Take it (The Bandit Captain); key Escape; go Your cottage; look
+Call 39 of 90, run 6 of 70, about 0.7 hours played
+Millbrook | 482 gold | Character level 18 | 2 talent points to spend at the Training hall | Menu O | Save slots
+Message: Home. Your gear is on the stand by the back wall.
+You are inside. Things here: Bed, Mirror, Gear stand, Gear rack [not yours yet], Table, Loot bucket [not yours yet], Storage chest [not yours yet], Shelf, Switchboard [not yours yet], Stairs, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 7 Scrap, 22 Timber
+BUTTONS: [1] Menu O
+
+>>> key Escape; go Workshop; more
+Call 40 of 90, run 6 of 70, about 0.7 hours played
+...e usually needs a hand. | Put down the Packleader: 28 gold, 126 XP. Warrior reaches level 20!
+Workshop | 482 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 1 | Around town 2 | Your cottage 1 | Built 0 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Forge | Get the cold forge behind the market going again, and the smith comes back to work it. Pick a slot, pay him, and he makes you a piece of gear for it: good, bad or very good. A lit forge might draw someone else to town, too. Someone who likes the heat. | While it stands: Your hits do 10% more damage to Burning enemies. | 8 Timber, 600 gold (you have 22 Timber, 482 gold) | Build it | Old oak | Brings the Grove Warden, who teaches the Druid. The quest is in Thornwick Grove, once there's a way in. | Bring the old oak back to life. The Grove Warden comes to town to see it. Talk to her there about a job in Thornwick Grove, and a new class. | While it stands: +2% dodge. | 40 Ore, 25 Timber (you have 0 Ore, 22 Timber) | Ore comes from Greyvein Mine. | Build it | For the classes you have | Each gives a small bonus while it stands ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town* [3] Adventuring 1 [4] Around town 2 [5] Your cottage 1 [6] Built 0 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+
+>>> press Your cottage 1; more
+Call 41 of 90, run 6 of 70, about 0.7 hours played
+.... Building them up gives more, and their third level leads to a class's capstone. | Library | A library for the Wandering Scholar, so his notebooks stop going missing. | While it stands: +5 mana. | 40 Timber (you have 22 Timber) | 18 Timber to go: about 2 more clears of the Briarwood, going by your last few. | Build it | Barracks | Barracks for the town watch. The Guard Captain gets somewhere to drill recruits, including you. | While it stands: +5 Health. | 30 Scrap, 15 Timber (you have 7 Scrap, 22 Timber) | 23 Scrap to go: about 4 more clears of the Goblin Warren, going by your last few. | Build it | Chapel | A small chapel for the Pilgrim. | While it stands: Healing is 5% stronger. | 40 Ore (you have 0 Ore) | Ore comes from Greyvein Mine. | Build it | Tobin has 6 more ideas here for later, starting with supplies from Greyvein Mine. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass.
+Workshop | 482 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 1 | Around town 2 | Your cottage 1 | Built 0 | Loot bucket | A big bucket to tip your stash into. Your gear stand sells everything or nothing. This sells only what you pick, by rarity, slot, level or price, and remembers what you picked. It keeps back anything better than what you've got on, and it sorts your stash and Saved items too. | 12 Timber, 300 gold (you have 22 Timber, 482 gold) | Build it | Order bell | A bell wired to Peg's counter. Ring it as you get home and she tops your potions and scrolls back up to what you carry, out of your gold. | Needs the switchboard first. | Pet sitter | A clockwork sitter for the pet house. Each trip home it brushes every pet and feeds any that are getting unhappy, from your supplies. | Needs the switchboard first. | Clockwork rod | A rod on a spring that casts a line in the pond while you're away, and hands in the Fisher's challenge when it's done. | Needs the switchboard first. | Tobin has 25 more ideas here for later, starting with supplies from Greyvein Mine. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass.
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring 1 [4] Around town 2 [5] Your cottage 1* [6] Built 0 [7] Build it (Loot bucket)
+
+>>> press Build it; press Adventuring 1; more
+Call 42 of 90, run 6 of 70, about 0.7 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Workshop | 182 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring | Around town 2 | Your cottage | Built 1 | Order bell | A bell wired to Peg's counter. Ring it as you get home and she tops your potions and scrolls back up to what you carry, out of your gold. | Needs the switchboard first. | Pet sitter | A clockwork sitter for the pet house. Each trip home it brushes every pet and feeds any that are getting unhappy, from your supplies. | Needs the switchboard first. | Clockwork rod | A rod on a spring that casts a line in the pond while you're away, and hands in the Fisher's challenge when it's done. | Needs the switchboard first. | Tobin has 25 more ideas here for later, starting with supplies from Greyvein Mine. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass. | Tobin builds you the loot bucket.
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring [4] Around town 2 [5] Your cottage* [6] Built 1
+THE HUDDLE: Jammie (0.8 h, level 17): Jammie: job board and Loot bucket come from Tobin's workshop (above the tavern) once you bring him 6 Scrap from the Warren.
+
+>>> press Around town 2; more; key Escape; go Your cottage; go Loot bucket
+Call 43 of 90, run 6 of 70, about 0.7 hours played
+That was all of it.
+Loot bucket · 31 in your stash | 182 gold | Leave Esc | Sell what's showing | 28 items for 257g · 3 left out | Not selling 3 pieces that might beat what you've got on. Click one to change that. | 8 plain, 14 magic, 6 rare | Sell all 28 | Click an item for a closer look, or to leave it out of the sale. | All | Weapon | Offhand | Helmet | Chest | Boots | Ring | Amulet | Any rarity | Plain | Magic | Rare | Only | Any level | Under level 5 | Under level 10 | Under level 15 | Under level 20 | Any price | Worth under 5g | Worth under 10g | Worth under 25g | Worth under 50g | Worth under 100g | Worth under 250g | Worth under 500g | Sort | Newest | Item level | Slot | Rarity | 8 | 8 | 6 | 3 | 3 | 1 | 1 | 13 | 18 | 16 | 13 | 13 | 9 | 11 | 6 | 6 | 18 | 18 | 16 | 15 | 13 | 9 | 6 | 6 | 1 | 3 | 1 | 8 | 8 | 6 | 3
+BUTTONS: [1] Leave Esc [2] Sell all 28 [3] All* [4] Weapon [5] Offhand [6] Helmet [7] Chest [8] Boots [9] Ring [10] Amulet [11] Any rarity* [12] Plain [13] Magic [14] Rare [15] Any level Under level 5 Under level 10 Under level 15 Under level 20 = Any level of {Any level / Under level 5 / Under level 10 / Under level 15 / Under level 20} [16] Any price Worth under 5g Worth under 10g Worth under 25g Worth under 50g Worth under 100g  = Any price of {Any price / Worth under 5g / Worth under 10g / Worth under 25g / Worth under 50g / Worth under 100g / Worth under 250g /} [17] Newest* [18] Item level [19] Slot [20] Rarity [21] 8 [22] 8 [23] 6 [24] 3 [25] 3 [26] 1 [27] 1 [28] 13 [29] 18 [30] 16 [31] 13 [32] 13 [33] 9 [34] 11 [35] 6 [36] 6 [37] 18 [38] 18 [39] 16 [40] 15 [41] 13 [42] 9 [43] 6 [44] 6 [45] 1 [46] 3 [47] 1 [48] 8 [49] 8 [50] 6 [51] 3
+
+>>> press Sell all 28; press Yes; key Escape; items; go Training hall
+Call 44 of 90, run 6 of 70, about 0.7 hours played
+ON YOU: [boots] Lucky Boots (rare, level 1, boots): +2% dodge, +10% chance of magic or better gear, +2 mana | [weapon] Maul of Vigor (magic, level 11, weapon): 7–9 damage, two-handed, +6 Health | [chest] Bright Jerkin (rare, level 18, chest): +6 Health, +2 spell power, +2 armor, +3% crit chance | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health | [gloves] Restless Gloves (rare, level 6, gloves): +2% crit chance, +5 Health, +3 mana, +11% gold found | [helmet] The Captain's Tricorn (unique, level 18, helmet): When you dodge, your next hit is a critical one, +4% dodge, +10% gold found, +8 Health, It was somebody else's hat first, then his, and now it's yours. It's had a busy life.
+EMPTY SLOTS: ring
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Gallows Boots (rare, level 3, boots): +2% dodge, +1 armor, +3% crit chance {if equipped: +1 armor, -2 mana, +6 % of a monster hit turned away} | ▲ Ring of the Fox (magic, level 3, ring): +3% dodge | Amulet of the Scholar (magic, level 11, amulet): +5% XP earned {if equipped: -4 Health}
+Nothing in town is called that.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 439 gold | Character level 18 | 2 talent points to spend at the Training hall | Menu O | Save slots
+You are inside. Things here: Bed, Mirror, Gear stand, Gear rack [not yours yet], Table, Loot bucket, Storage chest [not yours yet], Shelf, Switchboard [not yours yet], Stairs, the door
+Bottom of the screen: (same as before)
+Supplies: 7 Scrap, 10 Timber
+BUTTONS: [1] Menu O
+
+>>> wear Gallows Boots; wear Ring of the Fox; key Escape; go Training hall; press Talents and builds; press + (Thick Skin); press + (Thick Skin); look
+Call 45 of 90, run 6 of 70, about 0.7 hours played
+You equip Gallows Boots (level 3) instead of Lucky Boots.
+You equip Ring of the Fox (level 3).
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 18 | 1 talent point to spend | 439 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 18 | Slot 1 | Warrior 20 | ✕ | Slot 2 | Mage 13 | ✕ | Slot 3 | Opens after your third dungeon clear | Classes | Ability bar | Talents and builds 1 | Last run | Talents · 1 of 4 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Warrior POINTS | Mage POINTS | Warrior tree · 3 points Reset | Tier 1 | Heavy Blows | 0 / 3 | Payback hits 10% harder per rank. | + | − | Thick Skin | 3 / 3 | +4 max Health per rank. (+12 max Health total) | + | − | Tier 2 | Rallying Cry | 0 / 3 | War Cry's weakening lasts 1 turn longer per rank. | + | − | Battle Rhythm | 0 / 3 | Every other attack that hits you gives 1 more mana per rank. Any class can spend it. | + | − | Sturdy | Yours | +1 armor. | Free once tier 2 opens. | Tier 3 | Spend 3 more points above | Wide Cleave | 0 / 3 | Cleave hits 10% harder per rank. | + | − | Iron Skin | 0 / 3 | +1 armor per rank. | + | − | Outnumbered | Milestone | You take 8% less damage for each enemy next to you after the fi ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 18 [3] Slot 1 Warrior 20 [4] ✕ [5] Slot 2 Mage 13 [6] ✕ [7] Classes [8] Ability bar [9] Talents and builds 1* [10] Last run [11] Reset all [12] Adventurer POINTS [13] Warrior POINTS* [14] Mage POINTS [15] Reset [16] + (Heavy Blows) [17] − (Thick Skin) [18] + (Rallying Cry) [19] + (Battle Rhythm)
+
+>>> press 19; key Escape; enter Greyvein; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter
+Call 46 of 90, run 7 of 70, about 0.8 hours played
+Floor explored, 10 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Boots.
+Floor explored, 15 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Boots of Fortune, Buckler, Short Sword of the Mind, Proud Mace.
+Floor explored, 10 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Short Sword of Vigor, Bitter Gloves.
+Floor explored, 17 kills, 5 Health Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Leather Cap of Fortune, Sharp Maul, Short Sword of Vigor, Gloves of Vigor, Jerkin.
+Health 61 / 76 | Mana 2 / 16 | Greyvein Mine · floor 5 / 5 | Menu O
+No enemies in sight.
+Log: The Ghoul hits you for 8. / You hit the Ghoul for 16. / The Ghoul dies. (+9 XP) / Stairs down. Press Enter to take them. / Floor 5. You catch your breath.
+Objectives: Objectives ▾ J | The Lost Pilgrim Ready for turn-in | Opened the Smuggler's Strongbox Ready for turn-in
+BUTTONS: [1] Menu O [2] 1 Magic Missile 3 mp (dimmed: you can't use it right now) [3] 2 Bandage 3 mp (dimmed: you can't use it right now) [4] 3 Payback 3 mp (dimmed: you can't use it right now) [5] 4 War Cry 4 mp (dimmed: you can't use it right now) [6] 5 Catch Breath 0 mp 1 kill [7] H 4 [8] M 0 [9] T 1 [10] B Bag 12 [11] Spc Wait (greyed: Enter Use)
+
+>>> fight; key Enter; press Back to town; go Pilgrim; go Guard Captain; go Job board; look
+Call 47 of 90, run 7 of 70, about 0.9 hours played
+Floor explored, 11 kills, 4 Health Potions drunk. You stand on the way home (key Enter uses it). Gear found: Gilded Ring, Storm Jerkin, Maul of the Fox, Buckler of Vigor.
+BANNER: New: The Old Ridge - Goblins on the ridge, off the east road. Hold it with towers for supplies, even while you're away.
+Job board | 736 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | ✓ Opened the Smuggler's Strongbox | Reward: 155 XP | Hand in | Special | UNDERWAY | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | Done: The Warren, Tobin's Workshop, The Stolen Notebook, The Lost Pilgrim, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Thornwick Grove! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down there usually needs a hand.
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Opened the Smuggler's Strongbox) [3] Goblin Warren!* [4] Briarwood! [5] Greyvein Mine! [6] Thornwick Grove! [7] Take it (Goblin Bounty) [8] Take it (Back to the Warren)
+THE HUDDLE: Jammie (0.8 h, level 19): Jammie: Loot bucket is in Tobin's workshop, Your cottage tab (12 Timber + 300g); sold 29 finds for 301g.
+
+>>> press Hand in; key Escape; go Workshop; press In town; more
+Call 48 of 90, run 7 of 70, about 0.9 hours played
+That was all of it.
+BANNER: New class: Priest - Set up your classes at the training hall.
+Workshop | 736 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 1 | Adventuring 1 | Around town 3 | Your cottage | Built 1 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Forge | Get the cold forge behind the market going again, and the smith comes back to work it. Pick a slot, pay him, and he makes you a piece of gear for it: good, bad or very good. A lit forge might draw someone else to town, too. Someone who likes the heat. | While it stands: Your hits do 10% more damage to Burning enemies. | 8 Timber, 600 gold (you have 10 Timber, 736 gold) | Build it | Old oak | Brings the Grove Warden, who teaches the Druid. The quest is in Thornwick Grove. | Bring the old oak back to life. The Grove Warden comes to town to see it. Talk to her there about a job in Thornwick Grove, and a new class. | While it stands: +2% dodge. | 40 Ore, 25 Timber (you have 9 Ore, 10 Timber) | 31 Ore to go: about 4 more clears of Greyvein Mine, going by your last few. 15 Timber to go: about 2 more clears of the Briarwood, go ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 1* [3] Adventuring 1 [4] Around town 3 [5] Your cottage [6] Built 1 [7] Build it (Forge) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+
+>>> press Build it (Forge); press Around town 3; more
+Call 49 of 90, run 7 of 70, about 0.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Workshop | 136 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring | Around town | Your cottage | Built 2 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Old oak | Brings the Grove Warden, who teaches the Druid. The quest is in Thornwick Grove. | Bring the old oak back to life. The Grove Warden comes to town to see it. Talk to her there about a job in Thornwick Grove, and a new class. | While it stands: +2% dodge. | 40 Ore, 25 Timber (you have 9 Ore, 2 Timber) | 31 Ore to go: about 4 more clears of Greyvein Mine, going by your last few. 23 Timber to go: about 3 more clears of the Briarwood, going by your last few. | Build it | Card den | Brings Wren, who teaches the Rogue. The quest is in the Underways, once there's a way in. | A back room where nobody asks questions. Wren turns up, with a job in the Underways. | While it stands: +10% gold found. | 50 Heartwood, 10 Planks (you have 0 Heartwood, 0 Planks) | Heartwood comes from Thornwick Grove. Planks come from the Sawmill. | Build it | ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town* [3] Adventuring [4] Around town [5] Your cottage [6] Built 2 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+
+>>> press Around town; more; key Escape; go Forge; look
+Call 50 of 90, run 7 of 70, about 0.9 hours played
+... Guild Hall | Brings the town classes. You pay their teachers instead of doing a quest. | Teachers who never go underground set up here, for classes you won't find in any dungeon. | While it stands: +5% chance of magic or better gear. | 75 Heartwood, 50 Ore, 25 Scrap, 15 Planks (you have 0 Heartwood, 9 Ore, 7 Scrap, 0 Planks) | Heartwood comes from Thornwick Grove. Planks come from the Sawmill. | 41 Ore to go: about 5 more clears of Greyvein Mine, going by your last few. 18 Scrap to go: about 3 more clears of the Goblin Warren, going by your last few. | Build it | For the classes you have | Each gives a small bonus while it stands. Building them up gives more, and their third level leads to a class's capstone. | Library | A library for the Wandering Scholar, so his notebooks stop going missing. | While it stands: +5 mana. | 40 Timber (you have 2 Timber) | 38 Timber to go: about 4 more clears of the Briarwood, going by your last few. | Build it | Barracks | Barracks for the town watch. The Guard Captain gets somewhere to drill recruits, including you. | While it stands: +5 Health. | 30 Scrap, 15 Timber (you have 7 Scrap, 2 Timber) | 23 Scrap to go: about 4 more clears of the Goblin Warren, going by your last few. 13 Timber to go: about 2 more clears of the Briarwood, going by your last few. | Build it | Chapel | A small chapel for the Pilgrim. | While it stands: Healing is 5% stronger. | 40 Ore (you have 9 Ore) | 31 Ore to go: about 4 more clears of Greyvein Mine, going by your last few. | Build it | Tobin has 5 more ideas here for later, starting with supplies from The Underways. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass. | Tobin builds you the forge. The smith is back at the market.
+BANNER: New: The forge - The forge behind the market is lit again, and the smith is back. Pay him and he'll bring out something for whichever slot you pick.
+Millbrook | 136 gold | Character level 20 | 1 talent point to spend at the Training hall | Build B | Menu O | Save slots
+Forge says: "The smith's forge is lit again. The smith takes orders at the market, and the Hooded Pyromancer likes the heat. (Your hits do 10% more damage to Burning enemies.)"
+Places: Dungeons, Market, Forge, Job board, Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (3 pieces, at the gear stand). Then clear Thornwick Grove (level 26+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 2 Timber, 9 Ore
+BUTTONS: [1] Build B [2] Menu O
+
+>>> items; go Training hall; press Classes; look
+Call 51 of 90, run 7 of 70, about 0.9 hours played
+ON YOU: [boots] Gallows Boots (rare, level 3, boots): +2% dodge, +1 armor, +3% crit chance | [weapon] Maul of Vigor (magic, level 11, weapon): 7–9 damage, two-handed, +6 Health | [chest] Bright Jerkin (rare, level 18, chest): +6 Health, +2 spell power, +2 armor, +3% crit chance | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health | [gloves] Restless Gloves (rare, level 6, gloves): +2% crit chance, +5 Health, +3 mana, +11% gold found | [helmet] The Captain's Tricorn (unique, level 18, helmet): When you dodge, your next hit is a critical one, +4% dodge, +10% gold found, +8 Health, It was somebody else's hat first, then his, and now it's yours. It's had a busy life. | [ring] Ring of the Fox (magic, level 3, ring): +3% dodge
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Maul of the Fox (magic, level 28, weapon): 11–14 damage, two-handed, +3% dodge {if equipped: +4.5 damage, -6 Health} | ▲ Gilded Ring (magic, level 26, ring): +15% gold found | ▲ Bitter Gloves (rare, level 21, gloves): +2% crit chance, +3% dodge, +2 spell power {if equipped: -5 Health, -3 mana, +2 spell power} | Buckler of Vigor (magic, level 28, offhand): +2 armor, +9 Health {if equipped: -4 damage, +3 Health, +2 armor, +8 % of a monster hit turned away} | Storm Jerkin (rare, level 26, chest): +7 Health, +3% crit chance, +2 armor {if equipped: +1 Health, -2 spell power} | Sharp Maul (magic, level 25, weapon): 10–13 damage, two-handed, +1 weapon damage {if equipped: +4.5 damage, -6 Health} | Leather Cap of Fortune (magic, level 23, helmet): +4 Health, +15% chance of magic or better gear {if equipped: -4 Health} | Short Sword of Vigor (magic, level 23, weapon): 6–8 damage, +8 Health {if equipped: -1 damage, +2 Health} | Gloves of Vigor (magic, level 23, gloves): +2% crit chance, +8 Health {if equipped: +3 Health, -3 mana} | Jerkin (normal, level 23, chest): +7 Health {if equipped: +1 Health, -2 armor, -2 spell power, -11 % of a monster hit turned away} | Short Sword of Vigor (magic, level 21, weapon): 5–8 damage, +8 Health {if equipped: -1.5 damage, +2 Health} | Boots of Fortune (magic, level 18, boots): +2% dodge, +14% chance of magic or better gear {if equipped: -1 armor, -5 % of a monster hit turned away} | Buckler (normal, level 18, offhand): +2 armor {if equipped: -4 damage, -6 Health, +2 armor, +8 % of a monster hit turned away} | Boots (normal, level 16, boots): +2% dodge {if equipped: -1 armor, -5 % of a monster hit turned away} | Amulet of the Scholar (magic, level 11, amulet): +5% XP earned {if equipped: -4 Health} (and 3 more, lower level)
+Training hall | Character level 20 | 1 talent point to spend | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Warrior 22 | ✕ | Slot 2 | Mage 16 | ✕ | Slot 3 | Priest 2 | ✕ | Classes | Ability bar | Talents and builds 1 | Last run | Classes | Adventurer 20POINTS | always | Engine makes mana | Warrior 22POINTS | slot 1 | Damage kills things | Mage 16POINTS | slot 2 | Resilient heals you, or keeps you behind Guard | Priest 2POINTS | slot 3 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Warrior out | Its talent points come back to you to spend again. | Warrior 22 Engine | 99 of 185 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | +2 Health · next point at level 37 | Armor · first point at level 37 | Weapon damage · first point at level 25 | Payback ON YOUR BAR 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last us ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Warrior 22 [4] ✕ [5] Slot 2 Mage 16 [6] ✕ [7] Slot 3 Priest 2 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 1 [12] Last run [13] Adventurer 20POINTS always [14] Warrior 22POINTS slot 1* [15] Mage 16POINTS slot 2 [16] Priest 2POINTS slot 3 [17] Take Warrior out
+
+>>> press Ability bar; press ✕; look
+Call 52 of 90, run 7 of 70, about 0.9 hours played
+Training hall | Character level 20 | 5 talent points to spend | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Mage 16 | ✕ | Slot 2 | Priest 2 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 2 | Talents and builds 5 | Last run | Ability bar · 3 / 5 | 1 | Magic Missile | 3 mp | ✕ | 2 | Bandage | 3 mp | ✕ | 3 | Empty | 4 | Empty | 5 | Catch Breath | 0 mp | ✕ | Adventurer | + Throw Rock 2 mp | 2 Bandage 3 mp | 5 Catch Breath 0 mp | + Power Strike 3 mp | Mage | 1 Magic Missile 3 mp | + Arcane Blast 6 mp | Priest | + Mend 4 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Mage 16 [4] ✕ [5] Slot 2 Priest 2 [6] ✕ [7] Classes [8] Ability bar 2* [9] Talents and builds 5 [10] Last run [11] ✕ [12] ✕ [13] ✕ [14] + Throw Rock 2 mp [15] 2 Bandage 3 mp [16] 5 Catch Breath 0 mp [17] + Power Strike 3 mp [18] 1 Magic Missile 3 mp [19] + Arcane Blast 6 mp [20] + Mend 4 mp
+
+>>> press Classes; press Warrior 22POINTS; look
+Call 53 of 90, run 7 of 70, about 0.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 20 | 5 talent points to spend | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Mage 16 | ✕ | Slot 2 | Priest 2 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 2 | Talents and builds 5 | Last run | Classes | Adventurer 20POINTS2 FOR YOUR BAR | always | Engine makes mana | Warrior 22 | Damage kills things | Mage 16POINTS1 FOR YOUR BAR | slot 1 | Resilient heals you, or keeps you behind Guard | Priest 2POINTS1 FOR YOUR BAR | slot 2 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Put Warrior in slot 3 | Warrior 22 Engine | 99 of 185 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | +2 Health · next point at level 37 | Armor · first point at level 37 | Weapon damage · first point at level 25 | Payback 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last u ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Mage 16 [4] ✕ [5] Slot 2 Priest 2 [6] ✕ [7] Classes* [8] Ability bar 2 [9] Talents and builds 5 [10] Last run [11] Adventurer 20POINTS2 FOR YOUR BAR always [12] Warrior 22* [13] Mage 16POINTS1 FOR YOUR BAR slot 1 [14] Priest 2POINTS1 FOR YOUR BAR slot 2 [15] Put Warrior in slot 3
+
+>>> press Put Warrior in slot 3; press Ability bar 2; press Sort it for me; look
+Call 54 of 90, run 7 of 70, about 0.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 20 | 5 talent points to spend | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Mage 16 | ✕ | Slot 2 | Priest 2 | ✕ | Slot 3 | Warrior 22 | ✕ | Classes | Ability bar | Talents and builds 5 | Last run | Classes | Adventurer 20POINTS | always | Engine makes mana | Warrior 22POINTS | slot 3 | Damage kills things | Mage 16POINTS | slot 1 | Resilient heals you, or keeps you behind Guard | Priest 2POINTS | slot 2 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Warrior out | Warrior 22 Engine | 99 of 185 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | +2 Health · next point at level 37 | Armor · first point at level 37 | Weapon damage · first point at level 25 | Payback ON YOUR BAR 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last used it, up to 5 hits. | Damage 8–11 (120% of your wea ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Mage 16 [4] ✕ [5] Slot 2 Priest 2 [6] ✕ [7] Slot 3 Warrior 22 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 5 [12] Last run [13] Adventurer 20POINTS always [14] Warrior 22POINTS slot 3* [15] Mage 16POINTS slot 1 [16] Priest 2POINTS slot 2 [17] Take Warrior out
+
+>>> press Ability bar; look
+Call 55 of 90, run 7 of 70, about 0.9 hours played
+Training hall | Character level 20 | 5 talent points to spend | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Mage 16 | ✕ | Slot 2 | Priest 2 | ✕ | Slot 3 | Warrior 22 | ✕ | Classes | Ability bar | Talents and builds 5 | Last run | Ability bar · 5 / 5 | 1 | Magic Missile | 3 mp | ✕ | 2 | Bandage | 3 mp | ✕ | 3 | Payback | 3 mp | ✕ | 4 | War Cry | 4 mp | ✕ | 5 | Catch Breath | 0 mp | ✕ | Adventurer | + Throw Rock 2 mp | 2 Bandage 3 mp | 5 Catch Breath 0 mp | + Power Strike 3 mp | Mage | 1 Magic Missile 3 mp | + Arcane Blast 6 mp | Priest | + Mend 4 mp | Warrior | 3 Payback 3 mp | 4 War Cry 4 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Mage 16 [4] ✕ [5] Slot 2 Priest 2 [6] ✕ [7] Slot 3 Warrior 22 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 5 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] 2 Bandage 3 mp [20] 5 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 1 Magic Missile 3 mp [23] + Arcane Blast 6 mp [24] + Mend 4 mp [25] 3 Payback 3 mp [26] 4 War Cry 4 mp
+
+>>> press 14; press + Mend 4 mp; press Talents and builds 5; press Warrior POINTS; look
+Call 56 of 90, run 7 of 70, about 0.9 hours played
+Training hall | Character level 20 | 5 talent points to spend | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Mage 16 | ✕ | Slot 2 | Priest 2 | ✕ | Slot 3 | Warrior 22 | ✕ | Classes | Ability bar | Talents and builds 5 | Last run | Talents · 5 of 5 points left | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Priest POINTS | Warrior POINTS | Warrior tree · 0 points | Tier 1 | Heavy Blows | 0 / 3 | Payback hits 10% harder per rank. | + | − | Thick Skin | 0 / 3 | +4 max Health per rank. | + | − | Tier 2 | Spend 3 more points above | Rallying Cry | 0 / 3 | War Cry's weakening lasts 1 turn longer per rank. | + | − | Battle Rhythm | 0 / 3 | Every other attack that hits you gives 1 more mana per rank. Any class can spend it. | + | − | Sturdy | Milestone | +1 armor. | Free once tier 2 opens. | Tier 3 | Spend 6 more points above | Wide Cleave | 0 / 3 | Cleave hits 10% harder per rank. | + | − | Iron Skin | 0 / 3 | +1 armor per rank. | + | − | Outnumbered | Milestone | You take 8% less damage for each enemy next to you after the first, up to hal ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Mage 16 [4] ✕ [5] Slot 2 Priest 2 [6] ✕ [7] Slot 3 Warrior 22 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 5* [12] Last run [13] Adventurer POINTS [14] Mage POINTS [15] Priest POINTS [16] Warrior POINTS* [17] + (Heavy Blows) [18] + (Thick Skin)
+
+>>> press 18; press 18; press 18; press 17; press 17; press Ability bar; press Sort it for me; look
+Call 57 of 90, run 7 of 70, about 0.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 20 | 136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 20 | Slot 1 | Mage 16 | ✕ | Slot 2 | Priest 2 | ✕ | Slot 3 | Warrior 22 | ✕ | Classes | Ability bar | Talents and builds | Last run | Ability bar · 5 / 5 | 1 | Magic Missile | 3 mp | ✕ | 2 | Mend | 4 mp | ✕ | 3 | Payback | 3 mp | ✕ | 4 | War Cry | 4 mp | ✕ | 5 | Catch Breath | 0 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 5 Catch Breath 0 mp | + Power Strike 3 mp | Mage | 1 Magic Missile 3 mp | + Arcane Blast 6 mp | Priest | 2 Mend 4 mp | Warrior | 3 Payback 3 mp | 4 War Cry 4 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 20 [3] Slot 1 Mage 16 [4] ✕ [5] Slot 2 Priest 2 [6] ✕ [7] Slot 3 Warrior 22 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 5 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 1 Magic Missile 3 mp [23] + Arcane Blast 6 mp [24] 2 Mend 4 mp [25] 3 Payback 3 mp [26] 4 War Cry 4 mp
+
+>>> key Escape; wear Maul of the Fox; wear Gilded Ring; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; look
+Call 58 of 90, run 7 of 70, about 0.9 hours played
+You equip Maul of the Fox (level 28) instead of Maul of Vigor.
+You equip Gilded Ring (level 26).
+Millbrook | 317 gold | Character level 20 | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board, Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then clear Thornwick Grove (level 26+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 2 Timber, 9 Ore
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Market; go Forge; look; more
+Call 59 of 90, run 7 of 70, about 0.9 hours played
+That was all of it.
+Market | 317 gold | Leave Esc | Where your gold goes. Peg sells potions and scrolls at the front. Out back, the smith will make you something for any slot you like, though what comes out is up to him. | Potions and scrolls | The smith | The smith · item level 26, going by the deepest dungeon you've cleared | Take a chance · 114g | Order one made · 912g | Press a slot to pay, and he brings out something for it, sight unseen. It's always magic or better. | Weapon | Offhand | Helmet | Chest | Gloves | Boots | Ring | Amulet | What you have equipped | Weapon Maul of the Fox item level 28 | Offhand nothing | Helmet The Captain's Tricorn item level 18 | Chest Bright Jerkin item level 18 | Gloves Restless Gloves item level 6 | Boots Gallows Boots item level 3 | Left ring Ring of the Fox item level 3 | Right ring Gilded Ring item level 26 | Amulet Amulet of Vigor item level 3
+BUTTONS: [1] Leave Esc [2] Potions and scrolls [3] The smith* [4] Take a chance · 114g* [5] Order one made · 912g [6] Weapon [7] Offhand [8] Helmet [9] Chest [10] Gloves [11] Boots [12] Ring [13] Amulet
+
+>>> press 13; look
+Call 60 of 90, run 7 of 70, about 0.9 hours played
+Market | 203 gold | Leave Esc | Where your gold goes. Peg sells potions and scrolls at the front. Out back, the smith will make you something for any slot you like, though what comes out is up to him. | Potions and scrolls | The smith | The smith · item level 26, going by the deepest dungeon you've cleared | Take a chance · 114g | Order one made · 912g | Press a slot to pay, and he brings out something for it, sight unseen. It's always magic or better. | Weapon | Offhand | Helmet | Chest | Gloves | Boots | Ring | Amulet | He brings out | Amulet of the Scholar magic · item level 26 | +6% XP earned | vs. equipped: -4 Health +6% XP | Equip | Sell · 15g | Equipped in your amulet slot | Amulet of Vigor magic · item level 3 | +4 Health | What you have equipped | Weapon Maul of the Fox item level 28 | Offhand nothing | Helmet The Captain's Tricorn item level 18 | Chest Bright Jerkin item level 18 | Gloves Restless Gloves item level 6 | Boots Gallows Boots item level 3 | Left ring Ring of the Fox item level 3 | Right ring Gilded Ring item level 26 | Amulet Amulet of Vigor item level 3 | You pay 114g and the smith brings out Amulet of the Scholar. It's in your cottage.
+BUTTONS: [1] Leave Esc [2] Potions and scrolls [3] The smith* [4] Take a chance · 114g* [5] Order one made · 912g [6] Weapon [7] Offhand [8] Helmet [9] Chest [10] Gloves [11] Boots [12] Ring [13] Amulet [14] Equip [15] Sell · 15g
+
+>>> press Sell · 15g; press Boots; look
+Call 61 of 90, run 7 of 70, about 0.9 hours played
+Market | 104 gold | Leave Esc | Where your gold goes. Peg sells potions and scrolls at the front. Out back, the smith will make you something for any slot you like, though what comes out is up to him. | Potions and scrolls | The smith | The smith · item level 26, going by the deepest dungeon you've cleared | Take a chance · 114g | Order one made · 912g | Press a slot to pay, and he brings out something for it, sight unseen. It's always magic or better. | Weapon | Offhand | Helmet | Chest | Gloves | Boots | Ring | Amulet | He brings out | Boots of Precision magic · item level 26 | +2% dodge | +3% crit chance | vs. equipped: -1 armor -4% less damage from level 26 foes | Equip | Sell · 15g | Equipped in your boots slot | Gallows Boots rare · item level 3 | +2% dodge | +1 armor | +3% crit chance | What you have equipped | Weapon Maul of the Fox item level 28 | Offhand nothing | Helmet The Captain's Tricorn item level 18 | Chest Bright Jerkin item level 18 | Gloves Restless Gloves item level 6 | Boots Gallows Boots item level 3 | Left ring Ring of the Fox item level 3 | Right ring Gilded Ring item level 26 | Amulet Amulet of Vigor item level 3 | You pay 114g and the smith brings out Boots of Precision. It's in your cottage.
+BUTTONS: [1] Leave Esc [2] Potions and scrolls [3] The smith* [4] Take a chance · 114g* [5] Order one made · 912g (greyed: Weapon) (greyed: Offhand) (greyed: Helmet) (greyed: Chest) (greyed: Gloves) (greyed: Boots) (greyed: Ring) (greyed: Amulet) [6] Equip [7] Sell · 15g
+
+>>> press Sell · 15g; key Escape; enter Greyvein; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; press Back to town
+Call 62 of 90, run 7 of 70, about 0.9 hours played
+Nothing in town is called that.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 119 gold | Character level 20 | Menu O | Save slots
+You are inside. Things here: Health Potions, Mana Potions, Escape Scrolls, Counter, Forge, Display stand, Peg, The smith, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 7 Scrap, 2 Timber, 9 Ore
+BUTTONS: [1] Menu O
+
+>>> huddle Custard: miser tip, Tobin sells the Loot bucket (12 Timber, 300g) and the Forge (8 Timber, 600g). Smith's cheap gamble is 114g and sells back for 15g.; key Escape; enter Greyvein; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter
+Call 63 of 90, run 8 of 70, about 1.0 hours played
+Said.
+Floor explored, 11 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Iron Leather Cap.
+Floor explored, 11 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Buckler.
+Floor explored, 18 kills, 1 Health Potion drunk, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Greataxe of the Mind, Mace of Vigor, Spiteful Hand Axe, Wayfarer's Almanac, Leather Cap, Ashen Ring, Hand Axe of Vigor, Emberwood Staff.
+Floor explored, 17 kills, 1 Health Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Wayward Maul, Sturdy Leather Cap, Iron Chain Shirt.
+Floor explored, 11 kills, 1 Health Potion drunk, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Buckler, Hand Axe of Precision, Greataxe of the Fox, Abbot's Censer, Greataxe of Embers, Iron Chain Shirt.
+Dungeon cleared | Back to town | Reached floor 5 · 68 kills · 657 XP earned (kept) | Banked 255 gold, 12 Ore and brought home 19 items (see your cottage). | Lowest Health: 15 of 72 · 3 Health Potions and 4 Mana Potions used | Helped the Limping Sellsword done. Hand it in at the job board. | Played by hand: monsters dropped supplies 15% more often this run. | Abbot's Censer | Wayfarer's Almanac | Emberwood Staff | Iron Chain Shirt | Iron Chain Shirt | Spiteful Hand Axe | Ashen Ring | Wayward Maul | Iron Leather Cap | Greataxe of Embers | Hand Axe of Precision | and 8 more | What did the work | Damage Magic Missile 42%, Payback 33%, Your weapon 25% | Healing Mend 77%, Potions 14%, Stairs 9% | Mana Getting hit 74%, Catch Breath 16%, Potions 8%, Stairs 2% | Hits taken by you 100% | Softer hits from War Cry 15% | Hurt most by Ghoul 35%, Hollow Abbot 17%, Kobold Slinger 17%
+BUTTONS: [1] Back to town
+
+>>> press Back to town; items
+Call 64 of 90, run 8 of 70, about 1.0 hours played
+ON YOU: [boots] Gallows Boots (rare, level 3, boots): +2% dodge, +1 armor, +3% crit chance | [weapon] Maul of the Fox (magic, level 28, weapon): 11–14 damage, two-handed, +3% dodge | [chest] Bright Jerkin (rare, level 18, chest): +6 Health, +2 spell power, +2 armor, +3% crit chance | [amulet] Amulet of Vigor (magic, level 3, amulet): +4 Health | [gloves] Restless Gloves (rare, level 6, gloves): +2% crit chance, +5 Health, +3 mana, +11% gold found | [helmet] The Captain's Tricorn (unique, level 18, helmet): When you dodge, your next hit is a critical one, +4% dodge, +10% gold found, +8 Health, It was somebody else's hat first, then his, and now it's yours. It's had a busy life. | [ring] Ring of the Fox (magic, level 3, ring): +3% dodge | [ring2] Gilded Ring (magic, level 26, ring): +15% gold found
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Abbot's Censer (unique, level 28, amulet): +4 spell power, Healing is 15% stronger, +5 mana, +3 Health, It's still smoking, faintly. Better not to ask what's burning in there. {if equipped: -1 Health, +5 mana, +4 spell power} | ▲ Ashen Ring (rare, level 23, ring): +3% dodge, +8 Health {if equipped: +8 Health} | ▲ Bitter Gloves (rare, level 21, gloves): +2% crit chance, +3% dodge, +2 spell power {if equipped: -5 Health, -3 mana, +2 spell power} | ▲ Emberwood Staff (unique, level 21, weapon): 5–9 damage, two-handed, Your weapon hits set enemies Burning for 3 damage a turn, Your weapon hits count as spells, with your spell power and spell boosts, +3 Health, +20% spell damage, +3 spell power, +2 mana each time you kill something, It's charred black and still warm all the way through. Whoever carried it last didn't make it out of the catacombs. {if equipped: -5.5 damage, +3 Health, +3 spell power} | Greataxe of Embers (magic, level 28, weapon): 6–19 damage, two-handed, +2 spell power {if equipped: +2 spell power} | Iron Chain Shirt (rare, level 28, chest): +3 armor, +3% dodge, +2 spell power {if equipped: -6 Health, +1 armor, +4 % of a monster hit turned away} | Storm Jerkin (rare, level 26, chest): +7 Health, +3% crit chance, +2 armor {if equipped: +1 Health, -2 spell power} | Buckler (normal, level 26, offhand): +2 armor {if equipped: -8.5 damage, +2 armor, +8 % of a monster hit turned away} | Hand Axe of Precision (magic, level 26, weapon): 4–12 damage, +3% crit chance {if equipped: -4.5 damage} | Greataxe of the Fox (magic, level 26, weapon): 6–18 damage, two-handed, +3% dodge {if equipped: -0.5 damage} | Wayfarer's Almanac (unique, level 23, offhand): +7% XP earned, +18% chance of magic or better gear, +5 mana, +10% spell damage, +1 spell power, Tide tables, star charts, and a pressed flower from somewhere you've never been. {if equipped: -8.5 damage, +5 mana, +1 spell power} | Sturdy Leather Cap (magic, level 23, helmet): +4 Health, +2 armor {if equipped: -4 Health, +2 armor, +8 % of a monster hit turned away} | Leather Cap (normal, level 21, helmet): +4 Health {if equipped: -4 Health} | Amulet of the Scholar (magic, level 11, amulet): +5% XP earned {if equipped: -4 Health} (and 8 more, lower level)
+Millbrook | 374 gold | Character level 22 | 1 talent point to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (3 pieces, at the gear stand). Then clear Thornwick Grove (level 26+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 2 Timber, 21 Ore
+BUTTONS: [1] Build B [2] Menu O
+
+>>> wear Abbot's Censer; wear Ashen Ring; wear Iron Chain Shirt; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; go Job board; look
+Call 65 of 90, run 8 of 70, about 1.0 hours played
+You equip Abbot's Censer (level 28) instead of Amulet of Vigor.
+You equip Ashen Ring (level 23) instead of Ring of the Fox.
+You equip Iron Chain Shirt (level 25) instead of Bright Jerkin. You have another Iron Chain Shirt at level 28: say the level to pick that one.
+Job board | 688 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | ✓ Helped the Limping Sellsword | Reward: 248 XP, 64 gold | Hand in | Special | UNDERWAY | The Bandit Captain MAIN | Kill the Bandit Captain at the far end of the Briarwood. | Reward: 100 gold, 115 XP | The Emberwood Staff | Kill the Hollow Abbot with the Emberwood Staff in your hands. | Reward: 120 gold, 165 XP | Done: The Warren, Tobin's Workshop, The Stolen Notebook, The Lost Pilgrim, A Job Board | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Thornwick Grove! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down there usually needs a hand.
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Helped the Limping Sellsword) [3] Goblin Warren!* [4] Briarwood! [5] Greyvein Mine! [6] Thornwick Grove! [7] Take it (Goblin Bounty) [8] Take it (Back to the Warren)
+
+>>> press 2; key Escape; enter Briarwood; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; press Back to town
+Call 66 of 90, run 9 of 70, about 1.2 hours played
+Floor explored, 14 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Spiteful Staff, Hunter's Tome.
+Floor explored, 17 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Jerkin, Boots of Vigor, Buckler of Precision.
+Floor explored, 18 kills, 3 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Maul of the Mind, Mace of Embers, Greataxe of the Fox, Gloves, Jerkin of Precision.
+Floor explored, 9 kills, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Sharp Bow, Tome, Quiet Mace, Tome of the Fox, The Captain's Tricorn.
+Millbrook | 877 gold | Character level 23 | 1 talent point to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then get Auto with a Trail map from Tobin's workshop (Adventuring tab). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 14 Timber, 21 Ore
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Job board; press 2; go Workshop; press Adventuring; more
+Call 67 of 90, run 9 of 70, about 1.2 hours played
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Job board | 977 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | The Bandit Captain | Handed in | ✓ Brought home the Scattered Coin Purse | Reward: 90 XP, 20 gold | Hand in | Special | UNDERWAY | The Emberwood Staff | Kill the Hollow Abbot with the Emberwood Staff in your hands. | Reward: 120 gold, 165 XP | NEW | The Greyvein Dig MAIN | The Bandit Captain's ledger says half her tolls went to whoever's digging out Greyvein Mine. Go down and find out who that is. | Reward: 180 gold, 245 XP | Take it | Done: The Warren, Tobin's Workshop, The Stolen Notebook, The Lost Pilgrim, A Job Board, The Bandit Captain | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Thornwick Grove! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down there usually needs a hand. | The Bandit Captain done. Reward: 100 gold, 115 XP. Adventurer reaches level 24! Priest reaches level 11!
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Brought home the Scattered Coin Purse) [3] Take it (The Greyvein Dig) [4] Goblin Warren!* [5] Briarwood! [6] Greyvein Mine! [7] Thornwick Grove! [8] Take it (Goblin Bounty) [9] Take it (Back to the Warren)
+
+>>> press 3; key Escape; go Workshop; press Adventuring; more
+Call 68 of 90, run 9 of 70, about 1.2 hours played
+That was all of it.
+Workshop | 977 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 2 | Around town 3 | Your cottage | Built 2 | Trail map | Auto: hold F or the Auto button and you explore and fight by yourself until you let go. | 4 Timber, 300 gold (you have 14 Timber, 977 gold) | Build it | Travel journal | Saves your run partway: at every flight of stairs, and when you close the game. Without it, the game only saves when a run ends. | 10 Ore, 900 gold (you have 21 Ore, 977 gold) | Build it | ↓ After the trail map | Practice dummy | Auto uses the abilities on your bar. Reorder them or switch any off in the Menu. | Needs the trail map first. | Waymarkers | Idle mode: tap Auto once and it plays the whole dungeon by itself, stairs and all, and walks you home at the end. | Without the Practice dummy, it only swings your weapon. Without the Potion belt, it won't drink a potion. | Needs the trail map first. | Potion belt | Auto drinks potions and reads Escape Scrolls at the Health and mana you choose. Without it, Auto never touches them. | Needs the trail map first. | ↓ After the practice dummy or the waymarkers | Tactics board | Give each Auto ability conditions, like only under half Health, or only when it' ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring 2* [4] Around town 3 [5] Your cottage [6] Built 2 [7] Build it (Trail map) [8] Build it (Travel journal)
+
+>>> press 7; press Adventuring; more
+Call 69 of 90, run 9 of 70, about 1.2 hours played
+...d hit two or more. Sort it for me sets up your area attacks that way. | Needs the practice dummy first. | Signal bell | Repeat: after a clear, Idle heads home and goes straight back into the same dungeon. | Needs the waymarkers first. | Tobin has 2 more ideas here for later, starting with supplies from The Underways. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass.
+Workshop | 677 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 2 | Around town 3 | Your cottage | Built 3 | Practice dummy | Auto uses the abilities on your bar. Reorder them or switch any off in the Menu. | 8 Timber, 400 gold (you have 10 Timber, 677 gold) | Build it | Waymarkers | Idle mode: tap Auto once and it plays the whole dungeon by itself, stairs and all, and walks you home at the end. | Without the Practice dummy, it only swings your weapon. Without the Potion belt, it won't drink a potion. | 12 Ore, 900 gold (you have 21 Ore, 677 gold) | Build it | Travel journal | Saves your run partway: at every flight of stairs, and when you close the game. Without it, the game only saves when a run ends. | 10 Ore, 900 gold (you have 21 Ore, 677 gold) | Build it | Potion belt | Auto drinks potions and reads Escape Scrolls at the Health and mana you choose. Without it, Auto never touches them. | 6 Timber, 400 gold (you have 10 Timber, 677 gold) | Build it | ↓ After the practice dummy or the waymarkers | Tactics board | Give each Auto ability conditions, like only under half Health, or only when it'd hit two or more. Sort it for me sets up your area attacks that way. | Needs the practice d ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring 2* [4] Around town 3 [5] Your cottage [6] Built 3 [7] Build it (Practice dummy) (greyed: Build it) (greyed: Build it) [8] Build it (Potion belt)
+
+>>> press 7; key Escape; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; items
+Call 70 of 90, run 9 of 70, about 1.2 hours played
+ON YOU: [boots] Gallows Boots (rare, level 3, boots): +2% dodge, +1 armor, +3% crit chance | [weapon] Maul of the Fox (magic, level 28, weapon): 11–14 damage, two-handed, +3% dodge | [chest] Iron Chain Shirt (rare, level 25, chest): +3 armor, +3% crit chance, +3% dodge, +9 Health | [amulet] Abbot's Censer (unique, level 28, amulet): +4 spell power, Healing is 15% stronger, +5 mana, +3 Health, It's still smoking, faintly. Better not to ask what's burning in there. | [gloves] Restless Gloves (rare, level 6, gloves): +2% crit chance, +5 Health, +3 mana, +11% gold found | [helmet] The Captain's Tricorn (unique, level 18, helmet): When you dodge, your next hit is a critical one, +4% dodge, +10% gold found, +8 Health, It was somebody else's hat first, then his, and now it's yours. It's had a busy life. | [ring] Ashen Ring (rare, level 23, ring): +3% dodge, +8 Health | [ring2] Gilded Ring (magic, level 26, ring): +15% gold found
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Bitter Gloves (rare, level 21, gloves): +2% crit chance, +3% dodge, +2 spell power {if equipped: -5 Health, -3 mana, +2 spell power} | ▲ Emberwood Staff (unique, level 21, weapon): 5–9 damage, two-handed, Your weapon hits set enemies Burning for 3 damage a turn, Your weapon hits count as spells, with your spell power and spell boosts, +3 Health, +20% spell damage, +3 spell power, +2 mana each time you kill something, It's charred black and still warm all the way through. Whoever carried it last didn't make it out of the catacombs. {if equipped: -5.5 damage, +3 Health, +3 spell power} | ▲ Ring of the Fox (magic, level 3, ring): +3% dodge
+Millbrook | 466 gold | Character level 24 | 1 talent point to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then clear Thornwick Grove (level 26+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 2 Timber, 21 Ore
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: Hobnob (1.1 h, level 25): I now have Warrior, Mage, Priest at 1.1 h. Collector tip: Forge is 8 Timber and 600g.
+
+>>> go Job board; press Take it (The Greyvein Dig); key Escape; enter Greyvein; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; press Back to town
+Call 71 of 90, run 9 of 70, about 1.2 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Job board | 466 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | ✓ Brought home the Scattered Coin Purse | Reward: 90 XP, 20 gold | Hand in | Special | UNDERWAY | The Emberwood Staff | Kill the Hollow Abbot with the Emberwood Staff in your hands. | Reward: 120 gold, 165 XP | The Greyvein Dig MAIN | The Bandit Captain's ledger says half her tolls went to whoever's digging out Greyvein Mine. Go down and find out who that is. | Reward: 180 gold, 245 XP | Done: The Warren, Tobin's Workshop, The Stolen Notebook, The Lost Pilgrim, A Job Board, The Bandit Captain | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Thornwick Grove! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down there usually needs a hand.
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Brought home the Scattered Coin Purse) [3] Goblin Warren!* [4] Briarwood! [5] Greyvein Mine! [6] Thornwick Grove! [7] Take it (Goblin Bounty) [8] Take it (Back to the Warren)
+
+>>> press 2; key Escape; wear Emberwood Staff; enter Greyvein; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; press Back to town
+Call 72 of 90, run 10 of 70, about 1.3 hours played
+You equip Emberwood Staff (level 21) instead of Maul of the Fox.
+Floor explored, 12 kills. You stand on the stairs (key Enter uses it). Gear found: Maul of the Fox.
+Floor explored, 14 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Buckler of Precision, Sharp Bow.
+Floor explored, 13 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Maul of Vigor, Gallows Ring.
+Floor explored, 10 kills. You stand on the stairs (key Enter uses it). Gear found: Boots, Boots.
+Floor explored, 9 kills, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Tome, Amulet of Vigor, Chain Shirt of Vigor, Leather Cap of Fortune, Abbot's Censer.
+Millbrook | 694 gold | Character level 25 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer (?), Wandering Scholar
+Bottom of the screen: (same as before)
+Supplies: 7 Scrap, 2 Timber, 34 Ore
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Job board; look
+Call 73 of 90, run 10 of 70, about 1.3 hours played
+Job board | 694 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | ✓ The Greyvein Dig | Reward: 180 gold, 245 XP | Hand in | ✓ Brought home the Torn Journal Page | Reward: 233 XP, 60 gold | Hand in | Special | UNDERWAY | The Emberwood Staff | Done. Report back to the Hooded Pyromancer in Millbrook. | Reward: 120 gold, 165 XP | Done: The Warren, Tobin's Workshop, The Stolen Notebook, The Lost Pilgrim, A Job Board, The Bandit Captain | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Thornwick Grove! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down there usually needs a hand.
+BUTTONS: [1] Leave Esc [2] Hand in (✓ The Greyvein Dig) [3] Hand in (✓ Brought home the Torn Journal Page) [4] Goblin Warren!* [5] Briarwood! [6] Greyvein Mine! [7] Thornwick Grove! [8] Take it (Goblin Bounty) [9] Take it (Back to the Warren)
+
+>>> press 2; key Escape; go Hooded Pyromancer; go Job board; press 2; key Escape; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; go Workshop; press Adventuring; look
+Call 74 of 90, run 10 of 70, about 1.3 hours played
+Button 2 was "Hand in (✓ The Greyvein Dig)" when you last looked, and it's "Hand in (✓ Brought home the Torn Journal Page)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Job board | 994 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | ✓ Brought home the Torn Journal Page | Reward: 233 XP, 60 gold | Hand in | Special | Nothing special on the board right now. | Done: The Warren, Tobin's Workshop, The Stolen Notebook, The Lost Pilgrim, A Job Board, The Bandit Captain, The Emberwood Staff, The Greyvein Dig | Dungeon jobs | Goblin Warren! | Briarwood! | Greyvein Mine! | Thornwick Grove! | Jobs you take show up in your objectives while you're in that dungeon. A hunt keeps its count even if the run goes badly. | QUICK JOB | Goblin Bounty | The mill pays per goblin. Don't ask how they count. Kill 6 Goblins in the Goblin Warren. | Reward: 50 XP, 12 gold | Take it | BIG JOB | Back to the Warren | Somehow the goblins are back under the mill. They're always back. Clear the Goblin Warren. | Reward: 100 XP, 20 gold | Take it | FOUND INSIDE | Nothing yet. Somebody down there usually needs a hand.
+BUTTONS: [1] Leave Esc [2] Hand in (✓ Brought home the Torn Journal Page) [3] Goblin Warren!* [4] Briarwood! [5] Greyvein Mine! [6] Thornwick Grove! [7] Take it (Goblin Bounty) [8] Take it (Back to the Warren)
+
+>>> press 2; key Escape; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; go Workshop; press Adventuring; look
+Call 75 of 90, run 10 of 70, about 1.3 hours played
+Workshop | 1263 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 2 | Around town 2 | Your cottage | Built 4 | Waymarkers | Idle mode: tap Auto once and it plays the whole dungeon by itself, stairs and all, and walks you home at the end. | Without the Potion belt, it won't drink a potion. | 12 Ore, 900 gold (you have 34 Ore, 1263 gold) | Build it | Travel journal | Saves your run partway: at every flight of stairs, and when you close the game. Without it, the game only saves when a run ends. | 10 Ore, 900 gold (you have 34 Ore, 1263 gold) | Build it | Potion belt | Auto drinks potions and reads Escape Scrolls at the Health and mana you choose. Without it, Auto never touches them. | 6 Timber, 400 gold (you have 2 Timber, 1263 gold) | Build it | Tactics board | Give each Auto ability conditions, like only under half Health, or only when it'd hit two or more. Sort it for me sets up your area attacks that way. | 25 Heartwood, 8 Planks, 1200 gold (you have 0 Heartwood, 0 Planks, 1263 gold) | Heartwood comes from Thornwick Grove. Planks come from the Sawmill. | Build it | ↓ After the waymarkers | Signal bell | Repeat: after a clear, Idle heads home and goes straight back into the same dungeon ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring 2* [4] Around town 2 [5] Your cottage [6] Built 4 [7] Build it (Waymarkers) [8] Build it (Travel journal) (greyed: Build it) (greyed: Build it)
+
+>>> press 7; press Adventuring; more; key Escape; wear Maul of the Fox; enter Briarwood; idle
+Call 76 of 90, run 10 of 70, about 1.3 hours played
+.... | Needs the waymarkers first. | Tobin has 2 more ideas here for later, starting with supplies from The Underways. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass.
+You have no "Maul of the Fox" to equip.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 363 gold | Character level 26 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board, Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer (!), Wandering Scholar
+Bottom of the screen: Next: the Hooded Pyromancer has a job for you in town, by the forge. Then equip the better gear in your cottage (1 piece, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 2 Timber, 22 Ore
+BUTTONS: [1] Build B [2] Menu O
+
+>>> say Custard: I wore the quest staff, pressed Sell all in the Loot bucket, and it sold my good Maul (11-14) because it wasn't marked better than the staff. No second chance.; go Hooded Pyromancer; go Hooded Pyromancer; enter Briarwood; idle; press Back to town
+Call 77 of 90, run 11 of 70, about 1.3 hours played
+Noted.
+Dungeon cleared! The run is over: 67 kills in all.
+Millbrook | 492 gold | Character level 26 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then get a Potion belt from Tobin's workshop, so Auto drinks your potions (Adventuring tab). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road.
+Supplies: 7 Scrap, 17 Timber, 22 Ore
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: Jammie (1.2 h, level 28): Jammie (farmer): Greyvein cleared, 12 Ore + job board gold buys the Waymarkers (Idle).
+
+>>> go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; go Job board; look; key Escape; go Workshop; press Adventuring; more
+Call 78 of 90, run 11 of 70, about 1.3 hours played
+That was all of it.
+Workshop | 576 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 1 | Around town 3 | Your cottage | Built 5 | Travel journal | Saves your run partway: at every flight of stairs, and when you close the game. Without it, the game only saves when a run ends. | 10 Ore, 900 gold (you have 22 Ore, 576 gold) | Build it | Potion belt | Auto drinks potions and reads Escape Scrolls at the Health and mana you choose. Without it, Auto never touches them. | 6 Timber, 400 gold (you have 17 Timber, 576 gold) | Build it | Tactics board | Give each Auto ability conditions, like only under half Health, or only when it'd hit two or more. Sort it for me sets up your area attacks that way. | 25 Heartwood, 8 Planks, 1200 gold (you have 0 Heartwood, 0 Planks, 576 gold) | Heartwood comes from Thornwick Grove. Planks come from the Sawmill. | Build it | Signal bell | Repeat: after a clear, Idle heads home and goes straight back into the same dungeon. | 30 Heartwood, 10 Planks, 1800 gold (you have 0 Heartwood, 0 Planks, 576 gold) | Heartwood comes from Thornwick Grove. Planks come from the Sawmill. | Build it | Tobin has 2 more ideas here for later, starting with supplies from The Underways. | Tobin builds for th ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring 1* [4] Around town 3 [5] Your cottage [6] Built 5 (greyed: Build it) [7] Build it (Potion belt) (greyed: Build it) (greyed: Build it)
+
+>>> press 7; key Escape; enter Thornwick; idle; press Back to town
+Call 79 of 90, run 12 of 70, about 1.3 hours played
+Dungeon cleared! The run is over: 157 kills in all.
+BANNER: New: The Showground - A travelling show has set up off the west road. Short boss fights you play by hand, for supplies and gold.
+Millbrook | 418 gold | Character level 27 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, The Showground, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader (!), Fisher, Pilgrim, Hooded Pyromancer, Wandering Scholar
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then clear The Underways (level 34+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 7 Scrap, 11 Timber, 22 Ore, 11 Heartwood
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: Ginger (1.3 h, level 23): Ginger (homebody, 1.3 h, lvl 22): Ridge costs 25 Ore + 20 Timber + 800g to open the first map, fish come in only on trips. Job board lists a quest titled The undefined (Twitchy Scout). Anyone else see it?
+
+>>> go Trader; look; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town
+Call 80 of 90, run 12 of 70, about 1.3 hours played
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The Trader | 418 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | 3,500 gold · here for 4 trips home | "Somebody very important wants this back, so I'd buy it today." | Gravedigger's Gloves unique · item level 37 | 30% chance a weapon hit carries on into another enemy next to you, for half | +2 weapon damage | +9 Health | +2% crit chance | They're worn through at the knuckles. He dug a lot, and he argued more. | vs. equipped: damage 6–10 → 8–12 +4 Health -3 mana -11% gold found | Buy · 3,500g | Hold it for me | Equipped in your gloves slot | Restless Gloves rare · item level 6 | +2% crit chance | +5 Health | +3 mana | +11% gold found | Holding it is free, and she'll keep it until you decide.
+BUTTONS: [1] Leave Esc [2] On the cart* [3] Crates (greyed: Buy · 3,500g) [4] Hold it for me
+
+>>> press Crates; look
+Call 81 of 90, run 12 of 70, about 1.3 hours played
+BANNER: New: The Trader's cart - The Trader by the east road has a named item for sale, and crates of supplies. She changes the item every few trips.
+The Trader | 418 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | Supplies from the dungeons you've cleared, for a lot more than they're worth. She has 20 of 20 left until you've been out again. | Scrap you have 7 · 40g each | Buy 1 | Buy 5 | Timber you have 11 · 48g each | Buy 1 | Buy 5 | Ore you have 22 · 56g each | Buy 1 | Buy 5 | Heartwood you have 11 · 64g each | Buy 1 | Buy 5
+BUTTONS: [1] Leave Esc [2] On the cart [3] Crates* [4] Buy 1 (Scrap) [5] Buy 5 (Scrap) [6] Buy 1 (Timber) [7] Buy 5 (Timber) [8] Buy 1 (Ore) [9] Buy 5 (Ore) [10] Buy 1 (Heartwood) [11] Buy 5 (Heartwood)
+
+>>> key Escape; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town
+Call 82 of 90, run 15 of 70, about 1.4 hours played
+Dungeon cleared! The run is over: 165 kills in all.
+Dungeon cleared! The run is over: 154 kills in all.
+Dungeon cleared! The run is over: 156 kills in all.
+Millbrook | 1442 gold | Character level 29 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, The Showground, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Wandering Scholar
+Bottom of the screen: Next: hand in your 5 finished jobs at the job board. Then equip the better gear in your cottage (1 piece, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 7 Scrap, 11 Timber, 22 Ore, 38 Heartwood
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: Hobnob (1.5 h, level 29): Yes, I see The undefined quest too (Bored Naturalist, Twitchy Scout).
+Digestive (0.9 h, level 32): Ginger yes, The undefined is on my board too (Greyvein tab), real bug. I have 5 builds of nothing: Forge brings a Pyromancer, Old oak a Druid.
+
+>>> go The Showground; look; more
+Call 83 of 90, run 15 of 70, about 1.4 hours played
+That was all of it.
+The Showground | 1442 gold | Leave Esc | Ambrose Pike's travelling show. He puts on what you did in the dungeons, only bigger, with you in it. You get whatever the crowd throws in. | Acts | Short versions | 32 | Goblin Chief | New | 34 | Bandit Captain | New | 36 | Hollow Abbot | New | 38 | Heartrot | New | Clear The Underways | Clear Cinderdeep | Clear The Ashen Bastion | Clear Sallow Fen | Clear Galecrown Spire | Clear Frostfang Pass | Clear The Deepvault | Clear The Hollow Gate | The Heart of the Grove | Step into the ring | "Mind your feet at the back there. It's got into the floorboards." | From Thornwick Grove · level 38, 9 levels above you | It's fed by something. Four somethings. | Pays 32 Heartwood and 240 gold. That's double, for the first win. A quarter more if nothing marked on the floor catches you. | You fight every act by hand: no Auto, no potions, no scrolls. You start with full Health and mana, and losing costs nothing. A purse fills back up over the next 30 floors you clear in any dungeon.
+BUTTONS: [1] Leave Esc [2] Acts* [3] Short versions [4] 32 Goblin Chief New [5] 34 Bandit Captain New [6] 36 Hollow Abbot New [7] 38 Heartrot New* (greyed: Clear The Underways) (greyed: Clear Cinderdeep) (greyed: Clear The Ashen Bastion) (greyed: Clear Sallow Fen) (greyed: Clear Galecrown Spire) (greyed: Clear Frostfang Pass) (greyed: Clear The Deepvault) (greyed: Clear The Hollow Gate) [8] Step into the ring
+THE HUDDLE: Bourbon (1.3 h, level 23): Bourbon: bar is 5 slots and a new class does not add its abilities when full, check your Ability bar. Greyvein boss dead + you fall still finishes The Lost Pilgrim (seen once).
+
+>>> key Escape; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; go Job board
+Call 84 of 90, run 18 of 70, about 1.5 hours played
+Dungeon cleared! The run is over: 166 kills in all.
+Dungeon cleared! The run is over: 154 kills in all.
+Dungeon cleared! The run is over: 154 kills in all.
+(Only the first 16 actions in a call are played. The rest were skipped, so send them again.)
+Millbrook | 3385 gold | Character level 31 | 4 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, The Showground, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Wandering Scholar
+Bottom of the screen: Next: hand in your 8 finished jobs at the job board. Then equip the better gear in your cottage (2 pieces, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 7 Scrap, 11 Timber, 22 Ore, 64 Heartwood
+BUTTONS: [1] Build B [2] Menu O
+
+>>> build Sawmill; look
+Call 85 of 90, run 18 of 70, about 1.5 hours played
+You can't afford a Sawmill. It costs 15 Timber, 6 Ore.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 3385 gold | Character level 31 | 4 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, The Showground, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Wandering Scholar
+Bottom of the screen: (same as before)
+Supplies: 7 Scrap, 11 Timber, 22 Ore, 64 Heartwood
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Ginger (1.4 h, level 24): Job board, FOUND INSIDE section shows a job literally titled The undefined: Kill 6 Bandit Archers for the Twitchy Scout on floor 2, 90 XP 20 gold. Seen on every visit (4+ times), and two other Biscuits see it too. Text bug, no payout.
+
+>>> go Trader; press Crates; press Buy 5 (Timber); key Escape; build Sawmill; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; enter Thornwick; idle; press Back to town; enter Thornwick; idle
+Call 86 of 90, run 20 of 70, about 1.6 hours played
+You put up a Sawmill.
+Dungeon cleared! The run is over: 177 kills in all.
+Dungeon cleared! The run is over: 166 kills in all.
+Dungeon cleared | Back to town | Reached floor 12 · 166 kills · 540 XP earned (kept) | Banked 308 gold, 4 Heartwood and brought home 18 items (see your cottage). | Lowest Health: 26 of 89 · 3 Health Potions used | Moonlit Staff | Widow's Buckler | Boots of the Fox | Sturdy Buckler | Tome of Vigor | Buckler of the Fox | Ring of Precision | Leather Cap of Embers | Leather Cap of Embers | Jerkin of the Fox | Gilded Amulet | and 7 more | What did the work | Damage Magic Missile 61%, Payback 25%, Your weapon 13%, Burning 1% | Healing Mend 87%, Potions 11%, Stairs 3% | Mana Emberwood Staff 39%, Getting hit 39%, Catch Breath 18%, Stairs 4% | Hits taken by you 100% | Softer hits from War Cry 17% | Hurt most by Rotwood Treant 33%, Antlered Stag 24%, Sap Sprite 22%
+BUTTONS: [1] Back to town
+THE HUDDLE: Ginger (1.4 h, level 24): Ginger (1.4 h, lvl 24): cleared Thornwick 12 floors at lvl 24 (it says 26+) with Warrior/Mage/Priest; Priest makes it easy.
+BROKEN? Hobnob (1.6 h, level 33): Job board shows quests literally titled The undefined (FOUND INSIDE, e.g. Kill 7 Bats for the Bored Naturalist). Seen on every visit, others see it too. Text bug.
+BROKEN? Digestive (1 h, level 36): Job board FOUND INSIDE shows a quest titled The undefined (Twitchy Scout, kill 6). I saw it on every visit from my 7th to 8th run, said so at 0.7 h; it pays 155-186 XP and 40-48 gold when done, only the title is broken.
+Ginger (1.4 h, level 24): Ginger out: lvl 25ish, 3 classes, 4 dungeons. Good luck all.
+
+>>> press Back to town; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape; go Workshop; press Adventuring; more
+Call 87 of 90, run 20 of 70, about 1.6 hours played
+That was all of it.
+Workshop | 5491 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town | Adventuring 1 | Around town 1 | Your cottage | Built 6 | Travel journal | Saves your run partway: at every flight of stairs, and when you close the game. Without it, the game only saves when a run ends. | 10 Ore, 900 gold (you have 16 Ore, 5491 gold) | Build it | Tactics board | Give each Auto ability conditions, like only under half Health, or only when it'd hit two or more. Sort it for me sets up your area attacks that way. | 25 Heartwood, 8 Planks, 1200 gold (you have 79 Heartwood, 0 Planks, 5491 gold) | Planks come from the Sawmill. | Build it | Signal bell | Repeat: after a clear, Idle heads home and goes straight back into the same dungeon. | 30 Heartwood, 10 Planks, 1800 gold (you have 79 Heartwood, 0 Planks, 5491 gold) | Planks come from the Sawmill. | Build it | Tobin has 2 more ideas here for later, starting with supplies from The Underways. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass.
+BUTTONS: [1] Leave Esc [2] In town [3] Adventuring 1* [4] Around town 1 [5] Your cottage [6] Built 6 [7] Build it (Travel journal) (greyed: Build it) (greyed: Build it)
+
+>>> key Escape; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; enter Thornwick; idle; press Back to town; go Your cottage; go Loot bucket; press 2; press Yes; key Escape; key Escape
+Call 88 of 90, run 23 of 70, about 1.6 hours played
+Dungeon cleared! The run is over: 158 kills in all.
+Dungeon cleared! The run is over: 164 kills in all.
+Dungeon cleared! The run is over: 148 kills in all.
+Millbrook | 7126 gold | Character level 34 | 5 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Market, Forge, Job board (?), Training hall, The Showground, Workshop, Your cottage (!), The Old Ridge, Signpost
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Wandering Scholar
+Your buildings: Sawmill (?)
+Bottom of the screen: (same as before)
+Supplies: 7 Scrap, 1 Timber, 16 Ore, 112 Heartwood
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Garibaldi (1.4 h, level 29): Picking up new classes changes nothing on a full bar: at level 29 with Warrior, Mage 25 and Priest 17 slotted, my bar was still Throw Rock, Bandage, Payback, Catch Breath, War Cry, with no spell or Mend. Fought four whole dungeons that way without knowing. Bourbon saw it too.
+BROKEN? Garibaldi (1.4 h, level 29): Sell all at the gear stand sells the Emberwood Staff while the job that needs it (Kill the Hollow Abbot with it in your hands) is underway. The only warning is the general unique one, nothing about a job. I sold it, the job stayed UNDERWAY, and I had to find the staff again in Greyvein (it dropped again on floor 3).
+BROKEN? Garibaldi (1.4 h, level 29): Second Tobin job: the Next line said to hand in 5 finished jobs at the job board before the board existed; walking there said it was an empty post and Tobin still wanted 4 Scrap.
+
+>>> broken Idle gold glut: from level 27 one Idle press clears Thornwick (12 floors) with no risk, and Loot bucket Sell all turns it into about 550 gold a run (1442 to 3385, then 5491 to 7126 over 3 runs). By 1.6 h I had 7000+ gold and nothing to spend it on, as Signal bell and Tactics board wait on Planks.; say Custard: what bunched up was gold and Heartwood (112, needs 30) while I waited on Planks. The Sawmill (15 Timber) I could only afford by buying Timber off the Trader.; go Sawmill; look
+Call 89 of 90, run 23 of 70, about 1.6 hours played
+Entered. The others have seen it too.
+Noted.
+Sawmill | 7126 gold | Leave Esc | Waiting. It needs 4 Timber to start a batch. | Each batch turns 4 Timber into 3 Planks, and takes about 3 floors of dungeon. It only works while you're in a dungeon. | Goes in | Timber 0 of 12 · you have 1 | Put in 4 | Fill | Take back | Comes out | Planks 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc [2] Put in 4 (Timber) [3] Fill (Timber) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+THE HUDDLE: Garibaldi (1.4 h, level 29): Garibaldi signing off: check your Ability bar, new classes add nothing to a full one. Sell all will sell the quest staff (it drops again from Greyvein).
+
+>>> remember Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.; remember Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold; look at Trader Gravedigger gloves (3500g) and Smith Order one (912g); spend talents; hand in jobs; equip better gear.; remember Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.; journal Played the miser this time. Idle plus the Loot bucket made gold pour in so fast that by an hour and a half I had thousands and nothing to buy. I wore the quest staff, pressed Sell all, and lost my good maul.; look
+Call 90 of 90, run 23 of 70, about 1.6 hours played
+Written in your notebook.
+Written in your notebook.
+Written in your notebook.
+Written in your journal.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Put in 4 (Timber) [3] Fill (Timber) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+THE HUDDLE: Hobnob (1.7 h, level 33): Hobnob out: 4 classes (Warrior, Mage, Priest, Druid) at 1.7 h, level 35ish. Wall after that is Planks and Heartwood.

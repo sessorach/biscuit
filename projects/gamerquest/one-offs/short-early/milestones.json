@@ -1,0 +1,20 @@
+[
+  {"what":"clear warren","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"clear briarwood","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"clear mine","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"clear grove","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade workshop","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade board","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade auto","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade shelves","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade idle","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade autoab","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade potrules","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"upgrade forge","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"class warrior","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"class mage","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"class priest","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"level 10","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"level 20","hours":0,"runs":19,"level":35,"falls":0},
+  {"what":"level 30","hours":0,"runs":19,"level":35,"falls":0}
+]

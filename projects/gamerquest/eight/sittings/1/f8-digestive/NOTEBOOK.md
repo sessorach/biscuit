@@ -1,0 +1,2 @@
+- Sitting 1 contrarian: Idle built at 0.8 h; party Mage/Priest/Druid (Warrior benched), 5 talent points unspent, next spend them, check Druid on bar, then Underways (fell floor 13 of 15 at level 35) and Card den for Rogue (50 Heartwood, 10 Planks via Sawmill).
+- Greyvein gives about 10 Ore a run, Thornwick about 13 Heartwood; Forge brings the Pyromancer (quest in Cinderdeep).

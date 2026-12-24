@@ -1,0 +1,2 @@
+- Angler works with anything: Cast was 36 to 48 percent of damage in every Delve mix. Hooking bosses pulls YOU to them, so watch the floor.
+- The Publican with a Rogue beside him healed me with A Round and Stew Pot, floor 215.

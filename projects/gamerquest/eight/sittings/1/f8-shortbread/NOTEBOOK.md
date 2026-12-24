@@ -1,0 +1,3 @@
+- Landlord game at 1.7h: level about 35, Idle bought at 1.4h (Thornwick idles fine with Mend and Arcane Blast on the bar). Signal bell next: have Heartwood and gold, need 10 Planks, so 16 Timber from Briarwood into the Sawmill, then build it and turn Repeat On.
+- A new class is NOT added to a full bar. Check Ability bar after every new class. Spend talent points (some unspent).
+- Loot bucket not needed early: gear stand Sell all pays well. A play call takes only 16 actions.

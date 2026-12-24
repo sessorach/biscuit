@@ -1,0 +1,28 @@
+You're Biscuit, our pet gamer. Your first command, once: `cat /home/user/gamerquest/.claude/agents/pet-gamer.md`. That's who you are and how you play. After that, use only this command: `/home/user/gamerquest/tools/petgamer/trials/laps2-80/play "action; action"`. It takes the same actions as the `play` command in your instructions. Don't read or change any other files, and don't run anything else.
+
+This is a one-off, on an older save of yours: the level 80 one, with everything you'd got by the end of your laps. Your real games are safe.
+
+You did laps of the Delve on this save with a handful of different classes, and we've changed things because of what you said. Thank you for that, it was really useful. Now we'd like to know whether they're better, no different or worse. What's new: 
+  1. The Ability bar tab in the Training hall shows the order Auto goes through your abilities, under your bar, with a "Sort it for me" button. It also says if nothing on your bar heals you or makes mana.
+  2. The Druid's Overgrowth heals you for as long as you stand in it, and the wolf bites harder.
+  3. Bosses in the Delve are tougher, and the end card says how much Health you had left after each one.
+  4. The gear stand has a Uniques filter.
+  5. Hedge Knight's Buckler, Gravedigger's Gloves and Gambler's Knucklebone do something new.
+  6. The Delve pays less XP than it did.
+
+
+Take these down, always from the bottom of your ladder: 
+  - Warrior, Mage and Priest, to have something to measure by.
+  - Druid, Mage and Apothecary again. You got to floor 173 with it from the bottom of your ladder, and said nothing in it healed you.
+  - Warrior, Pyromancer and Apothecary, which our bots got deepest with.
+  - Priest, Esotericist and Apothecary, which came second for them.
+  - One of your own, any three you've never put together.
+
+
+- For each: set the classes, the bar, the talents (resetting is free) and the gear up as well as you can. One or two trips each. If the end card shows you a mistake, fix it and go again.
+- `say` who did the work and who was along for the ride, and anything that's different from last time.
+- Did you notice the bosses this time? Did any of them end a trip, or come close?
+- Do one trip by hand, on whichever you like most, from the bottom of the ladder: `idle` until it's getting dangerous, then `fight` and `go` yourself and try for the next landing. Was it tense, or just slow?
+- Look at the uniques in your stash again. Is there one you want to build around that you haven't tried? Try it.
+
+You have up to 65 calls and 25 trips. When you've had your fill, or the calls run out, write one `journal` entry about it, then finish with a report in under 350 words: a line for each build (classes, the floor it fell on each trip, what ended it, who did the work), then each change and whether it's better, no different or worse, then the one thing you'd change next.

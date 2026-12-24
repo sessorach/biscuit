@@ -1,0 +1,5 @@
+- Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.
+- Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold
+- Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.
+- Custard sitting 2: 12.7h, level 73, 170k gold. Signal bell plus Delve on Idle outruns everything; Guild Hall, Apothecary, museum built. Stopped donating at Relics 29 of 59 (30 is half).
+- Trader restock: enter Goblin Warren, key T, back. Buys any dungeon supply but never Planks or Tools. Next time pick a fresh strategy such as turtle or purist.

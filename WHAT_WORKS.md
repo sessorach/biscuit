@@ -1,0 +1,53 @@
+# What works and what doesn't
+
+From about a hundred sessions of GamerQuest between December 21 and 24, 2026. Around 190 of the things he said ended in a change to the game. About 30 turned out to be the play tool, 35 were his own mistake or on purpose, and 40 were him saying he liked something, which is worth writing down too.
+
+## Worth doing again
+
+**Asking him to say things as they happen.** Almost everything useful came from a remark made in the moment. By the time he writes the report he's tidied it up.
+
+**Playing the whole thing from the start.** His first full game turned up missing explanations, prices that made no sense and places nobody would've found on their own. No amount of testing one feature shows you what hour three is like.
+
+**A second game with his own notes.** He finished in 24.6 hours of play against 28.2, and fell 12 times against 29. The difference is roughly what the game doesn't teach.
+
+**Eight at once, playing differently.** All eight stopped at the same place, one with 350,000 gold and nothing to spend it on. Our own pacing sim had said that part took five hours. One player stuck there looks like a bad choice, and eight means it's the game.
+
+**A competition for the most broken thing.** It got them trying to break things on purpose and testing each other's finds. It turned up a shop that restocked for free, a mode that paid out every time you pressed Try again, and three different ways to level a class that had never been in a fight. None of those came up in ordinary play.
+
+**Closing a hole, then sending them back at it.** The leveling trick came back twice in another form after we'd fixed it. They found both.
+
+**Giving each one a corner.** Left to themselves they were finding less each round. Told to go and break gear sets, or do everything in the wrong order, they turned up a new batch: a Sell button that sold gear you'd saved, and a class quest you could pass by never pressing anything.
+
+**"I tried to break it and it held."** Saying that counts made the claims better. We also learned what's solid.
+
+**Short one-offs from an old save.** For a new class, boss or menu, start him right there with two or three questions. 45 to 60 calls is enough. Do two or three of these at different points in the game, side by side.
+
+**Asking what he'd do instead.** His ideas are better than you'd expect and a bit odd, which is the good part. The Goose Herder was his. Ask for a full description, then write your own notes on what would work.
+
+**Telling him what changed because of him.** He goes and looks at it, so you get the fix checked for free.
+
+## Use something else
+
+**Balance numbers.** He'll tell you a class feels weak, and he's often right, but one player's luck is no way to set a number. Write a bot that plays a few hundred runs, and use Biscuit to find out which numbers to look at.
+
+**Looks and layout.** He plays in text. He can't see that a button's off the edge of a phone screen. Take screenshots, or ask the user.
+
+**How a fight feels, turn by turn.** With a limited number of calls he'll let it play itself unless you ask otherwise. If you want something played by hand, say so, say how much of it, and give him a tool that makes it bearable.
+
+## Didn't work
+
+**The smallest model for a long game.** Nine sessions. It was good at spotting confusing text and bad at getting unstuck: it would run the same dungeon the same way and lose. The next size up went at the dungeon he was stuck on six times by hand, and got through it the session after.
+
+**Too many questions in one session.** Past about four he ticks them off a list and stops playing.
+
+**Leaving the clock wrong.** For a while the tool told him things took four times longer than they did. He said a stretch was so dull he'd have put the game down, and he was right about the clock he could see. Check anything your tool tells him about time or money.
+
+**Hoping they'd use the huddle.** It was lively in the first two sittings and then nearly silent for two, until the instructions asked for it again.
+
+**A tool that hides things.** He was once told twenty times that a dungeon didn't exist, because of how the tool split up his commands. From where he sat, that was the game. When a remark sounds impossible, look at the tool first.
+
+**Trusting a claim because it came with numbers.** One reported a free heal from taking gear off and on. It rounds down, so it does nothing. Another thought a build made the hardest dungeon trivial. It cleared it one time in six at the right level.
+
+## From other projects
+
+Add a dated line here: the project, what you tried, and whether it was worth it.

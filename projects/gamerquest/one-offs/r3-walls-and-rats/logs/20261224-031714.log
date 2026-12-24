@@ -1,0 +1,693 @@
+
+>>> notes; look
+Call 1 of 80, run 0 of 22, about 0.0 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+Millbrook | Biscuit | 62950 gold | Character level 91 | 30 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Guild Hall, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Observatory, Graveyard, Chapterhouse, Kennel, Library, Chapel, Barracks, Card den, Museum
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar
+Your buildings: Handcart, 6 Storehouse, Glassblower (?), 4 Crop Plot (!)
+Bottom of the screen: Next: hand in your 29 finished jobs at the job board. Then equip the better gear in your cottage (4 pieces, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 23 Scrap, 36 Timber, 70 Ore, 13 Heartwood, 71 Contraband, 18 Cinderstone, 134 Planks, 8 Tools, 134 Steel, 74 Fittings, 79 Peat, 65 Bricks, 430 Stormglass, 15 Lenses, 773 Rime
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Training hall; press Resilient
+Call 2 of 80, run 0 of 22, about 0.0 hours played
+Training hall | Character level 91 | 30 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Warrior 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Last run | Classes | Adventurer 91POINTS | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 87 | Paladin 87 | Apothecary 87 | Publican 87 | Mason 87 | Beekeeper 87 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Take Warrior out | Warrior 87 Engine | 12,845 of 90,721 XP | A front-line fighter. Every hit it takes means more mana and a harder swing back, so it wants to be in the thick of it. It doesn't heal, and it doesn't make Guard, so bring something that does. | Passive: Gain 2 mana each time an attack hits you. | Stat growth | +6 Health · next point at level 95 | +2 armor | +3 weapon damage · next point at level 97 | Payback ON YOUR BAR 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last used it, up to 5 hits. | Damage 20–38 (120% of your weapon's 17–32), up to 42–78 after 5 hits | War Cry ON YOUR BAR 4 mana · 10 turn coo ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Warrior 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 30 [12] Last run [13] Adventurer 91POINTS always [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 87 [19] Paladin 87 [20] Apothecary 87 [21] Publican 87 [22] Mason 87 [23] Beekeeper 87 [24] Take Warrior out
+
+>>> press Mason 87; more
+Call 3 of 80, run 0 of 22, about 0.0 hours played
+...ldown | Every enemy you can see within 3 tiles hits 30% softer for 5 turns. | Charge 4 mana · 5 turn cooldown | Run at the first enemy in a line, up to 5 tiles away, and hit it for 150% weapon damage. It's stunned for 1 turn. | Damage 26–48 (150% of your weapon's 17–32) | Cleave 3 mana · 3 turn cooldown | Hit every enemy next to you for 120% weapon damage, and get 1 mana back for each one. | Damage 20–38 (120% of your weapon's 17–32) | Bloodlust 6 mana · 12 turn cooldown | For 6 turns, every hit you land heals 2 Health and gives you 1 mana.
+Training hall | Character level 91 | 30 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Warrior 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Last run | Classes | Adventurer 91POINTS | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 87 | Paladin 87 | Apothecary 87 | Publican 87 | Mason 87 | Beekeeper 87 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Your slots are full. Swap it in for | Warrior | Mage | Cartographer | Mason 87 Resilient | 0 of 90,721 XP | Builds a wall round you, a bit at a time, and then drops it on somebody. It doesn't heal you a drop. What it does is make sure there's less to heal. Tobin's cousin Hob teaches it at the Guild Hall. | Passive: Any turn you stand still with an enemy in sight, you put up Guard worth 3% of your max Health. It piles up, to 40% of it. | Stat growth | +5 Health · next point at level 100 | +2 armor | +1 mana | Spell power | Brick 2 mana · 2 turn cooldown | Throw a brick at an enemy up to 4 tiles away for 100% of your weapon damage or your spell power, whichever's bigger, plus 20% of your G ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Warrior 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 30 [12] Last run [13] Adventurer 91POINTS always [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 87 [19] Paladin 87 [20] Apothecary 87 [21] Publican 87 [22] Mason 87* [23] Beekeeper 87 [24] Warrior [25] Mage [26] Cartographer
+
+>>> press 24; press Talents and builds; more
+Call 4 of 80, run 0 of 22, about 0.0 hours played
+...uard. You keep the Guard. | Mortar 4 mana · 6 turn cooldown | Slap on Guard worth 15% of your max Health, on top of what's there. | Buttress 5 mana · 15 turn cooldown | Put up 3 blocks of real wall between you and whoever's closest. Enemies have to knock them down or go around, and arrows don't get through. Each takes 25% of your max Health to break, and they're gone after 15 turns. | Bring the House Down 6 mana · 10 turn cooldown | Knock the whole wall over. You lose your Guard, and everything within 2 tiles of you takes 200% of it. If a Buttress is up it comes down too, on everything next to it. | Keystone 8 mana · 40 turn cooldown | Your wall's finished: as much Guard as you can have, right now. For 8 turns it can pile up twice as high.
+Training hall | Character level 91 | 30 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Last run | Talents · 30 of 30 points left | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 0 points | Tier 1 | Heavier Bricks | 0 / 3 | Brick hits 10% harder per rank. | + | − | Hard Hat | 0 / 3 | +1 armor per rank. | + | − | Tier 2 | Spend 3 more points above | Thick Mortar | 0 / 3 | Mortar puts up another 1% of your max Health per rank. | + | − | Stout Boots | 0 / 3 | +4 max Health per rank. | + | − | Foundations | Milestone | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Spend 6 more points above | Quick-setting | 0 / 2 | Mortar recharges 1 turn faster per rank. | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Milestone | All the Guard you get is worth 25% more. | Free once tier  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 30* [12] Last run [13] Adventurer POINTS [14] Mason POINTS* [15] Mage POINTS [16] Cartographer POINTS [17] + (Heavier Bricks) [18] + (Hard Hat)
+
+>>> more; more
+Call 5 of 80, run 0 of 22, about 0.0 hours played
+...3 opens. | Tier 4 | Spend 9 more points above | Scaffolding | 0 / 2 | Buttress puts up 1 more block per rank. | + | − | Trowel Arm | 0 / 4 | +1 weapon damage and +1 spell power per rank. | + | − | Falling Masonry | Milestone | When your Guard's knocked down, everything next to you is dazed for 2 turns. Once every 8 turns. | Free once tier 4 opens. | Tier 5 | Spend 12 more points above | Demolition | 0 / 3 | Bring the House Down does 15% more of your Guard per rank. | + | − | Bedrock | 0 / 3 | +4 max Health per rank. | + | − | Snug | Milestone | While you've got any Guard, you heal 1% of your max Health a turn. | Free once tier 5 opens. | Tier 6 | Spend 15 more points above | Taller Walls | 0 / 3 | Your Guard piles up another 2% of your max Health per rank. | + | − | Stonework | 0 / 3 | +1 armor per rank. | + | − | Rough Edges | Milestone | Half of what your Guard soaks up goes back to whoever hit you, if they're next to you. | Free once tier 6 opens. | Tier 7 | Spend 18 more points above, and Mason level 100, and the Mason's capstone trial | Load-bearing | Milestone | Capstone. Once a floor, a hit that should have finished you leaves you on 1 Health, behind a full wall of Guard. | Free once tier 7 opens. | Builds | Tobin can make you a build ledger, to save your classes, talents and bar under a name and switch back in one click.
+That was all of it.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 30* [12] Last run [13] Adventurer POINTS [14] Mason POINTS* [15] Mage POINTS [16] Cartographer POINTS [17] + (Heavier Bricks) [18] + (Hard Hat)
+
+>>> press 17; press 17; press 17
+Call 6 of 80, run 0 of 22, about 0.0 hours played
+Training hall | Character level 91 | 27 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 27 | Last run | Talents · 27 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 3 points Reset | Tier 1 | Heavier Bricks | 3 / 3 | Brick hits 10% harder per rank. (30% harder total) | + | − | Hard Hat | 0 / 3 | +1 armor per rank. | + | − | Tier 2 | Thick Mortar | 0 / 3 | Mortar puts up another 1% of your max Health per rank. | + | − | Stout Boots | 0 / 3 | +4 max Health per rank. | + | − | Foundations | Yours | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Spend 3 more points above | Quick-setting | 0 / 2 | Mortar recharges 1 turn faster per rank. | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Milestone | All the Guard you get is worth 25% more. | Free once ti ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 27* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] + (Hard Hat) [21] + (Thick Mortar) [22] + (Stout Boots)
+
+>>> press 20; press 21; press 21; press 21; press 22; press 22; press 22; press 23; press 23; press 23; press 24; press 24; press 26; press 27; press 27; press 28; press 28; press 29; press 30; press 31; press 32; press 32; press 32; press 33; press 33; press 33; press 34
+Call 7 of 80, run 0 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(Only the first 16 actions in a call are played. The rest were skipped, so send them again.)
+Training hall | Character level 91 | 23 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 23 | Last run | Talents · 23 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 7 points Reset | Tier 1 | Heavier Bricks | 3 / 3 | Brick hits 10% harder per rank. (30% harder total) | + | − | Hard Hat | 1 / 3 | +1 armor per rank. (+1 armor total) | + | − | Tier 2 | Thick Mortar | 3 / 3 | Mortar puts up another 1% of your max Health per rank. (3% more total) | + | − | Stout Boots | 0 / 3 | +4 max Health per rank. | + | − | Foundations | Yours | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Quick-setting | 0 / 2 | Mortar recharges 1 turn faster per rank. | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Yours | All the Guard you get is worth 25% more. | Free once t ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 23* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] + (Hard Hat) [21] − (Hard Hat) [22] − (Thick Mortar) [23] + (Stout Boots) [24] + (Quick-setting) [25] + (Tea Break)
+
+>>> press 20; press 20; press 22; press 23; press 23; press 23; press 24; press 24; press 26; press 27; press 27; press 28; press 28; press 29; press 30
+Call 8 of 80, run 0 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 17 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 17 | Last run | Talents · 17 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 13 points Reset | Tier 1 | Heavier Bricks | 3 / 3 | Brick hits 10% harder per rank. (30% harder total) | + | − | Hard Hat | 3 / 3 | +1 armor per rank. (+3 armor total) | + | − | Tier 2 | Thick Mortar | 2 / 3 | Mortar puts up another 1% of your max Health per rank. (2% more total) | + | − | Stout Boots | 3 / 3 | +4 max Health per rank. (+12 max Health total) | + | − | Foundations | Yours | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Quick-setting | 2 / 2 | Mortar recharges 1 turn faster per rank. (2 turns faster total) | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Yours | All the ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 17* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] − (Hard Hat) [21] + (Thick Mortar) [22] − (Thick Mortar) [23] − (Stout Boots) [24] − (Quick-setting) [25] + (Tea Break) [26] + (Scaffolding) [27] + (Trowel Arm) [28] + (Demolition) [29] + (Bedrock)
+
+>>> press 31; press 32; press 32; press 32; press 33; press 33; press 33; press 34; press Ability bar; more
+Call 9 of 80, run 0 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 17* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] − (Hard Hat) [21] + (Thick Mortar) [22] − (Thick Mortar) [23] − (Stout Boots) [24] − (Quick-setting) [25] + (Tea Break) [26] + (Scaffolding) [27] + (Trowel Arm) [28] + (Demolition) [29] + (Bedrock)
+
+>>> press 21; press 24; press 26; press 27; press 27; press 28; press 28; press 29; press 30; press 31; press 32; press 32; press 32; press 33; press 33; press 33
+Call 10 of 80, run 0 of 22, about 0.0 hours played
+Training hall | Character level 91 | 9 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 9 | Last run | Talents · 9 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 21 points Reset | Tier 1 | Heavier Bricks | 3 / 3 | Brick hits 10% harder per rank. (30% harder total) | + | − | Hard Hat | 3 / 3 | +1 armor per rank. (+3 armor total) | + | − | Tier 2 | Thick Mortar | 3 / 3 | Mortar puts up another 1% of your max Health per rank. (3% more total) | + | − | Stout Boots | 3 / 3 | +4 max Health per rank. (+12 max Health total) | + | − | Foundations | Yours | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Quick-setting | 1 / 2 | Mortar recharges 1 turn faster per rank. (1 turn faster total) | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Yours | All the Gua ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 9* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] − (Hard Hat) [21] − (Thick Mortar) [22] − (Stout Boots) [23] + (Quick-setting) [24] − (Quick-setting) [25] + (Tea Break) [26] + (Scaffolding) [27] − (Scaffolding) [28] + (Trowel Arm) [29] − (Trowel Arm) [30] − (Demolition) [31] + (Bedrock) [32] + (Taller Walls) [33] + (Stonework) [34] − (Stonework)
+
+>>> press 34; press Ability bar; more
+Call 11 of 80, run 0 of 22, about 0.0 hours played
+...rd you get is worth 25% more. | Free once tier 3 opens. | Tier 4 | Scaffolding | 1 / 2 | Buttress puts up 1 more block per rank. (1 turn longer total) | + | − | Trowel Arm | 2 / 4 | +1 weapon damage and +1 spell power per rank. (+2 of each total) | + | − | Falling Masonry | Yours | When your Guard's knocked down, everything next to you is dazed for 2 turns. Once every 8 turns. | Free once tier 4 opens. | Tier 5 | Demolition | 3 / 3 | Bring the House Down does 15% more of your Guard per rank. (45% more total) | + | − | Bedrock | 0 / 3 | +4 max Health per rank. | + | − | Snug | Yours | While you've got any Guard, you heal 1% of your max Health a turn. | Free once tier 5 opens. | Tier 6 | Taller Walls | 0 / 3 | Your Guard piles up another 2% of your max Health per rank. | + | − | Stonework | 2 / 3 | +1 armor per rank. (+2 armor total) | + | − | Rough Edges | Yours | Half of what your Guard soaks up goes back to whoever hit you, if they're next to you. | Free once tier 6 opens. | Tier 7 | Mason level 100, and the Mason's capstone trial | Load-bearing | Milestone | Capstone. Once a floor, a hit that should have finished you leaves you on 1 Health, behind a full wall of Guard. | Free once tier 7 opens. | Builds | Tobin can make you a build ledger, to save your classes, talents and bar under a name and switch back in one click.
+Training hall | Character level 91 | 10 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 10 | Last run | Ability bar · 5 / 5 | 1 | Magic Missile | 3 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Mortar | 4 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Brick | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mason | 5 Brick 2 mp | 3 Mortar 4 mp | + Buttress 5 mp | + Bring the House Down 6 mp | + Keystone 8 mp | Mage | 1 Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Mortar Mason | When: Always | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Arcane Blast Mage | When: Alw ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 10 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 2 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 5 Brick 2 mp [23] 3 Mortar 4 mp [24] + Buttress 5 mp [25] + Bring the House Down 6 mp [26] + Keystone 8 mp [27] 1 Magic Missile 3 mp [28] 4 Arcane Blast 6 mp [29] + Blink 4 mp [30] + Mana Shield 3 mp [31] + Starfall 10 mp [32] + Here Be Monsters 3 mp [33] + Survey 0 mp [34] + Shortcut 3 mp [35] + Know the Ground 5 mp [36] + X Marks the Spot 0 mp [37] Sort it for me [38] When: Always (Mortar) [39] ↓ (Mortar) [40] On (Mortar)* [41] When: Once you need the mana (Catch Breath) [42] ↑ (Catch Breath) [43] ↓ (Catch Breath) [44] On (Catch Breath)* [45] When: Always (Arcane Blast) [46] ↑ (Arcane Blast) [47] ↓ (Arcane Blast) [48] On (Arcane Blast)* [49] When: Always (Brick) [50] ↑ (Brick) [51] ↓ (Brick) [52] On (Brick)* [53] When: Always (Magic Missile) [54] ↑ (Magic Missile) [55] On (Magic Missile)*
+
+>>> press 27; press Talents and builds; press 31; press 32; press 32; press 32; press 33; press 33; press 33; press 23; press 25; press 26; press Ability bar
+Call 12 of 80, run 0 of 22, about 0.0 hours played
+Button 31 was "+ Starfall 10 mp" when you last looked, and it's "+ (Bedrock)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 10 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar 1 | Talents and builds 10 | Last run | Talents · 10 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 20 points Reset | Tier 1 | Heavier Bricks | 3 / 3 | Brick hits 10% harder per rank. (30% harder total) | + | − | Hard Hat | 3 / 3 | +1 armor per rank. (+3 armor total) | + | − | Tier 2 | Thick Mortar | 3 / 3 | Mortar puts up another 1% of your max Health per rank. (3% more total) | + | − | Stout Boots | 3 / 3 | +4 max Health per rank. (+12 max Health total) | + | − | Foundations | Yours | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Quick-setting | 1 / 2 | Mortar recharges 1 turn faster per rank. (1 turn faster total) | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Yours | All th ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar 1 [11] Talents and builds 10* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] − (Hard Hat) [21] − (Thick Mortar) [22] − (Stout Boots) [23] + (Quick-setting) [24] − (Quick-setting) [25] + (Tea Break) [26] + (Scaffolding) [27] − (Scaffolding) [28] + (Trowel Arm) [29] − (Trowel Arm) [30] − (Demolition) [31] + (Bedrock) [32] + (Taller Walls) [33] + (Stonework) [34] − (Stonework)
+
+>>> press 31; press 32; press 32; press 32; press 33; press 33; press 33; press 23; press 25; press 26; press Ability bar
+Call 13 of 80, run 0 of 22, about 0.0 hours played
+Button 33 was "+ (Stonework)" when you last looked, and it's "− (Taller Walls)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 4 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar 1 | Talents and builds 4 | Last run | Talents · 4 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Mage POINTS | Cartographer POINTS | Mason tree · 26 points Reset | Tier 1 | Heavier Bricks | 3 / 3 | Brick hits 10% harder per rank. (30% harder total) | + | − | Hard Hat | 3 / 3 | +1 armor per rank. (+3 armor total) | + | − | Tier 2 | Thick Mortar | 3 / 3 | Mortar puts up another 1% of your max Health per rank. (3% more total) | + | − | Stout Boots | 3 / 3 | +4 max Health per rank. (+12 max Health total) | + | − | Foundations | Yours | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Quick-setting | 1 / 2 | Mortar recharges 1 turn faster per rank. (1 turn faster total) | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Yours | All the G ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar 1 [11] Talents and builds 4* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Mason POINTS* [16] Mage POINTS [17] Cartographer POINTS [18] Reset [19] − (Heavier Bricks) [20] − (Hard Hat) [21] − (Thick Mortar) [22] − (Stout Boots) [23] + (Quick-setting) [24] − (Quick-setting) [25] + (Tea Break) [26] + (Scaffolding) [27] − (Scaffolding) [28] + (Trowel Arm) [29] − (Trowel Arm) [30] − (Demolition) [31] + (Bedrock) [32] − (Bedrock) [33] − (Taller Walls) [34] − (Stonework)
+
+>>> press 31; press 23; press 25; press 27; press Ability bar
+Call 14 of 80, run 0 of 22, about 0.0 hours played
+Training hall | Character level 91 | 2 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar 1 | Talents and builds 2 | Last run | Ability bar · 4 / 5 | 1 | Empty | 2 | Catch Breath | 0 mp | ✕ | 3 | Mortar | 4 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Brick | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mason | 5 Brick 2 mp | 3 Mortar 4 mp | + Buttress 5 mp | + Bring the House Down 6 mp | + Keystone 8 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Mortar Mason | When: Always | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Arcane Blast Mage | When: Always | ↑ | ↓ | On |  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar 1* [11] Talents and builds 2 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] 2 Catch Breath 0 mp [20] + Power Strike 3 mp [21] 5 Brick 2 mp [22] 3 Mortar 4 mp [23] + Buttress 5 mp [24] + Bring the House Down 6 mp [25] + Keystone 8 mp [26] + Magic Missile 3 mp [27] 4 Arcane Blast 6 mp [28] + Blink 4 mp [29] + Mana Shield 3 mp [30] + Starfall 10 mp [31] + Here Be Monsters 3 mp [32] + Survey 0 mp [33] + Shortcut 3 mp [34] + Know the Ground 5 mp [35] + X Marks the Spot 0 mp [36] Sort it for me [37] When: Always (Mortar) [38] ↓ (Mortar) [39] On (Mortar)* [40] When: Once you need the mana (Catch Breath) [41] ↑ (Catch Breath) [42] ↓ (Catch Breath) [43] On (Catch Breath)* [44] When: Always (Arcane Blast) [45] ↑ (Arcane Blast) [46] ↓ (Arcane Blast) [47] On (Arcane Blast)* [48] When: Always (Brick) [49] ↑ (Brick) [50] On (Brick)*
+
+>>> press 22; press 23; press 24; press Sort it for me; more
+Call 15 of 80, run 0 of 22, about 0.0 hours played
+...Brick Mason | When: Always | ↑ | ↓ | On
+Training hall | Character level 91 | 2 talent points to spend | 62950 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 2 | Last run | Ability bar · 5 / 5 | 1 | Buttress | 5 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Bring the House Down | 6 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Brick | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mason | 5 Brick 2 mp | + Mortar 4 mp | 1 Buttress 5 mp | 3 Bring the House Down 6 mp | + Keystone 8 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Buttress Mason | When: Always | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Bring the House Down ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 2 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 2 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 5 Brick 2 mp [23] + Mortar 4 mp [24] 1 Buttress 5 mp [25] 3 Bring the House Down 6 mp [26] + Keystone 8 mp [27] + Magic Missile 3 mp [28] 4 Arcane Blast 6 mp [29] + Blink 4 mp [30] + Mana Shield 3 mp [31] + Starfall 10 mp [32] + Here Be Monsters 3 mp [33] + Survey 0 mp [34] + Shortcut 3 mp [35] + Know the Ground 5 mp [36] + X Marks the Spot 0 mp (greyed: Sorted already) [37] When: Always (Buttress) [38] ↓ (Buttress) [39] On (Buttress)* [40] When: Once you need the mana (Catch Breath) [41] ↑ (Catch Breath) [42] ↓ (Catch Breath) [43] On (Catch Breath)* [44] When: Would hit 2+, or a boss (Bring the House Down) [45] ↑ (Bring the House Down) [46] ↓ (Bring the House Down) [47] On (Bring the House Down)* [48] When: Would hit 2+, or a boss (Arcane Blast) [49] ↑ (Arcane Blast) [50] ↓ (Arcane Blast) [51] On (Arcane Blast)* [52] When: Always (Brick) [53] ↑ (Brick) [54] On (Brick)*
+
+>>> key Escape; items; say Mason bar is Buttress, House Down, Brick. The Cartographer and Mage are my two friends for this pair.
+Call 16 of 80, run 0 of 22, about 0.0 hours played
+ON YOU: [ring] Biscuit's Ring (rare, level 62, ring): +16 Health, +4% dodge, +22% gold found | [weapon] Gallows Hand Axe (rare, level 71, weapon): 9–24 damage, +18 Health, +4 spell power, +2 weapon damage | [chest] Moonlit Chain Shirt (rare, level 79, chest): +11 armor, +4% dodge, +19 Health | [helmet] Gravewarden's Hood (unique, level 82, helmet): Heal 4 Health each time you kill something, +11% XP earned, +25 Health, +3 armor, It smells of turned earth and lamp oil, and the dead never argue with it. | [gloves] Biscuit's Gloves (rare, level 62, gloves): +2% crit chance, +16 Health, +3 spell power | [amulet] Biscuit's Amulet (rare, level 62, amulet): +16 Health, +4% dodge | [boots] Wayward Boots (rare, level 81, boots): +6% dodge, +5 armor, +20 Health | [ring2] Biscuit's Ring (rare, level 62, ring): +16 Health, +3 spell power | [offhand] Bitter Buckler (rare, level 59, offhand): +8 armor, +15 Health, +3 spell power
+IN YOUR STASH, what the game marks as better (▲) first, then highest level first: ▲ Ashen Ring (rare, level 89, ring): +4% dodge, +21 Health, +4 spell power {if equipped: +5 Health, +4 spell power} | ▲ Porcupine Targe (unique, level 89, offhand): Anything that hits you up close takes 18 damage, +12 armor, +21 Health, Someone glued every spine on by hand. Most of them point outwards. {if equipped: +6 Health, +4 armor, -3 spell power} | ▲ Cinderlash (unique, level 84, weapon): 10–27 damage, Your weapon hits set enemies Burning for 10 damage a turn, Whatever you kill bursts, doing 14 damage to everything next to it, Your hits do 15% more damage to Burning enemies, +4% crit chance, +15 Health, Whatever it kills goes up like dry kindling, and so does whatever's standing next to it. {if equipped: -3 Health, -4 spell power} | ▲ Gloves of the Long Grudge (unique, level 81, gloves): Your hits do 40% more damage while you're under half Health, +3 weapon damage, +20 Health, +2% crit chance, They remember every hit you've taken, and they want a word about it. {if equipped: +3 damage, +4 Health, -3 spell power} | Grim Maul (rare, level 90, weapon): 25–32 damage, two-handed, +3 weapon damage, +4 spell power {if equipped: +13 damage, -33 Health, -8 armor, -3 spell power} | Boots of Embers (magic, level 90, boots): +2% dodge, +4 spell power {if equipped: -20 Health, -5 armor, +4 spell power} | Buckler of Precision (magic, level 90, offhand): +5 armor, +4% crit chance {if equipped: -15 Health, -3 armor, -3 spell power} | Midnight Ring (rare, level 90, ring): +7 mana, +4% crit chance, +22 Health {if equipped: +6 Health, +7 mana} | Restless Leather Cap (rare, level 90, helmet): +11 Health, +7 mana, +28% chance of magic or better gear {if equipped: -14 Health, -3 armor, +7 mana} | Amulet of Vigor (magic, level 90, amulet): +22 Health {if equipped: +6 Health} | White Stag Bow (unique, level 89, weapon): 14–28 damage, two-handed, Shoots anything in sight up to 5 tiles away, Your weapon hits go straight through armor and plate, Your hits do 20% more damage from 3 or more tiles away, +6% crit chance, +3 weapon damage, Carved from a shed antler. The stag didn't need it any more, and it wasn't asked. {if equipped: +5.5 damage, -33 Health, -8 armor, -7 spell power} | Maul of Precision (magic, level 89, weapon): 25–32 damage, two-handed, +4% crit chance {if equipped: +10 damage, -33 Health, -8 armor, -7 spell power} | Leather Cap of Precision (magic, level 89, helmet): +11 Health, +4% crit chance {if equipped: -14 Health, -3 armor} | Chain Shirt of the Mind (magic, level 89, chest): +7 armor, +7 mana {if equipped: -19 Health, -4 armor, +7 mana} | Winter Gloves (rare, level 89, gloves): +6% crit chance, +21 Health, +4 spell power {if equipped: +5 Health, +1 spell power} | Chain Shirt of Precision (magic, level 89, chest): +7 armor, +4% crit chance {if equipped: -19 Health, -4 armor} | Boots of the Mind (magic, level 89, boots): +2% dodge, +7 mana {if equipped: -20 Health, -5 armor, +7 mana} | Amulet of Fortune (magic, level 89, amulet): +28% chance of magic or better gear {if equipped: -16 Health} (and 518 more, lower level)
+Noted.
+Millbrook | Biscuit | 62950 gold | Character level 91 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Guild Hall, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar
+Your buildings: Handcart, 6 Storehouse, Glassblower (?), 4 Crop Plot (!)
+Bottom of the screen: (same as before)
+Supplies: 23 Scrap, 36 Timber, 70 Ore, 13 Heartwood, 71 Contraband, 18 Cinderstone, 134 Planks, 8 Tools, 134 Steel, 74 Fittings, 79 Peat, 65 Bricks, 430 Stormglass, 15 Lenses, 773 Rime
+BUTTONS: [1] Build B [2] Menu O
+
+>>> wear Ashen Ring; wear Porcupine Targe; wear Gloves of the Long Grudge; wear Midnight Ring; wear Amulet of Vigor; enter delve 91
+Call 17 of 80, run 0 of 22, about 0.0 hours played
+You equip Ashen Ring (level 89) instead of Biscuit's Ring. You have another Ashen Ring at level 87: say the level to pick that one.
+You equip Porcupine Targe (level 89) instead of Bitter Buckler.
+You equip Gloves of the Long Grudge (level 81) instead of Biscuit's Gloves. You have another Gloves of the Long Grudge at level 79: say the level to pick that one.
+You equip Midnight Ring (level 90) instead of Biscuit's Ring.
+You equip Amulet of Vigor (level 90) instead of Biscuit's Amulet. You have another Amulet of Vigor at level 88 and 86: say the level to pick that one.
+You can't start from floor 91. The ladder tab says how far it goes.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The old well | 62950 gold | Leave Esc | The bottom dropped out of it, and there's something under there that doesn't end. People are calling it the Delve. | Go down | The ladder | How deep | Climb down | to floor 141. It's level 71, well under you | Floor 1 | Floor 21 | Floor 41 | Floor 61 | Floor 81 | Floor 101 | Floor 121 | Floor 141 | The deepest you've been is floor 140. | It's a long way between levels. It gets a level harder every 2 floors, and the floors are bigger than the ones you're used to. Each could be from any dungeon you've opened up. There's a boss every 5, and past every 10th floor there's a landing, where everything you've found goes up to town in the bucket. A fall only costs you what you've found since. | The gear's what you go down for. It's the level of the floor you found it on, up to 10 over your own, and any boss can drop its own unique. There's a rare waiting the first time you get to each landing, and every 50 floors it's a unique. | Nothing down there drops supplies to build with, and you get about two thirds of the XP and gold you'd get from a dungeon in the same time. Once the floors get past the level you were when you climbed down, those stop going up. | Auto and Idle work down here. So does Repeat, and it carries on when you fall, because that's how most trips end.
+BUTTONS: [1] Leave Esc [2] Go down* [3] The ladder [4] How deep [5] Climb down [6] Floor 1 (Start from) [7] Floor 21 (Start from) [8] Floor 41 (Start from) [9] Floor 61 (Start from) [10] Floor 81 (Start from) [11] Floor 101 (Start from) [12] Floor 121 (Start from) [13] Floor 141 (Start from)*
+
+>>> key Escape; enter delve 141; idle
+Call 18 of 80, run 1 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> look
+Call 19 of 80, run 1 of 22, about 0.0 hours played
+Map 21% | Guard 50 | Health 269 / 269 | Mana 29 / 29 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> idle
+Call 20 of 80, run 1 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> look
+Call 21 of 80, run 1 of 22, about 0.0 hours played
+Map 21% | Guard 50 | Health 269 / 269 | Mana 29 / 29 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> say The play command idle threw a page error about reading has, on floor 141 of the Delve with a Mason. I will press the Idle button instead.; press 5
+Call 22 of 80, run 1 of 22, about 0.0 hours played
+Noted.
+Map 21% | Guard 50 | Health 269 / 269 | Mana 29 / 29 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> idle
+Call 23 of 80, run 1 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> wait; look
+Call 24 of 80, run 1 of 22, about 0.0 hours played
+Map 21% | Guard 50 | Health 269 / 269 | Mana 29 / 29 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> fight
+Call 25 of 80, run 1 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> press 1
+Call 26 of 80, run 1 of 22, about 0.0 hours played
+Menu | Done O | How the game works | Auto and Idle | Display and sound | Hold F or the Auto button to play on autopilot, or tap it in Idle mode. These apply to every save slot. | Mode | On | Careful | Idle | Off | Tap F or Auto once and it keeps going by itself, down every floor and home through the portal at the end. Tapping again or pressing any other key stops it, and so does a fall. Best kept for a dungeon you know you can clear. | Repeat | Off | On | Idle stops when the dungeon is done. | Health Potion | Never | Under 25% | Under 40% | Under 60% | Auto drinks a Health Potion once your Health drops under this. | Mana Potion | Never | Under 10% | Under 25% | Under 50% | In a fight, Auto drinks a Mana Potion once your mana drops under this. | Save for the boss | None | 1 of each | 2 of each | Auto drinks what you're carrying whenever it needs to. | Down the well | Keep going | Stop near the bottom | Stop at landings | In the Delve, Idle carries on until you fall. | Escape Scroll | Never | Under 15% | Under 25% | Once your Health drops under this, Auto reads an Escape Scroll the first moment nothing can see you, drinking Health Potions until then. | Abilities | Off | On | Each turn Auto uses the first ability on your list that's ready and has something to do. When none does, it walks and swings. | Choose abilities | At Tobin's workshop: Travel journal (Saves your run partway), ...("more" shows the rest)
+BUTTONS: [1] Done O [2] How the game works [3] Auto and Idle* [4] Display and sound [5] On (Mode) [6] Careful (Mode) [7] Idle (Mode)* [8] Off (Mode) [9] Off (Repeat)* [10] On (Repeat) [11] Never (Health Potion) [12] Under 25% (Health Potion) [13] Under 40% (Health Potion)* [14] Under 60% (Health Potion) [15] Never (Mana Potion) [16] Under 10% (Mana Potion) [17] Under 25% (Mana Potion) [18] Under 50% (Mana Potion)* [19] None (Save for the boss)* [20] 1 of each (Save for the boss) [21] 2 of each (Save for the boss) [22] Keep going (Down the well)* [23] Stop near the bottom (Down the well) [24] Stop at landings (Down the well) [25] Never (Escape Scroll) [26] Under 15% (Escape Scroll)* [27] Under 25% (Escape Scroll) [28] Off (Abilities) [29] On (Abilities)* [30] Choose abilities
+
+>>> key Escape; press 11; key d; look
+Call 27 of 80, run 1 of 22, about 0.0 hours played
+Map 22% | Guard 50 | Health 269 / 269 | Mana 29 / 29 | The Delve · floor 141, level 71 | Menu O
+Enemies in sight: stag
+Log: You climb down the ladder to floor 141. / There's nowhere to put it.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> idle
+Call 28 of 80, run 1 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> key f; wait; look
+Call 29 of 80, run 1 of 22, about 0.0 hours played
+Map 26% | Guard 60 | Health 269 / 269 | Mana 27 / 29 | The Delve · floor 141, level 71 | Menu O
+Enemies in sight: crawler, crawler
+Log: There's nowhere to put it. / You hit the Antlered Stag for 35. / The Antlered Stag dies. (+7 XP)
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp 2 [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; look
+Call 30 of 80, run 1 of 22, about 0.0 hours played
+Map 55% | Buttress, 2 blocks, 134 · 7 | Guard 67 | Health 269 / 269 | Mana 28 / 29 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+With you: Buttress (+ on a map), 67/67 Health, 7 turns left, 7 tiles off; Buttress (+ on a map), 67/67 Health, 7 turns left, 7 tiles off.
+Log: Arcane Blast explodes! / You hit the Bramble Crawler for 26. / The Bramble Crawler dies. (+4 XP) / You hit the Bramble Crawler for 26. / The Bramble Crawler dies. (+4 XP) / Catch Breath. / You pick up 11 gold. / You pick up 11 gold. / Let them get through that. / Your Guard soaks up the Bramble Crawler's hit. / The Bramble Crawler dies. (+4 XP) / You hit the Bramble Crawler for 55. / The Bramble Crawler dies. (+4 XP)
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Deeper than you've ever been
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp 8 [12] 2 Catch Breath 0 mp 1 kill [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> idle; look
+Call 31 of 80, run 1 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> key f; key t; wait; wait; look
+Call 32 of 80, run 1 of 22, about 0.0 hours played
+Back in town | Back to town | On floor 141, which is level 71 | That's the deepest you've been. It was floor 140. | 19 kills · 88 XP earned (kept) | Banked 43 gold. | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | There's room for 500 pieces in your stash, so Peg bought the 36 worth least for 1,360 gold. | What did the work | Damage Arcane Blast 67%, Brick 29%, Porcupine Targe 5% | Mana New ground 72%, Catch Breath 28% | Hits taken by Guard 100% | Also used Buttress twice | Never used Bring the House Down (waiting on the conditions you set)
+BUTTONS: [1] Back to town
+
+>>> press 1; enter Deepvault; idle
+Call 33 of 80, run 1 of 22, about 0.0 hours played
+You can't go there yet.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Dungeons | 64353 gold | Leave Esc | The road out of Millbrook. Pick where you're headed. | There's better gear in your cottage than what you've got on: Cinderlash (level 84). | The Goblin Warren | Set out | Levels 1-6, well under you, kills pay under 10% XP · 3 floors · cleared 5× · drops Scrap (you have 23), and Goblin Peppers for the tavern | Three floors of tunnels under the old mill. The Goblin Chief lives at the bottom and keeps sending goblins up for the flour. Start here. | The Briarwood | Set out | Levels 6-16, well under you, kills pay under 10% XP · 4 floors · cleared 71× · drops Timber (you have 36), and Briar Mushrooms for the tavern | Four floors of forest road that the bandits have decided is theirs now, wolves included. The Bandit Captain is at the far end, collecting tolls. | Greyvein Mine1 JOB HERE | Set out | Levels 16-26, well under you, kills pay under 10% XP · 5 floors · cleared 26× · drops Ore (you have 70), and Cave Crabs for the tavern | Five floors down an old copper mine in the hills. Somebody's been paying kobolds to dig it out again, and two floors down they broke into the catacombs of a buried abbey. The dead have been up ever since. | Thornwick Grove | Set out | Levels 26-37, well under you, kills pay under 10% XP · 12 floors · cleared 5× · drops Heartwood (you have 13), and Thornberries for the tavern | An old grove north of the Briarwood that's g ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Set out (The Goblin Warren) [3] Set out (The Briarwood) [4] Set out (Greyvein Mine, 1 job here) [5] Set out (Thornwick Grove) [6] Set out (The Underways) [7] Set out (Cinderdeep, 1 job here) [8] Set out (The Ashen Bastion) [9] Set out (Sallow Fen) [10] Set out (Galecrown Spire) [11] Set out (Frostfang Pass)
+
+>>> press 11; idle
+Call 34 of 80, run 2 of 22, about 0.0 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> look
+Call 35 of 80, run 2 of 22, about 0.0 hours played
+Map 6% | Guard 50 | Health 269 / 269 | Mana 29 / 29 | Frostfang Pass · floor 1 / 36 | Menu O
+No enemies in sight.
+Log: You enter Frostfang Pass.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Buttress 5 mp [12] 2 Catch Breath 0 mp [13] 3 Bring the House Down 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Brick 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key t; wait; wait; press 1; go Training hall; press Resilient; press Paladin 87
+Call 36 of 80, run 2 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 2 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 2 | Ability bar · 5 / 5 | 1 | Buttress | 5 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Bring the House Down | 6 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Brick | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mason | 5 Brick 2 mp | + Mortar 4 mp | 1 Buttress 5 mp | 3 Bring the House Down 6 mp | + Keystone 8 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Buttress Mason | When: Always | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Bring the House Down Mason | Wh ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 2 [12] ✕ [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] 2 Catch Breath 0 mp [20] + Power Strike 3 mp [21] 5 Brick 2 mp [22] + Mortar 4 mp [23] 1 Buttress 5 mp [24] 3 Bring the House Down 6 mp [25] + Keystone 8 mp [26] + Magic Missile 3 mp [27] 4 Arcane Blast 6 mp [28] + Blink 4 mp [29] + Mana Shield 3 mp [30] + Starfall 10 mp [31] + Here Be Monsters 3 mp [32] + Survey 0 mp [33] + Shortcut 3 mp [34] + Know the Ground 5 mp [35] + X Marks the Spot 0 mp (greyed: Sorted already) [36] When: Always (Buttress) [37] ↓ (Buttress) [38] On (Buttress)* [39] When: Once you need the mana (Catch Breath) [40] ↑ (Catch Breath) [41] ↓ (Catch Breath) [42] On (Catch Breath)* [43] When: Would hit 2+, or a boss (Bring the House Down) [44] ↑ (Bring the House Down) [45] ↓ (Bring the House Down) [46] On (Bring the House Down)* [47] When: Would hit 2+, or a boss (Arcane Blast) [48] ↑ (Arcane Blast) [49] ↓ (Arcane Blast) [50] On (Arcane Blast)* [51] When: Always (Brick) [52] ↑ (Brick) [53] On (Brick)*
+
+>>> press Classes; press Resilient; press Paladin 87; press Mason; more
+Call 37 of 80, run 2 of 22, about 0.0 hours played
+...en: Would hit 2+, or a boss | ↑ | ↓ | On | Arcane Blast Mage | When: Would hit 2+, or a boss | ↑ | ↓ | On | Brick Mason | When: Always | ↑ | ↓ | On
+Training hall | Character level 91 | 2 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mason 87 | ✕ | Slot 2 | Mage 87 | ✕ | Slot 3 | Cartographer 87 | ✕ | Classes | Ability bar | Talents and builds 2 | Classes | Adventurer 91POINTS | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 87 | Paladin 87 | Apothecary 87 | Publican 87 | Mason 87POINTS | slot 1 | Beekeeper 87 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Take Mason out | Its talent points come back to you to spend again. | Mason 87 Resilient | 41 of 90,721 XP | Builds a wall round you, a bit at a time, and then drops it on somebody. It doesn't heal you a drop. What it does is make sure there's less to heal. Tobin's cousin Hob teaches it at the Guild Hall. | Passive: Any turn you stand still with an enemy in sight, you put up Guard worth 3% of your max Health. It piles up, to 40% of it. | Stat growth | +5 Health · next point at level 100 | +2 armor | +1 mana | Spell power | Brick ON YOUR BAR 2 mana · 2 turn cooldown | Throw a brick at an enemy up to 4 tiles away for 130% of your weapon damage or your spell power, whichever's bigger, plus  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mason 87 [4] ✕ [5] Slot 2 Mage 87 [6] ✕ [7] Slot 3 Cartographer 87 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 2 [12] Adventurer 91POINTS always [13] Engine [14] Damage [15] Resilient* [16] Utility [17] Priest 87 [18] Paladin 87 [19] Apothecary 87 [20] Publican 87 [21] Mason 87POINTS slot 1* [22] Beekeeper 87 [23] Take Mason out
+
+>>> press 23; press 18; more
+Call 38 of 80, run 2 of 22, about 0.0 hours played
+...20% of your Guard. You keep the Guard. | Damage 25–44 (130% of your weapon's 19–34) | Mortar 4 mana · 4 turn cooldown | Slap on Guard worth 18% of your max Health, on top of what's there. | Guard 61 | Buttress ON YOUR BAR 5 mana · 15 turn cooldown | Put up 3 blocks of real wall between you and whoever's closest. Enemies have to knock them down or go around, and arrows don't get through. Each takes 25% of your max Health to break, and they're gone after 15 turns. | Bring the House Down ON YOUR BAR 6 mana · 10 turn cooldown | Knock the whole wall over. You lose your Guard, and everything within 2 tiles of you takes 245% of it. If a Buttress is up it comes down too, on everything next to it. | Keystone 8 mana · 40 turn cooldown | Your wall's finished: as much Guard as you can have, right now. For 8 turns it can pile up twice as high.
+Training hall | Character level 91 | 30 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 3 | Talents and builds 30 | Classes | Adventurer 91POINTS3 FOR YOUR BAR | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 87 | Paladin 87 | Apothecary 87 | Publican 87 | Mason 87 | Beekeeper 87 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Put Paladin in slot 3 | Paladin 87 Resilient | 0 of 90,721 XP | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +5 Health · next point at level 100 | +1 armor · next point at level 91 | +1 mana · next point at level 91 | +1 weapon damage | +1 spell power | Holy Strike 2 mana · 2 turn cooldown | Hit an adjacent enemy for 180% weapon damage and add half the damage to your Guard, which takes hits before your Healt ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Classes* [8] Ability bar 3 [9] Talents and builds 30 [10] Adventurer 91POINTS3 FOR YOUR BAR always [11] Engine [12] Damage [13] Resilient* [14] Utility [15] Priest 87 [16] Paladin 87* [17] Apothecary 87 [18] Publican 87 [19] Mason 87 [20] Beekeeper 87 [21] Put Paladin in slot 3
+
+>>> press 21; press Talents and builds; more; more
+Call 39 of 80, run 2 of 22, about 0.0 hours played
+...h does. It piles up as far as Overflow goes. | Lay on Hands 6 mana · 15 turn cooldown | Heal 40% of your max Health, plus your spell power. | Shield Slam 4 mana · 6 turn cooldown | Spend 50% of your Guard to hit an adjacent enemy for 100% weapon damage plus the Guard you spent. It's stunned for 1 turn. | Holy Wrath Spell 6 mana · 10 turn cooldown | Holy light hits every enemy you can see within 2 tiles, and heals you 2 for each one. Your spell power counts half as much again. | Damage 6–10, plus your spell power | Divine Shield 6 mana · 40 turn cooldown | For 3 turns, nothing can hurt you.
+That was all of it.
+Training hall | Character level 91 | 30 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Talents · 30 of 30 points left | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 0 points | Tier 1 | Fortitude | 0 / 3 | +5 max Health per rank. | + | − | Righteous | 0 / 3 | Holy Strike hits 15% harder per rank. | + | − | Tier 2 | Spend 3 more points above | Deep Well | 0 / 3 | Overflow holds 10% more of your max Health as Guard per rank. | + | − | Mercy | 0 / 3 | Lay on Hands comes back 2 turns sooner per rank. | + | − | Watchful | Milestone | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Spend 6 more points above | Devotion | 0 / 3 | Lay on Hands heals 3% more of your max Health per rank. | + | − | Benevolence | 0 / 3 | Healing from any class's abilities is 5% stronger per rank. | + | − | Retribution | ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 30* [12] Adventurer POINTS [13] Mage POINTS [14] Cartographer POINTS [15] Paladin POINTS* [16] + (Fortitude) [17] + (Righteous)
+
+>>> press 16; press 17; press 17; press 17; press 18; press 18; press 18; press 19; press 19; press 19; press 20; press 20; press 20; more; more
+Call 40 of 80, run 2 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 30* [12] Adventurer POINTS [13] Mage POINTS [14] Cartographer POINTS [15] Paladin POINTS* [16] + (Fortitude) [17] + (Righteous)
+
+>>> press 16; press 17; press 17
+Call 41 of 80, run 2 of 22, about 0.0 hours played
+Training hall | Character level 91 | 27 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 27 | Talents · 27 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 3 points Reset | Tier 1 | Fortitude | 1 / 3 | +5 max Health per rank. (+5 max Health total) | + | − | Righteous | 2 / 3 | Holy Strike hits 15% harder per rank. (30% harder total) | + | − | Tier 2 | Deep Well | 0 / 3 | Overflow holds 10% more of your max Health as Guard per rank. | + | − | Mercy | 0 / 3 | Lay on Hands comes back 2 turns sooner per rank. | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Spend 3 more points above | Devotion | 0 / 3 | Lay on Hands heals 3% more of your max Health per rank. | + | − | Benevolence | 0 / 3 | Healing from any class's abilities is 5% stronger per rank ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 27* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] + (Fortitude) [19] − (Fortitude) [20] + (Righteous) [21] − (Righteous) [22] + (Deep Well) [23] + (Mercy)
+
+>>> press 18; press 18; press 20; press 20; press 21; press 21; more
+Call 42 of 80, run 2 of 22, about 0.0 hours played
+Button 20 was "+ (Righteous)" when you last looked, and it's "+ (Deep Well)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 24 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 24 | Talents · 24 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 6 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 3 / 3 | Holy Strike hits 15% harder per rank. (45% harder total) | + | − | Tier 2 | Deep Well | 0 / 3 | Overflow holds 10% more of your max Health as Guard per rank. | + | − | Mercy | 0 / 3 | Lay on Hands comes back 2 turns sooner per rank. | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Devotion | 0 / 3 | Lay on Hands heals 3% more of your max Health per rank. | + | − | Benevolence | 0 / 3 | Healing from any class's abilities is 5% stronger per rank. | + | − | Retribution | Y ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 24* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] − (Fortitude) [19] − (Righteous) [20] + (Deep Well) [21] + (Mercy) [22] + (Devotion) [23] + (Benevolence)
+
+>>> press 20; press 21; press 21; press 23; press 24; press 24; more
+Call 43 of 80, run 2 of 22, about 0.0 hours played
+...ours | While you have Guard, anything that hits you up close takes 3 damage, plus half your spell power. | Free once tier 3 opens. | Tier 4 | Spend 3 more points above | Heavy Shield | 0 / 3 | Shield Slam hits 20% harder per rank. | + | − | Gleaming Shield | 0 / 3 | +10% Guard from everything per rank. | + | − | Zealot | Milestone | Holy Strike also heals you for a quarter of the damage. | Free once tier 4 opens. | Tier 5 | Spend 6 more points above | Wrathful | 0 / 3 | Holy Wrath heals 1 more for each enemy it hits, per rank. | + | − | Sacred | 0 / 3 | +1 spell power per rank. | + | − | Beacon | Milestone | Lay on Hands also gives you back a quarter of your max mana. | Free once tier 5 opens. | Tier 6 | Spend 9 more points above | Unyielding | 0 / 3 | +1 armor per rank. | + | − | Ready Shield | 0 / 3 | Shield Slam comes back 1 turn sooner per rank. | + | − | Hallowed | Milestone | Holy Wrath dazes whatever it hits for 1 turn. | Free once tier 6 opens. | Tier 7 | Spend 12 more points above, and Paladin level 100, and the Paladin's capstone trial | Unbreakable | Milestone | Capstone. Overflow can hold as much Guard as your max Health, and while you hold any Guard you heal 1 Health a turn. | Free once tier 7 opens. | Builds | Tobin can make you a build ledger, to save your classes, talents and bar under a name and switch back in one click. | That opens a new tier, and Retribution comes free with it: While you have Guard, anything that hits you up close takes 3 damage, plus half your spell power.
+Training hall | Character level 91 | 18 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 18 | Talents · 18 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 12 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 3 / 3 | Holy Strike hits 15% harder per rank. (45% harder total) | + | − | Tier 2 | Deep Well | 1 / 3 | Overflow holds 10% more of your max Health as Guard per rank. (10% more total) | + | − | Mercy | 2 / 3 | Lay on Hands comes back 2 turns sooner per rank. (4 turns sooner total) | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Devotion | 2 / 3 | Lay on Hands heals 3% more of your max Health per rank. (6% more total) | + | − | Benevolence | 1 / 3 | Healing from any class's abi ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 18* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] − (Fortitude) [19] − (Righteous) [20] + (Deep Well) [21] − (Deep Well) [22] + (Mercy) [23] − (Mercy) [24] + (Devotion) [25] − (Devotion) [26] + (Benevolence) [27] − (Benevolence) [28] + (Heavy Shield) [29] + (Gleaming Shield) [30] + (Wrathful) [31] + (Sacred)
+
+>>> press 20; press 20; press 21; press 22; press 23; press 23; press 25; press 25; press 25; press 27; press 27; press 27; press 24; press 24; press 24
+Call 44 of 80, run 2 of 22, about 0.0 hours played
+Button 25 was "− (Devotion)" when you last looked, and it's "+ (Benevolence)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 20 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 20 | Talents · 20 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 10 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 3 / 3 | Holy Strike hits 15% harder per rank. (45% harder total) | + | − | Tier 2 | Deep Well | 2 / 3 | Overflow holds 10% more of your max Health as Guard per rank. (20% more total) | + | − | Mercy | 1 / 3 | Lay on Hands comes back 2 turns sooner per rank. (2 turns sooner total) | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Devotion | 0 / 3 | Lay on Hands heals 3% more of your max Health per rank. | + | − | Benevolence | 1 / 3 | Healing from any class's abilities is 5% str ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 20* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] − (Fortitude) [19] − (Righteous) [20] + (Deep Well) [21] − (Deep Well) [22] + (Mercy) [23] − (Mercy) [24] + (Devotion) [25] + (Benevolence) [26] − (Benevolence) [27] + (Heavy Shield) [28] + (Gleaming Shield)
+
+>>> press 20; press 21; press 21; press 22; press 22; press 22; press 23; press 23; press 24; press 24; press 24; press 25; press 25; press 25; press 27; press 27
+Call 45 of 80, run 2 of 22, about 0.0 hours played
+Button 22 was "+ (Mercy)" when you last looked, and it's "− (Mercy)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 19 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 19 | Talents · 19 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 11 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 3 / 3 | Holy Strike hits 15% harder per rank. (45% harder total) | + | − | Tier 2 | Deep Well | 1 / 3 | Overflow holds 10% more of your max Health as Guard per rank. (10% more total) | + | − | Mercy | 3 / 3 | Lay on Hands comes back 2 turns sooner per rank. (6 turns sooner total) | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Devotion | 0 / 3 | Lay on Hands heals 3% more of your max Health per rank. | + | − | Benevolence | 1 / 3 | Healing from any class's abilities is 5% str ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 19* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] − (Fortitude) [19] − (Righteous) [20] + (Deep Well) [21] − (Deep Well) [22] − (Mercy) [23] + (Devotion) [24] + (Benevolence) [25] − (Benevolence) [26] + (Heavy Shield) [27] + (Gleaming Shield)
+
+>>> press 20; press 20; press 22; press 22; press 22; press 23; press 23; press 24; press 24; press 24; press 25; press 25; press 25; press 27; press 27; press 27
+Call 46 of 80, run 2 of 22, about 0.0 hours played
+Button 24 was "+ (Benevolence)" when you last looked, and it's "− (Benevolence)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 16 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 16 | Talents · 16 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 14 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 3 / 3 | Holy Strike hits 15% harder per rank. (45% harder total) | + | − | Tier 2 | Deep Well | 3 / 3 | Overflow holds 10% more of your max Health as Guard per rank. (30% more total) | + | − | Mercy | 0 / 3 | Lay on Hands comes back 2 turns sooner per rank. | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Devotion | 2 / 3 | Lay on Hands heals 3% more of your max Health per rank. (6% more total) | + | − | Benevolence | 3 / 3 | Healing from any class's abilities is 5% stronger p ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 16* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] − (Fortitude) [19] − (Righteous) [20] − (Deep Well) [21] + (Mercy) [22] + (Devotion) [23] − (Devotion) [24] − (Benevolence) [25] + (Heavy Shield) [26] + (Gleaming Shield) [27] + (Wrathful) [28] + (Sacred)
+
+>>> press 21; press 21; press 21; press 22; press 24; press 24; press 24; press 25; press 25; press 25; press 27; press 27; press 27; press Ability bar
+Call 47 of 80, run 2 of 22, about 0.0 hours played
+Training hall | Character level 91 | 9 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 9 | Ability bar · 5 / 5 | 1 | Lay on Hands | 6 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Shield Slam | 4 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Holy Strike | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Paladin | 5 Holy Strike 2 mp | 1 Lay on Hands 6 mp | 3 Shield Slam 4 mp | + Holy Wrath 6 mp | + Divine Shield 6 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Lay on Hands Paladin | When: Once you need the Health | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 9 [12] ✕ [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] 2 Catch Breath 0 mp [20] + Power Strike 3 mp [21] + Magic Missile 3 mp [22] 4 Arcane Blast 6 mp [23] + Blink 4 mp [24] + Mana Shield 3 mp [25] + Starfall 10 mp [26] + Here Be Monsters 3 mp [27] + Survey 0 mp [28] + Shortcut 3 mp [29] + Know the Ground 5 mp [30] + X Marks the Spot 0 mp [31] 5 Holy Strike 2 mp [32] 1 Lay on Hands 6 mp [33] 3 Shield Slam 4 mp [34] + Holy Wrath 6 mp [35] + Divine Shield 6 mp [36] Sort it for me [37] When: Once you need the Health (Lay on Hands) [38] ↓ (Lay on Hands) [39] On (Lay on Hands)* [40] When: Once you need the mana (Catch Breath) [41] ↑ (Catch Breath) [42] ↓ (Catch Breath) [43] On (Catch Breath)* [44] When: Always (Shield Slam) [45] ↑ (Shield Slam) [46] ↓ (Shield Slam) [47] On (Shield Slam)* [48] When: Would hit 2+, or a boss (Arcane Blast) [49] ↑ (Arcane Blast) [50] ↓ (Arcane Blast) [51] On (Arcane Blast)* [52] When: Always (Holy Strike) [53] ↑ (Holy Strike) [54] On (Holy Strike)*
+
+>>> press 36; press Talents and builds
+Call 48 of 80, run 2 of 22, about 0.0 hours played
+Training hall | Character level 91 | 9 talent points to spend | 64353 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds 9 | Talents · 9 of 30 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mage POINTS | Cartographer POINTS | Paladin POINTS | Paladin tree · 21 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 3 / 3 | Holy Strike hits 15% harder per rank. (45% harder total) | + | − | Tier 2 | Deep Well | 3 / 3 | Overflow holds 10% more of your max Health as Guard per rank. (30% more total) | + | − | Mercy | 3 / 3 | Lay on Hands comes back 2 turns sooner per rank. (6 turns sooner total) | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Devotion | 3 / 3 | Lay on Hands heals 3% more of your max Health per rank. (9% more total) | + | − | Benevolence | 0 / 3 | Healing from any class's abilit ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 9* [12] Reset all [13] Adventurer POINTS [14] Mage POINTS [15] Cartographer POINTS [16] Paladin POINTS* [17] Reset [18] − (Fortitude) [19] − (Righteous) [20] − (Deep Well) [21] − (Mercy) [22] − (Devotion) [23] + (Benevolence) [24] − (Heavy Shield) [25] + (Gleaming Shield) [26] − (Wrathful) [27] + (Sacred) [28] + (Unyielding) [29] + (Ready Shield)
+
+>>> press 23; press 23; press 23; press 25; press 25; press 25; press 28; press 28; press 28; key Escape; enter delve 141; idle
+Call 49 of 80, run 3 of 22, about 0.0 hours played
+The tool hiccuped: page.evaluate: TypeError: Cannot read properties of undefined (reading 'has')
+    at eval (eval at evaluate (:311:30), <anonymous>:6:74)
+    at Array.
+
+>>> say Worst thing so far: the idle command crashes every time (page error, reading has), in the Delve and in Frostfang, with a Mason or a Paladin. I can only watch with the F key and wait, a few steps at a time, so I cannot reach a fall.; say Holy Strike says 2 turn cooldown, not the long recharge I expected from two turns, fine. Sort it for me and the bar picked itself.; key f; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 50 of 80, run 3 of 22, about 0.0 hours played
+Noted.
+Noted.
+Map 9% | Guard 34 | Health 264 / 264 | Mana 27 / 27 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Lay on Hands 6 mp [12] 2 Catch Breath 0 mp [13] 3 Shield Slam 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Holy Strike 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 51 of 80, run 3 of 22, about 0.0 hours played
+Map 49% | Guard 23 | Health 264 / 264 | Mana 26 / 27 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: The Rat dies. (+4 XP) / You pick up 10 gold. / Your Guard soaks up the Goblin's hit. / You hit the Goblin for 68. / The Goblin dies. (+7 XP) / Catch Breath.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Lay on Hands 6 mp [12] 2 Catch Breath 0 mp 3 kills [13] 3 Shield Slam 4 mp 2 [14] 4 Arcane Blast 6 mp [15] 5 Holy Strike 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 52 of 80, run 3 of 22, about 0.0 hours played
+Map 50% | Guard 23 | Health 264 / 264 | Mana 27 / 27 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You hit the Goblin for 68. / The Goblin dies. (+7 XP) / Catch Breath.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Lay on Hands 6 mp [12] 2 Catch Breath 0 mp 3 kills [13] 3 Shield Slam 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Holy Strike 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key f; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 53 of 80, run 3 of 22, about 0.0 hours played
+Map 56% | Guard 30 | Health 264 / 264 | Mana 21 / 27 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: Your Guard soaks up the Goblin's hit. / Arcane Blast explodes! / You hit the Goblin for 25. / The Goblin dies. (+7 XP) / You hit the Rat for 26. / The Rat dies. (+4 XP)
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Lay on Hands 6 mp [12] 2 Catch Breath 0 mp 1 kill [13] 3 Shield Slam 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Holy Strike 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key t; wait; wait; wait; look
+Call 54 of 80, run 3 of 22, about 0.0 hours played
+Back in town | Back to town | On floor 141, which is level 71 | Your deepest is floor 141. | 6 kills · 36 XP earned (kept) | Banked 10 gold. | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | What did the work | Damage Porcupine Targe 38%, Arcane Blast 35%, Retribution 23%, Shield Slam 4% | Healing Gravewarden's Hood 100% | Mana New ground 63%, Catch Breath 38% | Hits taken by Guard 100% | Never used Lay on Hands, Holy Strike (Arcane Blast always goes first)
+BUTTONS: [1] Back to town
+
+>>> say Paladin end card says Holy Strike was never used because Arcane Blast always goes first, so my main button never swung. Porcupine Targe and Retribution did most of the Paladin damage.; press 1; go Training hall; press Classes; press Utility
+Call 55 of 80, run 3 of 22, about 0.0 hours played
+Noted.
+Training hall | Character level 91 | 64363 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Paladin 87 | ✕ | Classes | Ability bar | Talents and builds | Last run | Classes | Adventurer 91 | always | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 87 | Goose Herder 87 | Fieldhand 87 | Bard 87 | Beastmaster 87 | Clockmaker 87 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Take Paladin out | Its talent points come back to you to spend again. | Paladin 87 Resilient | 9 of 90,721 XP | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +5 Health · next point at level 100 | +1 armor · next point at level 91 | +1 mana · next point at level 91 | +1 weapon damage | +1 spell power | Holy Strike ON YOUR BAR 2 mana · 2 turn cooldown | Hit an adjacent enemy for 225% weapon damage and add half the damage to your Guard, which takes hits before your Health does. It pi ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Paladin 87 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds [12] Last run [13] Adventurer 91 always [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 87 [19] Goose Herder 87 [20] Fieldhand 87 [21] Bard 87 [22] Beastmaster 87 [23] Clockmaker 87 [24] Take Paladin out
+
+>>> press 24; press 18; press Ability bar; press Sort it for me
+Call 56 of 80, run 3 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 30 talent points to spend | 64363 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 3 | Talents and builds 30 | Last run | Ability bar · 2 / 5 | 1 | Empty | 2 | Catch Breath | 0 mp | ✕ | 3 | Empty | 4 | Arcane Blast | 6 mp | ✕ | 5 | Empty | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Arcane Blast Mage | When: Would hit 2+, or a boss | ↑ | ↓ | On
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Classes [8] Ability bar 3* [9] Talents and builds 30 [10] Last run [11] ✕ [12] ✕ [13] + Throw Rock 2 mp [14] + Bandage 3 mp [15] 2 Catch Breath 0 mp [16] + Power Strike 3 mp [17] + Magic Missile 3 mp [18] 4 Arcane Blast 6 mp [19] + Blink 4 mp [20] + Mana Shield 3 mp [21] + Starfall 10 mp [22] + Here Be Monsters 3 mp [23] + Survey 0 mp [24] + Shortcut 3 mp [25] + Know the Ground 5 mp [26] + X Marks the Spot 0 mp (greyed: Sorted already) [27] When: Once you need the mana (Catch Breath) [28] ↓ (Catch Breath) [29] On (Catch Breath)* [30] When: Would hit 2+, or a boss (Arcane Blast) [31] ↑ (Arcane Blast) [32] On (Arcane Blast)*
+
+>>> press Classes; press Utility; press Druid 87; press Put Druid in slot 3; press Ability bar
+Call 57 of 80, run 3 of 22, about 0.0 hours played
+Training hall | Character level 91 | 30 talent points to spend | 64363 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Druid 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Last run | Ability bar · 5 / 5 | 1 | Entangle | 3 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Call Wolf | 6 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Summon Crow | 4 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Druid | 5 Summon Crow 4 mp | 1 Entangle 3 mp | 3 Call Wolf 6 mp | + Thornskin 5 mp | + Grove Guardian 12 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Entangle Druid | When: Always | ↑ | ↓ | On | Call Wolf Druid | When: Always | ↑ | ↓ | On | Summon Crow Druid | When: Always | ↑ | ↓ | ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Druid 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 30 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 2 Catch Breath 0 mp [21] + Power Strike 3 mp [22] + Magic Missile 3 mp [23] 4 Arcane Blast 6 mp [24] + Blink 4 mp [25] + Mana Shield 3 mp [26] + Starfall 10 mp [27] + Here Be Monsters 3 mp [28] + Survey 0 mp [29] + Shortcut 3 mp [30] + Know the Ground 5 mp [31] + X Marks the Spot 0 mp [32] 5 Summon Crow 4 mp [33] 1 Entangle 3 mp [34] 3 Call Wolf 6 mp [35] + Thornskin 5 mp [36] + Grove Guardian 12 mp (greyed: Sorted already) [37] When: Always (Entangle) [38] ↓ (Entangle) [39] On (Entangle)* [40] When: Always (Call Wolf) [41] ↑ (Call Wolf) [42] ↓ (Call Wolf) [43] On (Call Wolf)* [44] When: Always (Summon Crow) [45] ↑ (Summon Crow) [46] ↓ (Summon Crow) [47] On (Summon Crow)* [48] When: Once you need the mana (Catch Breath) [49] ↑ (Catch Breath) [50] ↓ (Catch Breath) [51] On (Catch Breath)* [52] When: Would hit 2+, or a boss (Arcane Blast) [53] ↑ (Arcane Blast) [54] On (Arcane Blast)*
+
+>>> key Escape; enter delve 141; key f; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 58 of 80, run 4 of 22, about 0.0 hours played
+Map 13% | Health 250 / 250 | Mana 28 / 28 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141. / You pick up 11 gold.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Entangle 3 mp [12] 2 Catch Breath 0 mp [13] 3 Call Wolf 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Summon Crow 4 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key f; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 59 of 80, run 4 of 22, about 0.0 hours played
+Map 18% | Health 250 / 250 | Mana 28 / 28 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+Log: You climb down the ladder to floor 141. / You pick up 11 gold.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Entangle 3 mp [12] 2 Catch Breath 0 mp [13] 3 Call Wolf 6 mp [14] 4 Arcane Blast 6 mp [15] 5 Summon Crow 4 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key t; wait; wait; wait; look; press 1
+Call 60 of 80, run 4 of 22, about 0.0 hours played
+Millbrook | Biscuit | 64374 gold | Character level 91 | 30 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Guild Hall, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar
+Your buildings: Handcart, 6 Storehouse, Glassblower (?), 4 Crop Plot (!)
+Bottom of the screen: Next: hand in your 29 finished jobs at the job board. Then equip the better gear in your cottage (1 piece, at the gear stand). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 23 Scrap, 36 Timber, 70 Ore, 13 Heartwood, 71 Contraband, 18 Cinderstone, 134 Planks, 8 Tools, 134 Steel, 74 Fittings, 79 Peat, 65 Bricks, 430 Stormglass, 15 Lenses, 773 Rime
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Training hall; press Last run; more
+Call 61 of 80, run 4 of 22, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 30 talent points to spend | 64374 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Druid 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Ability bar · 5 / 5 | 1 | Entangle | 3 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Call Wolf | 6 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Summon Crow | 4 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Druid | 5 Summon Crow 4 mp | 1 Entangle 3 mp | 3 Call Wolf 6 mp | + Thornskin 5 mp | + Grove Guardian 12 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Entangle Druid | When: Always | ↑ | ↓ | On | Call Wolf Druid | When: Always | ↑ | ↓ | On | Summon Crow Druid | When: Always | ↑ | ↓ | On | Catch ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Druid 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 30 [12] ✕ [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] 2 Catch Breath 0 mp [20] + Power Strike 3 mp [21] + Magic Missile 3 mp [22] 4 Arcane Blast 6 mp [23] + Blink 4 mp [24] + Mana Shield 3 mp [25] + Starfall 10 mp [26] + Here Be Monsters 3 mp [27] + Survey 0 mp [28] + Shortcut 3 mp [29] + Know the Ground 5 mp [30] + X Marks the Spot 0 mp [31] 5 Summon Crow 4 mp [32] 1 Entangle 3 mp [33] 3 Call Wolf 6 mp [34] + Thornskin 5 mp [35] + Grove Guardian 12 mp (greyed: Sorted already) [36] When: Always (Entangle) [37] ↓ (Entangle) [38] On (Entangle)* [39] When: Always (Call Wolf) [40] ↑ (Call Wolf) [41] ↓ (Call Wolf) [42] On (Call Wolf)* [43] When: Always (Summon Crow) [44] ↑ (Summon Crow) [45] ↓ (Summon Crow) [46] On (Summon Crow)* [47] When: Once you need the mana (Catch Breath) [48] ↑ (Catch Breath) [49] ↓ (Catch Breath) [50] On (Catch Breath)* [51] When: Would hit 2+, or a boss (Arcane Blast) [52] ↑ (Arcane Blast) [53] On (Arcane Blast)*
+
+>>> press Classes; press Utility; press Druid 87; press Take Druid out; press Beastmaster 87; press Put Beastmaster in slot 3; press Ability bar; more
+Call 62 of 80, run 4 of 22, about 0.0 hours played
+... Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Arcane Blast Mage | When: Would hit 2+, or a boss | ↑ | ↓ | On
+Training hall | Character level 91 | 30 talent points to spend | 64374 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Beastmaster 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Ability bar · 5 / 5 | 1 | Tame | 0 mp | ✕ | 2 | Catch Breath | 0 mp | ✕ | 3 | Good Boy | 4 mp | ✕ | 4 | Arcane Blast | 6 mp | ✕ | 5 | Sic 'Em | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 2 Catch Breath 0 mp | + Power Strike 3 mp | Mage | + Magic Missile 3 mp | 4 Arcane Blast 6 mp | + Blink 4 mp | + Mana Shield 3 mp | + Starfall 10 mp | Cartographer | + Here Be Monsters 3 mp | + Survey 0 mp | + Shortcut 3 mp | + Know the Ground 5 mp | + X Marks the Spot 0 mp | Beastmaster | 5 Sic 'Em 2 mp | 1 Tame 0 mp | 3 Good Boy 4 mp | + Heel 3 mp | + Alpha 10 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Good Boy Beastmaster | When: Always | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Sic 'Em Beastmaster | When: Always | ↑ | ↓  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Beastmaster 87 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 30 [12] ✕ [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] 2 Catch Breath 0 mp [20] + Power Strike 3 mp [21] + Magic Missile 3 mp [22] 4 Arcane Blast 6 mp [23] + Blink 4 mp [24] + Mana Shield 3 mp [25] + Starfall 10 mp [26] + Here Be Monsters 3 mp [27] + Survey 0 mp [28] + Shortcut 3 mp [29] + Know the Ground 5 mp [30] + X Marks the Spot 0 mp [31] 5 Sic 'Em 2 mp [32] 1 Tame 0 mp [33] 3 Good Boy 4 mp [34] + Heel 3 mp [35] + Alpha 10 mp [36] Sort it for me [37] When: Always (Good Boy) [38] ↓ (Good Boy) [39] On (Good Boy)* [40] When: Once you need the mana (Catch Breath) [41] ↑ (Catch Breath) [42] ↓ (Catch Breath) [43] On (Catch Breath)* [44] When: Always (Sic 'Em) [45] ↑ (Sic 'Em) [46] ↓ (Sic 'Em) [47] On (Sic 'Em)* [48] When: Would hit 2+, or a boss (Arcane Blast) [49] ↑ (Arcane Blast) [50] On (Arcane Blast)*
+
+>>> key Escape; enter delve 141; key f; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 63 of 80, run 5 of 22, about 0.0 hours played
+Map 10% | Rat 125 | Health 249 / 249 | Mana 25 / 27 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+With you: Rat (+ on a map), 125/125 Health, beside you.
+Log: You climb down the ladder to floor 141. / The Rat dies. (+4 XP)
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp 3 [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key f; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait
+Call 64 of 80, run 5 of 22, about 0.0 hours played
+Map 16% | Rat 125 | Health 249 / 249 | Mana 27 / 27 | The Delve · floor 141, level 71 | Menu O
+No enemies in sight.
+With you: Rat (+ on a map), 125/125 Health, beside you.
+Log: You climb down the ladder to floor 141. / The Rat dies. (+4 XP) / You pick up 11 gold.
+Objectives: Objectives ▾ J | Level 71 down here | Next boss floor 145 | Next landing past floor 150 | Your deepest is floor 141
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key t; wait; wait; key Enter; enter Frostfang Pass; key f; wait; wait; wait; key f; look
+Call 65 of 80, run 5 of 22, about 0.0 hours played
+You can only walk to places in town.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Back in town | Back to town | On floor 141, which is level 71 | Your deepest is floor 141. | 7 kills · 34 XP earned (kept) | Banked 23 gold. | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | What did the work | Damage Sic 'Em 72%, Rat 15%, Your weapon 13% | Mana New ground 100% | Hits taken by Rat 100% | Never used Tame (Auto leaves it to you), Catch Breath, Good Boy, Arcane Blast (waiting on the conditions you set)
+BUTTONS: [1] Back to town
+
+>>> press 1; enter Frostfang Pass; key f; wait; wait; wait; wait; key f; look
+Call 66 of 80, run 6 of 22, about 0.0 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Map 18% | Rat 125 | Health 249 / 249 | Mana 27 / 27 | Frostfang Pass · floor 1 / 36 | Menu O
+No enemies in sight.
+With you: Rat (+ on a map), 125/125 Health, beside you.
+Log: You enter Frostfang Pass.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; wait; wait; wait; wait; wait; wait; key f; look
+Call 67 of 80, run 6 of 22, about 0.0 hours played
+Map 21% | Rat 125 | Health 249 / 249 | Mana 25 / 27 | Frostfang Pass · floor 1 / 36 | Menu O
+Enemies in sight: frostwolf, frostwolf, frostwolf
+With you: Rat (+ on a map), 125/125 Health, up against Frost Wolf.
+Log: You enter Frostfang Pass. / The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP)
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp 3 [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key Space; press 11; key Space; press 11; key Space; press 11; look
+Call 68 of 80, run 6 of 22, about 0.0 hours played
+Map 21% | Rat 125 | Health 249 / 249 | Mana 25 / 27 | Frostfang Pass · floor 1 / 36 | Menu O
+Enemies in sight: frostwolf, frostwolf, frostwolf
+With you: Rat (+ on a map), 125/125 Health, up against Frost Wolf.
+Log: The Frost Wolf dies. (+1 XP) / The Frost Wolf isn't ready to listen yet. Get it under half Health. / The Frost Wolf dies. (+1 XP)
+WAITING FOR YOU: Tame: click an enemy, or press 1 or Enter for the marked one (Tab for the next). Esc to cancel. (key ArrowUp, ArrowDown, ArrowLeft or ArrowRight)
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp* [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp 1 [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key Escape; say Tame by hand on frost wolves is fiddly: the rat kills them before they drop to half, so the paw window hardly exists.; key ArrowUp; key ArrowUp; key ArrowUp; key ArrowUp; key ArrowUp; look
+Call 69 of 80, run 6 of 22, about 0.0 hours played
+Noted.
+Map 23% | Rat 125 | Health 249 / 249 | Mana 25 / 27 | Frostfang Pass · floor 1 / 36 | Menu O
+Enemies in sight: frostwolf, frostwolf, frostwolf
+With you: Rat (+ on a map), 125/125 Health, 3 tiles off.
+Log: The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP) / You hit the Frost Wolf for 19. / The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP)
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; wait; wait; wait; wait; wait; key f; key t; wait; wait; key Enter; enter Ashen Bastion; key f; wait; wait; key f
+Call 70 of 80, run 6 of 22, about 0.0 hours played
+You are already in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Map 23% | Rat 124 | Health 249 / 249 | Mana 23 / 27 | Frostfang Pass · floor 1 / 36 | Menu O
+Enemies in sight: frostwolf
+With you: Rat (+ on a map), 124/125 Health, up against Frost Wolf.
+Log: The Frost Wolf dies. (+1 XP) / The Frost Wolf dies. (+1 XP) / You can't read the scroll with enemies in sight. Lose them first.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp 3 [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key Space; key Space; key Space; key Space; key Space; key Space; key t; wait; wait; look
+Call 71 of 80, run 6 of 22, about 0.1 hours played
+Back in town | Back to town | Reached floor 1 · 14 kills · 14 XP earned (kept) | Banked 0 gold, 1 Rime. | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | What did the work | Damage Rat 57%, Porcupine Targe 21%, Sic 'Em 14%, Your weapon 7% | Hits taken by Rat 100% | Never used Tame (Auto leaves it to you), Catch Breath, Good Boy, Arcane Blast (waiting on the conditions you set)
+BUTTONS: [1] Back to town
+
+>>> press 1; enter Ashen Bastion; key f; wait; wait; wait; key f; look
+Call 72 of 80, run 7 of 22, about 0.1 hours played
+(The dungeon list says: The knights here wear plate armor, and a weapon barely dents it. Spells and fire go straight through.)
+Map 12% | Rat 125 | Health 249 / 249 | Mana 27 / 27 | The Ashen Bastion · floor 1 / 21 | Menu O
+No enemies in sight.
+With you: Rat (+ on a map), 125/125 Health, beside you.
+Log: You enter The Ashen Bastion.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; wait; wait; wait; key f; look
+Call 73 of 80, run 7 of 22, about 0.1 hours played
+Map 26% | Rat 125 | Health 249 / 249 | Mana 27 / 27 | The Ashen Bastion · floor 1 / 21 | Menu O
+No enemies in sight.
+With you: Rat (+ on a map), 125/125 Health, 4 tiles off.
+Log: You enter The Ashen Bastion.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Tame 0 mp [12] 2 Catch Breath 0 mp [13] 3 Good Boy 4 mp [14] 4 Arcane Blast 6 mp [15] 5 Sic 'Em 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> say Tried to tame by hand: no luck, frost wolves die before half Health and the Bastion floor had nobody near the door. I am out of patience and calls, so no pet down the Delve.; key t; wait; wait; press 1; go Training hall; press Classes; press Damage
+Call 74 of 80, run 7 of 22, about 0.1 hours played
+Noted.
+Training hall | Character level 91 | 30 talent points to spend | 64397 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Mage 87 | ✕ | Slot 2 | Cartographer 87 | ✕ | Slot 3 | Beastmaster 87 | ✕ | Classes | Ability bar | Talents and builds 30 | Classes | Adventurer 91POINTS | always | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 87 | Mage 87POINTS | slot 1 | Necromancer 87 | Ranger 87 | Hexbow 87 | Paymaster 87 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. | Take Beastmaster out | Beastmaster 87 Utility | 9 of 90,721 XP | You and your beast, and it can be nearly anything. Tame something new and it stays with you from one trip to the next. Your own gear makes it stronger. Rusk teaches it, at the Guild Hall, or just outside it if the dog's not allowed in. | Passive: A rat comes with you, until you Tame something better. Whatever you've got has half your max Health and hits about half as hard as you do, and if it goes down, it limps back 12 turns later. | Stat growth | +5 Health · next point at level 100 | +1 mana | +2 weapon damage | Spell power · first point at level 91 | Sic 'Em ON YOUR BAR 2 mana · 3 turn cooldown | Your beast goes straight for an enemy up t ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Mage 87 [4] ✕ [5] Slot 2 Cartographer 87 [6] ✕ [7] Slot 3 Beastmaster 87 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 30 [12] Adventurer 91POINTS always [13] Engine [14] Damage* [15] Resilient [16] Utility [17] Pyromancer 87 [18] Mage 87POINTS slot 1 [19] Necromancer 87 [20] Ranger 87 [21] Hexbow 87 [22] Paymaster 87 [23] Take Beastmaster out
+
+>>> press 23; press Damage; press Ranger 87; press Put Ranger in slot 3; key Escape; enter Frostfang Pass; key f; wait; wait; wait; wait; wait; wait; wait; wait
+Call 75 of 80, run 8 of 22, about 0.1 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Map 8% | Health 244 / 244 | Mana 21 / 26 | Frostfang Pass · floor 1 / 36 | Menu O
+No enemies in sight.
+Log: The Frost Wolf dies. (+1 XP) / You hit the Frost Wolf for 52. / The Frost Wolf dies. (+1 XP) / You hit the Frost Wolf for 47. / The Frost Wolf dies. (+1 XP)
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Snare Trap 3 mp [12] 2 Catch Breath 0 mp [13] 3 Volley 5 mp 6 [14] 4 Arcane Blast 6 mp [15] 5 Aimed Shot 2 mp [16] H 3 [17] M 0 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> key f; key f; wait; wait; wait; wait; wait; wait; wait; wait; key f; key t; wait; wait; look
+Call 76 of 80, run 8 of 22, about 0.1 hours played
+Back in town | Back to town | Reached floor 1 · 7 kills · 7 XP earned (kept) | Banked 0 gold. | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | What did the work | Damage Volley 71%, Arcane Blast 29% | Mana Catch Breath 100% | Never used Snare Trap (Volley always goes first), Aimed Shot (Volley always goes first)
+BUTTONS: [1] Back to town
+
+>>> press 1; go Training hall; press Classes; press Damage; press Ranger 87; press Take Ranger out; press Hexbow 87; press Put Hexbow in slot 3; key Escape; enter Frostfang Pass; key f; wait; wait; wait; wait; wait
+Call 77 of 80, run 9 of 22, about 0.1 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Map 14% | Health 244 / 244 | Mana 21 / 26 | Frostfang Pass · floor 1 / 36 | Menu O
+Enemies in sight: frostwolf, frostwolf, frostwolf, frostwolf, frostwolf, frostwolf
+Log: You enter Frostfang Pass. / You hit the Frost Wolf for 21. / The Frost Wolf dies. (+1 XP)
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Pinning Rune 5 mp 8 [12] 2 Catch Breath 0 mp [13] 3 Ricochet 5 mp [14] 4 Arcane Blast 6 mp [15] 5 Spark Arrow 3 mp [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> wait; wait; wait; key f; key f; wait; wait; wait; wait; wait; key f; key t; wait; wait; look
+Call 78 of 80, run 9 of 22, about 0.1 hours played
+Map 14% | Health 244 / 244 | Mana 19 / 26 | Frostfang Pass · floor 1 / 36 | Menu O
+Enemies in sight: frostwolf, frostwolf
+Log: Catch Breath. / You hit the Frost Wolf for 41. / The Frost Wolf dies. (+1 XP) / You hit the Frost Wolf for 38. / The Frost Wolf dies. (+1 XP) / Critical! You hit the Frost Wolf for 38. / The Frost Wolf dies. (+1 XP) / You hit the Frost Wolf for 16. / The Frost Wolf dies. (+1 XP) / You can't read the scroll with enemies in sight. Lose them first.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Pinning Rune 5 mp 6 [12] 2 Catch Breath 0 mp [13] 3 Ricochet 5 mp 5 [14] 4 Arcane Blast 6 mp [15] 5 Spark Arrow 3 mp [16] H 3 [17] M 0 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+
+>>> journal Went back over the pairs on a spare save. The Mason and the Paladin really do feel different now, one stacks a wall and throws bricks and the other soaks and barely gets to swing. My old friend Arcane Blast keeps hogging the first shot, and the rat is a sturdier friend than I expected. Never did tame anything, the wolves die too fast, and the idle button kept breaking so I watched a lot of nothing.; key f; wait; wait; wait; wait; key f; key t; wait; wait
+Call 79 of 80, run 9 of 22, about 0.1 hours played
+Written in your journal.
+Back in town | Back to town | Reached floor 1 · 7 kills · 7 XP earned (kept) | Banked 0 gold, 1 Rime. | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | What did the work | Damage Ricochet 57%, Arcane Blast 29%, Pinning Rune 14% | Mana Catch Breath 100% | Never used Spark Arrow (Catch Breath always goes first)
+BUTTONS: [1] Back to town

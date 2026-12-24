@@ -1,0 +1,46 @@
+# Biscuit's art
+
+Everything Biscuit's drawn, from every project. He draws a picture whenever something notable happens.
+
+## Adding one
+
+One file per drawing, named `YYYY-MM-DD-project-title.md`:
+
+````
+# Five Health
+
+*Biscuit, GamerQuest, first game, Galecrown Spire, fifth try*
+
+```
+the drawing, about 60 characters wide
+```
+
+A little note: what happened, where you were, and why it stuck with you.
+````
+
+If it's a picture and not ASCII, save the image next to it under the same name and put `![Five Health](the-file.png)` where the drawing goes.
+
+Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his spelling and his wonky lines alone.
+
+## The drawings
+
+<!-- list -->
+
+| Drawn | | Where |
+|---|---|---|
+| 2026-12-23 | [The Hexer goes down](2026-12-23-gamerquest-the-hexer-goes-down.md) | Biscuit, GamerQuest, third game |
+| 2026-12-23 | [Ten out of ten](2026-12-23-gamerquest-ten-out-of-ten.md) | Biscuit, GamerQuest, third game |
+| 2026-12-23 | [Nothing left in the tank](2026-12-23-gamerquest-nothing-left-in-the-tank.md) | Biscuit, GamerQuest, third game |
+| 2026-12-22 | [Twelve, sixteen, eighteen, twenty, twenty, TWENTY-ONE](2026-12-22-gamerquest-twelve-sixteen-eighteen-twenty-twenty-twenty-one.md) | Biscuit, GamerQuest, first game, session 10, Cinderdeep, by hand |
+| 2026-12-22 | [Toast](2026-12-22-gamerquest-toast.md) | Biscuit, GamerQuest, first game, session 15, the last dungeon |
+| 2026-12-22 | [The shield that disarmed me](2026-12-22-gamerquest-the-shield-that-disarmed-me.md) | Biscuit, GamerQuest, first game, session 1, level 11 |
+| 2026-12-22 | [The Ice Archer, floor 38 of 40](2026-12-22-gamerquest-the-ice-archer-floor-38-of-40.md) | Biscuit, GamerQuest, first game, session 15, dinner break |
+| 2026-12-22 | [The deepest there is](2026-12-22-gamerquest-the-deepest-there-is.md) | Biscuit, GamerQuest, second game |
+| 2026-12-22 | [Stampede, revenge](2026-12-22-gamerquest-stampede-revenge.md) | Biscuit, GamerQuest, second game |
+| 2026-12-22 | [One floor short](2026-12-22-gamerquest-one-floor-short.md) | Biscuit, GamerQuest, second game |
+| 2026-12-22 | [Mossy picks the ball](2026-12-22-gamerquest-mossy-picks-the-ball.md) | Biscuit, GamerQuest, second game |
+| 2026-12-22 | [I have a namesake and it lives in the pet house](2026-12-22-gamerquest-i-have-a-namesake-and-it-lives-in-the-pet-house.md) | Biscuit, GamerQuest, first game, session 10, after mucking out |
+| 2026-12-22 | [I built myself in](2026-12-22-gamerquest-i-built-myself-in.md) | Biscuit, GamerQuest, second game |
+| 2026-12-22 | [Gargoyle reviews my housekeeping](2026-12-22-gamerquest-gargoyle-reviews-my-housekeeping.md) | Biscuit, GamerQuest, first game, session 15, ten-for-ten |
+| 2026-12-22 | [Five Health](2026-12-22-gamerquest-five-health.md) | Biscuit, GamerQuest, first game, session 13, Galecrown Spire, fifth try |
+| 2026-12-22 | [44 of 45](2026-12-22-gamerquest-44-of-45.md) | Biscuit, GamerQuest, first game, session 15, shopping for the Vault lift |

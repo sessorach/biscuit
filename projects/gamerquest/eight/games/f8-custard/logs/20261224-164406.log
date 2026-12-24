@@ -1,0 +1,457 @@
+
+>>> look
+Call 1 of 54, run 0 of 130, about 25.2 hours played
+Millbrook | 215512 gold | Character level 90 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist (!), Handcart, 3 Storehouse, Kiln (?), Glassblower (?), 8 Crop Plot (!), Thresher (!), Shipping Bin, Counting House
+Bottom of the screen: Next: hand in your 13 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 271 Scrap, 77 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 224 Rime, 64 Thornberries, 202 Goblin Peppers
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Town Hall; press Business; look; more
+Call 2 of 54, run 0 of 130, about 25.2 hours played
+That was all of it.
+Town Hall | 215512 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (4) | Townsfolk | Settlers (3) | Deputy | Ledger | More business turns up in 1 trip home. It waits here until you deal with it. | The harvest festival · waiting 8 trips | It's festival season. The council wants to know how much the mayor is putting in. | Why now? Word is your purse is full. | Throw a proper one · this will come back | Costs 1500 gold. | everyone +6 | Do it | Something modest | Costs 400 gold. | everyone +2 | Do it | Cancel it this year · this will come back | Costs nothing. | Widow Fenwick -10, Pip -10, Hilde -5 | Do it | The square's well · waiting 5 trips | The well in the square has gone green. Pip dared another boy to drink from it, and it's been a long week. | Why now? Word is your purse is full. | Have it dug out and lined | Costs 500 gold, 10 Scrap. | everyone +3, Pip +5 | Do it | Put a lid on it · this will come back | Costs 4 Planks. | Widow Fenwick -5 | Do it | The statue's nose · follows on · waiting 4 trips | Someone has taken the nose off your statue. Pip has a new doorstop that looks a lot like a nose. | Have a new nose carved | Costs 400 gold, 5 Ore. | Widow Fenwick +5 | Do it | Leave it off | Costs nothing. | everyone +2 | Do it | Make Pip put it back | Costs nothing. | Pip -10, Peg +5 | Do ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (4)* [3] Townsfolk [4] Settlers (3) [5] Deputy [6] Ledger [7] Do it (Throw a proper one) [8] Do it (Something modest) [9] Do it (Cancel it this year) [10] Do it (Have it dug out and lined) [11] Do it (Put a lid on it) [12] Do it (Have a new nose carved) [13] Do it (Leave it off) [14] Do it (Make Pip put it back) [15] Do it (Take his fee) [16] Do it (Send him on his way)
+THE HUDDLE: BROKEN? Bourbon (28.3 h, level 93): Underways floor 4 by hand (Wren's Dare): walk on says Somebody's close and you don't move, every time, 16+ times in a row, so map play can't finish the floor or find Wren
+
+>>> press Townsfolk; look; more
+Call 3 of 54, run 0 of 130, about 25.2 hours played
+... it | A pedlar at the gate · waiting 2 trips | A pedlar wants to set up a stall in the square. He'll pay the town a fee. Peg and Sabine would rather he didn't exist. | Take his fee · this will come back | Costs nothing. You get 750 gold. | Peg -10, Sabine -10 | Do it | Send him on his way | Costs nothing. | Peg +8, Sabine +8 | Do it
+Town Hall | 215512 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (4) | Townsfolk | Settlers (3) | Deputy | Ledger | The town's mood: Warm. Opinions only change through what you decide; they don't fade while you're away. At 50 someone is Fond and their perk starts; at 80, Devoted, and it's bigger. At -50 or below they're Sour, and price perks turn into markups. | Peg · runs the market | Fond: potions 10% cheaper (20% if devoted). Sour: 15% dearer. | Warm (+37) | The smith · works the forge | Fond: the smith's tries 10% cheaper (15% if devoted). Sour: 15% dearer. | Warm (+25) | Tobin · the carpenter | Fond: +2% supplies (+4% if devoted). | Warm (+26) | Hilde · keeps the tavern | Fond: meals last 1 more run (2 if devoted). | Warm (+30) | Fisher · fishes the pond | Fond: 1 more Fisher's Token for each challenge (2 if devoted). | Warm (+27) | Guard Captain · runs the watch | Fond: +2% Health (+4% if devoted). | Warm (+37) | Garrick · the miller | Fond: +2% XP earned (+4% if devoted). | Warm (+47) | Sabine · trades on the forest road | Fond: +2% gold found (+4% if devoted). | Warm (+27) | Marla Tillwright · farms the east fields | Fond: +2% magic find (+4% if devoted). | Warm (+27) | Agnes Wick · the chandler | Fond: +1% crit chance (+2% if devoted). | Warm (+21) | Pip · runs errands for anyo ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (4) [3] Townsfolk* [4] Settlers (3) [5] Deputy [6] Ledger
+
+>>> press Business; press Do it (Send him on his way); press Do it (Throw a proper one); press Townsfolk; look; key Escape; go Market; go Mana Potions; look
+Call 4 of 54, run 0 of 130, about 25.2 hours played
+Millbrook | 213998 gold | Character level 90 | 3 talent points to spend at the Training hall | Menu O | Save slots
+Mana Potions says: "Bought one for 14 gold. You have 216 now, but you only carry 2 into a dungeon. The rest wait at home for later runs."
+You are inside. Things here: Health Potions, Mana Potions, Escape Scrolls, Counter, Forge, Display stand, Peg, The smith, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 271 Scrap, 77 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 224 Rime, 64 Thornberries, 202 Goblin Peppers
+BUTTONS: [1] Menu O
+THE HUDDLE: BROKEN? Garibaldi (24.3 h, level 92): Ilse quest The Unrepeated Climb (clear Galecrown never using the same ability twice in a row) completes with Menu, Abilities Off, then Idle: nothing is ever pressed, it counts, and I got the Esotericist class from it. Expected it to need abilities.
+BROKEN? Garibaldi (24.3 h, level 92): A class that presses nothing still levels: slotted a level 1 Necromancer, took Raise Dead off the bar, one Idle press of Galecrown: end card never used its ability, Necromancer 1 to 22.
+Garibaldi (24.3 h, level 92): Try wrong way round: Abilities Off then Idle completes Ilses no-repeat climb and gives Esotericist. I am testing the other class quests with gear only.
+
+>>> key Escape; say Peg is Fond of me now: Mana Potion 14 at her shelf, 15 in my Shipping Bin. One gold a potion, forever. I have never been so happy about one coin.; go Guild Hall; look; more
+Call 5 of 54, run 0 of 130, about 25.2 hours played
+Noted.
+...ne with a copper | Fond: +1% dodge (+2% if devoted). | Warm (+17) | Widow Fenwick · knows everyone's business | Fond: goodwill you earn with anyone else counts 1 more. Sour: 1 less. | Warm (+27)
+Guild Hall | 213998 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Marla Tillwright · Fieldhand | "I've seen your rows. They're straight enough. You'd be amazed what won't cross a field if you put a coat on a stick, and that goes for more than birds. Bring me the wheat, for the stuffing, and I'll show you how to stand one up so it stays up." | First | ✓ Clear Cinderdeep | · Bring in 25 harvests from your farm, by hand or by Thresher (16 so far) | Payment | ✓ 7,000 gold (you have 213,998) | ✓ 50 Cinderstone (you have 343) | · 30 Wheat (you have 0) | Learn the Fieldhand | You don't get the payment back. | Fieldhand 1 Utility | 0 of 25 XP | Puts up scarecrows, and grows brambles where people are trying to walk. It buys you time, and whoever you've brought along does something with it. Marla Tillwright teaches it at the Guild Hall, when the weeding's done. | Passive: When there's a fight on, a scarecrow goes up beside you, and enemies within 4 tiles go for it instead of you. It's got 30% of your max Health. A new one goes up every 12 turns. | Stat growth | Health · first point at level  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand* [7] Beastmaster [8] Clockmaker [9] Goose Herder [10] Bard (greyed: Learn the Fieldhand)
+
+>>> key Escape; go Training hall; look; more
+Call 6 of 54, run 0 of 130, about 25.2 hours played
+...10 | Mana · first point at level 31 | Weapon damage · first point at level 61 | Spell power | Pitchfork 2 mana · 3 turn cooldown | Stab an adjacent enemy, and the one behind it, for 110% of your weapon damage or your spell power, whichever's bigger, and shove them back a tile. | STILL TO COME | Sow at level 10 | Muck at level 25 | Harvest at level 40 | Bumper Crop from a quest
+Training hall | Character level 90 | 3 talent points to spend | 213998 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Mage 84 | ✕ | Classes | Ability bar | Talents and builds 3 | Last run | Classes | Adventurer 90POINTS | always | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 71 | Paladin 83POINTS | slot 1 | Apothecary 67 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Paladin out | Its talent points come back to you to spend again. | Paladin 83 Resilient | 25,473 of 61,964 XP | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +5 Health · next point at level 100 | +1 armor · next point at level 91 | +1 mana · next point at level 91 | +1 weapon damage | +1 spell power | Holy Strike ON YOUR BAR 2 mana · 2 turn cooldown | Hit an adjacent enemy for 225% weapon  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Slot 3 Mage 84 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] Last run [13] Adventurer 90POINTS always [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 71 [19] Paladin 83POINTS slot 1* [20] Apothecary 67 [21] Take Paladin out
+
+>>> key Escape; go Guild Hall; press Goose Herder; look; press Bard; look; press Clockmaker; look; press Damage; look
+Call 7 of 54, run 0 of 130, about 25.2 hours played
+Guild Hall | 213998 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Damage kills things | Hexbow | Paymaster | They turn up once you've got far enough to be worth teaching. | Hettie Cogg · Clockmaker | "Tobin showed me your cabinet. All those gadgets, and he's still winding them by hand. Bring me the glass and some decent fittings, and I'll teach you to make one that winds everybody else. You'll have more time after that. I mean that quite literally." | First | ✓ Clear Galecrown Spire | · Own 4 of Tobin's gadgets (0 so far) | Payment | ✓ 18,000 gold (you have 213,998) | ✓ 80 Stormglass (you have 450) | · 15 Fittings (you have 8) | Learn the Clockmaker | You don't get the payment back. | Clockmaker 1 Utility | 0 of 25 XP | Gets more turns than everybody else. You'll know when one's coming, so you can save something up for it. Hettie Cogg teaches it at the Guild Hall, and she'd like to know what you did to that clock. | Passive: Every sixth turn of a fight is yours. You get your go, and nobody else gets theirs. | Stat growth | Health · first point at level 13 | Mana · first point at level 23 | Weapon damage · first point at level 73 | Spell power · first point at level 73 | +0% crit per level (+0% for you) | Spring Shot 2 mana · 2 turn cooldown | A s ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage* [4] Resilient [5] Utility [6] Hexbow [7] Paymaster (greyed: Learn the Clockmaker)
+
+>>> press Utility; press Goose Herder; look; more; press Bard; look; more; press Damage; press Paymaster; look; more
+Call 8 of 54, run 0 of 130, about 25.2 hours played
+...pring to the head from up to 5 tiles away, for 120% of your weapon damage or your spell power, whichever's bigger. It's Slowed for 4 turns, and only gets every other go. | STILL TO COME | Stop the Clock at level 10 | Overwind at level 25 | Rewind at level 40 | Midnight from a quest
+That was all of it.
+That was all of it.
+Guild Hall | 213998 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Damage kills things | Hexbow | Paymaster | They turn up once you've got far enough to be worth teaching. | Sabine · Paymaster | "There's a company behind all this, you know. Carts don't guard themselves. We need somebody down there who can sign for things. You'd get a purse, and you'd get people, and you'd keep the receipts. The hundred and twenty thousand's a deposit. No, you don't get it back." | First | · Clear The Deepvault | · A Mint standing in town | Payment | ✓ 120,000 gold (you have 213,998) | · 80 Relics (you have 0) | Learn the Paymaster | You don't get the payment back. | Paymaster 1 Damage | 0 of 25 XP | Throws money at it. None of this costs any mana, so whoever else you've brought can have all of that, and it isn't your own gold either. Sabine teaches it at the Guild Hall, and she'll want receipts. | Passive: You've got a purse for the job, and everything you do as a Paymaster comes out of that instead of your mana. Every hit you land puts 1 coin in it, every kill puts in 3 more, and there's 10 waiting on each new floor. It holds 40. | Stat growth | Health · first point at level 13 | Weapon damage · first point at level 31 | Spell power · first point at level 73 | +0 ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage* [4] Resilient [5] Utility [6] Hexbow [7] Paymaster* (greyed: Learn the Paymaster)
+
+>>> press Utility; press Goose Herder; press Bard; look
+Call 9 of 54, run 0 of 130, about 25.2 hours played
+Guild Hall | 213998 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Lark Penhallow · Bard | "I play for the show, when they'll have me. I've seen you out there. You went in when the music told you to, and you didn't even know you were doing it. The pies are for the band. There isn't a band yet, so I'll look after them." | First | · Clear The Deepvault | · Win 5 different fights at the Showground (0 so far) | Payment | ✓ 30,000 gold (you have 213,998) | · 60 Relics (you have 0) | · 12 Pies (you have 0) | Learn the Bard | You don't get the payment back. | Bard 1 Utility | 0 of 25 XP | Always has a song going, and knows which one the moment calls for. Everybody you bring along does a bit better for it, and starting a new song never takes a turn. Lark Penhallow teaches it at the Guild Hall, next to somebody who's trying to read. | Passive: There's always a song on. You start out with the Marching Song, so you and anyone fighting for you hit 30% harder. Changing songs doesn't take a turn. | Stat growth | Health · first point at level 10 | Mana · first point at level 31 | Weapon damage · f ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand [7] Beastmaster [8] Clockmaker [9] Goose Herder [10] Bard* (greyed: Learn the Bard)
+
+>>> press Utility; press Goose Herder; look
+Call 10 of 54, run 0 of 130, about 25.2 hours played
+Guild Hall | 213998 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | The goose · Goose Herder | The goose looks at you. It's been in the Guild Hall for a while now and nobody's been able to get it out. The gold's for the damage. The bread's for the goose. The Rime's for the bite. | First | ✓ Clear Frostfang Pass | · Be found by a goose (keep an eye on the notice board) | Payment | ✓ 24,000 gold (you have 213,998) | ✓ 90 Rime (you have 224) | · 40 Bread (you have 0) | Learn the Goose Herder | You don't get the payment back. | Goose Herder 1 Utility | 0 of 25 XP | Keeps enemies busy with a goose. An enemy that's busy isn't paying attention to you, which a Rogue will like. It has one attack and nothing to heal with, so bring it along for the goose. | Passive: You have a goose. Every 2 turns it nips the nearest enemy within 3 tiles for 10% of your weapon damage or your spell power, whichever's bigger, and that enemy loses its next turn to it. Bosses ignore it. Nothing can hurt it, though plenty of things will try. | Stat growth | Health · first point at level 13 | Mana · first point at le ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand [7] Beastmaster [8] Clockmaker [9] Goose Herder* [10] Bard (greyed: Learn the Goose Herder)
+
+>>> press Beastmaster; look; more
+Call 11 of 54, run 0 of 130, about 25.2 hours played
+...vel 37 | Weapon damage · first point at level 73 | Spell power · first point at level 91 | Honk 3 mana · 10 turn cooldown | The goose has a go at everything within 4 tiles of you. They're busy with it for 2 turns. | STILL TO COME | Pinch at level 10 | Bread at level 25 | Throw Goose at level 40 | The Rest of Them from a quest
+Guild Hall | 213998 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Rusk · Beastmaster | "Two pets, and they're both fed. That tells me what I need to know. Most people think it's about being in charge. It isn't. It's about having something in your pocket. This is Wolf. No, that's its name. We'll work on yours." | First | ✓ Clear The Ashen Bastion | · Have 2 pets at the pet house (0 so far) | Payment | ✓ 12,000 gold (you have 213,998) | ✓ 80 Steel (you have 111) | · 30 Vegetables (you have 0) | Learn the Beastmaster | You don't get the payment back. | Beastmaster 1 Utility | 0 of 25 XP | You and your beast, and it can be nearly anything. Tame something new and it stays with you from one trip to the next. Your own gear makes it stronger. Rusk teaches it, at the Guild Hall, or just outside it if the dog's not allowed in. | Passive: A rat comes with you, until you Tame something better. Whatever you've got has half your max Health and hits about half as hard as you do, and if it goes down, it limps back 12 turns later. | Stat growth | Health · first point at level 10 | Mana · first poin ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand [7] Beastmaster* [8] Clockmaker [9] Goose Herder [10] Bard (greyed: Learn the Beastmaster)
+THE HUDDLE: BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+
+>>> key Escape; go Training hall; press Engine; look; press Damage; look; press Utility; look; more
+Call 12 of 54, run 0 of 130, about 25.2 hours played
+...t at level 37 | Weapon damage · first point at level 41 | Spell power · first point at level 91 | Sic 'Em 2 mana · 3 turn cooldown | Your beast goes straight for an enemy up to 6 tiles away, and hits it for 170% of your weapon damage or your spell power, whichever's bigger. It'll go for your beast after that, and not for you. | STILL TO COME | Tame at level 10 | Good Boy at level 25 | Heel at level 40 | Alpha from a quest
+Training hall | Character level 90 | 3 talent points to spend | 213998 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Mage 84 | ✕ | Classes | Ability bar | Talents and builds 3 | Last run | Classes | Adventurer 90POINTS | always | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 59 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Paladin out | Its talent points come back to you to spend again. | Paladin 83 Resilient | 25,473 of 61,964 XP | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +5 Health · next point at level 100 | +1 armor · next point at level 91 | +1 mana · next point at level 91 | +1 weapon damage | +1 spell power | Holy Strike ON YOUR BAR 2 mana · 2 turn cooldown | Hit an adjacent enemy for 225% weapon damage and add half the damage to your Guard, which ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Slot 3 Mage 84 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] Last run [13] Adventurer 90POINTS always [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 59 [19] Take Paladin out
+
+>>> press Engine; look
+Call 13 of 54, run 0 of 130, about 25.2 hours played
+Training hall | Character level 90 | 3 talent points to spend | 213998 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Mage 84 | ✕ | Classes | Ability bar | Talents and builds 3 | Last run | Classes | Adventurer 90POINTS | always | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 61 | Rogue 58 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Paladin out | Its talent points come back to you to spend again. | Paladin 83 Resilient | 25,473 of 61,964 XP | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +5 Health · next point at level 100 | +1 armor · next point at level 91 | +1 mana · next point at level 91 | +1 weapon damage | +1 spell power | Holy Strike ON YOUR BAR 2 mana · 2 turn cooldown | Hit an adjacent enemy for 225% weapon damage and add half the damage to your Guard, which takes hit ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Slot 3 Mage 84 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] Last run [13] Adventurer 90POINTS always [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 61 [19] Rogue 58 [20] Take Paladin out
+
+>>> press Damage; look
+Call 14 of 54, run 0 of 130, about 25.2 hours played
+Training hall | Character level 90 | 3 talent points to spend | 213998 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Mage 84 | ✕ | Classes | Ability bar | Talents and builds 3 | Last run | Classes | Adventurer 90POINTS | always | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 83POINTS | slot 2 | Mage 84POINTS | slot 3 | Necromancer 58 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Paladin out | Its talent points come back to you to spend again. | Paladin 83 Resilient | 25,473 of 61,964 XP | Stands in the fight and doesn't fall over. Every hit it lands adds to its Guard, and heals that would go to waste turn into Guard too. It works with anything, and best next to a healer. | Passive: Healing past your full Health becomes Guard, up to a quarter of your max Health. | Stat growth | +5 Health · next point at level 100 | +1 armor · next point at level 91 | +1 mana · next point at level 91 | +1 weapon damage | +1 spell power | Holy Strike ON YOUR BAR 2 mana · 2 turn cooldown | Hit an adjacent enemy for 225% weapon damage and ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Slot 3 Mage 84 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] Last run [13] Adventurer 90POINTS always [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 83POINTS slot 2 [19] Mage 84POINTS slot 3 [20] Necromancer 58 [21] Take Paladin out
+
+>>> key Escape; go Fisher; look; more
+Call 15 of 54, run 0 of 130, about 25.2 hours played
+... add half the damage to your Guard, which takes hits before your Health does. It piles up as far as Overflow goes. | Damage 65–81 (225% of your weapon's 29–36) | Lay on Hands ON YOUR BAR 6 mana · 15 turn cooldown | Heal 81 Health (40% of your max Health), plus your spell power. | Heals 104 (81 base, +6 spell power, +20% healing) | Shield Slam 4 mana · 6 turn cooldown | Spend 50% of your Guard to hit an adjacent enemy for 100% weapon damage plus the Guard you spent. It's stunned for 1 turn. | Damage 29–36 (100% of your weapon's 29–36) | Holy Wrath Spell 6 mana · 10 turn cooldown | Holy light hits every enemy you can see within 2 tiles, and heals you 2 for each one. Your spell power counts half as much again. | Damage 18–23 (6–10 base, +9 spell power, +20% spell damage) | STILL TO COME | Divine Shield from a quest
+Millbrook | 213998 gold | Character level 90 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Fisher says: "Fish haven't been biting since the goblins moved in under the mill. Can't say I blame them."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist (!), Handcart, 3 Storehouse, Kiln (?), Glassblower (?), 8 Crop Plot (!), Thresher (!), Shipping Bin, Counting House
+Bottom of the screen: Next: hand in your 13 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 271 Scrap, 77 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 224 Rime, 64 Thornberries, 202 Goblin Peppers
+BUTTONS: [1] Build B [2] Menu O
+
+>>> key Escape; go Tavern; go Hilde; look; more
+Call 16 of 54, run 0 of 130, about 25.2 hours played
+That was all of it.
+Tavern | 213998 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | In your supplies: Fish 0 · Vegetables 0 · Eggs 0 · Honey 0 · Goblin Peppers 202 · Thornberries 64. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. | Your table · 0 of 1 | Nothing on the table. Order a meal below, and it lasts your next few runs. | Hilde's special · changes in 3 trips home | Farmhouse Loaf with The Mayor +8% XP earned, +4% gold found for 5 runs | "Bring me The Mayor and I'll do you something special. Twice the usual, and it lasts longer. Or I'll buy the fish off you, if you'd rather." | 4 Flour, 1 Honey, 1 The Mayor from your creel | Order the special Sell her The Mayor for 500 gold | The Mayor: A carp so old the town gave it a name and a vote. It bites in the town pond. | Menu | Pond Stew +5% XP earned for 3 runs | Whatever the Fisher brought in, boiled until it gives up. | 6 Fish (0), 2 Vegetables (0) | Order | Big Breakfast +5% gold found for 3 runs | The Timber is for the fire. Hilde says so, anyway. | 3 Eggs (0), 2 Vegetables (0), 1 Ti ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 3 [4] Town feast (greyed: Order the special) (greyed: Sell her The Mayor for 500 gol) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order)
+
+>>> key Escape; key Escape; go pond; fish 6; look
+Call 17 of 54, run 0 of 130, about 25.2 hours played
+Walk up to the pond first (go pond), and you'll cast.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 213998 gold | Character level 90 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Message: You'd need a rod to fish here. Tobin can make you one.
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist (!), Handcart, 3 Storehouse, Kiln (?), Glassblower (?), 8 Crop Plot (!), Thresher (!), Shipping Bin, Counting House
+Bottom of the screen: (same as before)
+Supplies: 271 Scrap, 77 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 224 Rime, 64 Thornberries, 202 Goblin Peppers
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Workshop; press Build it (Fishing rod); key Escape; go pond; fish 6; look; more
+Call 18 of 54, run 0 of 130, about 25.2 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Workshop | 213998 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 4 | Adventuring 2 | Around town 3 | Your cottage 2 | Built 22 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Observatory | Brings Ilse, who teaches the Esotericist. The quest is in Galecrown Spire. | A place to watch the sky. Ilse arrives, with a tower called Galecrown she wants climbed. | While it stands: +5% spell damage. | 65 Peat, 15 Bricks (you have 2 Peat, 5 Bricks) | 63 Peat to go: about 4 more clears of Sallow Fen, going by your last few. | Build it | Kennel | Brings Brenna, who teaches the Ranger. The quest is in Frostfang Pass. | Runs and kennels by the trees. Brenna brings her hounds, and news from Frostfang Pass. | While it stands: +2% crit chance. | 65 Stormglass, 12 Lenses (you have 450 Stormglass, 3 Lenses) | Build it | For the classes you have | Each gives a small bonus while it stands. Building them up gives more, and their third level leads to a class's capstone. | Library | A library for the Wandering Scholar,  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 4* [3] Adventuring 2 [4] Around town 3 [5] Your cottage 2 [6] Built 22 (greyed: Build it) (greyed: Build it) [7] Build it (Library) [8] Build it (Barracks) [9] Build it (Chapel) (greyed: Build it) (greyed: Build it) [10] Build it (Forge) (greyed: Build it) (greyed: Build it)
+
+>>> press Around town 3; press Build it (Fishing rod); key Escape; go pond; fish 6; look; more
+Call 19 of 54, run 0 of 130, about 25.2 hours played
+You catch a 0.8 lb Pond Perch. (+1 Fish) | You catch a 1.4 lb Pond Perch, your biggest yet. (+1 Fish) | You pull up an Old Boot. Someone wore it a long way before they lost it. | You catch a 0.6 lb Pond Perch. (+1 Fish) | You catch a 0.8 lb Pond Perch. (+1 Fish) | You catch a 1 lb Mill Roach. (+1 Fish)
+...so his notebooks stop going missing. | While it stands: +5 mana. | 40 Timber (you have 77 Timber) | Build it | Barracks | Barracks for the town watch. The Guard Captain gets somewhere to drill recruits, including you. | While it stands: +5 Health. | 30 Scrap, 15 Timber (you have 271 Scrap, 77 Timber) | Build it | Chapel to level 2 | Builds the Chapel up. Its bonus doubles. | Adds: Healing is 5% stronger. | 80 Ore, 1500 gold (you have 118 Ore, 213998 gold) | Build it | Old oak to level 2 | Builds the Old oak up. Its bonus doubles. | Adds: +2% dodge. | 80 Heartwood, 15 Planks, 1500 gold (you have 91 Heartwood, 7 Planks, 213998 gold) | Build it | Card den to level 2 | Builds the Card den up. Its bonus doubles. | Adds: +10% gold found. | 80 Contraband, 8 Tools, 1500 gold (you have 60 Contraband, 12 Tools, 213998 gold) | 20 Contraband to go: about 2 more clears of the Underways, going by your last few. | Build it | Forge to level 2 | Builds the Forge up. Its bonus doubles. | Adds: Your hits do 10% more damage to Burning enemies. | 80 Cinderstone, 10 Tools, 1500 gold (you have 343 Cinderstone, 12 Tools, 213998 gold) | Build it | Chapterhouse to level 2 | Builds the Chapterhouse up. Its bonus doubles. | Adds: +2 armor. | 80 Steel, 15 Fittings, 1500 gold (you have 111 Steel, 8 Fittings, 213998 gold) | Build it | Graveyard to level 2 | Builds the Graveyard up. Its bonus doubles. | Adds: +5% XP earned. | 80 Peat, 15 Bricks, 1500 gold (you have 2 Peat, 5 Bricks, 213998 gold) | 78 Peat to go: about 5 more clears of Sallow Fen, going by your last few. | Build it | Tobin has 1 more idea here for later, starting with supplies from The Deepvault. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass.
+BANNER: New: Fishing - Walk into the pond by the tavern to cast. The Fisher has challenges once you've caught a few.
+BANNER: The Fisher's old stool - Sit by the pond and you keep casting until you move.
+Millbrook | 213898 gold | Character level 90 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Fisher says: "Five fish and you're still here. Take my old stool. Sit on it, and you'll keep casting until you get up."
+Message: You catch a 1 lb Mill Roach. (+1 Fish)
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist (!), Handcart, 3 Storehouse, Kiln (?), Glassblower (?), 8 Crop Plot (!), Thresher (!), Shipping Bin, Counting House
+Bottom of the screen: (same as before)
+Supplies: 271 Scrap, 73 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 224 Rime, 64 Thornberries, 202 Goblin Peppers, 5 Fish
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Shipping Bin; look
+Call 20 of 54, run 0 of 130, about 25.2 hours played
+Shipping Bin | 213898 gold | Leave Esc | Put in what you don't need. It sells at the end of the next floor of dungeon, while you're away. | Planks you have 7 · 5 gold each | Ship 1 | Ship 7 | Ship all | Ingots you have 6 · 11 gold each | Ship 1 | Ship 6 | Ship all | Tools you have 12 · 30 gold each | Ship 1 | Ship 10 | Ship all | Fittings you have 8 · 20 gold each | Ship 1 | Ship 8 | Ship all | Bricks you have 5 · 16 gold each | Ship 1 | Ship 5 | Ship all | Lenses you have 3 · 30 gold each | Ship 1 | Ship 3 | Ship all | Thornberries you have 64 · 6 gold each | Ship 1 | Ship 10 | Ship all | Goblin Peppers you have 202 · 4 gold each | Ship 1 | Ship 10 | Ship all | Fish you have 5 · 2 gold each | Ship 1 | Ship 5 | Ship all | Health Potions you have 808 · 12 gold each | Ship 1 | Ship 10 | Ship all | Mana Potions you have 216 · 15 gold each | Ship 1 | Ship 10 | Ship all | A Hopper or Thresher next to the bin fills it for you. Gold so far: 144.
+BUTTONS: [1] Leave Esc [2] Ship 1 (Planks) [3] Ship 7 (Planks) [4] Ship all (Planks) [5] Ship 1 (Ingots) [6] Ship 6 (Ingots) [7] Ship all (Ingots) [8] Ship 1 (Tools) [9] Ship 10 (Tools) [10] Ship all (Tools) [11] Ship 1 (Fittings) [12] Ship 8 (Fittings) [13] Ship all (Fittings) [14] Ship 1 (Bricks) [15] Ship 5 (Bricks) [16] Ship all (Bricks) [17] Ship 1 (Lenses) [18] Ship 3 (Lenses) [19] Ship all (Lenses) [20] Ship 1 (Thornberries) [21] Ship 10 (Thornberries) [22] Ship all (Thornberries) [23] Ship 1 (Goblin Peppers) [24] Ship 10 (Goblin Peppers) [25] Ship all (Goblin Peppers) [26] Ship 1 (Fish) [27] Ship 5 (Fish) [28] Ship all (Fish) [29] Ship 1 (Health Potions) [30] Ship 10 (Health Potions) [31] Ship all (Health Potions) [32] Ship 1 (Mana Potions) [33] Ship 10 (Mana Potions) [34] Ship all (Mana Potions)
+
+>>> key Escape; go Training hall; press 8; press Necromancer 58; look; more
+Call 21 of 54, run 0 of 130, about 25.2 hours played
+That was all of it.
+Training hall | Character level 90 | 3 talent points to spend | 213898 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 1 | Talents and builds 3 | Last run | Classes | Adventurer 90POINTS3 FOR YOUR BAR | always | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 83POINTS3 FOR YOUR BAR | slot 2 | Mage 84 | Necromancer 58 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Put Necromancer in slot 3 | Necromancer 58 Damage | 5,179 of 5,719 XP | It'll catch up. The XP it takes your Paladin to go up one level would take the Necromancer to level 66. | Turns every fight into a bigger one, on your side. Needs things to die first, so bring a class that kills them. | Passive: Enemies that die within 4 tiles of you leave a corpse for 25 turns, for your abilities to raise or blow up. | Stat growth | +2 spell power · next point at level 86 | +2 mana · next point at level 91 | Raise Dead 3 mana · no cooldown | Raise a Skeleton from a corpse up to 5 tiles away. It fights beside yo ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Classes* [8] Ability bar 1 [9] Talents and builds 3 [10] Last run [11] Adventurer 90POINTS3 FOR YOUR BAR always [12] Engine [13] Damage* [14] Resilient [15] Utility [16] Pyromancer 83POINTS3 FOR YOUR BAR slot 2 [17] Mage 84 [18] Necromancer 58* [19] Put Necromancer in slot 3
+THE HUDDLE: BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+
+>>> press Put Necromancer in slot 3; key Escape; go Job board; look; press Hand in all; look; more
+Call 22 of 54, run 0 of 130, about 25.2 hours played
+...u for 30 turns, or until it dies. You can have 3 at once; raising another lets the oldest go. | Bone Spear Spell 3 mana · no cooldown | A spear of bone that goes through every enemy in a line, up to 5 tiles. | Damage 4–6, plus your spell power | Corpse Explosion Spell 4 mana · 4 turn cooldown | Blow up a corpse up to 6 tiles away, whichever has the most enemies around it. Every enemy in the 3x3 blast gets hit, and your summons are safe. Your spell power counts half as much again. | Damage 5–8, plus your spell power | Army of the Dead 10 mana · 30 turn cooldown | Every corpse you can see gets up as a Skeleton for 10 turns. They don't count toward Raise Dead's limit. | STILL TO COME | Bone Golem from a quest
+Job board | 214205 gold | Leave Esc | There's work here for adventurers, and most of it pays. | Ready to hand in | All stamped | Helped the Twitchy Scout | Handed in | Opened the Forgotten Footlocker | Handed in | Brought home the Torn Journal Page | Handed in | Brought home the Scattered Coin Purse | Handed in | Helped the Limping Sellsword | Handed in | Helped the Miller's Apprentice | Handed in | Put down the Packleader | Handed in | Put down Big Grub | Handed in | Helped the Bored Naturalist | Handed in | Helped the Lost Trapper | Handed in | Helped the Fretful Herbalist | Handed in | Special | NEW | The Scholar's Test | Clear the Underways as a Mage, and finish off the Fence with a spell. | Reward: Starfall | Take it | Iron Will | Clear Cinderdeep as a Warrior, without drinking a potion. | Reward: Bloodlust | Take it | Trial by Fire | Clear the Ashen Bastion as a Pyromancer, and make sure the Ashen Marshal is Burning when it falls, or that a fire spell lands the killing blow. | Reward: Firestorm | Take it | The Vigil | Clear Thornwick Grove as a Priest, without ever dropping below half Health. | Reward: Consecrate | Take it | Roots and Teeth | Clear Sallow Fen as a Druid, with the Mire Mother Rooted when she falls. | Reward: Grove Guardian | Take it | Up Close | Clear Galecrown Spire as a Rogue, and be standing next to the Storm Warden when it falls. | Reward: Execute | Ta ...("more" shows the rest)
+BUTTONS: [1] Leave Esc (greyed: All stamped) [2] Take it (The Scholar's Test) [3] Take it (Iron Will) [4] Take it (Trial by Fire) [5] Take it (The Vigil) [6] Take it (Roots and Teeth) [7] Take it (Up Close) [8] Take it (The Unbroken Oath) [9] Goblin Warren!* [10] Briarwood! [11] Greyvein Mine! [12] Thornwick Grove! [13] Underways! [14] Cinderdeep! [15] Ashen Bastion! [16] Sallow Fen! [17] Galecrown Spire! [18] Frostfang Pass! [19] Take it (Goblin Bounty) [20] Take it (Back to the Warren)
+
+>>> key Escape; go Training hall; press Damage; press Necromancer; look
+Call 23 of 54, run 0 of 130, about 25.2 hours played
+Training hall | Character level 90 | 3 talent points to spend | 214205 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Necromancer 58 | ✕ | Classes | Ability bar | Talents and builds 3 | Last run | Classes | Adventurer 90POINTS | always | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 83POINTS | slot 2 | Mage 84 | Necromancer 58POINTS | slot 3 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Necromancer out | Necromancer 58 Damage | 5,179 of 5,719 XP | It'll catch up. The XP it takes your Paladin to go up one level would take the Necromancer to level 66. | Turns every fight into a bigger one, on your side. Needs things to die first, so bring a class that kills them. | Passive: Enemies that die within 4 tiles of you leave a corpse for 25 turns, for your abilities to raise or blow up. | Stat growth | +2 spell power · next point at level 86 | +2 mana · next point at level 91 | Raise Dead ON YOUR BAR 3 mana · no cooldown | Raise a Skeleton from a corpse up to 5 tiles away. It fights beside you for 30 turns, or until it dies. Y ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Slot 3 Necromancer 58 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] Last run [13] Adventurer 90POINTS always [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 83POINTS slot 2 [19] Mage 84 [20] Necromancer 58POINTS slot 3* [21] Take Necromancer out
+
+>>> key Escape; go Training hall; press Ability bar; look; more
+Call 24 of 54, run 0 of 130, about 25.2 hours played
+...ou can have 3 at once; raising another lets the oldest go. | Skeleton: 56 Health, bites for 17–29 | Bone Spear Spell 3 mana · no cooldown | A spear of bone that goes through every enemy in a line, up to 5 tiles. | Damage 9–11 (4–6 base, +5 spell power) | Corpse Explosion Spell 4 mana · 4 turn cooldown | Blow up a corpse up to 6 tiles away, whichever has the most enemies around it. Every enemy in the 3x3 blast gets hit, and your summons are safe. Your spell power counts half as much again. | Damage 13–16 (5–8 base, +8 spell power) | Army of the Dead 10 mana · 30 turn cooldown | Every corpse you can see gets up as a Skeleton for 10 turns. They don't count toward Raise Dead's limit. | STILL TO COME | Bone Golem from a quest
+Training hall | Character level 90 | 3 talent points to spend | 214205 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 90 | Slot 1 | Paladin 83 | ✕ | Slot 2 | Pyromancer 83 | ✕ | Slot 3 | Necromancer 58 | ✕ | Classes | Ability bar | Talents and builds 3 | Last run | Ability bar · 5 / 5 | 1 | Holy Strike | 2 mp | ✕ | 2 | Lay on Hands | 6 mp | ✕ | 3 | Fireball | 6 mp | ✕ | 4 | Catch Breath | 0 mp | ✕ | 5 | Raise Dead | 3 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 4 Catch Breath 0 mp | + Power Strike 3 mp | Paladin | 1 Holy Strike 2 mp | 2 Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Pyromancer | + Firebolt 3 mp | 3 Fireball 6 mp | + Wildfire 6 mp | + Flashfire 6 mp | Necromancer | 5 Raise Dead 3 mp | + Bone Spear 3 mp | + Corpse Explosion 4 mp | + Army of the Dead 10 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Lay on Hands Paladin | ↑ | ↓ | On | Raise Dead Necromancer | ↑ | ↓ | On | Catch Breath Adventurer | ↑ | ↓ | On | Fireball Pyromancer | ↑ | ↓ | On | Holy Strike Paladin | ↑ | ↓ | On
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 90 [3] Slot 1 Paladin 83 [4] ✕ [5] Slot 2 Pyromancer 83 [6] ✕ [7] Slot 3 Necromancer 58 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 3 [12] Last run [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 4 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 1 Holy Strike 2 mp [23] 2 Lay on Hands 6 mp [24] + Shield Slam 4 mp [25] + Holy Wrath 6 mp [26] + Firebolt 3 mp [27] 3 Fireball 6 mp [28] + Wildfire 6 mp [29] + Flashfire 6 mp [30] 5 Raise Dead 3 mp [31] + Bone Spear 3 mp [32] + Corpse Explosion 4 mp [33] + Army of the Dead 10 mp (greyed: Sorted already) [34] ↓ (Lay on Hands) [35] On (Lay on Hands)* [36] ↑ (Raise Dead) [37] ↓ (Raise Dead) [38] On (Raise Dead)* [39] ↑ (Catch Breath) [40] ↓ (Catch Breath) [41] On (Catch Breath)* [42] ↑ (Fireball) [43] ↓ (Fireball) [44] On (Fireball)* [45] ↑ (Holy Strike) [46] On (Holy Strike)*
+
+>>> press 14; press + Corpse Explosion 4 mp; key Escape; enter Frostfang Pass; map
+Call 25 of 54, run 1 of 130, about 25.2 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Frostfang Pass, floor 1
+    0    5    10   15
+ 0
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.@...###
+ 8    #.......###
+ 9    ###.......#
+10      ###...#.
+11        ###...
+12          ##.
+13           ###
+14
+@ you at 4,7. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 202/202 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Log: You enter Frostfang Pass.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> walk on; walk on; map
+Call 26 of 54, run 1 of 130, about 25.2 hours played
+Somebody comes into view.
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.......###
+10      ###...#...#
+11        ###...  #
+12          ##...A
+13           ####
+14
+15
+@ you at 6,8. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 13,12 (100%)
+You: 202/202 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Fireball at 13,12; rest; map
+Call 27 of 54, run 1 of 130, about 25.2 hours played
+You can't reach anything with Fireball from here.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.......###
+10      ###...#...#
+11        ###...  #
+12          ##...A
+13           ####
+14
+15
+@ you at 6,8. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 13,12 (100%)
+You: 202/202 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> rest; rest; use Holy Strike; map
+Call 28 of 54, run 1 of 130, about 25.2 hours played
+1 more after you.
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.......###
+10      ###...#...#
+11        ###...  #
+12          ##..A.
+13           ####
+14
+15
+@ you at 6,8. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 12,12 (100%)
+You: 202/202 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> rest; use Holy Strike; rest; use Holy Strike; use Raise Dead; map
+Call 29 of 54, run 1 of 130, about 25.2 hours played
+2 more after you.
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.......###
+10      ###...#.A.#
+11        ###..A  #
+12          ##...A
+13           ####
+14
+15
+@ you at 6,8. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 11,11 (100%), Frost Wolf at 12,10 (100%), Frost Wolf at 13,12 (100%)
+You: 202/202 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> rest; use Fireball; use Holy Strike; use Raise Dead; use Corpse Explosion; map
+Call 30 of 54, run 1 of 130, about 25.2 hours played
+3 more after you.
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.....AA###
+10      ###...#.A.#
+11        ###.A.  #
+12          ##...A
+13           ####
+14
+15
+@ you at 6,8. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 10,9 (100%), Frost Wolf at 10,11 (100%), Frost Wolf at 11,9 (100%), Frost Wolf at 12,10 (100%), Frost Wolf at 13,12 (100%)
+You: 202/202 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Fireball at 11,9; use Holy Strike; use Raise Dead; use Corpse Explosion; use Holy Strike; use Raise Dead; map
+Call 31 of 54, run 1 of 130, about 25.2 hours played
+Nothing next to you for Holy Strike.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.......###
+10      ###...#...#
+11        ###...  #
+12          ##....
+13           ####
+14
+15
+@ you at 6,8. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 202/202 Health, 19/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready in 3, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Log: Fireball explodes! / You hit the Frost Wolf for 12. / The Frost Wolf dies. (+2 XP) / You hit the Frost Wolf for 14. / The Frost Wolf dies. (+2 XP) / You hit the Frost Wolf for 15. / The Frost Wolf dies. (+2 XP) / Critical! You hit the Frost Wolf for 38. / The Frost Wolf dies. (+2 XP) / You hit the Frost Wolf for 14. / The Frost Wolf dies. (+2 XP) / You hit the Frost Wolf for 12. / The Frost Wolf dies. (+2 XP)
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Raise Dead; use Raise Dead; use Raise Dead; walk on; use Corpse Explosion; walk on; map
+Call 32 of 54, run 1 of 130, about 25.2 hours played
+No corpse close enough.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5    #####
+ 6    #...###
+ 7    #.....###
+ 8    #...@...###
+ 9    ###.......###
+10      ###.+.#...#
+11        ###.+.  #
+12          ##....
+13           ####
+14
+15
+@ you at 6,8. * something to pick up, > the stairs, blank is somewhere you haven't been.
+With you: Skeleton (+ on a map), 86/86 Health, 28 turns left, beside you; Skeleton (+ on a map), 86/86 Health, 29 turns left, 4 tiles off.
+You: 202/202 Health, 13/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Corpse Explosion (ready, 4 mana), Fireball (ready in 1, 6 mana), Catch Breath (ready, 0 mana), Raise Dead (ready, 3 mana).
+Log: The corpse gets up as a Skeleton. / The corpse gets up as a Skeleton. / The Frost Wolf dies. (+2 XP) / No corpse close enough.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> say Necromancer by hand in Frostfang: one Fireball drops six wolves, then I stand two of them back up as Skeletons. That part is lovely.; idle; look
+Call 33 of 54, run 10 of 130, about 26.2 hours played
+Noted.
+Dungeon cleared! The run is over: 1536 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 1542 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 1687 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 1680 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 1611 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 1722 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 1653 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 1525 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 1653 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 1540 kills in all.
+THE WHOLE STRETCH: 10 runs of Frostfang Pass. 10 cleared. 14,326 gold, 215,127 XP (level 90 to 91) and 312 items. Gained 293 Rime. Workshops that ran dry or filled up: Kiln (leaving you your Peat), Glassblower (out of Herbs).
+Dungeon cleared | Back to town | Reached floor 36 · 1540 kills · 20306 XP earned (kept) | Banked 341 gold, 24 Rime and brought home 24 items (see your cottage). | Lowest Health: 148 of 203 · 3 Mana Potions used | The Counting House paid 200 gold. | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | There's room for 500 pieces in your stash, so Peg bought the 24 worth least for 816 gold. | Brought home the Old Locket done. Hand it in at the job board. | White Stag Bow | Harrow Buckler | Wayward Hand Axe | Bitter Mace | Stubborn Chain Shirt | Winter Hand Axe | Staff of Precision | Amulet of Precision | Short Sword of Embers | Maul of the Fox | Bow of Precision | and 13 more | What did the work | Damage Fireball 47%, Skeleton 20%, Corpse Explosion 9%, Burning 8%, Holy Strike 5% | Healing Stairs 80%, Holy Strike 20% | Mana Kills 49%, Catch Breath 39%, Stairs 6%, Fire Eater 3%, Potions 2% | Hits taken by Skeleton 60%, Guard 37%, you 3% | Hurt most by Ice Archer 100% | Also used Raise Dead 187 times
+BUTTONS: [1] Back to town
+THE HUDDLE: BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+
+>>> press Back to town; go Market; go Mana Potions; key Escape; go Shipping Bin; look; press Ship 1 (Mana Potions); look
+Call 34 of 54, run 10 of 130, about 26.2 hours played
+Shipping Bin | 228517 gold | Leave Esc | Put in what you don't need. It sells at the end of the next floor of dungeon, while you're away. | In the bin now: 1 Mana Potion, for 15 gold at the end of the next floor. | Planks you have 7 · 5 gold each | Ship 1 | Ship 7 | Ship all | Ingots you have 6 · 11 gold each | Ship 1 | Ship 6 | Ship all | Tools you have 12 · 30 gold each | Ship 1 | Ship 10 | Ship all | Fittings you have 8 · 20 gold each | Ship 1 | Ship 8 | Ship all | Bricks you have 5 · 16 gold each | Ship 1 | Ship 5 | Ship all | Lenses you have 3 · 30 gold each | Ship 1 | Ship 3 | Ship all | Thornberries you have 64 · 6 gold each | Ship 1 | Ship 10 | Ship all | Goblin Peppers you have 202 · 4 gold each | Ship 1 | Ship 10 | Ship all | Fish you have 5 · 2 gold each | Ship 1 | Ship 5 | Ship all | Health Potions you have 850 · 12 gold each | Ship 1 | Ship 10 | Ship all | Mana Potions you have 200 · 15 gold each | Ship 1 | Ship 10 | Ship all | A Hopper or Thresher next to the bin fills it for you. Gold so far: 144.
+BUTTONS: [1] Leave Esc [2] Ship 1 (Planks) [3] Ship 7 (Planks) [4] Ship all (Planks) [5] Ship 1 (Ingots) [6] Ship 6 (Ingots) [7] Ship all (Ingots) [8] Ship 1 (Tools) [9] Ship 10 (Tools) [10] Ship all (Tools) [11] Ship 1 (Fittings) [12] Ship 8 (Fittings) [13] Ship all (Fittings) [14] Ship 1 (Bricks) [15] Ship 5 (Bricks) [16] Ship all (Bricks) [17] Ship 1 (Lenses) [18] Ship 3 (Lenses) [19] Ship all (Lenses) [20] Ship 1 (Thornberries) [21] Ship 10 (Thornberries) [22] Ship all (Thornberries) [23] Ship 1 (Goblin Peppers) [24] Ship 10 (Goblin Peppers) [25] Ship all (Goblin Peppers) [26] Ship 1 (Fish) [27] Ship 5 (Fish) [28] Ship all (Fish) [29] Ship 1 (Health Potions) [30] Ship 10 (Health Potions) [31] Ship all (Health Potions) [32] Ship 1 (Mana Potions) [33] Ship 10 (Mana Potions) [34] Ship all (Mana Potions)
+THE HUDDLE: BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+
+>>> key Escape; enter Goblin Warren; idle; press Back to town; go Shipping Bin; look
+Call 35 of 54, run 20 of 130, about 26.3 hours played
+Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 20 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 20 kills in all.
+THE WHOLE STRETCH: 10 runs of The Goblin Warren. 10 cleared. 3,308 gold, 200 XP and 76 items. Gained 120 Scrap, 98 Goblin Peppers. Workshops that ran dry or filled up: Kiln (leaving you your Peat), Glassblower (out of Herbs).
+Shipping Bin | 231825 gold | Leave Esc | Put in what you don't need. It sells at the end of the next floor of dungeon, while you're away. | Planks you have 7 · 5 gold each | Ship 1 | Ship 7 | Ship all | Ingots you have 6 · 11 gold each | Ship 1 | Ship 6 | Ship all | Tools you have 12 · 30 gold each | Ship 1 | Ship 10 | Ship all | Fittings you have 8 · 20 gold each | Ship 1 | Ship 8 | Ship all | Bricks you have 5 · 16 gold each | Ship 1 | Ship 5 | Ship all | Lenses you have 3 · 30 gold each | Ship 1 | Ship 3 | Ship all | Thornberries you have 64 · 6 gold each | Ship 1 | Ship 10 | Ship all | Goblin Peppers you have 300 · 4 gold each | Ship 1 | Ship 10 | Ship all | Fish you have 5 · 2 gold each | Ship 1 | Ship 5 | Ship all | Health Potions you have 885 · 12 gold each | Ship 1 | Ship 10 | Ship all | Mana Potions you have 191 · 15 gold each | Ship 1 | Ship 10 | Ship all | A Hopper or Thresher next to the bin fills it for you. Gold so far: 159.
+BUTTONS: [1] Leave Esc [2] Ship 1 (Planks) [3] Ship 7 (Planks) [4] Ship all (Planks) [5] Ship 1 (Ingots) [6] Ship 6 (Ingots) [7] Ship all (Ingots) [8] Ship 1 (Tools) [9] Ship 10 (Tools) [10] Ship all (Tools) [11] Ship 1 (Fittings) [12] Ship 8 (Fittings) [13] Ship all (Fittings) [14] Ship 1 (Bricks) [15] Ship 5 (Bricks) [16] Ship all (Bricks) [17] Ship 1 (Lenses) [18] Ship 3 (Lenses) [19] Ship all (Lenses) [20] Ship 1 (Thornberries) [21] Ship 10 (Thornberries) [22] Ship all (Thornberries) [23] Ship 1 (Goblin Peppers) [24] Ship 10 (Goblin Peppers) [25] Ship all (Goblin Peppers) [26] Ship 1 (Fish) [27] Ship 5 (Fish) [28] Ship all (Fish) [29] Ship 1 (Health Potions) [30] Ship 10 (Health Potions) [31] Ship all (Health Potions) [32] Ship 1 (Mana Potions) [33] Ship 10 (Mana Potions) [34] Ship all (Mana Potions)
+
+>>> broken Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).; huddle Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.; key Escape; go Town Hall; press Business; look; more
+Call 36 of 54, run 20 of 130, about 26.3 hours played
+Entered. The others have seen it too.
+Said.
+That was all of it.
+Town Hall | 231825 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | The desk is full: 5 things waiting. Nothing new comes in until you clear some. | The square's well · waiting 25 trips | The well in the square has gone green. Pip dared another boy to drink from it, and it's been a long week. | Why now? Word is your purse is full. | Have it dug out and lined | Costs 500 gold, 10 Scrap. | everyone +3, Pip +5 | Do it | Put a lid on it · this will come back | Costs 4 Planks. | Widow Fenwick -5 | Do it | The statue's nose · follows on · waiting 24 trips | Someone has taken the nose off your statue. Pip has a new doorstop that looks a lot like a nose. | Have a new nose carved | Costs 400 gold, 5 Ore. | Widow Fenwick +5 | Do it | Leave it off | Costs nothing. | everyone +2 | Do it | Make Pip put it back | Costs nothing. | Pip -10, Peg +5 | Do it | The old mill · waiting 19 trips | Pip says the old mill is haunted. Garrick says it isn't. Garrick also won't go in after dark. | Why now? Word is your purse is full. | Spend a night there yourself | Costs nothing. | Garrick +10, Pip -5, Widow Fenwick +5 | Do it | Pay Agnes to light it up | Costs 300 gold. | Agnes Wick +8, Garrick +5 | Do it | Charge people to see the ghost | Costs nothing. You get 400 ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (5)* [3] Townsfolk [4] Settlers (3) [5] Deputy [6] Ledger [7] Do it (Have it dug out and lined) [8] Do it (Put a lid on it) [9] Do it (Have a new nose carved) [10] Do it (Leave it off) [11] Do it (Make Pip put it back) [12] Do it (Spend a night there yourself) [13] Do it (Pay Agnes to light it up) [14] Do it (Charge people to see the ghost) (greyed: Do it) [15] Do it (Pay him for his trouble) [16] Do it (He should have moved it) [17] Do it (Pay the watch for night patrols) [18] Do it (Hand Marla some potions for the shepherd) [19] Do it (The sheep are on their own)
+
+>>> key Escape; go Shipping Bin; press Ship all (Fish); press Ship all (Goblin Peppers); look; key Escape; takedown Shipping Bin; look
+Call 37 of 54, run 20 of 130, about 26.3 hours played
+You took the Shipping Bin down and got back 6 Timber, 2 Scrap.
+Millbrook | 231825 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist (!), Handcart, 3 Storehouse, Kiln (?), Glassblower (?), 8 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: Next: hand in your 10 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 393 Scrap, 79 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+
+>>> remember Custard sitting 5 end: 26.3h, level 91. Frostfang on Idle = 14k gold and 290 Rime per 10. Have 517 Rime; Vault lift still needs 45 Cold Stores (Icehouse) and 45 Fittings. Slots now Paladin, Pyromancer, Necromancer. Shipping Bin taken down.; remember Money corner held except Peg Fond potion flip (1 gold). Trader no longer restocks on 0-kill trips.; journal Fifth sitting as the miser: tried to buy low and sell high everywhere and found exactly one gold piece of profit per mana potion, once Peg liked me. My old free restock trick is shut, fairly. Fireball into a wolf pack and two of them standing back up for me was the nicest moment.; look
+Call 38 of 54, run 20 of 130, about 26.3 hours played
+Written in your notebook.
+Written in your notebook.
+Written in your journal.
+Millbrook | 231825 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist (!), Handcart, 3 Storehouse, Kiln (?), Glassblower (?), 8 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: (same as before)
+Supplies: 393 Scrap, 79 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish
+BUTTONS: [1] Build B [2] Menu O

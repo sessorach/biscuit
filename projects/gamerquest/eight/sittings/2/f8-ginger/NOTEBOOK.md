@@ -1,0 +1,5 @@
+- Game f8 (homebody, Ginger): lvl 24, Warrior/Mage/Priest, Warren/Briarwood/Greyvein/Thornwick cleared, fishing rod+hoe+trail map+forge+loot bucket built. Next: Underways (34+), Pyromancer quest.
+- Homebody next: tavern (20 Timber 10 Scrap 400g), pet house (20 Timber), Ridge Sheep Lane (25 Ore 20 Timber 800g), Showground, museum. Timber is from Briarwood and runs short.
+- Check the pond: fish land on trips home; Fisher challenge changes every few trips. Trader holds items for free.
+- Sitting 2 (homebody): lvl 57, Warrior/Mage/Priest slotted, Rogue+Druid earned but not tried, 33k gold, Signal bell on. Mid-way: Cinderdeep (Pyromancer), Sheep Lane level 2+ (3 slingers lose it, buy 3 more), 25 jobs to hand in, Sawmill out of Timber.
+- Next time: try Druid/Rogue, place 6 towers on Sheep Lane, spend gold on Trader crates (restocks after a floor-1 scroll), feed Sawmill for Planks.

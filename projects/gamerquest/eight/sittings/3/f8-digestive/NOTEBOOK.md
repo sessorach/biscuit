@@ -1,0 +1,6 @@
+- Sitting 1 contrarian: Idle built at 0.8 h; party Mage/Priest/Druid (Warrior benched), 5 talent points unspent, next spend them, check Druid on bar, then Underways (fell floor 13 of 15 at level 35) and Card den for Rogue (50 Heartwood, 10 Planks via Sawmill).
+- Greyvein gives about 10 Ore a run, Thornwick about 13 Heartwood; Forge brings the Pyromancer (quest in Cinderdeep).
+- Sitting 2: level 73, Druid/Rogue/Apothecary, 115k gold, Delve floor 175 on Idle. Only wall is Siege ladders (90 Planks, 36 Tools): would need several Sawmills, a Smelter and Toolworks. 12 talent points unspent. Takedown refunds the last price, no profit.
+- Next time: Ashen Bastion via gold-bought Sawmills, or call it done; Guild Hall classes want late dungeons.
+- Sitting 3: level 82, past ladders, Causeway and Stair irons; Bastion, Fen, Galecrown cleared. Next road is Sledge and furs (needs Glassblower for Lenses). Esotericist waits on a by-hand Galecrown clear, never the same ability twice running.
+- Handcart needs a second one for the Fitter and Kiln; Storehouse in front of each. Spend talent points before a new dungeon: 26 unspent lost me Galecrown once. Bank jobs, swap in a low class, then Hand in all.

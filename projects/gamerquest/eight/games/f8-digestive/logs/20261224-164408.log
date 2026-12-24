@@ -1,0 +1,304 @@
+
+>>> look
+Call 1 of 44, run 0 of 160, about 25.5 hours played
+Millbrook | Digestive | 210099 gold | Character level 92 | 5 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (!), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Kennel, Library, Chapel, Barracks
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Bram Oakes
+Your buildings: Sawmill (?), Herbalist (!), Smelter (?), Toolworks (?), 3 Handcart, 7 Storehouse, Fitter (?), Kiln (?), Glassblower (?), 8 Crop Plot (+), Icehouse (?), Crab Pot
+Bottom of the screen: Next: equip the better gear in your cottage (6 pieces, at the gear stand). Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. It'll take about 54 more Fish, from the town pond, or Crab Pots beside it. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 172 Scrap, 6 Timber, 30 Ore, 59 Heartwood, 8 Planks, 88 Contraband, 1071 Cinderstone, 191 Tools, 187 Steel, 28 Fittings, 50 Peat, 58 Bricks, 225 Stormglass, 219 Fire Salt, 320 Briar Mushrooms, 83 Cave Crabs, 3 Lenses, 1044 Rime, 15 Fish, 10 Vegetables
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go pond; fish 6; fish 6; fish 6; fish 6; fish 6; fish 6; look
+Call 2 of 44, run 0 of 160, about 25.5 hours played
+You catch a 0.4 lb Pond Perch. (+1 Fish) | You pull up an Old Boot. Someone wore it a long way before they lost it. | You catch a 2.6 lb Bronze Bream, your biggest yet. (+1 Fish) | You catch a 0.8 lb Pond Perch. (+1 Fish) | You pull up a Soggy Bounty Notice. The ink has run, but you can still make out the word REWARD. | You catch a 1.8 lb Silver Eel, your biggest yet. (+1 Fish)
+You catch a 1.4 lb Pond Perch. (+1 Fish) | You pull up an Old Boot. Someone wore it a long way before they lost it. | You pull up a Tin of Rusty Nails. Most of them are still nails. (+1 Scrap) | You pull up a Waterlogged Plank. Tobin would probably take it. (+1 Timber) | You pull up a Soggy Bounty Notice. The ink has run, but you can still make out the word REWARD. | You catch a 0.6 lb Pond Perch. (+1 Fish)
+You catch a 2.4 lb Bronze Bream. (+1 Fish) | You pull up an Old Boot. Someone wore it a long way before they lost it. | You catch a 0.8 lb Pond Perch. (+1 Fish) | You catch a 1.2 lb Pond Perch. (+1 Fish) | You pull up a Tin of Rusty Nails. Most of them are still nails. (+1 Scrap) | You catch a 1 lb Mill Roach. (+1 Fish)
+You catch a 17 lb Pike. (+6 Fish) | You catch a 0.8 lb Mill Roach. (+1 Fish) | You pull up a Waterlogged Plank. Tobin would probably take it. (+1 Timber) | You pull up a Tin of Rusty Nails. Most of them are still nails. (+1 Scrap) | You catch a 6.1 lb Pike. (+2 Fish) | Something odd on the line! You land The Mayor, 17 lb. A carp so old the town gave it a name and a vote. It's waiting in your creel at home.
+You catch a 1.1 lb Pond Perch. (+1 Fish) | You catch a 0.6 lb Pond Perch. (+1 Fish) | You catch a 0.7 lb Mill Roach. (+1 Fish) | You catch a 3.3 lb Silver Eel, your biggest yet. (+1 Fish) | You catch a 1.8 lb Bronze Bream. (+1 Fish) | You catch a 2.7 lb Silver Eel. (+1 Fish)
+You catch a 0.6 lb Mill Roach. (+1 Fish) | You catch a 1.9 lb Silver Eel. (+1 Fish) | You pull up a Kettle with a Frog in It. The frog was there first, and it lets you know. | You catch a 6.1 lb Fat Carp. (+2 Fish) | Something odd on the line! You land a Glass Eel, 1.9 lb. Mind your fingers. It's sharper than it looks. It's waiting in your creel at home. | You catch a 4.2 lb Silver Eel, your biggest yet. (+1 Fish)
+BANNER: Better bait - Fish bite about twice as fast, and you pull up less junk.
+BANNER: Rare catch: The Mayor - Sell it to the Fisher for 250 gold, or hang it on your wall.
+BANNER: A trophy wall - Mount rare fish on the wall in your cottage. Each one gives your runs a small bonus.
+BANNER: Rare catch: Glass Eel - Sell it to the Fisher for 200 gold, or hang it on your wall.
+Millbrook | Digestive | 210099 gold | Character level 92 | 5 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Fisher says: "Thirty fish. Time you had a wall. Hang the odd ones up in your cottage, and they'll bring you luck. Mostly."
+Message: You catch a 4.2 lb Silver Eel, your biggest yet. (+1 Fish)
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (!), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Bram Oakes
+Your buildings: Sawmill (?), Herbalist (!), Smelter (?), Toolworks (?), 3 Handcart, 7 Storehouse, Fitter (?), Kiln (?), Glassblower (?), 8 Crop Plot (+), Icehouse (?), Crab Pot
+Bottom of the screen: Next: equip the better gear in your cottage (6 pieces, at the gear stand). Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. It'll take about 23 more Fish, from the town pond, or Crab Pots beside it. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 176 Scrap, 8 Timber, 30 Ore, 59 Heartwood, 8 Planks, 88 Contraband, 1071 Cinderstone, 191 Tools, 187 Steel, 28 Fittings, 50 Peat, 58 Bricks, 225 Stormglass, 219 Fire Salt, 320 Briar Mushrooms, 83 Cave Crabs, 3 Lenses, 1044 Rime, 46 Fish, 10 Vegetables
+BUTTONS: [1] Build B [2] Menu O
+THE HUDDLE: BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+
+>>> go guild hall; press Engine; press Angler; press Learn the Angler; key Escape; go museum; go curator ottilie; press Fish; more
+Call 3 of 44, run 0 of 160, about 25.5 hours played
+That was all of it.
+BANNER: New class: Angler - Set it up at the training hall.
+Museum | 200099 gold | Leave Esc | Millbrook's museum: one long room and a lot of glass cases. Curator Ottilie keeps the list. | Fish 0/20 9 | Junk 0/9 5 | Beasts 50/57 | Relics 1/59 41 | Curios 13/38 | Feats 0/24 1 | Bundles 4/21 | Fish · 0 of 20 | Every fish and rare fish you've caught. A rare one costs you one from your creel; the common ones she has stuffed from your description. | Half full: +2% supplies · All of it: +2% supplies, +2% chance of magic or better gear more | Donate all 9 | Pond Perch | Ready to donate. Bites in the town pond. | Donate | Mill Roach | Ready to donate. Bites in the town pond. | Donate | Bronze Bream | Ready to donate. Bites in the town pond. | Donate | Fat Carp | Ready to donate. Bites in the town pond. | Donate | Silver Eel | Ready to donate. Bites in the town pond. | Donate | Pike | Ready to donate. Bites in the town pond. | Donate | Armoured Bream rare | Ready to donate. Bites in the town pond. | Donate | Glass Eel rare | Ready to donate. Bites in the town pond. | Donate | The Mayor rare | Ready to donate. Bites in the town pond. | Donate | ??? rare | Not caught yet. Bites in the town pond. | ??? rare | Not caught yet. Bites in the town pond. | ??? rare | Not caught yet. Bites in the town pond. | ??? rare | Not caught yet. Bites in the town pond, once the Fisher says so. | ??? | Not caught yet. Bites in Thornwick Grove. | ??? rare | Not caugh ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Fish 0/20 9* [3] Junk 0/9 5 [4] Beasts 50/57 [5] Relics 1/59 41 [6] Curios 13/38 [7] Feats 0/24 1 [8] Bundles 4/21 [9] Donate all 9 [10] Donate [11] Donate [12] Donate [13] Donate [14] Donate [15] Donate [16] Donate [17] Donate [18] Donate
+
+>>> key Escape; key Escape; go your cottage; look
+Call 4 of 44, run 0 of 160, about 25.5 hours played
+Millbrook | Digestive | 200099 gold | Character level 92 | 5 talent points to spend at the Training hall | Menu O | Save slots
+Message: Home. Your gear is on the stand by the back wall.
+You are inside. Things here: Bed, Mirror, Gear stand, Gear rack [not yours yet], Table, Loot bucket [not yours yet], Storage chest [not yours yet], Shelf, Creel and trophies, Switchboard [not yours yet], Stairs, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 176 Scrap, 8 Timber, 30 Ore, 59 Heartwood, 8 Planks, 88 Contraband, 1071 Cinderstone, 191 Tools, 117 Steel, 28 Fittings, 50 Peat, 58 Bricks, 225 Stormglass, 219 Fire Salt, 320 Briar Mushrooms, 83 Cave Crabs, 3 Lenses, 1044 Rime, 6 Fish, 10 Vegetables
+BUTTONS: [1] Menu O
+
+>>> go creel and trophies; more
+Call 5 of 44, run 0 of 160, about 25.5 hours played
+...t yet. Bites in Thornwick Grove. | ??? | Not caught yet. Bites in The Underways. | ??? rare | Not caught yet. Bites in The Underways. | ??? | Not caught yet. Bites in Sallow Fen. | ??? rare | Not caught yet. Bites in Sallow Fen. | ??? rare | Not caught yet. Bites in Sallow Fen. | Fill every wing and Ottilie has one last thing for you.
+Creel and trophies | 200099 gold | Leave Esc | Fish log | 34 fish and 16 pieces of junk so far, and 6 Fish in your supplies for the tavern. The Fisher has something for you at 60 fish. | Your rod: plain, for now. Tobin can improve it. When the float dips in the town pond, walk into it (or press Space) to strike for a bigger fish. | Bait | Worms | Briar Mushrooms · 320 | Cave Crabs · 83 | Free, and the fish expect them. Dungeon ingredients make better bait, once you have some. | Creel · 3 rare fish | Armoured Bream 3.5 lb · on the wall: 2% more often for elite packs | Sell for 200 gold Mount | The Mayor 17 lb · on the wall: +1% XP earned | Sell for 250 gold Mount | Glass Eel 1.9 lb · on the wall: +2% supplies | Sell for 200 gold Mount | Trophy wall · 0 of 3 | Nothing hanging yet. Rare fish from your creel go up here, and each one gives your runs a small bonus. | Fish | Pond Perch × 14 · best 1.4 lb | Small, striped and everywhere. | Mill Roach × 4 · best 1 lb | It lives under the mill wheel and has opinions about it. | Bronze Bream × 4 · best 2.6 lb | Flat, slimy and heavier than it looks. | Fat Carp × 1 · best 6.1 lb | The Fisher swears he's caught this one before. | Silver Eel × 6 · best 4.2 lb | You catch it, and then you spend a while catching it again. | Pike × 2 · best 17 lb | It has more teeth than a goblin, and better manners. | Not caught yet · bites in Thornwick Grove  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Worms* [3] Briar Mushrooms · 320 [4] Cave Crabs · 83 [5] Sell for 200 gold (Armoured Bream) [6] Mount (Armoured Bream) [7] Sell for 250 gold (The Mayor) [8] Mount (The Mayor) [9] Sell for 200 gold (Glass Eel) [10] Mount (Glass Eel)
+
+>>> press 8; press 6; press 9; more
+Call 6 of 44, run 0 of 160, about 25.5 hours played
+...| Not caught yet · bites in The Underways | Not caught yet · bites in Sallow Fen | Rare fish | A rare fish you haven't caught | A rare fish you haven't caught | Armoured Bream × 1 · best 3.5 lb | It's wearing a goblin helmet, and nobody knows how it got it on. | Glass Eel × 1 · best 1.9 lb | Mind your fingers. It's sharper than it looks. | The Mayor × 1 · best 17 lb | A carp so old the town gave it a name and a vote. | A rare fish you haven't caught | A rare fish you haven't caught · bites in Thornwick Grove | A rare fish you haven't caught · bites in The Underways | A rare fish you haven't caught · bites in Sallow Fen | A rare fish you haven't caught · bites in Sallow Fen | Junk | Old Boot × 4 | Someone wore it a long way before they lost it. | Not caught yet | Soggy Bounty Notice × 3 | The ink has run, but you can still make out the word REWARD. | Waterlogged Plank × 3 | Tobin would probably take it. | Tin of Rusty Nails × 5 | Most of them are still nails. | Kettle with a Frog in It × 1 | The frog was there first, and it lets you know. | Not caught yet · bites in Thornwick Grove | Not caught yet · bites in The Underways | Not caught yet · bites in Sallow Fen
+Creel and trophies | 200299 gold | Leave Esc | Fish log | 34 fish and 16 pieces of junk so far, and 6 Fish in your supplies for the tavern. The Fisher has something for you at 60 fish. | Your rod: plain, for now. Tobin can improve it. When the float dips in the town pond, walk into it (or press Space) to strike for a bigger fish. | Bait | Worms | Briar Mushrooms · 320 | Cave Crabs · 83 | Free, and the fish expect them. Dungeon ingredients make better bait, once you have some. | Creel · 0 rare fish | Empty. Now and then something odd bites, and it comes home in here. | Trophy wall · 2 of 3 | The Mayor | 17 lb | +1% XP earned | Take down | Armoured Bream | 3.5 lb | 2% more often for elite packs | Take down | Fish | Pond Perch × 14 · best 1.4 lb | Small, striped and everywhere. | Mill Roach × 4 · best 1 lb | It lives under the mill wheel and has opinions about it. | Bronze Bream × 4 · best 2.6 lb | Flat, slimy and heavier than it looks. | Fat Carp × 1 · best 6.1 lb | The Fisher swears he's caught this one before. | Silver Eel × 6 · best 4.2 lb | You catch it, and then you spend a while catching it again. | Pike × 2 · best 17 lb | It has more teeth than a goblin, and better manners. | Not caught yet · bites in Thornwick Grove | Not caught yet · bites in The Underways | Not caught yet · bites in Sallow Fen | Rare fish | A rare fish you haven't caught | A rare fish you haven't caught ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Worms* [3] Briar Mushrooms · 320 [4] Cave Crabs · 83 [5] Take down [6] Take down
+
+>>> key Escape; key Escape; go museum; go curator ottilie; press Fish; press Donate all; more
+Call 7 of 44, run 0 of 160, about 25.5 hours played
+... | Armoured Bream × 1 · best 3.5 lb | It's wearing a goblin helmet, and nobody knows how it got it on. | Glass Eel × 1 · best 1.9 lb | Mind your fingers. It's sharper than it looks. | The Mayor × 1 · best 17 lb | A carp so old the town gave it a name and a vote. | A rare fish you haven't caught | A rare fish you haven't caught · bites in Thornwick Grove | A rare fish you haven't caught · bites in The Underways | A rare fish you haven't caught · bites in Sallow Fen | A rare fish you haven't caught · bites in Sallow Fen | Junk | Old Boot × 4 | Someone wore it a long way before they lost it. | Not caught yet | Soggy Bounty Notice × 3 | The ink has run, but you can still make out the word REWARD. | Waterlogged Plank × 3 | Tobin would probably take it. | Tin of Rusty Nails × 5 | Most of them are still nails. | Kettle with a Frog in It × 1 | The frog was there first, and it lets you know. | Not caught yet · bites in Thornwick Grove | Not caught yet · bites in The Underways | Not caught yet · bites in Sallow Fen | The Fisher gives you 200 gold for it.
+BANNER: Bundle done: Pond life - Ottilie pays 400 gold, 30 Fish.
+Museum | 200699 gold | Leave Esc | Millbrook's museum: one long room and a lot of glass cases. Curator Ottilie keeps the list. | Fish 6/20 | Junk 0/9 5 | Beasts 50/57 | Relics 1/59 41 | Curios 13/38 1 | Feats 0/24 1 | Bundles 5/21 | Fish · 6 of 20 | Every fish and rare fish you've caught. A rare one costs you one from your creel; the common ones she has stuffed from your description. | Half full: +2% supplies · All of it: +2% supplies, +2% chance of magic or better gear more | ??? rare | Not caught yet. Bites in the town pond. | ??? rare | Not caught yet. Bites in the town pond. | Armoured Bream rare | Bring one in your creel. Bites in the town pond. | Glass Eel rare | Bring one in your creel. Bites in the town pond. | The Mayor rare | Bring one in your creel. Bites in the town pond. | ??? rare | Not caught yet. Bites in the town pond. | ??? rare | Not caught yet. Bites in the town pond, once the Fisher says so. | ??? | Not caught yet. Bites in Thornwick Grove. | ??? rare | Not caught yet. Bites in Thornwick Grove. | ??? | Not caught yet. Bites in The Underways. | ??? rare | Not caught yet. Bites in The Underways. | ??? | Not caught yet. Bites in Sallow Fen. | ??? rare | Not caught yet. Bites in Sallow Fen. | ??? rare | Not caught yet. Bites in Sallow Fen. | IN THE CASES | Pond Perch | On display. Bites in the town pond. | Mill Roach | On display. Bites in the town pond. | Bron ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Fish 6/20* [3] Junk 0/9 5 [4] Beasts 50/57 [5] Relics 1/59 41 [6] Curios 13/38 1 [7] Feats 0/24 1 [8] Bundles 5/21
+
+>>> key Escape; key Escape; go training hall; press 4; press Engine; more
+Call 8 of 44, run 0 of 160, about 25.5 hours played
+...ze Bream | On display. Bites in the town pond. | Fat Carp | On display. Bites in the town pond. | Silver Eel | On display. Bites in the town pond. | Pike | On display. Bites in the town pond. | Fill every wing and Ottilie has one last thing for you. | Ottilie labels 6 new cases and looks very pleased.
+Training hall | Character level 92 | 16 talent points to spend | 200699 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 92 | Slot 1 | Mason 82 | ✕ | Slot 2 | Apothecary 83 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 2 | Talents and builds 16 | Classes | Adventurer 92POINTS3 FOR YOUR BAR | always | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 58 | Rogue 76 | Angler 1 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Put Necromancer in slot 3 | Necromancer 85 Damage | 40,414 of 74,977 XP | Turns every fight into a bigger one, on your side. Needs things to die first, so bring a class that kills them. | Passive: Enemies that die within 4 tiles of you leave a corpse for 25 turns, for your abilities to raise or blow up. | Stat growth | +2 spell power · next point at level 86 | +2 mana · next point at level 91 | Raise Dead 3 mana · no cooldown | Raise a Skeleton from a corpse up to 5 tiles away. It fights beside you for 30 turns, or until it dies. You can have 3 at once; raising another lets the oldest go. | Bone Spear Spell 3 mana · no cooldown | A spear of bone th ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 92 [3] Slot 1 Mason 82 [4] ✕ [5] Slot 2 Apothecary 83 [6] ✕ [7] Classes* [8] Ability bar 2 [9] Talents and builds 16 [10] Adventurer 92POINTS3 FOR YOUR BAR always [11] Engine* [12] Damage [13] Resilient [14] Utility [15] Warrior 58 [16] Rogue 76 [17] Angler 1 [18] Put Necromancer in slot 3
+THE HUDDLE: BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+
+>>> press 6; press Angler 1; press Put Angler in slot 2; press Damage; press Pyromancer 62; more
+Call 9 of 44, run 0 of 160, about 25.5 hours played
+...at goes through every enemy in a line, up to 5 tiles. | Damage 4–6, plus your spell power | Corpse Explosion Spell 4 mana · 4 turn cooldown | Blow up a corpse up to 6 tiles away, whichever has the most enemies around it. Every enemy in the 3x3 blast gets hit, and your summons are safe. Your spell power counts half as much again. | Damage 5–8, plus your spell power | Army of the Dead 10 mana · 30 turn cooldown | Every corpse you can see gets up as a Skeleton for 10 turns. They don't count toward Raise Dead's limit. | STILL TO COME | Bone Golem from a quest
+Training hall | Character level 92 | 31 talent points to spend | 200699 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 92 | Slot 1 | Mason 82 | ✕ | Slot 2 | Angler 1 | ✕ | Slot 3 | Empty. Pick a class from the list to fill it. | Classes | Ability bar 2 | Talents and builds 31 | Classes | Adventurer 92POINTS3 FOR YOUR BAR | always | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 62 | Mage 44 | Necromancer 85 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Put Pyromancer in slot 3 | Pyromancer 62 Damage | 3,722 of 8,373 XP | It'll catch up. The XP it takes your Mason to go up one level would take the Pyromancer to level 67. | Sets things on fire, ideally several at once. Spends more mana doing it than anyone else. | Passive: Your hits do 10% more damage to Burning enemies. | Stat growth | +1 spell power · next point at level 73 | +0% crit per level (+1.7% for you) | Firebolt Spell 3 mana · no cooldown | Hit an enemy up to 6 tiles away and set it Burning for 2 damage a turn over 3 turns. | Damage 3–5, plus your spell power · Burning 2 a turn for 3 turns | Fireball Spell 6 mana · 3 turn cooldown | ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 92 [3] Slot 1 Mason 82 [4] ✕ [5] Slot 2 Angler 1 [6] ✕ [7] Classes* [8] Ability bar 2 [9] Talents and builds 31 [10] Adventurer 92POINTS3 FOR YOUR BAR always [11] Engine [12] Damage* [13] Resilient [14] Utility [15] Pyromancer 62* [16] Mage 44 [17] Necromancer 85 [18] Put Pyromancer in slot 3
+THE HUDDLE: Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+
+>>> press 18; press Talents and builds; more
+Call 10 of 44, run 0 of 160, about 25.5 hours played
+... Goes off on an enemy up to 6 tiles away. Everything in the 3x3 blast gets hit and starts Burning. Your spell power counts half as much again. | Damage 4–7, plus your spell power · Burning 2 a turn for 3 turns | Wildfire 6 mana · 6 turn cooldown | Every Burning enemy you can see takes twice its remaining Burn damage at once, and then the fire jumps to whatever's standing next to it, Burning for 2 a turn. | Flashfire Spell 6 mana · 8 turn cooldown | Fire bursts out of you. Every enemy you can see within 2 tiles takes a hit and starts Burning for 3 a turn over 3 turns. Your spell power counts half as much again. | Damage 5–8, plus your spell power · Burning 3 a turn for 3 turns | STILL TO COME | Firestorm Spell from a quest
+Training hall | Character level 92 | 31 talent points to spend | 200699 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 92 | Slot 1 | Mason 82 | ✕ | Slot 2 | Angler 1 | ✕ | Slot 3 | Pyromancer 62 | ✕ | Classes | Ability bar | Talents and builds 31 | Talents · 31 of 31 points left | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Angler POINTS | Pyromancer POINTS | Pyromancer tree · 0 points | Tier 1 | Kindling | 0 / 3 | Firebolt's Burn does 1 more damage a turn per rank. | + | − | Hot Hands | 0 / 3 | Your weapon hits set enemies Burning for 1 a turn per rank. | + | − | Tier 2 | Spend 3 more points above | Pyre | 0 / 3 | Your hits do 5% more damage to Burning enemies per rank. | + | − | Slow Burn | 0 / 3 | Firebolt Burns 1 turn longer per rank. | + | − | Bigger Boom | Milestone | Fireball's blast grows to 5x5. | Free once tier 2 opens. | Tier 3 | Spend 6 more points above | Searing | 0 / 3 | Firebolt does 1 more damage per rank. | + | − | Heat Shield | 0 / 3 | Anything that hits you in melee starts Burning for 1 a turn per rank. | + | − | Fuel | Milestone  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 92 [3] Slot 1 Mason 82 [4] ✕ [5] Slot 2 Angler 1 [6] ✕ [7] Slot 3 Pyromancer 62 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 31* [12] Adventurer POINTS [13] Mason POINTS [14] Angler POINTS [15] Pyromancer POINTS* [16] + (Kindling) [17] + (Hot Hands) [18] Build name [19] Save
+
+>>> press 16; press 16; press 16; press 17; press 17; press 17; press Mason POINTS; more
+Call 11 of 44, run 0 of 160, about 25.5 hours played
+...| Gain 2 mana whenever a Burning enemy dies. | Free once tier 3 opens. | Tier 4 | Spend 9 more points above | Spreading Flame | 0 / 3 | Fire that Wildfire spreads Burns 1 harder per rank. | + | − | Combustion | 0 / 3 | Fireball does 1 more damage per rank. | + | − | Fire Eater | Milestone | At the end of each turn, gain 1 mana for every Burning enemy within 3 tiles of you. | Free once tier 4 opens. | Tier 5 | Spend 12 more points above | Ember Soul | 0 / 3 | +4 max mana per rank. | + | − | Kindled Mind | 0 / 3 | +1 spell power per rank. | + | − | Firebrand | Milestone | Every ability that hits an enemy also sets it Burning for 2 a turn, from any class. | Free once tier 5 opens. | Tier 6 | Spend 15 more points above, and Pyromancer level 75 | Ashen Skin | 0 / 3 | +4 max Health per rank. | + | − | Stoked | 0 / 3 | Wildfire costs 1 less mana per rank. | + | − | Conflagration | Milestone | Fire that Wildfire spreads Burns 2 turns longer. | Free once tier 6 opens. | Tier 7 | Spend 18 more points above, and Pyromancer level 100, and the Pyromancer's capstone trial | Living Flame | Milestone | Capstone. When a Burning enemy dies, its fire jumps to everything next to it, and your hits do 15% more damage to Burning enemies. | Free once tier 7 opens. | Builds | No builds yet. Save one and your classes, talents and ability bar are kept under a name, so you can switch back in one click. | Save
+Training hall | Character level 92 | 25 talent points to spend | 200699 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 92 | Slot 1 | Mason 82 | ✕ | Slot 2 | Angler 1 | ✕ | Slot 3 | Pyromancer 62 | ✕ | Classes | Ability bar | Talents and builds 25 | Talents · 25 of 31 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Mason POINTS | Angler POINTS | Pyromancer POINTS | Mason tree · 0 points | Tier 1 | Heavier Bricks | 0 / 3 | Brick hits 10% harder per rank. | + | − | Hard Hat | 0 / 3 | +1 armor per rank. | + | − | Tier 2 | Spend 3 more points above | Thick Mortar | 0 / 3 | Mortar puts up another 1% of your max Health per rank. | + | − | Stout Boots | 0 / 3 | +4 max Health per rank. | + | − | Foundations | Milestone | You start every floor with Guard worth 15% of your max Health. | Free once tier 2 opens. | Tier 3 | Spend 6 more points above | Quick-setting | 0 / 2 | Mortar recharges 1 turn faster per rank. | + | − | Tea Break | 0 / 4 | +2 max mana per rank. | + | − | Good Stone | Milestone | All the Guard you get is worth 25% more. | Free once tier 3 ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 92 [3] Slot 1 Mason 82 [4] ✕ [5] Slot 2 Angler 1 [6] ✕ [7] Slot 3 Pyromancer 62 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 25* [12] Reset all [13] Adventurer POINTS [14] Mason POINTS* [15] Angler POINTS [16] Pyromancer POINTS [17] + (Heavier Bricks) [18] + (Hard Hat) [19] Build name [20] Save
+
+>>> press Ability bar; more
+Call 12 of 44, run 0 of 160, about 25.5 hours played
+... opens. | Tier 4 | Spend 9 more points above | Scaffolding | 0 / 2 | Buttress puts up 1 more block per rank. | + | − | Trowel Arm | 0 / 4 | +1 weapon damage and +1 spell power per rank. | + | − | Falling Masonry | Milestone | When your Guard's knocked down, everything next to you is dazed for 2 turns. Once every 8 turns. | Free once tier 4 opens. | Tier 5 | Spend 12 more points above | Demolition | 0 / 3 | Bring the House Down does 15% more of your Guard per rank. | + | − | Bedrock | 0 / 3 | +4 max Health per rank. | + | − | Snug | Milestone | While you've got any Guard, you heal 1% of your max Health a turn. | Free once tier 5 opens. | Tier 6 | Spend 15 more points above | Taller Walls | 0 / 3 | Your Guard piles up another 2% of your max Health per rank. | + | − | Stonework | 0 / 3 | +1 armor per rank. | + | − | Rough Edges | Milestone | Half of what your Guard soaks up goes back to whoever hit you, if they're next to you. | Free once tier 6 opens. | Tier 7 | Spend 18 more points above, and Mason level 100, and the Mason's capstone trial | Load-bearing | Milestone | Capstone. Once a floor, a hit that should have finished you leaves you on 1 Health, behind a full wall of Guard. | Free once tier 7 opens. | Builds | No builds yet. Save one and your classes, talents and ability bar are kept under a name, so you can switch back in one click. | Save | That opens a new tier, and Fuel comes free with it: Gain 2 mana whenever a Burning enemy dies.
+Training hall | Character level 92 | 25 talent points to spend | 200699 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 92 | Slot 1 | Mason 82 | ✕ | Slot 2 | Angler 1 | ✕ | Slot 3 | Pyromancer 62 | ✕ | Classes | Ability bar | Talents and builds 25 | Ability bar · 5 / 5 | 1 | Brick | 2 mp | ✕ | 2 | Cast | 2 mp | ✕ | 3 | Firebolt | 3 mp | ✕ | 4 | Fireball | 6 mp | ✕ | 5 | Catch Breath | 0 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 5 Catch Breath 0 mp | + Power Strike 3 mp | Mason | 1 Brick 2 mp | + Mortar 4 mp | + Buttress 5 mp | + Bring the House Down 6 mp | Angler | 2 Cast 2 mp | Pyromancer | 3 Firebolt 3 mp | 4 Fireball 6 mp | + Wildfire 6 mp | + Flashfire 6 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sort it for me | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Fireball Pyromancer | When: Always | ↑ | ↓ | On | Brick Mason | When: Always | ↑ | ↓ | On | Cast Angler | When: Always | ↑ | ↓ | On | Firebolt Pyromancer | When: Always | ↑ | ↓ | On | That opens a new tier, and Fuel comes free with it:  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 92 [3] Slot 1 Mason 82 [4] ✕ [5] Slot 2 Angler 1 [6] ✕ [7] Slot 3 Pyromancer 62 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 25 [12] ✕ [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] 5 Catch Breath 0 mp [20] + Power Strike 3 mp [21] 1 Brick 2 mp [22] + Mortar 4 mp [23] + Buttress 5 mp [24] + Bring the House Down 6 mp [25] 2 Cast 2 mp [26] 3 Firebolt 3 mp [27] 4 Fireball 6 mp [28] + Wildfire 6 mp [29] + Flashfire 6 mp [30] Sort it for me [31] When: Once you need the mana (Catch Breath) [32] ↓ (Catch Breath) [33] On (Catch Breath)* [34] When: Always (Fireball) [35] ↑ (Fireball) [36] ↓ (Fireball) [37] On (Fireball)* [38] When: Always (Brick) [39] ↑ (Brick) [40] ↓ (Brick) [41] On (Brick)* [42] When: Always (Cast) [43] ↑ (Cast) [44] ↓ (Cast) [45] On (Cast)* [46] When: Always (Firebolt) [47] ↑ (Firebolt) [48] On (Firebolt)*
+
+>>> key Escape; enter Frostfang Pass; map
+Call 13 of 44, run 1 of 160, about 25.5 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Frostfang Pass, floor 1
+    0    5    10   15
+ 1
+ 2
+ 3
+ 4
+ 5
+ 6    #####
+ 7    #...##
+ 8    #.@..#
+ 9    #....##
+10    ##....##
+11     ##....##
+12      ##....
+13       #....#
+14       ##....
+15        ####
+@ you at 4,8. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 165/165 Health, 28/28 mana. Your bar: Brick (ready, 2 mana), Cast (ready, 2 mana), Firebolt (ready, 3 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana).
+Log: You enter Frostfang Pass. You beat the war drum, and something deep inside answers.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> walk on; map
+Call 14 of 44, run 1 of 160, about 25.5 hours played
+Somebody comes into view.
+Frostfang Pass, floor 1
+    5    10   15   20   25
+ 9  ..##           ###
+10  ...##         ##AA
+11  ....####      #AAA
+12  #......#     ##AA..
+13  #....#.###  ##....
+14  ##.......####...#..#
+15   ####..#..##........
+16      #......@......##
+17      #.......#.....#
+18      ###.........###
+19        #......####
+20        #......#
+21        ########
+22
+23
+@ you at 16,16. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 20,12 (100%), Frost Wolf at 20,11 (100%), Frost Wolf at 21,11 (100%), Frost Wolf at 21,12 (100%), Frost Wolf at 21,10 (100%), Frost Wolf at 22,10 (100%), Frost Wolf at 22,11 (100%)
+You: 165/165 Health, 28/28 mana. Your bar: Brick (ready, 2 mana), Cast (ready, 2 mana), Firebolt (ready, 3 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana).
+Log: You pick up 1 gold. / You pick up 1 gold.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Fireball at 21,11; use Cast; use Brick; map
+Call 15 of 44, run 1 of 160, about 25.5 hours played
+8 more after you.
+Frostfang Pass, floor 1
+    5    10   15   20   25
+ 9  ..##           ###
+10  ...##         ##.A
+11  ....####      #AAA
+12  #......#     ##.AAA
+13  #....#.###  ##A...
+14  ##.......####...#..#
+15   ####..#..##........
+16      #......@......##
+17      #.......#.....#
+18      ###.........###
+19        #......####
+20        #......#
+21        ########
+22
+23
+@ you at 16,16. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 19,13 (4%), Frost Wolf at 20,11 (4%), Frost Wolf at 21,11 (16%), Frost Wolf at 21,12 (16%), Frost Wolf at 22,11 (8%), Frost Wolf at 22,10 (4%), Frost Wolf at 22,12 (8%), Frost Wolf at 23,12 (100%)
+You: 165/165 Health, 26/28 mana, 5 Guard. Your bar: Brick (ready, 2 mana), Cast (ready, 2 mana), Firebolt (ready, 3 mana), Fireball (ready in 3, 6 mana), Catch Breath (ready, 0 mana).
+Log: You hit the Frost Wolf for 19. / You hit the Frost Wolf for 20. / You hit the Frost Wolf for 19. / Critical! You hit the Frost Wolf for 36. / The Frost Wolf dies. (+1 XP) / You hit the Frost Wolf for 16. / You hit the Frost Wolf for 16. / You hit the Frost Wolf for 18. / You hit the Frost Wolf for 19. / You hit the Frost Wolf for 18. / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP)
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Cast; use Brick; use Firebolt; walk on; map
+Call 16 of 44, run 1 of 160, about 25.5 hours played
+2 more after you.
+Frostfang Pass, floor 1
+    5    10   15   20   25
+ 9  ..##           ###
+10  ...##         ##.A
+11  ....####      #..A
+12  #......#     ##....
+13  #....#.###  ##...A
+14  ##.......####...#..#
+15   ####..#..##........
+16      #......@......##
+17      #.......#.....#
+18      ###.........###
+19        #......####
+20        #......#
+21        ########
+22
+23
+@ you at 16,16. a Frost Wolf. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Frost Wolf at 22,11 (100%), Frost Wolf at 22,10 (100%), Frost Wolf at 22,13 (100%)
+You: 165/165 Health, 28/28 mana, 10 Guard. Your bar: Brick (ready, 2 mana), Cast (ready in 2, 2 mana), Firebolt (ready, 3 mana), Fireball (ready in 2, 6 mana), Catch Breath (ready, 0 mana).
+Log: Critical! You hit the Frost Wolf for 84. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP)
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> fight; key Enter; map; use Cast; use Fireball; fight; key Enter; fight; key Enter; fight; key Enter; look
+Call 17 of 44, run 1 of 160, about 25.5 hours played
+Floor explored, 34 kills. You stand on the stairs (key Enter uses it).
+You can't reach anything with Cast from here.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Frostfang Pass, floor 2
+    0    5    10   15
+ 5
+ 6
+ 7
+ 8
+ 9
+10    #####
+11    #...##
+12    #.@..#
+13    #.......  #
+14    ##...#.#...
+15     ###..
+16       #....
+17       ##....
+18        ##...
+19         #####
+@ you at 4,12. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 165/165 Health, 27/28 mana, 65 Guard. Your bar: Brick (ready, 2 mana), Cast (ready, 2 mana), Firebolt (ready, 3 mana), Fireball (ready, 6 mana), Catch Breath (ready, 0 mana).
+Log: The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / You hit the Harpy for 36. / The Harpy dies. (+4 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+1 XP) / You pick up 1 gold. / Stairs down. Press Enter to take them. / Floor 2. You catch your breath.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; look
+Call 18 of 44, run 1 of 160, about 25.6 hours played
+Floor explored, 50 kills. You stand on the stairs (key Enter uses it). Gear found: Border Chain Shirt.
+Floor explored, 44 kills. You stand on the stairs (key Enter uses it). Gear found: Staff.
+Floor explored, 50 kills. You stand on the stairs (key Enter uses it).
+Floor explored, 50 kills. You stand on the stairs (key Enter uses it). Gear found: Buckler.
+Floor explored, 50 kills. You stand on the stairs (key Enter uses it). Gear found: Buckler, Dusk Maul.
+Floor explored, 38 kills. You stand on the stairs (key Enter uses it).
+Guard 55 | Health 165 / 165 | Mana 28 / 28 | Frostfang Pass Hard · floor 8 / 36 | Menu O
+No enemies in sight.
+Log: The Frost Wolf burns up. / The Frost Wolf dies. (+2 XP) / You hit the Frost Wolf for 53. / The Frost Wolf dies. (+2 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+2 XP) / The Frost Wolf burns up. / The Frost Wolf dies. (+2 XP) / Angler reaches level 3! / The Frost Wolf burns up. / The Frost Wolf dies. (+2 XP) / You pick up 1 gold. / Stairs down. Press Enter to take them. / Floor 8. You catch your breath.
+Objectives: Objectives ▾ J | Undiscovered
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Brick 2 mp [12] 2 Cast 2 mp [13] 3 Firebolt 3 mp [14] 4 Fireball 6 mp [15] 5 Catch Breath 0 mp [16] H 4 [17] M 2 [18] T 1 [19] B Bag 5 [20] Spc Wait (greyed: Enter Use)
+
+>>> idle; look
+Call 19 of 44, run 6 of 160, about 26.2 hours played
+Dungeon cleared! The run is over: 1562 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 1637 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 1716 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 1640 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 1570 kills in all.
+Repeat sends you straight back in (run 6). You fell on floor 35 of 36 (A Snow Troll got you), so the run is over: 1576 kills in all.
+THE WHOLE STRETCH: 6 runs of Frostfang Pass. 5 cleared, fell once. 9,203 gold, 93,078 XP and 157 items. Gained 195 Rime, 24 Cold Stores, 22 Fittings, 10 Tools. Used 36 Fish, 22 Steel, 19 Ore, 8 Timber, 8 Planks. Workshops that ran dry or filled up: Sawmill (out of Timber), Smelter (out of Timber), Toolworks (out of Ingots), Fitter (out of Ingots), Kiln (leaving you your Peat), Glassblower (out of Herbs), Icehouse (out of Fish).
+You fell | Back to town | A Snow Troll got you | On floor 35 of 36 | Kept 7,903 experience and 610 of 1,221 gold | Kept your best find: Stubborn Maul | Lost everything else you found | 4 pieces of town business waiting at the town hall. | Hilde pinned something new on the notice board. | There's room for 500 pieces in your stash, so Peg bought the 1 worth least for 41 gold. | Opened the Forgotten Footlocker done. Hand it in at the job board. | What did the work | Damage Fireball 66%, Burning 16%, Cast 8%, Brick 6%, Firebolt 2% | Healing Shepherd's Bell 47%, Potions 37%, Stairs 15% | Mana Kills 69%, Catch Breath 19%, On the Hook 9%, Stairs 2% | Hits taken by Guard 65%, you 35% | Hurt most by Ice Archer 73%, Snow Troll 25%, Harpy 2%
+BUTTONS: [1] Back to town
+THE HUDDLE: Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+
+>>> press Back to town; go town hall; press Business; more
+Call 20 of 44, run 6 of 160, about 26.2 hours played
+That was all of it.
+Town Hall | 209902 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (4) | Townsfolk | Settlers (3) | Deputy | Ledger | More business turns up in 1 trip home. It waits here until you deal with it. | Hilde's cat, again · follows on · waiting 140 trips | Hilde's cat is missing again. Pip has already asked whether the reward still stands. | Put up the reward again · this will come back | Costs 150 gold. | Pip +5, Hilde +5 | Do it | Ask Pip where the cat is | Costs nothing. | Pip -10, Hilde +5 | Do it | Let Hilde look herself | Costs nothing. | Hilde -5, Garrick -5 | Do it | The tavern lamps · waiting 134 trips | Agnes says Hilde owes her for a year of lamp oil. Hilde says the oil was watered down. They both want you to say they're right. | Why now? Word is your purse is full. | Side with Agnes | Costs nothing. | Agnes Wick +12, Hilde -10 | Do it | Side with Hilde | Costs nothing. | Hilde +12, Agnes Wick -10 | Do it | Pay the bill yourself | Costs 600 gold. | Agnes Wick +6, Hilde +6 | Do it | Hilde's cat · waiting 5 trips | Hilde's cat has gone missing, and Pip swears it wasn't him this time. | Why now? Word is your purse is full. | Put up a reward · this will come back | Costs 150 gold. | Hilde +10, Pip +10 | Do it | Cats come back | Costs nothing. | Hilde -5 | Do it | The county wants its due ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (4)* [3] Townsfolk [4] Settlers (3) [5] Deputy [6] Ledger [7] Do it (Put up the reward again) [8] Do it (Ask Pip where the cat is) [9] Do it (Let Hilde look herself) [10] Do it (Side with Agnes) [11] Do it (Side with Hilde) [12] Do it (Pay the bill yourself) [13] Do it (Put up a reward) [14] Do it (Cats come back) [15] Do it (Pay the dues) (greyed: Do it) [16] Do it (Write back saying you never got it)
+
+>>> press 11; press Townsfolk; more; more
+Call 21 of 44, run 6 of 160, about 26.2 hours played
+... · waiting 2 trips | A letter from the county says Millbrook hasn't paid its dues in eleven years. It's very politely worded, which is worse. | Why now? Word is your purse is full. | Pay the dues | Costs 1250 gold. | Guard Captain +5, Widow Fenwick +5 | Do it | Pay in fish | Costs 20 Fish. | Fisher -5, Widow Fenwick +5 | Do it | Write back saying you never got it | Costs nothing. | Widow Fenwick -5, Guard Captain -5 | Do it
+That was all of it.
+Town Hall | 209902 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (3) | Townsfolk | Settlers (3) | Deputy | Ledger | The town's mood: Warm. Opinions only change through what you decide; they don't fade while you're away. At 50 someone is Fond and their perk starts; at 80, Devoted, and it's bigger. At -50 or below they're Sour, and price perks turn into markups. | Peg · runs the market | Fond: potions 10% cheaper (20% if devoted). Sour: 15% dearer. | Warm (+30) | The smith · works the forge | Fond: the smith's tries 10% cheaper (15% if devoted). Sour: 15% dearer. | Warm (+18) | Tobin · the carpenter | Fond: +2% supplies (+4% if devoted). | Warm (+23) | Hilde · keeps the tavern | Fond: meals last 1 more run (2 if devoted). | Fond (+51) | Fisher · fishes the pond | Fond: 1 more Fisher's Token for each challenge (2 if devoted). | Neutral (+14) | Guard Captain · runs the watch | Fond: +2% Health (+4% if devoted). | Warm (+21) | Garrick · the miller | Fond: +2% XP earned (+4% if devoted). | Neutral (+11) | Sabine · trades on the forest road | Fond: +2% gold found (+4% if devoted). | Warm (+19) | Marla Tillwright · farms the east fields | Fond: +2% magic find (+4% if devoted). | Neutral (+14) | Agnes Wick · the chandler | Fond: +1% crit chance (+2% if devoted). | Neutral (-2) | Pip · runs erran ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (3) [3] Townsfolk* [4] Settlers (3) [5] Deputy [6] Ledger
+
+>>> key Escape; go tavern; go menu board; press Table and menu; more
+Call 22 of 44, run 6 of 160, about 26.2 hours played
+...ds for anyone with a copper | Fond: +1% dodge (+2% if devoted). | Warm (+23) | Widow Fenwick · knows everyone's business | Fond: goodwill you earn with anyone else counts 1 more. Sour: 1 less. | Warm (+24) | Agnes writes the debt off, and writes your name down.
+Tavern | 209902 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 1 ready | Town feast | In your supplies: Fish 0 · Vegetables 10 · Eggs 0 · Honey 0 · Briar Mushrooms 320 · Cave Crabs 83 · Fire Salt 219. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. Your Smokehouse makes every meal last 1 more run. | Your table · 0 of 1 | Nothing on the table. Order a meal below, and it lasts your next few runs. | Hilde's special · changes in 3 trips home | Ploughman's Lunch with Glass Eel +12% gold found for 6 runs | "Bring me a Glass Eel and I'll do you something special. Twice the usual, and it lasts longer. Or I'll buy the fish off you, if you'd rather." | 2 Bread, 1 Eggs, 1 Vegetables, 1 Glass Eel from your creel | Order the special Sell her the Glass Eel for 400 gold | Glass Eel: Mind your fingers. It's sharper than it looks. It bites in the town pond. | Menu | Crab Boil +15% Health for 4 runs | Cave Crabs from Greyvein, boiled with whatever's growing. Messy and very filling. | 5 Cave Crabs (83), 3 Vegetables (10) | Order | YOU'RE SHORT OF SOME ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 3 1 ready [4] Town feast (greyed: Order the special) (greyed: Sell her the Glass Eel for 400) [5] Order (Crab Boil) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order)
+
+>>> press 5; press Order board; more; more
+Call 23 of 44, run 6 of 160, about 26.2 hours played
+...THING FOR THESE. | Pond Stew +5% XP earned for 4 runs | Whatever the Fisher brought in, boiled until it gives up. | 6 Fish (0), 2 Vegetables (10) | Order | Big Breakfast +5% gold found for 4 runs | The Timber is for the fire. Hilde says so, anyway. | 3 Eggs (0), 2 Vegetables (10), 1 Timber (0) | Order | Fisherman's Pie +10% Health for 4 runs | There's a fish head poking out of the crust, so you know it's honest. | 8 Fish (0), 2 Eggs (0) | Order | Honey Cake +5% chance of magic or better gear for 4 runs | Sticky enough to keep a lucky charm in your pocket. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (10) | Order | Goblin Pepper Skewers +3% crit chance for 4 runs | The goblins carry these peppers for a reason. Your eyes water, and your aim gets better. | 4 Fish (0), 3 Goblin Peppers (0) | Order | Mushroom Omelette +3% dodge for 4 runs | Briar Mushrooms make you light on your feet. Hilde says that's normal. | 3 Eggs (0), 4 Briar Mushrooms (320) | Order | Farmhouse Loaf +4% XP earned, +2% gold found for 4 runs | Flour from your own Mill, and Hilde won't stop telling people. | 4 Flour (0), 1 Honey (0) | Order | Hunter's Pasty +12% Health for 5 runs | Crab and turnip in a crust you could stand on. It keeps for four runs. | 3 Flour (0), 3 Cave Crabs (83), 2 Vegetables (10) | Order | Ploughman's Lunch +6% gold found for 4 runs | Bread from your own Bakery, an egg and a pickled something. Farmers swear by it. | 2 Bread (0), 1 Eggs (0), 1 Vegetables (10) | Order | Pie Supper +5% gold found, +5% XP earned for 5 runs | Two of your own pies and something green so Hilde can call it balanced. | 2 Pies (0), 1 Vegetables (10) | Order | Stone Soup +8% Health, +3% XP earned for 4 runs | Greyvein Ore boiled for flavour, which Hilde swears is a real thing. The stones come out before it's served
+.... | 12 Ore (11), 4 Vegetables (10), 2 Briar Mushrooms (320) | Order | Tinker's Breakfast +6% gold found for 4 runs | Hilde trades the tinker your Scrap for the use of his griddle, and he throws in the sausages. | 15 Scrap (176), 4 Eggs (0), 1 Bread (0) | Order | Charcoal Roast +6% XP earned for 4 runs | A whole fire's worth of Timber burnt down to coals for one fish. Worth it. | 15 Timber (0), 6 Fish (0), 2 Vegetables (10) | Order | Heartwood-Smoked Trout +8% supplies, +2% chance of magic or better gear for 4 runs | Grove Heartwood smoulders for days. Hilde finally has a use for it. | 10 Heartwood (59), 8 Fish (0) | Order | Bog Bake +6% chance of magic or better gear for 5 runs | Baked slow in a Fen Peat fire. Smells like the Fen, tastes better than it smells. | 10 Peat (50), 4 Sewer Snails (0), 2 Vegetables (10) | Order | Ember Pie +3% crit chance, +4% XP earned for 5 runs | One of your pies, reheated on Cinderdeep stones until the crust glows. Eat it fast. | 8 Cinderstone (1071), 1 Pies (0), 2 Fire Salt (219) | Order | LATER: WITH TOBIN'S TAVERN KITCHEN, HILDE CAN ALSO MAKE SMOKED EEL, THORNBERRY TART, UNDERWAYS ESCARGOT, CINDER CHILI, ADVENTURER'S FEAST.
+Tavern | 209902 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 1 ready | Town feast | Hilde pins orders from around town. She cooks them from your supplies and sends them out, and you keep the money. They don't take a place at your table. | Orders · 3 of 3 · a new one every 2 trips home | 2 Crab Boils · 6 trips home left | Widow Fenwick wants them for her bridge club, who are vicious. | 10 Cave Crabs (78), 6 Vegetables (7) | Pays 150 gold and 5 goodwill with Widow Fenwick | Send it out | 3 Pie Suppers · 5 trips home left | Garrick wants them for the millhands at harvest. | 6 Pies (0), 3 Vegetables (7) | Pays 630 gold and 5 goodwill with Garrick | Send it out | 3 Mushroom Omelettes · 7 trips home left | Sabine wants them to sell on the forest road at twice the price. | 9 Eggs (0), 12 Briar Mushrooms (320) | Pays 240 gold and 5 goodwill with Sabine | Send it out | An order you can't fill in time just comes down. No harm done. | Hilde brings out the Crab Boil.
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3 1 ready* [4] Town feast [5] Send it out (2 Crab Boils) (greyed: Send it out) (greyed: Send it out)
+
+>>> press 5; press Town feast; press Hold a feast; press Table and menu; more
+Call 24 of 44, run 6 of 160, about 26.2 hours played
+That was all of it.
+Tavern | 203552 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 2 | Town feast 5 | In your supplies: Fish 0 · Vegetables 1 · Eggs 0 · Honey 0 · Briar Mushrooms 320 · Cave Crabs 68 · Fire Salt 219. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. Your Smokehouse makes every meal last 1 more run. | Your table · 1 of 1 | Crab Boil +15% Health · 4 more runs | With a dumbwaiter from Tobin, Hilde can keep a meal coming without you asking each time. | Hilde's special · changes in 3 trips home | Ploughman's Lunch with Glass Eel +12% gold found for 6 runs | "Bring me a Glass Eel and I'll do you something special. Twice the usual, and it lasts longer. Or I'll buy the fish off you, if you'd rather." | 2 Bread, 1 Eggs, 1 Vegetables, 1 Glass Eel from your creel | Order the special Sell her the Glass Eel for 400 gold | Glass Eel: Mind your fingers. It's sharper than it looks. It bites in the town pond. | Menu | Crab Boil +15% Health for 4 runs | Cave Crabs from Greyvein, boiled with whatever's growing. Messy and very filling. | 5 Cave Crabs (68), 3 V ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 2 [4] Town feast 5 (greyed: Order the special) (greyed: Sell her the Glass Eel for 400) (greyed: Order another (adds runs)) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order)
+
+>>> say Bug: the tavern says Your Smokehouse makes every meal last 1 more run. I have no Smokehouse; it is Hilde turning Fond. Also two Hilde cat stories sit on the town hall desk at once.; key Escape; key Escape; enter delve; idle; look
+Call 25 of 44, run 8 of 160, about 28.0 hours played
+Noted.
+You fell on floor 193 of the Delve (A Fallen Knight got you), so the run is over: 3682 kills in all.
+Repeat sends you straight back in (run 2). You fell on floor 195 of the Delve (The Hollow Abbot got you), so the run is over: 4085 kills in all.
+THE WHOLE STRETCH: 2 runs of The Delve. Got as deep as floor 195. 33,004 gold, 216,860 XP (level 92 to 93) and 483 items. Workshops that ran dry or filled up: Sawmill (out of Timber), Smelter (out of Timber), Toolworks (out of Ingots), Fitter (out of Ingots), Kiln (leaving you your Peat), Glassblower (out of Herbs), Icehouse (out of Fish).
+You fell | Back to town | The Hollow Abbot got you | From floor 1 down to floor 195, which is level 98 | That's the deepest you've been. It was floor 193. | Kept 113,497 experience and 161 of 322 gold | Kept your best find: Boots | Lost everything else you found since the last landing | Already up in the bucket: 11,313 gold and 246 items | 38 bosses beaten, and the Health you had left after the closest ones: The Mire Mother on 170, 85% · The Forgemaster on 180, 65% · The Fence on 185, 79% · The Heartrot on 190, 46% | The ladder could go down to floor 60, once you've got what Tobin needs for it. | The strays following you bolted when you fell. | 4 pieces of town business waiting at the town hall. | 4 things waiting on the notice board. | The pet house is filthy. No stray will move in until you muck it out. | There's room for 500 pieces in your stash, so Peg bought the 247 worth least for 5,391 gold. | The Tollkeeper | Ring of Spite | Ashen Marshal's Plate | Mire Mother's Locket | The Tollkeeper | Ram's Brow | Ram's Brow | Widow's Tome | Crooked Amulet | Dusk Boots | Proud Tome | and 235 more | What did the work | Damage Fireball 39%, Cast 22%, Brick 20%, Burning 8%, Crown of Thistles 6% | Healing Potions 70%, Shepherd's Bell 18%, Stairs 12% | Mana On the Hook 45%, Catch Breath 34%, Kills 13%, Stairs 8% | Hits taken by Guard 57%, you 43% | Hurt most by Skeleton 21%, Drowned 10%,  ...("more" shows the rest)
+BUTTONS: [1] Back to town

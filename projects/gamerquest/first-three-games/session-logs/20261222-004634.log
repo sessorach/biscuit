@@ -1,0 +1,32 @@
+
+>>> notes; items
+Call 1 of 9, run 0 of 3, about 1.0 hours played
+# Biscuit's notebook
+
+- I cleared the Warren and the Briarwood. Greyvein Mine floor 2 got me twice.
+- I went in with old gear and no helmet. Check items before a new dungeon.
+- I still want Auto and Idle. The Next: line at the bottom of town might know.
+- I can swap abilities on my bar at the training hall. A full bar needs something taken off first.
+ON YOU: [gloves] Gloves of Vigor (magic, level 1, gloves): +2% crit chance, +4 Health | [offhand] Buckler of Embers (magic, level 3, offhand): +1 armor, +1 spell power | [chest] Jerkin of Vigor (magic, level 3, chest): +8 Health | [boots] Boots (normal, level 6, boots): +2% dodge | [ring] Ring of the Mind (magic, level 8, ring): +3 mana | [weapon] Hand Axe of the Mind (magic, level 8, weapon): 3–7 damage, +3 mana
+EMPTY SLOTS: helmet, amulet
+IN YOUR STASH, highest level first: Hollow Hand Axe (rare, level 18, weapon): 4–10 damage, +1 weapon damage, +2 spell power {if equipped: +3 damage, -3 mana, +2 spell power} | Staff of the Fox (magic, level 18, weapon): 3–5 damage, two-handed, +20% spell damage, +2 spell power, +2 mana each time you kill something, +3% dodge {if equipped: -1 damage, -1 armor, -3 mana, +1 spell power} | Ring of the Fox (magic, level 16, ring): +3% dodge | Boots (normal, level 16, boots): +2% dodge | Iron Chain Shirt (rare, level 16, chest): +4 armor, +3% crit chance, +3 mana {if equipped: -8 Health, +4 armor, +3 mana} | Ring of Fortune (magic, level 15, ring): +13% chance of magic or better gear | Jerkin (normal, level 13, chest): +5 Health {if equipped: -3 Health} | Boots (normal, level 13, boots): +2% dodge | Bright Hand Axe (rare, level 11, weapon): 3–8 damage, +3 mana, +1 weapon damage, +3% crit chance {if equipped: +1.5 damage} | Sturdy Tome (magic, level 11, offhand): +10% spell damage, +1 spell power, +1 armor | Chain Shirt (normal, level 9, chest): +2 armor {if equipped: -8 Health, +2 armor} | Bow of the Fox (magic, level 8, weapon): 3–5 damage, two-handed, Shoots anything in sight up to 5 tiles away, +3% dodge {if equipped: -1 damage, -1 armor, -3 mana, -1 spell power} | Sturdy Jerkin (magic, level 8, chest): +4 Health, +1 armor {if equipped: -4 Health, +1 armor} | Ring of Vigor (magic, level 8, ring): +5 Health {if equipped: +5 Health} (and 28 more, lower level)
+Millbrook | Biscuit | 590 gold | Character level 19 | Build B | Menu O | Save slots
+Places: Dungeons, Market, Job board, Training hall, Workshop, Your cottage, Signpost
+Empty lots (listed once): Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Chapel, Barracks, Card den, Old oak, Forge, Notice board, Museum, Town Hall, Tavern, The Old Ridge, Pet house
+People: Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar
+Bottom of the screen: Next: get Auto with a Trail map from Tobin's workshop (Adventuring tab). Then clear Greyvein Mine (level 16+). · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town.
+Supplies: 10 Scrap, 20 Timber
+BUTTONS: [1] Build B [2] Menu O
+
+>>> enter warren; fight; key Enter; fight; key Enter; fight; key Enter; press Back to town
+Call 2 of 9, run 1 of 3, about 1.1 hours played
+Floor explored, 6 kills. You stand on the stairs (key Enter uses it). Gear found: Jerkin of Precision.
+Floor explored, 0 kills. You stand on the stairs (key Enter uses it).
+Floor explored, 11 kills. You stand on the stairs (key Enter uses it). Gear found: Hand Axe of the Mind, Boots, Sharp Mace, Maul of the Mind.
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Guard 2 | Health 51 / 51 | Mana 4 / 19 | The Goblin Warren · floor 3 / 3 | Menu O
+No enemies in sight.
+Log: You pick up an Escape Scroll. / You find Maul of the Mind (magic). / You pick up 6 gold. / Stairs down. Press Enter to take them. / Floor 3. You catch your breath.
+Objectives: Objectives ▾ J | Bounty: kill 4 Goblins 3 / 4 | Put down the Packleader Ready for turn-in
+BUTTONS: [1] Menu O [2] 1 Throw Rock 2 mp [3] 2 Bandage 3 mp [4] 3 Iron Strike 4 mp [5] 4 Catch Breath 0 mp 1☠ [6] 5 War Cry 4 mp [7] H 3 [8] M 3 [9] T 4 [10] B Bag 5 [11] Spc Wait (greyed: Enter Use)

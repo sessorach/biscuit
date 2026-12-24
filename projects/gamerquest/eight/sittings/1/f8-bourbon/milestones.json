@@ -1,0 +1,13 @@
+[
+  {"what":"clear warren","hours":0.3,"runs":3,"level":6,"falls":2},
+  {"what":"class warrior","hours":0.3,"runs":3,"level":9,"falls":2},
+  {"what":"clear briarwood","hours":0.5,"runs":4,"level":11,"falls":2},
+  {"what":"level 10","hours":0.5,"runs":4,"level":11,"falls":2},
+  {"what":"class priest","hours":0.9,"runs":8,"level":18,"falls":5},
+  {"what":"clear mine","hours":1.1,"runs":10,"level":21,"falls":6},
+  {"what":"level 20","hours":1.1,"runs":10,"level":21,"falls":6},
+  {"what":"class mage","hours":1.1,"runs":10,"level":21,"falls":6},
+  {"what":"upgrade workshop","hours":1.2,"runs":12,"level":21,"falls":7},
+  {"what":"upgrade auto","hours":1.2,"runs":12,"level":22,"falls":7},
+  {"what":"upgrade board","hours":1.2,"runs":12,"level":22,"falls":7}
+]

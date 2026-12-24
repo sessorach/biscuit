@@ -1,0 +1,2 @@
+- Collector game (f8-hobnob): at 1.7 h have Warrior, Mage, Priest slotted, Druid unused; level about 35; Thornwick cleared. Next: feed the Sawmill 20 Timber (Briarwood), get 10 Planks, build Card den for Wren (need 50 Heartwood, had 44; Trader crates sell 64g each), then ladders and Underways.
+- Sawmill holds Timber and needs it put in by hand (Sawmill panel, Fill) before it makes Planks. New class is not on the bar until added in Training hall. Pyromancer quest is Cinderdeep, much later.

@@ -1,0 +1,3 @@
+- Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.
+- Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold
+- Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.

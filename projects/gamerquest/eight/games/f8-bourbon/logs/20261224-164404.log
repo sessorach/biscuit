@@ -1,0 +1,350 @@
+
+>>> look
+Call 1 of 40, run 0 of 138, about 28.3 hours played
+Millbrook | 258219 gold | Character level 93 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (!), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Graveyard, Kennel, Chapel, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric
+Your buildings: Smelter (?), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse (!), 3 Crab Pot
+Bottom of the screen: Next: the town hall has 5 pieces of town business waiting for you. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. Your Icehouse's full, so it's stopped. Empty it, or point it at a Storehouse. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 90 Scrap, 147 Timber, 89 Ore, 3 Heartwood, 134 Contraband, 6 Planks, 529 Cinderstone, 2 Ingots, 2 Tools, 189 Steel, 6 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 1071 Rime, 11 Fish, 79 Cave Crabs, 6 Cold Stores
+BUTTONS: [1] Build B [2] Menu O
+
+>>> broken Underways floor 4 by hand (Wren's Dare): walk on says Somebody's close and you don't move, every time, 16+ times in a row, so map play can't finish the floor or find Wren; fight then says Floor explored, 0 kills, and the quest stays underway.; go The Old Ridge
+Call 2 of 40, run 0 of 138, about 28.3 hours played
+Entered. The others have seen it too.
+You are not in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 258219 gold | Character level 93 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (!), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric
+Your buildings: Smelter (?), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse (!), 3 Crab Pot
+Bottom of the screen: (same as before)
+Supplies: 90 Scrap, 147 Timber, 89 Ore, 3 Heartwood, 134 Contraband, 6 Planks, 529 Cinderstone, 2 Ingots, 2 Tools, 189 Steel, 6 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 1071 Rime, 11 Fish, 79 Cave Crabs, 6 Cold Stores
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go The Old Ridge; more
+Call 3 of 40, run 0 of 138, about 28.3 hours played
+That was all of it.
+The Old Ridge | 258219 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (0) | Ridge horn | Pick a map and a level, put your towers on its pads, and send the goblins up. Losing costs nothing: try another layout. Each dungeon you clear opens ten levels on a map, each a different kind of raid, and every tenth level ends with a boss that pays a good deal more. Each map costs supplies and gold to open, and a new map also needs every level of the one before it held. They pay the supplies you already get from the ridge; hold all ten and the last one pays the new supply too. Holding a level (★) and holding it with nothing through (★★) each pay a bonus the first time. | Sheep Lane room for 6 towers · The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Open the map: 25 Ore, 20 Timber, 800 gold | The Stile: opens once all of Sheep Lane is held, then costs 40 Contraband, 20 Ore, 3,000 gold · room for 10 towers | Badger Hollow: opens once all of The Stile is held, then costs 40 Steel, 30 Cinderstone, 8,000 gold · room for 15 towers | The Gap: opens once all of Badger Hollow is held, then costs 40 Stormglass, 30 Peat, 15,000 gold · room for 20 towers
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (0) [4] Ridge horn [5] Open the map: 25 Ore, 20 Timber, 800 gold (Sheep Lane)
+
+>>> press Open the map; press Towers; more
+Call 4 of 40, run 0 of 138, about 28.3 hours played
+That was all of it.
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (0) | Ridge horn | Towers are yours for good, and every copy costs the same. Each map lets you place a few, and each copy is upgraded on its own, with each level dearer than the last. Goblins come in kinds: armour, sneaks, flyers, shamans who heal, sacks of ratlings. No one tower handles them all. A tower or upgrade that needs a dungeon's supply only opens once you've reached the ridge levels that dungeon opens, so you work up through the puzzles in order. | Buy | Slinger Cheap and quick: a pebble every beat at whatever's closest to the hut. You own 0. Buy: 5 Scrap | Archer post Shoots the goblin furthest along the path. Can hit flyers. You own 0. Buy: 8 Scrap, 6 Timber | Honey pot Doesn't hurt anything, but goblins next to it wade through honey at half speed. You own 0. Buy: 10 Timber, 6 Scrap | Bolt thrower Slow, heavy bolts that go straight through armour. You own 0. Buy: 12 Ore, 8 Timber | Sheepdog kennel The dog runs out and chases a goblin two tiles back down the track. You own 0. Buy: 12 Timber, 6 Ore | Lantern post Shows up sneaks near it, so your other towers can hit them. Does no damage itself. You own 0. Buy: 8 Ore, 4 Timber | Bee skep Stings every goblin next to it. Stings keep hurting for a while ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Maps [3] Towers (0)* [4] Ridge horn [5] Buy: 5 Scrap (Slinger) [6] Buy: 8 Scrap, 6 Timber (Archer post) [7] Buy: 10 Timber, 6 Scrap (Honey pot) [8] Buy: 12 Ore, 8 Timber (Bolt thrower) [9] Buy: 12 Timber, 6 Ore (Sheepdog kennel) [10] Buy: 8 Ore, 4 Timber (Lantern post)
+THE HUDDLE: BROKEN? Garibaldi (24.3 h, level 92): Ilse quest The Unrepeated Climb (clear Galecrown never using the same ability twice in a row) completes with Menu, Abilities Off, then Idle: nothing is ever pressed, it counts, and I got the Esotericist class from it. Expected it to need abilities.
+BROKEN? Garibaldi (24.3 h, level 92): A class that presses nothing still levels: slotted a level 1 Necromancer, took Raise Dead off the bar, one Idle press of Galecrown: end card never used its ability, Necromancer 1 to 22.
+Garibaldi (24.3 h, level 92): Try wrong way round: Abilities Off then Idle completes Ilses no-repeat climb and gives Esotericist. I am testing the other class quests with gear only.
+
+>>> press Buy: 5 Scrap; press Buy: 5 Scrap; press Buy: 5 Scrap; press Buy: 5 Scrap; press Buy: 8 Scrap; press Buy: 12 Ore; press Buy: 12 Ore; press Maps; more
+Call 5 of 40, run 0 of 138, about 28.3 hours played
+... and go through armour. You own 0. To buy (10 Heartwood, 6 Timber): reach the ridge levels opened by Thornwick Grove first | Scarecrow Every so often, goblins next to it freeze in fright for a moment. You own 0. To buy (8 Heartwood, 8 Timber): reach the ridge levels opened by Thornwick Grove first | War banner Towers next to it hit 25% harder. Does nothing on its own. You own 0. To buy (12 Heartwood, 10 Ore): reach the ridge levels opened by Thornwick Grove first | Trebuchet Long reach and slow: lobs a rock that hits the goblin and everyone on the tiles around it. Can't see sneaks without a lantern. You own 0. To buy (14 Contraband, 8 Heartwood): reach the ridge levels opened by The Underways first | Toll hut Doesn't fight. Each wave you hold pays 15% more. Takes up a pad you might want for a tower. You own 0. To buy (10 Contraband, 10 Timber): reach the ridge levels opened by The Underways first | Fire brazier Scorches every goblin next to it at once. You own 0. To buy (12 Cinderstone, 4 Ingots): reach the ridge levels opened by Cinderdeep first | Frost bell Rings out cold: chips at every goblin near it and slows them, flyers too. You own 0. To buy (12 Rime, 6 Stormglass): reach the ridge levels opened by Frostfang Pass first | Storm rod Lightning jumps from the lead goblin to two more near it, and goes through armour. You own 0. To buy (12 Stormglass, 8 Steel): reach the ridge levels opened by Galecrown Spire first | Yours | None yet. | Sheep Lane is open.
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Pick a map and a level, put your towers on its pads, and send the goblins up. Losing costs nothing: try another layout. Each dungeon you clear opens ten levels on a map, each a different kind of raid, and every tenth level ends with a boss that pays a good deal more. Each map costs supplies and gold to open, and a new map also needs every level of the one before it held. They pay the supplies you already get from the ridge; hold all ten and the last one pays the new supply too. Holding a level (★) and holding it with nothing through (★★) each pay a bonus the first time. | Sheep Lane room for 6 towers · The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | After Greyvein Mine 0 of 10 held | 1. Market day ☆☆ 2. Stampede 3. Tinkers' cart 4. Fog on the lane 5. Crow-scarers 6. One gate short 7. Shearing week 8. Last sheep in 9. Brute and crow 10. The lane raid | After Thornwick Grove 0 of 10 held · hold all 10 and the ridge pays Timber | Hold level 10 to open these. | After The Underways 0 of 10 held · hold all 10 and the ridge pays Ore | Hold level 20 to open these. | After Cinderdeep 0 of 10 held | Hold level 30 to ope ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] 1. Market day ☆☆ (Sheep Lane)
+
+>>> press 1. Market day
+Call 6 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 1: Market day room for 6 towers · 10 lives · 4 waves · pays Scrap | Goblins mixed in with the sheep traffic. A bit of everything. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | 0 of 6 towers placed. Pick a tower from your list, then a pad. | Send them up the hill Fast off Back to the maps | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | A new Bolt thrower is yours to place.
+Map 16 wide, 10 high, as x,y. The track runs 0,4 to 12,4 to 12,1 to 14,1 to 14,8 to 0,8, ending at your hut.
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] pad 2,2 [6] pad 5,2 [7] pad 8,2 [8] pad 10,2 [9] pad 13,3 [10] pad 15,4 [11] pad 1,6 [12] pad 3,6 [13] pad 5,6 [14] pad 7,6 [15] pad 9,6 [16] pad 11,6 [17] pad 13,6 [18] Send them up the hill [19] Fast off [20] Back to the maps [21] Slinger level 1 · 1 damage, every 1, reach 2 [22] Plain* [23] Quickload [24] Long sling [25] Slinger level 1 · 1 damage, every 1, reach 2 [26] Plain* [27] Quickload [28] Long sling [29] Slinger level 1 · 1 damage, every 1, reach 2 [30] Plain* [31] Quickload [32] Long sling [33] Slinger level 1 · 1 damage, every 1, reach 2 [34] Plain* [35] Quickload [36] Long sling [37] Archer post level 1 · 3 damage, every 2, reach 3, hits flyers [38] Plain* [39] Longbow [40] Volley [41] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [42] Plain* [43] Heavy bolt [44] Repeater [45] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [46] Plain* [47] Heavy bolt [48] Repeater
+
+>>> press pad 9,6; press 41; press pad 11,6; press 37; press pad 7,6; press 21; press pad 5,6; press 25; press pad 3,6; press 29; press pad 13,6; press Send them up the hill; wait
+Call 7 of 40, run 0 of 138, about 28.3 hours played
+Button 25 was "Slinger level 1 · 1 damage, every 1, reach 2" when you last looked, and it's "Plain" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 1: Market day room for 6 towers · 10 lives · 4 waves · pays Scrap | Goblins mixed in with the sheep traffic. A bit of everything. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | 3 of 6 towers placed. Pick a tower from your list, then a pad. | Send them up the hill Fast off Back to the maps | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Pick a tower from your list first.
+Map 16 wide, 10 high, as x,y. The track runs 0,4 to 12,4 to 12,1 to 14,1 to 14,8 to 0,8, ending at your hut.
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] pad 2,2 [6] pad 5,2 [7] pad 8,2 [8] pad 10,2 [9] pad 13,3 [10] pad 15,4 [11] pad 1,6 [12] pad 3,6 [13] pad 5,6 (tower on it) [14] pad 7,6 (tower on it) [15] pad 9,6 [16] pad 11,6 (tower on it) [17] pad 13,6 [18] Send them up the hill [19] Fast off [20] Back to the maps (greyed: Slinger level 1 · 1 damage, ev) [21] Plain* [22] Quickload [23] Long sling [24] Slinger level 1 · 1 damage, every 1, reach 2 [25] Plain* [26] Quickload [27] Long sling [28] Slinger level 1 · 1 damage, every 1, reach 2 [29] Plain* [30] Quickload [31] Long sling [32] Slinger level 1 · 1 damage, every 1, reach 2 [33] Plain* [34] Quickload [35] Long sling (greyed: Archer post level 1 · 3 damage) [36] Plain* [37] Longbow [38] Volley [39] Plain* [40] Heavy bolt [41] Repeater [42] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [43] Plain* [44] Heavy bolt [45] Repeater
+
+>>> press 24; press pad 9,6; press Slinger level 1; press pad 3,6; press Slinger level 1; press pad 13,6; press Send them up the hill; wait
+Call 8 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 1: Market day room for 6 towers · 10 lives · 4 waves · pays Scrap | Goblins mixed in with the sheep traffic. A bit of everything. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | Held, and not one got through! | Paid: 8 Scrap. | First hold of Sheep Lane level 1: 3 Scrap. | Not one through on level 1: 4 Scrap. | Fast on Back to the maps Try again (same layout) Level 2 | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 2 (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater)
+
+>>> press Level 2; press Send them up the hill; wait; press Level 3; press Send them up the hill; wait; press Level 4; press Send them up the hill; wait; press Level 5; press Send them up the hill; wait
+Call 9 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 5: Crow-scarers room for 6 towers · 10 lives · 5 waves · pays Scrap | Crow riders, low over the hedges. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | Held, and not one got through! | Paid: 11 Scrap. | First hold of Sheep Lane level 5: 3 Scrap. | Not one through on level 5: 4 Scrap. | Fast on Back to the maps Try again (same layout) Level 6 | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 6 (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater)
+THE HUDDLE: BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+
+>>> press Level 6; press Send them up the hill; wait; press Level 7; press Send them up the hill; wait; press Level 8; press Send them up the hill; wait; press Level 9; press Send them up the hill; wait; press Level 10
+Call 10 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 10: The lane raid room for 6 towers · 10 lives · 5 waves · pays Scrap | The full raid comes down the lane. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Boss: The Bellwether. Fast as a startled ram. Slow him down, or have something hit hard as he goes past. | ⇢ | ⌂ | 4 of 6 towers placed. Pick a tower from your list, then a pad. | Send them up the hill Fast on Back to the maps | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater
+Map 16 wide, 10 high, as x,y. The track runs 0,4 to 12,4 to 12,1 to 14,1 to 14,8 to 0,8, ending at your hut.
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] pad 2,2 [6] pad 5,2 [7] pad 8,2 [8] pad 10,2 [9] pad 13,3 [10] pad 15,4 [11] pad 1,6 [12] pad 3,6 [13] pad 5,6 (tower on it) [14] pad 7,6 (tower on it) [15] pad 9,6 (tower on it) [16] pad 11,6 (tower on it) [17] pad 13,6 [18] Send them up the hill [19] Fast on* [20] Back to the maps (greyed: Slinger level 1 · 1 damage, ev) [21] Plain* [22] Quickload [23] Long sling (greyed: Slinger level 1 · 1 damage, ev) [24] Plain* [25] Quickload [26] Long sling [27] Slinger level 1 · 1 damage, every 1, reach 2 [28] Plain* [29] Quickload [30] Long sling [31] Slinger level 1 · 1 damage, every 1, reach 2 [32] Plain* [33] Quickload [34] Long sling (greyed: Archer post level 1 · 3 damage) [35] Plain* [36] Longbow [37] Volley [38] Plain* [39] Heavy bolt [40] Repeater [41] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [42] Plain* [43] Heavy bolt [44] Repeater
+THE HUDDLE: BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+
+>>> press 41; press pad 13,6; press 27; press pad 3,6; press Send them up the hill; wait
+Call 11 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 10: The lane raid room for 6 towers · 10 lives · 5 waves · pays Scrap | The full raid comes down the lane. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Boss: The Bellwether. Fast as a startled ram. Slow him down, or have something hit hard as he goes past. | ⇢ | ⌂ | The goblins got into the lanes after 4 waves. Try another layout: it costs nothing. | Got through: 2 × Armoured brute, 1 × The Bellwether. | Paid: 12 Scrap. | Fast on Back to the maps Try again (same layout) | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater)
+
+>>> press Try again; press Send them up the hill; wait
+Call 12 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Sheep Lane, level 10: The lane raid room for 6 towers · 10 lives · 5 waves · pays Scrap | The full raid comes down the lane. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Boss: The Bellwether. Fast as a startled ram. Slow him down, or have something hit hard as he goes past. | ⇢ | ⌂ | The goblins got into the lanes after 4 waves. Try another layout: it costs nothing. | Got through: 2 × Armoured brute, 1 × The Bellwether. | Nothing held this time. | No supplies for that one. Goblins need time to restock, so clear a dungeon floor and it pays again. | Fast on Back to the maps Try again (same layout) | Your towers | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepea ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (7) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater)
+THE HUDDLE: BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+
+>>> press Towers; more; more
+Call 13 of 40, run 0 of 138, about 28.3 hours played
+...ter | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater
+That was all of it.
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (7) | Ridge horn | Towers are yours for good, and every copy costs the same. Each map lets you place a few, and each copy is upgraded on its own, with each level dearer than the last. Goblins come in kinds: armour, sneaks, flyers, shamans who heal, sacks of ratlings. No one tower handles them all. A tower or upgrade that needs a dungeon's supply only opens once you've reached the ridge levels that dungeon opens, so you work up through the puzzles in order. | Buy | Slinger Cheap and quick: a pebble every beat at whatever's closest to the hut. You own 4. Buy: 5 Scrap | Archer post Shoots the goblin furthest along the path. Can hit flyers. You own 1. Buy: 8 Scrap, 6 Timber | Honey pot Doesn't hurt anything, but goblins next to it wade through honey at half speed. You own 0. Buy: 10 Timber, 6 Scrap | Bolt thrower Slow, heavy bolts that go straight through armour. You own 2. Buy: 12 Ore, 8 Timber | Sheepdog kennel The dog runs out and chases a goblin two tiles back down the track. You own 0. Buy: 12 Timber, 6 Ore | Lantern post Shows up sneaks near it, so your other towers can hit them. Does no damage itself. You own 0. Buy: 8 Ore, 4 Timber | Bee skep Stings every goblin next to it. Stings keep hurting for a while ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Maps [3] Towers (7)* [4] Ridge horn [5] Buy: 5 Scrap (Slinger) [6] Buy: 8 Scrap, 6 Timber (Archer post) [7] Buy: 10 Timber, 6 Scrap (Honey pot) [8] Buy: 12 Ore, 8 Timber (Bolt thrower) [9] Buy: 12 Timber, 6 Ore (Sheepdog kennel) [10] Buy: 8 Ore, 4 Timber (Lantern post) [11] Plain (Slinger)* [12] Quickload (Slinger) [13] Long sling (Slinger) [14] Upgrade: 10 Timber, 3 Planks (Slinger) [15] Plain (Slinger)* [16] Quickload (Slinger) [17] Long sling (Slinger) [18] Upgrade: 10 Timber, 3 Planks (Slinger) [19] Plain (Slinger)* [20] Quickload (Slinger) [21] Long sling (Slinger) [22] Upgrade: 10 Timber, 3 Planks (Slinger) [23] Plain (Slinger)* [24] Quickload (Slinger) [25] Long sling (Slinger) [26] Upgrade: 10 Timber, 3 Planks (Slinger) [27] Plain (Archer post)* [28] Longbow (Archer post) [29] Volley (Archer post) (greyed: Upgrade: 10 Ore, 3 Ingots) [30] Plain (Bolt thrower)* [31] Heavy bolt (Bolt thrower) [32] Repeater (Bolt thrower) [33] Plain (Bolt thrower)* [34] Heavy bolt (Bolt thrower) [35] Repeater (Bolt thrower)
+
+>>> press 14; press 18; press Buy: 10 Timber, 6 Scrap; press Maps; press 10. The lane raid
+Call 14 of 40, run 0 of 138, about 28.3 hours played
+Button 18 was "Upgrade: 10 Timber, 3 Planks (Slinger)" when you last looked, and it's "Plain (Slinger)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Maps [3] Towers (7)* [4] Ridge horn [5] Buy: 5 Scrap (Slinger) [6] Buy: 8 Scrap, 6 Timber (Archer post) [7] Buy: 10 Timber, 6 Scrap (Honey pot) [8] Buy: 12 Ore, 8 Timber (Bolt thrower) [9] Buy: 12 Timber, 6 Ore (Sheepdog kennel) [10] Buy: 8 Ore, 4 Timber (Lantern post) [11] Plain (Slinger)* [12] Quickload (Slinger) [13] Long sling (Slinger) (greyed: Upgrade: 16 Ore, 5 Ingots) [14] Plain (Slinger)* [15] Quickload (Slinger) [16] Long sling (Slinger) [17] Upgrade: 10 Timber, 3 Planks (Slinger) [18] Plain (Slinger)* [19] Quickload (Slinger) [20] Long sling (Slinger) [21] Upgrade: 10 Timber, 3 Planks (Slinger) [22] Plain (Slinger)* [23] Quickload (Slinger) [24] Long sling (Slinger) [25] Upgrade: 10 Timber, 3 Planks (Slinger) [26] Plain (Archer post)* [27] Longbow (Archer post) [28] Volley (Archer post) (greyed: Upgrade: 10 Ore, 3 Ingots) [29] Plain (Bolt thrower)* [30] Heavy bolt (Bolt thrower) [31] Repeater (Bolt thrower) [32] Plain (Bolt thrower)* [33] Heavy bolt (Bolt thrower) [34] Repeater (Bolt thrower)
+
+>>> press 17; press Buy: 10 Timber, 6 Scrap; press Maps; press 10. The lane raid
+Call 15 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 10: The lane raid room for 6 towers · 10 lives · 5 waves · pays Scrap | The full raid comes down the lane. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Boss: The Bellwether. Fast as a startled ram. Slow him down, or have something hit hard as he goes past. | ⇢ | ⌂ | 0 of 6 towers placed. Pick a tower from your list, then a pad. | Send them up the hill Fast on Back to the maps | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 | PlainSpreaderThick honey | A new Honey pot is yours to place.
+Map 16 wide, 10 high, as x,y. The track runs 0,4 to 12,4 to 12,1 to 14,1 to 14,8 to 0,8, ending at your hut.
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] pad 2,2 [6] pad 5,2 [7] pad 8,2 [8] pad 10,2 [9] pad 13,3 [10] pad 15,4 [11] pad 1,6 [12] pad 3,6 [13] pad 5,6 [14] pad 7,6 [15] pad 9,6 [16] pad 11,6 [17] pad 13,6 [18] Send them up the hill [19] Fast on* [20] Back to the maps [21] Slinger level 2 · 2 damage, every 1, reach 2 [22] Plain* [23] Quickload [24] Long sling [25] Slinger level 2 · 2 damage, every 1, reach 2 [26] Plain* [27] Quickload [28] Long sling [29] Slinger level 1 · 1 damage, every 1, reach 2 [30] Plain* [31] Quickload [32] Long sling [33] Slinger level 1 · 1 damage, every 1, reach 2 [34] Plain* [35] Quickload [36] Long sling [37] Archer post level 1 · 3 damage, every 2, reach 3, hits flyers [38] Plain* [39] Longbow [40] Volley [41] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [42] Plain* [43] Heavy bolt [44] Repeater [45] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [46] Plain* [47] Heavy bolt [48] Repeater [49] Honey pot level 1 · slows 50%, reach 1 [50] Plain* [51] Spreader [52] Thick honey
+
+>>> press Honey pot level; press pad 13,3; press Bolt thrower level; press pad 11,6; press Bolt thrower level; press pad 10,2; press Slinger level 2; press pad 13,6; press Slinger level 2; press pad 9,6; press Archer post level; press pad 15,4; press Send them up the hill; wait
+Call 16 of 40, run 0 of 138, about 28.3 hours played
+The Old Ridge | 257419 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 10: The lane raid room for 6 towers · 10 lives · 5 waves · pays Scrap | The full raid comes down the lane. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Boss: The Bellwether. Fast as a startled ram. Slow him down, or have something hit hard as he goes past. | ⇢ | ⌂ | Held! | Paid: 15 Scrap. | First hold of Sheep Lane level 10: 4 Scrap. | Fast on Back to the maps Try again (same layout) Level 11 | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 placed | PlainSpreaderThick honey
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 11 (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Honey pot level 1 · slows 50%,) (greyed: Plain) (greyed: Spreader) (greyed: Thick honey)
+THE HUDDLE: BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+
+>>> say Sheep Lane level 10: the Bellwether fell to one slinger upgrade, one honey pot and no more; the first try paid 12 Scrap on a loss, then nothing on the replay with a clear reason. Good.; key Escape; go The Showground; press Acts; press 32 Goblin Chief
+Call 17 of 40, run 0 of 138, about 28.3 hours played
+Noted.
+The Showground | 257419 gold | Leave Esc | Ambrose Pike's travelling show. He puts on what you did in the dungeons, only bigger, with you in it. You get whatever the crowd throws in. | Acts | Short versions | 32 | Goblin Chief | New | 34 | Bandit Captain | New | 36 | Hollow Abbot | New | 38 | Heartrot | New | 44 | Fence | New | 54 | Forgemaster | New | 62 | Ashen Marshal | New | 72 | Mire Mother | New | 80 | Storm Warden | New | 87 | White Stag | New | Clear The Deepvault | Clear The Hollow Gate | The Goblin Chief, Twelve Feet Tall | Step into the ring | "Twelve feet if he's an inch! And a club like a church door." | From The Goblin Warren · level 32, well under you | He's all club. Watch which way he's facing when it goes up. | Pays 30 Scrap and 60 gold. That's double, for the first win. A quarter more if nothing marked on the floor catches you. | You fight every act by hand: no Auto, no potions, no scrolls. You start with full Health and mana, and losing costs nothing. A purse fills back up over the next 30 floors you clear in any dungeon.
+BUTTONS: [1] Leave Esc [2] Acts* [3] Short versions [4] 32 Goblin Chief New* [5] 34 Bandit Captain New [6] 36 Hollow Abbot New [7] 38 Heartrot New [8] 44 Fence New [9] 54 Forgemaster New [10] 62 Ashen Marshal New [11] 72 Mire Mother New [12] 80 Storm Warden New [13] 87 White Stag New (greyed: Clear The Deepvault) (greyed: Clear The Hollow Gate) [14] Step into the ring
+
+>>> press Step into the ring; rest; rest; rest
+Call 18 of 40, run 1 of 138, about 28.3 hours played
+The Goblin Chief, Twelve Feet Tall | Level 32 | 189 / 189 | On guard: only 40% of what you do gets through
+Over their head: "Big swing next"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  .  .  .  .  .
+6  .  .  .  .  .  .  B  .  .
+7  .  .  .  .  .  .  .  .  .
+8  .  .  .  .  @  .  .  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 5,8. B Goblin Chief at 7,6.
+You: 222/222 Health, 24/24 mana, 29 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready, 6 mana), Holy Strike (ready, 2 mana).
+Log: The Goblin Chief, Twelve Feet Tall. / "Twelve feet if he's an inch! And a club like a church door."
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> use Arcane Blast; use Magic Missile; use Holy Strike; use Holy Wrath; use Payback; use Magic Missile; use Arcane Blast
+Call 19 of 40, run 1 of 138, about 28.3 hours played
+You see the floor light up under you, and stop to look.
+The Goblin Chief, Twelve Feet Tall | Level 32 | 181 / 189 | On guard: only 40% of what you do gets through
+Over their head: "Swinging the club"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  .  .  .  .  .
+6  .  .  .  . 1.  .  B  .  .
+7  .  .  .  . 1. 1.  .  .  .
+8  .  .  .  . 1@ 1. 1.  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 5,8. B Goblin Chief at 7,6.
+Marked floor: 1 is red and goes off after your next action, 2 and up are amber and that many actions away. YOU'RE STANDING ON SOME.
+You: 222/222 Health, 18/24 mana, 29 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready in 2, 6 mana), Holy Strike (ready, 2 mana).
+Log: Arcane Blast explodes! / You hit the Goblin Chief for 8. / The Goblin Chief heaves the club up over his head.
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> step left; rest
+Call 20 of 40, run 1 of 138, about 28.3 hours played
+They're off balance.
+The Goblin Chief, Twelve Feet Tall | Level 32 | 181 / 189 | Off balance: everything you do counts for 175%
+Over their head: "Off balance"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  .  .  .  .  .
+6  .  .  .  .  .  .  B  .  .
+7  .  .  .  .  .  .  .  .  .
+8  .  .  .  @  .  .  .  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 4,8. B Goblin Chief at 7,6.
+You: 222/222 Health, 20/24 mana, 29 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready in 1, 6 mana), Holy Strike (ready, 2 mana).
+Log: They stamp their feet. / The club goes past you and takes him with it.
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> use Holy Strike; use Magic Missile; use Arcane Blast; use Payback; use Holy Wrath; use Holy Strike; use Magic Missile
+Call 21 of 40, run 1 of 138, about 28.3 hours played
+Nothing next to you for Holy Strike.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The Goblin Chief, Twelve Feet Tall | Level 32 | 181 / 189 | Off balance: everything you do counts for 175%
+Over their head: "Off balance"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  .  .  .  .  .
+6  .  .  .  .  .  .  B  .  .
+7  .  .  .  .  .  .  .  .  .
+8  .  .  .  @  .  .  .  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 4,8. B Goblin Chief at 7,6.
+You: 222/222 Health, 20/24 mana, 29 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready in 1, 6 mana), Holy Strike (ready, 2 mana).
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> use Magic Missile; step up-right; use Arcane Blast; use Holy Strike; use Payback; use Magic Missile; use Holy Wrath; use Holy Strike; use Magic Missile; use Arcane Blast; use Holy Strike
+Call 22 of 40, run 1 of 138, about 28.3 hours played
+You see the floor light up under you, and stop to look.
+The Goblin Chief, Twelve Feet Tall | Level 32 | 103 / 189 | On guard: only 40% of what you do gets through
+Over their head: "Swinging the club"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  . 1. 1.  .  .  .  .
+6  .  .  . 1. 1.  .  .  .  .
+7  .  .  . 1. 1@  B  .  .  .
+8  .  .  . 1. 1.  .  .  .  .
+9  .  .  . 1. 1.  .  .  .  .
+@ you at 5,7. B Goblin Chief at 6,7.
+Marked floor: 1 is red and goes off after your next action, 2 and up are amber and that many actions away. YOU'RE STANDING ON SOME.
+You: 222/222 Health, 11/24 mana, 65 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready in 1, 6 mana), Holy Strike (ready in 2, 2 mana).
+Log: You hit the Goblin Chief for 33. / Arcane Blast explodes! / You hit the Goblin Chief for 9. / Your Guard soaks up the Goblin Chief's hit. / Critical! You hit the Goblin Chief for 30. / The Goblin Chief heaves the club up over his head.
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> step right; rest; use Holy Strike; use Magic Missile; use Arcane Blast; use Payback; use Holy Wrath; use Holy Strike; use Magic Missile
+Call 23 of 40, run 1 of 138, about 28.3 hours played
+You see the floor light up under you, and stop to look.
+The Goblin Chief, Twelve Feet Tall | Level 32 | 83 / 189 | On guard: only 40% of what you do gets through
+Over their head: "Straight down"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  r  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  .  .  .  .  .
+6  .  .  .  . 1. 1. 1.  .  .
+7  .  r  .  . 1@  B 1.  .  .
+8  .  .  .  . 1. 1. 1.  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 5,7. B Goblin Chief at 6,7. r Rat at 2,7, 100% Health. r Rat at 2,2, 100% Health.
+Marked floor: 1 is red and goes off after your next action, 2 and up are amber and that many actions away. YOU'RE STANDING ON SOME.
+You: 222/222 Health, 15/24 mana, 51 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready, 6 mana), Holy Strike (ready, 2 mana).
+Log: You hit the Goblin Chief for 10. / Your Guard soaks up the Goblin Chief's hit. / "Boys!" Two rats come in under the fence. / He gets a second grip on the club. Now it can come down two ways. / Your Guard soaks up the Goblin Chief's hit. / The Goblin Chief takes the club in both hands and lifts it straight up.
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> step left; rest; use Arcane Blast; use Holy Wrath; use Holy Strike; use Payback; use Magic Missile; use Holy Strike; use Arcane Blast; use Magic Missile; use Holy Strike
+Call 24 of 40, run 1 of 138, about 28.3 hours played
+They're off balance.
+The Goblin Chief, Twelve Feet Tall | Level 32 | 67 / 189 | Off balance: everything you do counts for 175%
+Over their head: "Off balance"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  r  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  .  .  .  .  .
+6  .  .  .  .  .  .  .  .  .
+7  .  .  r  @  .  B  .  .  .
+8  .  .  .  .  .  .  .  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 4,7. B Goblin Chief at 6,7. r Rat at 3,7, 100% Health. r Rat at 3,3, 100% Health.
+You: 222/222 Health, 17/24 mana, 51 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready, 6 mana), Holy Strike (ready, 2 mana).
+Log: The crowd likes that. / The club goes into the ground up to the handle, and it won't come out.
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> use Arcane Blast at 6,7; step right; use Holy Strike; use Magic Missile at 6,7; use Payback; use Holy Strike; use Magic Missile; use Arcane Blast; step right; use Holy Strike; use Magic Missile
+Call 25 of 40, run 1 of 138, about 28.3 hours played
+You see the floor light up under you, and stop to look.
+The Goblin Chief, Twelve Feet Tall | Level 32 | 28 / 189 | On guard: only 40% of what you do gets through
+Over their head: "Swinging the club"
+    1  2  3  4  5  6  7  8  9
+1  .  .  .  .  .  .  .  .  .
+2  .  .  .  .  .  .  .  .  .
+3  .  .  .  .  .  .  .  .  .
+4  .  .  .  .  .  .  .  .  .
+5  .  .  .  .  r  .  .  .  .
+6  .  . 1. 1. 1. 1. 1.  .  .
+7  .  . 1. 1r 1@ 1. 1.  .  .
+8  .  .  .  .  B  .  .  .  .
+9  .  .  .  .  .  .  .  .  .
+@ you at 5,7. B Goblin Chief at 5,8. r Rat at 4,7, 15% Health. r Rat at 5,5, 100% Health.
+Marked floor: 1 is red and goes off after your next action, 2 and up are amber and that many actions away. YOU'RE STANDING ON SOME.
+You: 222/222 Health, 13/24 mana, 53 Guard. Your bar: Magic Missile (ready, 3 mana), Holy Wrath (ready, 6 mana), Payback (ready, 3 mana), Arcane Blast (ready in 1, 6 mana), Holy Strike (ready, 2 mana).
+Log: Arcane Blast explodes! / You hit the Goblin Chief for 39. / Your Guard soaks up the Rat's hit. / The Goblin Chief heaves the club up over his head.
+Actions: step <up, down, left, right, up-left...> (into something hits it) ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; leave
+
+>>> use Holy Wrath; use Magic Missile at 5,8; use Payback; use Holy Strike; use Magic Missile
+Call 26 of 40, run 0 of 138, about 28.3 hours played
+You won | Leave the ring | Go again | The crowd threw in 30 Scrap and 60 gold. | Double for the first win. | 16 turns, 2 cheers · Lowest Health: never got hit
+BUTTONS: [1] Leave the ring [2] Go again
+
+>>> press Leave the ring; go The Showground; press 32 Goblin Chief
+Call 27 of 40, run 0 of 138, about 28.3 hours played
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The Showground | 257479 gold | Leave Esc | Ambrose Pike's travelling show. He puts on what you did in the dungeons, only bigger, with you in it. You get whatever the crowd throws in. | Acts | Short versions | 32 | Goblin Chief | Purse 0% | 34 | Bandit Captain | New | 36 | Hollow Abbot | New | 38 | Heartrot | New | 44 | Fence | New | 54 | Forgemaster | New | 62 | Ashen Marshal | New | 72 | Mire Mother | New | 80 | Storm Warden | New | 87 | White Stag | New | Clear The Deepvault | Clear The Hollow Gate | The Goblin Chief, Twelve Feet Tall | Step into the ring | Tall story | "Twelve feet if he's an inch! And a club like a church door." | From The Goblin Warren · level 32, well under you · won 1 time | He's all club. Watch which way he's facing when it goes up. | Pays 4 Scrap and 8 gold, with the purse 0% full. A quarter more if nothing marked on the floor catches you. | The tall story is just the second half, the hard bit, at level 95, for 8 Scrap and 15 gold. | You fight every act by hand: no Auto, no potions, no scrolls. You start with full Health and mana, and losing costs nothing. A purse fills back up over the next 30 floors you clear in any dungeon.
+BUTTONS: [1] Leave Esc [2] Acts* [3] Short versions [4] 32 Goblin Chief Purse 0%* [5] 34 Bandit Captain New [6] 36 Hollow Abbot New [7] 38 Heartrot New [8] 44 Fence New [9] 54 Forgemaster New [10] 62 Ashen Marshal New [11] 72 Mire Mother New [12] 80 Storm Warden New [13] 87 White Stag New (greyed: Clear The Deepvault) (greyed: Clear The Hollow Gate) [14] Step into the ring [15] Tall story
+
+>>> key Escape; enter Warren; fight; key Enter; key t; press Back to town; go The Old Ridge; press 10. The lane raid; press Send them up the hill; wait
+Call 28 of 40, run 1 of 138, about 28.4 hours played
+Floor explored, 6 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Greataxe of Vigor.
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+The Old Ridge | 257492 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 10: The lane raid room for 6 towers · 10 lives · 5 waves · pays Scrap | The full raid comes down the lane. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | Boss: The Bellwether. Fast as a startled ram. Slow him down, or have something hit hard as he goes past. | ⇢ | ⌂ | Held! | Paid: 15 Scrap. | First hold of Sheep Lane level 10: 4 Scrap. | Fast on Back to the maps Try again (same layout) Level 11 | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 placed | PlainSpreaderThick honey
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 11 (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Honey pot level 1 · slows 50%,) (greyed: Plain) (greyed: Spreader) (greyed: Thick honey)
+THE HUDDLE: Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+
+>>> press Maps; press 9. Brute and crow; press Send them up the hill; wait
+Call 29 of 40, run 1 of 138, about 28.4 hours played
+The Old Ridge | 257492 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 9: Brute and crow room for 6 towers · 10 lives · 5 waves · pays Scrap | Armour on the ground, crows in the air. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | 0 of 6 towers placed. Pick a tower from your list, then a pad. | Send them up the hill Fast on Back to the maps | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 | PlainSpreaderThick honey | Place at least one tower first.
+Map 16 wide, 10 high, as x,y. The track runs 0,4 to 12,4 to 12,1 to 14,1 to 14,8 to 0,8, ending at your hut.
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] pad 2,2 [6] pad 5,2 [7] pad 8,2 [8] pad 10,2 [9] pad 13,3 [10] pad 15,4 [11] pad 1,6 [12] pad 3,6 [13] pad 5,6 [14] pad 7,6 [15] pad 9,6 [16] pad 11,6 [17] pad 13,6 [18] Send them up the hill [19] Fast on* [20] Back to the maps [21] Slinger level 2 · 2 damage, every 1, reach 2 [22] Plain* [23] Quickload [24] Long sling [25] Slinger level 2 · 2 damage, every 1, reach 2 [26] Plain* [27] Quickload [28] Long sling [29] Slinger level 1 · 1 damage, every 1, reach 2 [30] Plain* [31] Quickload [32] Long sling [33] Slinger level 1 · 1 damage, every 1, reach 2 [34] Plain* [35] Quickload [36] Long sling [37] Archer post level 1 · 3 damage, every 2, reach 3, hits flyers [38] Plain* [39] Longbow [40] Volley [41] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [42] Plain* [43] Heavy bolt [44] Repeater [45] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [46] Plain* [47] Heavy bolt [48] Repeater [49] Honey pot level 1 · slows 50%, reach 1 [50] Plain* [51] Spreader [52] Thick honey
+
+>>> press Honey pot level; press pad 13,3; press Bolt thrower level; press pad 11,6; press Bolt thrower level; press pad 10,2; press Slinger level 2; press pad 13,6; press Slinger level 2; press pad 9,6; press Archer post level; press pad 15,4; press Send them up the hill; wait
+Call 30 of 40, run 1 of 138, about 28.4 hours played
+The Old Ridge | 257492 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 9: Brute and crow room for 6 towers · 10 lives · 5 waves · pays Scrap | Armour on the ground, crows in the air. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | Held, and not one got through! | Paid: 12 Scrap. | Not one through on level 9: 5 Scrap. | Fast on Back to the maps Try again (same layout) Level 10 | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 placed | PlainSpreaderThick honey
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 10 (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Honey pot level 1 · slows 50%,) (greyed: Plain) (greyed: Spreader) (greyed: Thick honey)
+
+>>> press Level 10; press Send them up the hill; wait; press Maps; press 8. Last sheep in; more
+Call 31 of 40, run 1 of 138, about 28.4 hours played
+That was all of it.
+The Old Ridge | 257492 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 8: Last sheep in room for 6 towers · 5 lives · 5 waves · pays Scrap | The flock's still out. Only five can get through before it's lost. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | 0 of 6 towers placed. Pick a tower from your list, then a pad. | Send them up the hill Fast on Back to the maps | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 | PlainSpreaderThick honey
+Map 16 wide, 10 high, as x,y. The track runs 0,4 to 12,4 to 12,1 to 14,1 to 14,8 to 0,8, ending at your hut.
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] pad 2,2 [6] pad 5,2 [7] pad 8,2 [8] pad 10,2 [9] pad 13,3 [10] pad 15,4 [11] pad 1,6 [12] pad 3,6 [13] pad 5,6 [14] pad 7,6 [15] pad 9,6 [16] pad 11,6 [17] pad 13,6 [18] Send them up the hill [19] Fast on* [20] Back to the maps [21] Slinger level 2 · 2 damage, every 1, reach 2 [22] Plain* [23] Quickload [24] Long sling [25] Slinger level 2 · 2 damage, every 1, reach 2 [26] Plain* [27] Quickload [28] Long sling [29] Slinger level 1 · 1 damage, every 1, reach 2 [30] Plain* [31] Quickload [32] Long sling [33] Slinger level 1 · 1 damage, every 1, reach 2 [34] Plain* [35] Quickload [36] Long sling [37] Archer post level 1 · 3 damage, every 2, reach 3, hits flyers [38] Plain* [39] Longbow [40] Volley [41] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [42] Plain* [43] Heavy bolt [44] Repeater [45] Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour [46] Plain* [47] Heavy bolt [48] Repeater [49] Honey pot level 1 · slows 50%, reach 1 [50] Plain* [51] Spreader [52] Thick honey
+
+>>> press Honey pot level; press pad 13,3; press Bolt thrower level; press pad 11,6; press Bolt thrower level; press pad 10,2; press Slinger level 2; press pad 13,6; press Slinger level 2; press pad 9,6; press Archer post level; press pad 15,4; press Send them up the hill; wait
+Call 32 of 40, run 1 of 138, about 28.4 hours played
+The Old Ridge | 257492 gold | Leave Esc | A goblin track comes down the hill here. Tobin's towers go on the old stone pads, and the goblins don't get past. | Maps | Towers (8) | Ridge horn | Sheep Lane, level 8: Last sheep in room for 6 towers · 5 lives · 5 waves · pays Scrap | The flock's still out. Only five can get through before it's lost. The hairpin: the track runs out along one straight and back along another, so towers between them get two goes at every goblin. | ⇢ | ⌂ | Held, and not one got through! | Nothing held this time. | No supplies for that one. Goblins need time to restock, so clear a dungeon floor and it pays again. | Fast on Back to the maps Try again (same layout) Level 9 | Your towers | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 2 · 2 damage, every 1, reach 2 placed | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Slinger level 1 · 1 damage, every 1, reach 2 | PlainQuickloadLong sling | Archer post level 1 · 3 damage, every 2, reach 3, hits flyers placed | PlainLongbowVolley | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Bolt thrower level 1 · 10 damage, every 4, reach 2, ignores armour placed | PlainHeavy boltRepeater | Honey pot level 1 · slows 50%, reach 1 placed | PlainSpreaderThick honey
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 9 (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Honey pot level 1 · slows 50%,) (greyed: Plain) (greyed: Spreader) (greyed: Thick honey)
+
+>>> huddle Bourbon: Sheep Lane restock rule held for me - a replay pays nothing until you clear a floor. Bellwether (level 10) falls to 2 bolts, honey pot at 13,3, an archer and two level 2 slingers.; remember Vault lift needs Cold Stores (6 of 45) and Fittings (6 of 45): move the Handcart between Icehouse and Fitter, empty the Icehouse, run Frostfang. Showground: crash the White Stag into a pillar, step off the Goblin Chief's swing. Wren's Dare: walk on sticks at Somebody's close on Underways 4. Sheep Lane held to 10.; journal Fifth sitting: I got the White Stag to run headfirst into the ice and beat a twelve foot goblin without being touched by anything marked. The speedrun stalled at a winch that wants Cold Stores, so I went to the ridge and the ram went down too.; look
+Call 33 of 40, run 1 of 138, about 28.4 hours played
+Said.
+Written in your notebook.
+Written in your journal.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Maps* [3] Towers (8) [4] Ridge horn [5] Fast on* [6] Back to the maps [7] Try again (same layout) [8] Level 9 (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 2 · 2 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Slinger level 1 · 1 damage, ev) (greyed: Plain) (greyed: Quickload) (greyed: Long sling) (greyed: Archer post level 1 · 3 damage) (greyed: Plain) (greyed: Longbow) (greyed: Volley) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Bolt thrower level 1 · 10 dama) (greyed: Plain) (greyed: Heavy bolt) (greyed: Repeater) (greyed: Honey pot level 1 · slows 50%,) (greyed: Plain) (greyed: Spreader) (greyed: Thick honey)
+
+>>> key Escape; look
+Call 34 of 40, run 1 of 138, about 28.4 hours played
+Millbrook | 257492 gold | Character level 93 | 2 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (!), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric
+Your buildings: Smelter (?), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse (!), 3 Crab Pot
+Bottom of the screen: (same as before)
+Supplies: 295 Scrap, 75 Timber, 40 Ore, 3 Heartwood, 134 Contraband, 529 Cinderstone, 2 Ingots, 2 Tools, 189 Steel, 6 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 1071 Rime, 11 Fish, 79 Cave Crabs, 6 Cold Stores
+BUTTONS: [1] Build B [2] Menu O
