@@ -11,4 +11,11 @@ You're carrying on with your own game of PROJECT. First call: `notes; look`.
 
 `say` things as they happen, at least every few calls.
 
-You've got CALLS calls. Before they run out, `remember` two to four things for next time and write one `journal` entry. Finish with a report in under 250 words: how far you got, the three best and three worst things, where you were stuck and for how long, and whether you'd keep playing. Then your drawings, if anything deserved one, each with a title and a little note.
+You've got CALLS calls. Before your calls run out, with three or four to spare, `remember` these four things. You'll start the next sitting in a new chat with only your save and your notes, so anything you don't write down is gone:
+
+1. **Where I am,** and what I was in the middle of.
+2. **What I'm doing next.**
+3. **What I've learned** that I'd want to know next time.
+4. **What I tried that didn't work,** so I don't try it again.
+
+Write one `journal` entry as well. Finish with a report in under 250 words: how far you got, the three best and three worst things, where you were stuck and for how long, and whether you'd keep playing. Then your drawings, if anything deserved one, each with a title and a little note.

@@ -19,6 +19,8 @@ You're the **host**. You set up the session, start Biscuit, check what he tells 
 
 **Only start agents when the user's asked for a playtest.** Each session costs real usage. Say roughly how much before a big one, run two at a time, and check what they used before starting more. [RUNNING.md](RUNNING.md) has the numbers, under "Keeping the cost down".
 
+**The usual way to run him:** a new chat for each sitting, with his save, the shared page and his own notebook. Two at a time. He ends on the same four notes, and you tidy the notebooks between rounds. Do it like this unless the user asks for something else.
+
 **Be nice to him.** The user's words: "Be nice to Biscuit, we want him to have fun playing the game." Let him wander, let him name things, and thank him when he finds something. If a session is a slog, that's a finding, so ask what was dull about it.
 
 ## Which Biscuit to use

@@ -25,4 +25,11 @@ It has to be PROJECT and not this play tool. Every claim gets checked, so "I tri
 
 ## Before you go
 
-You've got CALLS calls. `remember` your plan and what you were in the middle of, and write one `journal` entry. Finish with a report in under 300 words: what you were trying, how far you got, the longest you were stuck and why, what piled up or ran dry, what held, and your best broken thing with how to do it, or a plain "nothing this time". Then your drawings, if anything deserved one, each with a title and a little note.
+You've got CALLS calls. Before your calls run out, with three or four to spare, `remember` these four things. You'll start the next sitting in a new chat with only your save and your notes, so anything you don't write down is gone:
+
+1. **Where I am,** and what I was in the middle of.
+2. **What I'm doing next.**
+3. **What I've learned** that I'd want to know next time.
+4. **What I tried that didn't work,** so I don't try it again.
+
+Write one `journal` entry as well. Finish with a report in under 300 words: what you were trying, how far you got, the longest you were stuck and why, what piled up or ran dry, what held, and your best broken thing with how to do it, or a plain "nothing this time". Then your drawings, if anything deserved one, each with a title and a little note.

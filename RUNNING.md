@@ -76,6 +76,20 @@ The second one used half of the user's five hours in about 15 minutes. What we d
 4. **Only send him where an opinion matters:** is it fun, is it confusing, where did he get stuck. If a script can answer it, like balance or whether a puzzle can be solved, use a script.
 5. **Run the session from a short chat of your own.** You reread yours too, every time a report comes in. Wait until they're all back and go through them together. Start a new chat for a new round, and leave it a note.
 
+### What a fresh one brings with him
+
+It's a new chat, not a new player. Think of somebody picking a game back up after a month.
+
+- **His save.**
+- **The shared page:** who he is, how he plays, and what he's learned about how the project works.
+- **His own notebook:** where he'd got to, his plan, and what he's worked out.
+- **This round's instructions,** including what came of what he reported.
+
+What he loses is every old screen and button press, which is most of the bulk and mostly out of date. Anything he didn't write down is gone too, so:
+
+1. **Every sitting ends with the same four notes:** where I am, what I'm doing next, what I've learned, and what I tried that didn't work. The last one stops him trying the same trick twice. Tell him to do it with a few calls to spare.
+2. **Tidy the notebooks between rounds.** Move anything useful to everybody onto the shared page, and cut plans that are finished. Aim for a page each. Keep the full versions with that sitting's logs before you cut anything.
+
 Keep his screens short as well. Anything you print once gets paid for on every call after it.
 
 ## 4. Eight of him
