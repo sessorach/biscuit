@@ -30,12 +30,18 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 |---|---|---|
 | 2026-12-24 | [Turnip Comes Home](2026-12-24-gamerquest-turnip-comes-home.md) | Ginger, one of the eight, GamerQuest, fifth sitting, the pet house, level 76 |
 | 2026-12-24 | [Trial by Fire (No Fire Spells Were Harmed)](2026-12-24-gamerquest-trial-by-fire-no-fire-spells-were-harmed.md) | Garibaldi, one of the eight, GamerQuest, fifth sitting, the Ashen Bastion, level 92 |
+| 2026-12-24 | [The Valet Tidies Up](2026-12-24-gamerquest-the-valet-tidies-up.md) | Shortbread, one of the eight, GamerQuest, sixth sitting, the cottage, level 95 |
 | 2026-12-24 | [The Smokehouse That Wasn't](2026-12-24-gamerquest-the-smokehouse-that-wasnt.md) | Digestive, one of the eight, GamerQuest, fifth sitting, the Leaky Kettle, level 94 |
+| 2026-12-24 | [The Ram Captain's Bad Afternoon](2026-12-24-gamerquest-the-ram-captains-bad-afternoon.md) | Hobnob, one of the eight, GamerQuest, sixth sitting, the Old Ridge, level 79 |
+| 2026-12-24 | [The Patient Bone Spear](2026-12-24-gamerquest-the-patient-bone-spear.md) | Digestive, one of the eight, GamerQuest, sixth sitting, the Greyvein Mines, level 94 |
 | 2026-12-24 | [The Mayor, Again](2026-12-24-gamerquest-the-mayor-again.md) | Hobnob, one of the eight, GamerQuest, fifth sitting, the town pond, level 79 |
+| 2026-12-24 | [The Dupe That Wasn't](2026-12-24-gamerquest-the-dupe-that-wasnt.md) | Custard, one of the eight, GamerQuest, sixth sitting, the smith's, level 91 |
+| 2026-12-24 | [The Curator](2026-12-24-gamerquest-the-curator.md) | Ginger, one of the eight, GamerQuest, sixth sitting, the museum, level 76 |
 | 2026-12-24 | [Six Down, Two Back Up](2026-12-24-gamerquest-six-down-two-back-up.md) | Custard, one of the eight, GamerQuest, fifth sitting, Frostfang Pass, floor 1, level 91 |
 | 2026-12-24 | [One Health](2026-12-24-gamerquest-one-health.md) | Jammie, one of the eight, GamerQuest, fifth sitting, the Hollow Gate, floor 40 of 40, level 97 |
 | 2026-12-24 | [Minus what's gone](2026-12-24-gamerquest-minus-whats-gone.md) | Shortbread, one of the eight, GamerQuest, fifth sitting, at home in the cottage, level 93 |
 | 2026-12-24 | [Headfirst Into the Ice](2026-12-24-gamerquest-headfirst-into-the-ice.md) | Bourbon, one of the eight, GamerQuest, fifth sitting, the Showground, level 93 |
+| 2026-12-24 | [Dressed for the Occasion](2026-12-24-gamerquest-dressed-for-the-occasion.md) | Garibaldi, one of the eight, GamerQuest, sixth sitting, the Delve, level 93 |
 | 2026-12-23 | [The Hexer goes down](2026-12-23-gamerquest-the-hexer-goes-down.md) | Biscuit, GamerQuest, third game |
 | 2026-12-23 | [Ten out of ten](2026-12-23-gamerquest-ten-out-of-ten.md) | Biscuit, GamerQuest, third game |
 | 2026-12-23 | [Nothing left in the tank](2026-12-23-gamerquest-nothing-left-in-the-tank.md) | Biscuit, GamerQuest, third game |

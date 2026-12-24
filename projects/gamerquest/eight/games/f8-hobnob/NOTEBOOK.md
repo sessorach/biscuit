@@ -7,3 +7,5 @@
 - Sitting 4 end (11.9 h, level 72): Causeway built, Fitter and Graveyard up. Grave Lantern not yet brought home: in Sallow Fen fight floors by hand past floor 5 until Sedge drops it, then press t at once. Then take Necromancer out by hand. After that: Angler (40 Fish, 30 catches, Crab Pots are up), Beastmaster (pet house bigger needs 20 Heartwood), Fieldhand (harvests, wheat).
 - Sitting 5 end (20 h, level 79): got Angler, Beastmaster, Fieldhand at the Guild Hall. Slots are Angler 64, Beastmaster 63, Fieldhand 1. Idle clears Sallow Fen with no trouble. Next: Stair irons (400 Peat, 60 Bricks, 30 Fittings, 36000 gold, have all but about 39 Bricks; Kiln has a Handcart, keep it in Timber), then Galecrown for Publican and Clockmaker.
 - Buy 80 Steel pet-house path: idle Ashen Bastion with Warrior, Mage, Paladin. New classes get nothing from +1 XP kills, so level them on big clears.
+- Sitting 6 (21.2 h, level 79): built Switchboard and Ridge horn. Sheep Lane 1-20 all held; horn holds level 20 for 8 Scrap 8 Timber per 10 floors. Next: levels 21-30, Stair irons (short of Bricks), then Galecrown.
+- Ridge: placement is by name (press Honey pot

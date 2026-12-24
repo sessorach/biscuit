@@ -45,10 +45,10 @@ if (a0 !== 'serve') {
   // How each run ends, for telling the pet and for counting falls.
   await p.evaluate(() => { const was = GQ.G.onEnd; PT.ends = []; GQ.G.onEnd = k => { PT.ends.push(k); was(k); }; });
   // A finished run wipes the screen before its results show, so wait for those before looking.
-  const settled = () => p.waitForFunction(() => !GQ.G.run?.over || /Back to town|Leave the ring|Showground/.test(document.getElementById('modal').innerText), null, { timeout: 6000 }).catch(() => {});
+  const settled = () => p.waitForFunction(() => !GQ.G.run?.over || /Back to town|Leave the ring|Showground|Back to the hall/.test(document.getElementById('modal').innerText), null, { timeout: 6000 }).catch(() => {});
   const inRing = () => p.evaluate(() => !!GQ.G.run?.arena && !GQ.G.run.over && document.getElementById('modal').hidden);
   const byHand = () => p.evaluate(() => { const r = GQ.G.run; return !!r && !r.arena && !r.over && PT.hand === r && document.getElementById('modal').hidden; });
-  const look = async () => { await settled(); if (await byHand()) return p.evaluate(ring.handLook); return await inRing() ? p.evaluate(await p.evaluate(() => !!GQ.G.run.arena.short) ? ring.floorLook : ring.ringLook) : lookNow(); }, lookNow = () => p.evaluate(() => {
+  const look = async () => { await settled(); if (await byHand()) return p.evaluate(ring.handLook); return await inRing() ? p.evaluate(ring[await p.evaluate(() => GQ.G.run.arena.lesson ? 'lessonLook' : GQ.G.run.arena.short ? 'floorLook' : 'ringLook')]) : lookNow(); }, lookNow = () => p.evaluate(() => {
     const about = e => { const g = e.closest('[role=group][aria-label]')?.getAttribute('aria-label'); if (g) return ` (${g})`; const box = e.closest('.tal, .dungeon, .quest, .row, .upg, li, .lot, tr'), h = box?.querySelector('b, h3, h4'), t = h && [...h.childNodes].map(n => n.textContent.trim()).filter(Boolean).join(', '); return t && !(e.innerText || '').includes(t) ? ` (${t.slice(0, 50)})` : ''; };
     const vis = e => e && !e.hidden && e.offsetParent !== null, clean = s => (s || '').replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
     const M = document.getElementById('modal'), T = document.getElementById('title'), out = [];
@@ -107,10 +107,11 @@ if (a0 !== 'serve') {
     // The Showground's ring (ring.cjs): a turn at a time, and he stops to look when the floor lights up under him.
     // In a dungeon too, once he asks for the map: the same moves, till he fights or idles.
     if (verb === 'map') return p.evaluate(() => { const r = GQ.G.run; if (!r || r.over || r.arena) return "!You aren't in a dungeon."; PT.hand = r; return ''; });
+    if (verb === 'undo' || verb === 'restart') { if (!await inRing() || !await p.evaluate(() => !!GQ.G.run.arena.lesson)) return "!That's for the Practical."; if (verb === 'undo' && await p.evaluate(() => document.querySelector('#bar [data-undo]').disabled)) return '!There are no turns to take back.'; await p.click(`#bar [data-${verb}]`); await p.waitForTimeout(300); return ''; }
     if (['walk', 'step', 'use', 'shoot', 'rest', 'leave'].includes(verb)) {
       await p.evaluate(() => { const r = GQ.G.run; if (r && !r.arena) PT.hand = r; });
       if (verb === 'leave') { if (!await inRing()) return "!You aren't in the ring."; await settle(); await p.click('[data-leave]'); await p.waitForFunction(() => !GQ.G.run?.arena || !document.getElementById('modal').hidden, null, { timeout: 4000 }).catch(() => {}); await p.waitForTimeout(300); return 'You walk out.'; }
-      const o = await p.evaluate(ring.ringAct, [verb, arg, ring.DIRS]); if (await p.evaluate(() => !!GQ.G.run?.over)) await p.waitForFunction(() => /Leave the ring/.test(document.getElementById('modal').innerText), null, { timeout: 5000 }).catch(() => {}); return o; }
+      const o = await p.evaluate(ring.ringAct, [verb, arg, ring.DIRS]); if (await p.evaluate(() => !!GQ.G.run?.over)) await p.waitForFunction(() => /Leave the ring|Back to the hall/.test(document.getElementById('modal').innerText), null, { timeout: 5000 }).catch(() => {}); return o; }
     if (verb === 'press') {
       await quiet();
       if (/^\d+$/.test(arg)) { arg = await same(arg); if (arg[0] === '!') return arg; }
@@ -175,7 +176,7 @@ if (a0 !== 'serve') {
       return inside ? e : '!Set out was pressed, but you are not in a dungeon yet. Look at the screen: it may be asking you something.';
     }
     if (verb === 'say') { // a remark for the designer, filed with where the pet was when it said it
-      const f = await facts(), at = await p.evaluate(() => { const r = GQ.G.run; return r?.arena ? (PT.D.arena.acts[r.arena.id] || PT.D.arena.shorts[r.arena.id]).name : r && !r.over ? `${r.dungeon.name}, floor ${(r.delve?.from ?? 1) + r.floor}` : document.querySelector('#modal .place h2')?.innerText || (GQ.G.town?.room ? `inside: ${GQ.G.town.room}` : 'in town'); });
+      const f = await facts(), at = await p.evaluate(() => { const r = GQ.G.run; return r?.arena?.lesson ? `the Practical, ${r.arena.cls} ${r.arena.n + 1}` : r?.arena ? (PT.D.arena.acts[r.arena.id] || PT.D.arena.shorts[r.arena.id]).name : r && !r.over ? `${r.dungeon.name}, floor ${(r.delve?.from ?? 1) + r.floor}` : document.querySelector('#modal .place h2')?.innerText || (GQ.G.town?.room ? `inside: ${GQ.G.town.room}` : 'in town'); });
       if (arg) { said++; fs.appendFileSync(remarks, `- (call ${n}, run ${f.trips - trips0 + (f.in ? 1 : 0)}, level ${f.lv || lastLv}, ${at.replace(/\s+/g, ' ')}) ${arg}\n`); } return 'Noted.'; }
     // Several of him playing at once can talk to each other (HUDDLE is the file they share, WHO is what the others call this one).
     // 'huddle' reads the lot, 'huddle wait' gives the others a minute to say something, and 'broken' enters the competition.
@@ -285,7 +286,7 @@ if (a0 !== 'serve') {
       await p.keyboard.press('Shift'); await p.evaluate(() => dispatchEvent(new Event('resize')));
       await p.waitForFunction(() => !GQ.G.run?.over || /Back to town/.test(document.getElementById('modal').innerText), null, { timeout: 6000 }).catch(() => {}); return why;
     }
-    return '!Unknown action. Use: look, go, enter, press, type, choose, key, more, items, wear, build, move, face, takedown, wait, say, remember, journal, notes, fight, idle. In the Showground\'s ring: step, use, shoot, rest, leave.';
+    return '!Unknown action. Use: look, go, enter, press, type, choose, key, more, items, wear, build, move, face, takedown, wait, say, remember, journal, notes, fight, idle. In the Showground\'s ring or the Practical: step, use, shoot, rest, leave, and undo or restart in the Practical.';
   }
 
   for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => process.exit(0));

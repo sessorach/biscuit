@@ -6,3 +6,5 @@
 - Bank finished jobs and hand in with a new class slotted: it jumps to level 33 to 46. Repeat is Off in the Menu right now.
 - Sitting 4 (Garibaldi): 23.9h, lvl 92. Built Stair irons, Sledge, Vault lift; cleared Spire and Frostfang. Deepvault fell 23, 30, 25 of 40. Next: Ranger for one big hit plus War Cry, then Hollow Gate. Repeat is Off in the Menu. Pyro 85, Druid 84, Paladin 84.
 - Sitting 5 (Garibaldi): 24.9h, lvl 92. Built Graveyard, Observatory, Card den, Guild Hall. Got Esotericist, Necromancer, Rogue, Mason. Slots Paladin, Esotericist, Mason. Abilities On, Repeat Off, Idle mode. Next: Deepvault needs War Cry plus one big hit (Ranger: Kennel, 35 more Stormglass, 7 Lenses). Unbroken Oath taken.
+- Sitting 6 (Garibaldi): 28h, lvl 93. Deepvault CLEARED with Paladin, Rogue, Warrior (War Cry on the bar, Repeat still Off). Next: Gate wards from Tobin need a Restorer (20 Relics + 6 Lenses each, have 17 Relics, 5 Lenses, 202k gold to buy supplies at the Trader), then the Hollow Gate. Nothing was left half done.
+- In the Delve, never leave gear off across a landing: a fall then does not put it back on. Check my slots with items after a fall.

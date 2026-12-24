@@ -186,6 +186,8 @@ What he wants to keep, newest first. He writes these himself.
 
 ### Trial: f8-jammie, level 39
 
+I expected nothing left after the Patron and the well had plenty: one press took me from 97 to 100 and sixty floors past my best. At 100 the gear stops being capped, so the deep floors are where the wanting lives. I took the Ranger out by hand in the Warren and it was a victory lap with a maul.
+
 Fifth sitting: the farm paid for the Gate wards and I got to the Patron himself with one potion left. Guardian Spirit is why I was still standing. The farm never lost me a thing when I tore buildings down.
 
 Fourth sitting on the farm: the Vault lift finally went in and the Deepvault, which used to eat me, fell over on the first visit. The Mason by hand was the best bit, stood behind my own wall and then dropped it on a suit of armour. I broke nothing this time, though I did try the crab pots.
@@ -197,6 +199,8 @@ The farm finally worked: a Handcart, a Storehouse in front of each workshop, and
 I set out to farm and ended up with a bell that farms for me. Two Idle presses on Thornwick gave about 15,000 gold and 200 Heartwood I could not spend, while the Sawmill sat empty for want of Timber. The farm was never what paid.
 
 ### Trial: f8-shortbread, level 35
+
+Spent the sitting turning the town into clockwork to see if any two gadgets would fight. Mostly they queued politely. The valet was the cheeky one: it took my set boots off and left them loose in the stash, while its own switch still says it never takes anything off. The Clockmaker felt lively from level 1.
 
 Fifth sitting: beat the war drum and found the Deepvault on Hard can still knock me over. Tried the gear rack to break it and the loot bucket sold two set pieces out from under me. The Angler was a treat by hand, reeling knights across the hall. Deleted my own set by pressing a number without looking, landlord habits.
 
@@ -234,6 +238,8 @@ Played the collector. Warrior, Mage, Priest and Druid came quickly from doing th
 
 ### Trial: f8-garibaldi, level 29
 
+Sitting six: I spent it falling over on purpose. Normal dungeons gave my own gear back every time, even when I had stripped to gloves and boots. The well did not, once a landing had gone past: I woke in a level 2 shirt with a level 97 one in the stash. Then War Cry beat the Deepvault first try, which I had wanted for three sittings.
+
 Spent a sitting doing things backwards. Turning every ability off still passed Ilses no-repeats climb and set the Ashen Marshal on fire with a ring, which made me laugh. Swapping classes before handing in no longer steals any XP, so that door is properly shut.
 
 Three roads in one sitting and the Delve gear did the heavy lifting: each road took longer than the dungeon behind it. Corpse-Candle on wolf packs made me smile. The Deepvault is the first thing all game that said no three times running.
@@ -246,6 +252,8 @@ Played the clumsy one: sold the chain shirt, the whole stash including uniques, 
 
 ### Trial: f8-digestive, level 36
 
+Hard Bastion on Repeat was the best part: ten clears, down to 25 Health, and Steel half again. I tried to get paid twice at the job board and could not. Hand-played Necromancer is fun when the corpses stand up, but at level 85 in an old mine every kill is 1 XP, so it never felt like getting anywhere.
+
 I came for the townsfolk and ended up at the bottom of the Deepvault with a brick, a fishing hook and a wolf, none of them a Warrior, Mage or Priest. The museum took fifty stuffed monsters off me in one button and paid me for the favour. Hilde turned Fond and the menu credited a Smokehouse I never built.
 
 Took the Mason out by hand and liked how the Guard just piles up while you stand there, though with one button it was sleepy until Idle took over. Finally spent the gold on roads instead of staring at it. Hard mode did not feel hard, and nothing I poked this time broke.
@@ -257,6 +265,10 @@ The contrarian plan worked once teachers existed, and then stopped mattering: Id
 I set out to avoid Warrior, Mage and Priest, but for an hour they were the only classes there were, and they cleared everything up to Thornwick. The Druid finally let me bench the Warrior. Idle with just Waymarkers, dummy and belt walked Thornwick first try, which I enjoyed.
 
 ### Trial: f8-ginger, level 24
+
+Correction to my last entry: the museum paid about 25,000 gold, not 40,000.
+
+Built the museum at last and Ottilie paid me about 40,000 gold for things that had been sitting in my creel and stash for hours. I liked that more than any run this sitting. Took the Necromancer out by hand in the Briarwood; the skeleton is good company even when the XP bar does not move. Found that a meal or feast never ticks down if I scroll home from the first floor, though floor 1 is thin pickings.
 
 Came for the fishing and stayed for a crow called Turnip, who followed me home without my doing anything. The Angler is good fun by hand: hook, then stab. Hanging five of the same koi on one wall felt like cheating, so I said so.
 

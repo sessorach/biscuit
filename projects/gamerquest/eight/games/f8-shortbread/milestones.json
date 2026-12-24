@@ -76,5 +76,15 @@
   {"what":"upgrade shelves","hours":39.5,"runs":392,"level":93,"falls":32},
   {"what":"upgrade rack","hours":39.5,"runs":392,"level":93,"falls":32},
   {"what":"upgrade wardrum","hours":40.4,"runs":403,"level":93,"falls":33},
-  {"what":"class angler","hours":40.4,"runs":403,"level":93,"falls":33}
+  {"what":"class angler","hours":40.4,"runs":403,"level":93,"falls":33},
+  {"what":"upgrade chorevalet","hours":41.9,"runs":418,"level":94,"falls":34},
+  {"what":"upgrade chorerestock","hours":41.9,"runs":418,"level":94,"falls":34},
+  {"what":"build bakery","hours":42.2,"runs":438,"level":94,"falls":34},
+  {"what":"upgrade choreclerk","hours":42.4,"runs":448,"level":94,"falls":34},
+  {"what":"build mill","hours":42.4,"runs":448,"level":94,"falls":34},
+  {"what":"upgrade valetswap","hours":43.1,"runs":488,"level":95,"falls":34},
+  {"what":"upgrade sellnormal","hours":43.1,"runs":488,"level":95,"falls":34},
+  {"what":"upgrade choreboard","hours":43.2,"runs":498,"level":95,"falls":34},
+  {"what":"upgrade chorepond","hours":43.2,"runs":498,"level":95,"falls":34},
+  {"what":"class clockmaker","hours":43.3,"runs":508,"level":95,"falls":34}
 ]

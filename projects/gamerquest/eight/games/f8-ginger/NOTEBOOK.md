@@ -9,3 +9,5 @@
 - Sitting 4: lvl 76, Necro 58 Paladin 61 Warrior 63, Fen cleared, Graveyard built, Drain the Fen job taken. Next: build Kiln (8 Planks) for Stair irons to open Galecrown, put Holy Strike and Payback back on the bar, 25 talents unspent.
 - Hunt jobs pay whoever is slotted at the last kill, so a near-done hunt is a big XP dump for a new class.
 - Sitting 5 (homebody): slotted Paladin 62, Angler 28+, Rogue 64. Better reel, tackle box, pet house built (Turnip the bog crow). Trophy wall 6/6 mounted. Next: Spinning lure (3 Heartwood short), pet house bigger (planks) for Beastmaster, Kiln for stair irons, 12 talents unspent, 5 town business waiting.
+- Sitting 6 (Ginger): stairs mended and museum built (Tobin, Around town). Fish 16/20, Junk 8/9, Beasts 40/57, Relics 34/59, Curios 12/38, one relic left to give. Trophy wall 2/6 after donating: remount Wisp Pike and Carp. 6 jobs to hand in, 12 talents unspent.
+- Next: heaps for Curios (Timber, Ore, Heartwood), farm goods for orders (Bread, Eggs, Vegetables), finish Greyvein and Briarwood bundles. Floor-1 scroll does not use up meal or feast runs but counts as a trip home.

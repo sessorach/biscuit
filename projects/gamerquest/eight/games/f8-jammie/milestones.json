@@ -84,5 +84,9 @@
   {"what":"class fieldhand","hours":34.3,"runs":447,"level":97,"falls":27},
   {"what":"build restorer","hours":34.5,"runs":457,"level":97,"falls":27},
   {"what":"upgrade waygate","hours":36.9,"runs":487,"level":97,"falls":27},
-  {"what":"clear gate","hours":37,"runs":488,"level":97,"falls":27}
+  {"what":"clear gate","hours":37,"runs":488,"level":97,"falls":27},
+  {"what":"upgrade kennel","hours":37,"runs":488,"level":97,"falls":27},
+  {"what":"level 100","hours":37.7,"runs":490,"level":100,"falls":29},
+  {"what":"class ranger","hours":38.7,"runs":500,"level":100,"falls":29},
+  {"what":"class druid","hours":39.1,"runs":512,"level":100,"falls":29}
 ]

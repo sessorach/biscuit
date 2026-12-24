@@ -58,5 +58,6 @@
   {"what":"upgrade rod","hours":25.2,"runs":301,"level":90,"falls":28},
   {"what":"upgrade tavern","hours":25.2,"runs":301,"level":90,"falls":28},
   {"what":"build crabpot","hours":25.2,"runs":301,"level":90,"falls":28},
-  {"what":"upgrade museum","hours":27.3,"runs":331,"level":92,"falls":28}
+  {"what":"upgrade museum","hours":27.3,"runs":331,"level":92,"falls":28},
+  {"what":"class rogue","hours":28.6,"runs":344,"level":93,"falls":28}
 ]

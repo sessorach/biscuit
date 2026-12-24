@@ -60,5 +60,7 @@
   {"what":"class beastmaster","hours":15.8,"runs":297,"level":74,"falls":15},
   {"what":"clear fen","hours":17.7,"runs":319,"level":74,"falls":15},
   {"what":"build kiln","hours":17.7,"runs":319,"level":76,"falls":15},
-  {"what":"class fieldhand","hours":20.1,"runs":349,"level":79,"falls":15}
+  {"what":"class fieldhand","hours":20.1,"runs":349,"level":79,"falls":15},
+  {"what":"upgrade chorewheel","hours":20.6,"runs":380,"level":79,"falls":15},
+  {"what":"upgrade choreridge","hours":20.9,"runs":390,"level":79,"falls":15}
 ]

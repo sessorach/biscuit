@@ -10,3 +10,4 @@
 - Next: Gate wards. 387 of 400 Relics. Need Restorer (20 Relics, 6 Lenses, 6 Fittings), so rebuild Glassblower and Fitter (I took both down), grow herbs with a Thresher for Lenses. Then 40 Lenses, 40 Restored Relics, 65000 gold.
 - Cold Stores: Icehouse with its own Handcart beside it, plus Crab Pots. I took the pots down at the end.
 - Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.
+- Jammie sitting 6: 42h, level 100. Delve ladder built to 200 (220 needs a Void Crucible, I have 328 Void Shards). Deepest 225 with Ranger Paladin Rogue, talents spent, Forgemaster's Maul. Next: put on the level 110+ gear (items), spend 3 Ranger-Paladin-Rogue points, try for floor 250.

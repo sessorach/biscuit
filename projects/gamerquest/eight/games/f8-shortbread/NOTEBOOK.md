@@ -11,3 +11,5 @@
 - Story quest turn-ins still pay whoever is slotted at the chat, so save them for a new class. Job board jobs do not any more.
 - Sitting 5 end: level 94, 400k gold, War drum built (Hard checkbox on dungeon list; Fen and Deepvault left on Hard), Angler 62 learned, gear rack built with sets gold and b, Saved items 24 of 20. Next: challenge board needs 30 Fittings; Gate wards need 400 Relics (have 74).
 - Loot bucket sells starred gear-set pieces that are in the stash. Set rack buttons move around: X deletes a set with no confirm, so look before pressing a number.
+- Sitting 6 end: level 95. Deputy hired (Fair, stores add-on), valet+ledger+eye not tags, sorting hatch, order bell, pigeon post, board warden, rod. Clockmaker 3 in slot 3 instead of Angler 64 - swap back. Valet upgrades are ON with a Rare-to-Sell gear rule, turn off before trusting sets.
+- Next: valet tags, order spike vs dumbwaiter vs deputy reserve still untested (need Planks, Bread, 10 Lenses). Bread comes from Mill (hand fill) then Bakery; Smelter needs emptying by hand or Fitter and Toolworks stall.
