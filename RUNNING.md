@@ -68,7 +68,17 @@ We found this out the hard way. Eight of them, two sittings on the same day:
 | Average reread per call | 122,000 | 219,000 |
 | Total reread | 70 million | 94 million |
 
-The second one used half of the user's five hours in about 15 minutes. What we do now:
+The second one used half of the user's five hours in about 15 minutes.
+
+Then we tried it the way below, with two of the same eight. Next to the same two in the sitting before:
+
+| Garibaldi and Shortbread | Carried on | New chat |
+|---|---|---|
+| Calls | 100 | 97 |
+| Average per call | 253,000 | 99,000 |
+| Total reread | 24.8 million | 9.4 million |
+
+That's about 60% less for the same amount of playing. What we do now:
 
 1. **Start a new agent for each sitting.** His save and his notebook carry over, and a new one with good notes does about as well. Don't bring an old one back to play. One short question at the end, like a winner's idea, is fine.
 2. **Run two at a time,** not eight.

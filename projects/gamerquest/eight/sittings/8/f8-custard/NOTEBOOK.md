@@ -1,0 +1,11 @@
+- Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.
+- Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold
+- Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.
+- Custard sitting 2: 12.7h, level 73, 170k gold. Signal bell plus Delve on Idle outruns everything; Guild Hall, Apothecary, museum built. Stopped donating at Relics 29 of 59 (30 is half).
+- Trader restock: enter Goblin Warren, key T, back. Buys any dungeon supply but never Planks or Tools. Next time pick a fresh strategy such as turtle or purist.
+- Custard sitting 3 end: 19.9h lvl 81, 150 of 160 runs. Galecrown cleared. Next is Frostfang: Sledge and furs needs Lenses, Glassblower is built, it needs Herbs from a crop plot plus Stormglass. Thorns (Crown of Thistles, Ring of Spite) with Paladin carried Galecrown. Bank finished jobs until a new class is slotted.
+- Sitting 4 end, 24.7h lvl 90, 57 runs: Frostfang cleared on Idle. Next is Vault lift: 450 Rime (have 224+), 45 Cold Stores (Icehouse needs 10 Bricks 10 Planks, fish from Crab Pots), 45 Fittings, 70k gold.
+- Left mid-run on Frostfang floor 5 with weapon, helm, chest, gloves, amulet and Spite ring unequipped: put them back first. Untested lead: equipping plus-Health gear adds current Health; does unequip then equip heal when damaged?
+- Custard sitting 5 end: 26.3h, level 91. Frostfang on Idle = 14k gold and 290 Rime per 10. Have 517 Rime; Vault lift still needs 45 Cold Stores (Icehouse) and 45 Fittings. Slots now Paladin, Pyromancer, Necromancer. Shipping Bin taken down.
+- Money corner held except Peg Fond potion flip (1 gold). Trader no longer restocks on 0-kill trips.
+- Custard sitting 7: Rogue Practical 1 and 2 passed, 3 (troll) not yet, Warrior 1 passed. Bar back to Paladin Pyromancer Necromancer. Reported Shadowstep not stopping the target from hitting. Gold 227k has no big sink; wants are Cold Stores and Fittings for the Vault lift.

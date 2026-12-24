@@ -64,5 +64,6 @@
   {"what":"class rogue","hours":24.8,"runs":329,"level":92,"falls":34},
   {"what":"upgrade guildhall","hours":24.9,"runs":330,"level":92,"falls":34},
   {"what":"class mason","hours":24.9,"runs":330,"level":92,"falls":34},
-  {"what":"clear deepvault","hours":27.9,"runs":340,"level":92,"falls":40}
+  {"what":"clear deepvault","hours":27.9,"runs":340,"level":92,"falls":40},
+  {"what":"upgrade autocond","hours":32.3,"runs":365,"level":94,"falls":44}
 ]

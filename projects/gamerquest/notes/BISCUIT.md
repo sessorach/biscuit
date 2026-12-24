@@ -202,6 +202,8 @@ I set out to farm and ended up with a bell that farms for me. Two Idle presses o
 
 ### Trial: f8-shortbread, level 35
 
+I set out to prove Midnight was too strong and could not. Three free turns are lovely to watch, but on Idle my Deepvault clears did not get better with it. Rewind refusing to cross the stairs was a tidy bit of work.
+
 The Practical was the best new thing in a while. Tock made me count every turn and I only got it once I saw Stop the Clock could not reach from the start. Midnight is lovely and a bit much: in Greyvein I had 23 turns nobody else got.
 
 Spent the sitting turning the town into clockwork to see if any two gadgets would fight. Mostly they queued politely. The valet was the cheeky one: it took my set boots off and left them loose in the stash, while its own switch still says it never takes anything off. The Clockmaker felt lively from level 1.
@@ -245,6 +247,8 @@ Collecting got easy once Idle and the Bell came: eight classes counting Adventur
 Played the collector. Warrior, Mage, Priest and Druid came quickly from doing the next dungeon, then classes stopped: every other teacher wants Heartwood and Planks, or a much later dungeon. Priest made Thornwick easy. Spent my gold on the Trader's crates to shortcut Heartwood.
 
 ### Trial: f8-garibaldi, level 29
+
+Spent this sitting trying to get Auto to choke. I switched every ability off and it shrugged and cleared Galecrown ten times anyway, which says more about being level 94 than about the buttons. The Deepvault put me right on floor 4. Finally played the Necromancer by hand and liked the little skeleton that keeps falling to bits.
 
 Sitting seven was small rooms and stopping halfway. Three lessons passed, and the Rogue one only after the slate told me to finish the rat first. I walked out of a lesson and a Showground act and nothing of mine moved, and the Delve now gives my gear back. I nearly reported vanishing loot before I found it was only Peg selling junk from a full stash.
 

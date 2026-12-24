@@ -35,7 +35,7 @@ Links inside the notes to `playthroughs/` mean `first-three-games/playthroughs/`
 | **Second game** | 5 sessions with his notes. 24.6 hours, 12 falls | Showed the late dungeons were too easy, and they were reworked |
 | **Third game** | 4 sessions from level 53, to try the reworked late game | He beat the last boss by hand |
 | **One-offs** | About 60, for boss fights, the endless dungeon and all 24 classes | Rebuilt the Druid and Ranger, and he came up with the Goose Herder |
-| **The eight** | Fresh games side by side, seven sittings so far | A wall everybody hit that the sims had missed, and a string of exploits. Jammie was the first to finish |
+| **The eight** | Fresh games side by side, eight sittings so far | A wall everybody hit that the sims had missed, and a string of exploits. Jammie was the first to finish |
 
 What we'd do again and what we wouldn't is in [WHAT_WORKS.md](../../WHAT_WORKS.md).
 

@@ -15,3 +15,7 @@
 - Next: valet tags, order spike vs dumbwaiter vs deputy reserve still untested (need Planks, Bread, 10 Lenses). Bread comes from Mill (hand fill) then Bakery; Smelter needs emptying by hand or Fitter and Toolworks stall.
 - Sitting 7 end: level 95. Clockmaker 49 has Midnight (3 lessons, on bar, War Cry off it). Paladin lessons 1 and 2 passed, 3 Big finish not solved (Wrath while all still up). Pyromancer lesson 1 not solved.
 - Next: put War Cry back if wanted, swap Angler in, turn off valet upgrades, finish Paladin lesson 3 for Divine Shield.
+- Sitting 8 end (Shortbread): in town or Greyvein, level 98. Necromancer 51 is in slot 3 as a try-out - put Clockmaker 80 back, check Payback is on the bar and Midnight's Auto switch is On (I turned it off to compare). 13 talent points unspent. Delve ladder built to floor 60.
+- Next: swap Clockmaker back, try rewinding onto a melee monster's square (step away, let it step into my old spot, Rewind), and Hard Hollow Gate wards need Restorer and Relics.
+- Learned: Midnight is 10 mana, press is free, then 3 turns where nobody moves. Not too strong on Idle: Deepvault Hard cleared 5 of 9 with it off, 1 of 3 with it on. Rewind returns mana from 4 turns back so it can pay for itself, cooldowns stay.
+- Did not work: Rewind right after taking stairs (nothing to go back to). Chaining after Midnight can stop early, so look before counting turns. No mana potions left by hand means leave and re-enter.
