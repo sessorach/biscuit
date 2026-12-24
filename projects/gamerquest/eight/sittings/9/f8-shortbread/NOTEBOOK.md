@@ -1,0 +1,21 @@
+- Landlord game at 1.7h: level about 35, Idle bought at 1.4h (Thornwick idles fine with Mend and Arcane Blast on the bar). Signal bell next: have Heartwood and gold, need 10 Planks, so 16 Timber from Briarwood into the Sawmill, then build it and turn Repeat On.
+- A new class is NOT added to a full bar. Check Ability bar after every new class. Spend talent points (some unspent).
+- Loot bucket not needed early: gear stand Sell all pays well. A play call takes only 16 actions.
+- Sitting 2 end: level 84, 350k gold, Delve floor 188. Signal bell built by buying Timber at the Trader. Restock her crates free: enter Goblin Warren, key T, Back to town.
+- Delve on Idle gives about 30k gold, 110k XP and 450 items a press, even with Abilities Off in thorns gear (Hedgehog Hauberk, Crown of Thistles, Corpse-Candle). Turn Abilities back On for bosses.
+- Siege ladders to the Bastion need 90 Planks and 36 Tools, which gold cannot buy. Next: build Smelter and Toolworks with a Handcart if I want the road; Pyromancer unlocked, Wren has a quest.
+- Sitting 3 end: level 85, 410k gold. Cleared Ashen Bastion and Sallow Fen. Next: Stair irons to Galecrown Spire (needs a Kiln for Bricks; have 208 Peat). Toolworks was taken down (it stole ingots from the Fitter), rebuild it for tools.
+- Workshop chain that works: Handcart touching Sawmill, Smelter, Fitter and each facing a Storehouse, then press Idle on the newest dungeon. Turn Repeat on again if it is off.
+- Bank finished jobs, slot a new class, then Hand in all: Apothecary went 1 to 54.
+- Sitting 4 end: level 93ish. Spire, Frostfang, Deepvault cleared (vault 1 of 2 with Warrior, Paladin, Druid). Next: Hollow Gate wards need 400 Relics; hand in jobs; 11 talent points unspent.
+- Story quest turn-ins still pay whoever is slotted at the chat, so save them for a new class. Job board jobs do not any more.
+- Sitting 5 end: level 94, 400k gold, War drum built (Hard checkbox on dungeon list; Fen and Deepvault left on Hard), Angler 62 learned, gear rack built with sets gold and b, Saved items 24 of 20. Next: challenge board needs 30 Fittings; Gate wards need 400 Relics (have 74).
+- Loot bucket sells starred gear-set pieces that are in the stash. Set rack buttons move around: X deletes a set with no confirm, so look before pressing a number.
+- Sitting 6 end: level 95. Deputy hired (Fair, stores add-on), valet+ledger+eye not tags, sorting hatch, order bell, pigeon post, board warden, rod. Clockmaker 3 in slot 3 instead of Angler 64 - swap back. Valet upgrades are ON with a Rare-to-Sell gear rule, turn off before trusting sets.
+- Next: valet tags, order spike vs dumbwaiter vs deputy reserve still untested (need Planks, Bread, 10 Lenses). Bread comes from Mill (hand fill) then Bakery; Smelter needs emptying by hand or Fitter and Toolworks stall.
+- Sitting 7 end: level 95. Clockmaker 49 has Midnight (3 lessons, on bar, War Cry off it). Paladin lessons 1 and 2 passed, 3 Big finish not solved (Wrath while all still up). Pyromancer lesson 1 not solved.
+- Next: put War Cry back if wanted, swap Angler in, turn off valet upgrades, finish Paladin lesson 3 for Divine Shield.
+- Sitting 8 end (Shortbread): in town or Greyvein, level 98. Necromancer 51 is in slot 3 as a try-out - put Clockmaker 80 back, check Payback is on the bar and Midnight's Auto switch is On (I turned it off to compare). 13 talent points unspent. Delve ladder built to floor 60.
+- Next: swap Clockmaker back, try rewinding onto a melee monster's square (step away, let it step into my old spot, Rewind), and Hard Hollow Gate wards need Restorer and Relics.
+- Learned: Midnight is 10 mana, press is free, then 3 turns where nobody moves. Not too strong on Idle: Deepvault Hard cleared 5 of 9 with it off, 1 of 3 with it on. Rewind returns mana from 4 turns back so it can pay for itself, cooldowns stay.
+- Did not work: Rewind right after taking stairs (nothing to go back to). Chaining after Midnight can stop early, so look before counting turns. No mana potions left by hand means leave and re-enter.

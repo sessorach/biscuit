@@ -114,5 +114,7 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-24 17:09 | [Garibaldi's sixth sitting](2026-12-24-1709-garibaldis-sixth-sitting.md) | 165 |
 | 2026-12-24 17:09 | [Jammie's sixth sitting](2026-12-24-1709-jammies-sixth-sitting.md) | 145 |
 | 2026-12-24 17:09 | [Digestive's sixth sitting](2026-12-24-1709-digestives-sixth-sitting.md) | 143 |
+| 2026-12-24 21:57 | [Bourbon retries lessons](2026-12-24-2157-bourbon-retries-lessons.md) | 28 |
 | 2026-12-24 21:57 | [Garibaldi, round eight](2026-12-24-2157-garibaldi-round-eight.md) | 43 |
+| 2026-12-24 21:57 | [Jammie retries lessons](2026-12-24-2157-jammie-retries-lessons.md) | 39 |
 | 2026-12-24 21:57 | [Shortbread, round eight](2026-12-24-2157-shortbread-round-eight.md) | 62 |

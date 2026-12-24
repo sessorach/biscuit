@@ -1,0 +1,16 @@
+- Jammie the farmer, 2.0h, level 39, Warrior Priest Mage. Plan: Sawmill needs a Hopper and Storage Crate of Timber behind it, Storehouse in front, then Tactics board and Smelter.
+- Next time: spend 5 talent points, hand in all jobs (build Captains stamp), buy the forge, check Ability bar after adding a class.
+- Equipping a shield takes off a two-handed staff. Briarwood for Timber before Repeat on Thornwick.
+- Jammie sitting 2: 18h, level 77, Fen cleared 10 of 10. Farm chain works: Sawmill, Smelter, Toolworks, Fitter, each facing a Storehouse, one Handcart. Next road from Tobin, then Galecrown.
+- Spend talents first (Priest Martyr for the curse). 4 points left unspent. Delve press = 2 descents, +2 to 4 levels. Trader restock: enter Warren, T, back.
+- Jammie sitting 3: 28h, level 89, Frostfang cleared 12 times. Sledge built. Next: Vault lift, needs Icehouse for Cold Stores (Fish, Crab Pots). Out of runs.
+- Job bank: finished jobs pay XP to whatever is slotted at Hand in all. Priest talents (Greater Mend, Devotion, Martyr) turned Galecrown from falls to 10 of 10.
+- Crop plots near a Handcart feed the Glassblower; harvest by walking into each plot.
+- Jammie sitting 4: 34h, level 96. Vault lift built, Deepvault cleared 17 of 19 on Idle with Warrior, Priest, Mason (Payback, Brick, Buttress, Bring the House Down, Mend) plus Hedgehog Hauberk.
+- Next: Gate wards. 387 of 400 Relics. Need Restorer (20 Relics, 6 Lenses, 6 Fittings), so rebuild Glassblower and Fitter (I took both down), grow herbs with a Thresher for Lenses. Then 40 Lenses, 40 Restored Relics, 65000 gold.
+- Cold Stores: Icehouse with its own Handcart beside it, plus Crab Pots. I took the pots down at the end.
+- Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.
+- Jammie sitting 6: 42h, level 100. Delve ladder built to 200 (220 needs a Void Crucible, I have 328 Void Shards). Deepest 225 with Ranger Paladin Rogue, talents spent, Forgemaster's Maul. Next: put on the level 110+ gear (items), spend 3 Ranger-Paladin-Rogue points, try for floor 250.
+- Jammie sitting 7: 43h, Practical done: Druid 1, Ranger 1 and 2 passed; Ranger 3 (Volley) and Druid 2 (wolf) still open. Ability bar is now Disengage, Aimed Shot, Lay on Hands, Entangle, Snare Trap and makes no mana: fix before delving. Delve 220 still needs a Void Crucible.
+- Practical at sitting 8: Ranger 3 still unsolved (let them bunch, Disengage, Volley; landing spot matters, farther targets took 17 not 15; from 3,4 an opening Disengage lands on 6,1). Fieldhand 1 unsolved (slate: fight beside the scarecrow, pitchfork two in a line). Druid 2 not retried.
+- Next: retry Fieldhand 1, then Druid 2, then a new lesson.

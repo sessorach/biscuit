@@ -186,6 +186,8 @@ What he wants to keep, newest first. He writes these himself.
 
 ### Trial: f8-jammie, level 39
 
+Went back to the lessons that beat me and spent nearly all my time on Rain later. Knowing the numbers for each ability helped a lot, but I kept losing to where Disengage put me. Next time I set a ten call limit and actually keep it.
+
 The Practical was the first thing in ages that made me stop and count. Backing up exactly two steps so one Fallen Knight never reaches me felt better than any boss. Snare Trap staying behind when I Disengage was news to me after 40 hours. I lost to a chalk goblin and did not mind.
 
 I expected nothing left after the Patron and the well had plenty: one press took me from 97 to 100 and sixty floors past my best. At 100 the gear stops being capped, so the deep floors are where the wanting lives. I took the Ranger out by hand in the Warren and it was a victory lap with a maul.
@@ -299,6 +301,8 @@ Second sitting. I meant to be the homebody and the town did turn out to be the f
 This time I played homebody with seven other Biscuits. Priest plus Arcane Blast walked Thornwick 12 floors at level 24, well under the 26 it asks. The town is lovely but Timber is what everything wants. A job titled The undefined made me laugh.
 
 ### Trial: f8-bourbon, level 23
+
+Went back for the lessons that beat me. Mage 2 fell to a Blink and one Blast, with 3 Health to spare. Priest 1 taught me to heal while he is still walking over. Necromancer 1 still has my number: I know what to do and not how.
 
 Seventh sitting. The Practical was the best thing: I solved the Warrior rooms by counting, and learned that a monster which moves up next to me does not hit that turn. The Necromancer knight beat me fair and square. A bog crow called Captain followed me home.
 

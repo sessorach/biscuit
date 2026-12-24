@@ -12,3 +12,5 @@
 - Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.
 - Jammie sitting 6: 42h, level 100. Delve ladder built to 200 (220 needs a Void Crucible, I have 328 Void Shards). Deepest 225 with Ranger Paladin Rogue, talents spent, Forgemaster's Maul. Next: put on the level 110+ gear (items), spend 3 Ranger-Paladin-Rogue points, try for floor 250.
 - Jammie sitting 7: 43h, Practical done: Druid 1, Ranger 1 and 2 passed; Ranger 3 (Volley) and Druid 2 (wolf) still open. Ability bar is now Disengage, Aimed Shot, Lay on Hands, Entangle, Snare Trap and makes no mana: fix before delving. Delve 220 still needs a Void Crucible.
+- Practical at sitting 8: Ranger 3 still unsolved (let them bunch, Disengage, Volley; landing spot matters, farther targets took 17 not 15; from 3,4 an opening Disengage lands on 6,1). Fieldhand 1 unsolved (slate: fight beside the scarecrow, pitchfork two in a line). Druid 2 not retried.
+- Next: retry Fieldhand 1, then Druid 2, then a new lesson.

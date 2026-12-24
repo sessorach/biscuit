@@ -78,7 +78,7 @@ Then we tried it the way below, with two of the same eight. Next to the same two
 | Average per call | 253,000 | 99,000 |
 | Total reread | 24.8 million | 9.4 million |
 
-That's about 60% less for the same amount of playing. What we do now:
+That's about 60% less for the same amount of playing. The next two only had one job, and used 5.4 million between them in 65 calls. What we do now:
 
 1. **Start a new agent for each sitting.** His save and his notebook carry over, and a new one with good notes does about as well. Don't bring an old one back to play. One short question at the end, like a winner's idea, is fine.
 2. **Run two at a time,** not eight.
