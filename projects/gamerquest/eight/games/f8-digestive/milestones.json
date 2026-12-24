@@ -69,5 +69,7 @@
   {"what":"upgrade rod","hours":23.4,"runs":393,"level":90,"falls":10},
   {"what":"build crabpot","hours":23.4,"runs":393,"level":90,"falls":10},
   {"what":"upgrade museum","hours":25.5,"runs":413,"level":92,"falls":10},
-  {"what":"class angler","hours":25.5,"runs":413,"level":92,"falls":10}
+  {"what":"class angler","hours":25.5,"runs":413,"level":92,"falls":10},
+  {"what":"upgrade wayvault","hours":28.3,"runs":424,"level":93,"falls":14},
+  {"what":"clear deepvault","hours":28.9,"runs":428,"level":94,"falls":17}
 ]

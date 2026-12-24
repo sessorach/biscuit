@@ -222,6 +222,8 @@ Played the miser this time. Idle plus the Loot bucket made gold pour in so fast 
 
 ### Trial: f8-hobnob, level 33
 
+A good collecting sitting: three teachers paid off in one go, after fishing for the Fisher and planting wheat for Marla. I liked having something to do in town that ended in a new class. Teaching yourself a class and seeing 0 of 25 after a whole Warren felt wrong.
+
 Fourth sitting. The job bank held against a swap at the desk, and the Trader now restocks by floors cleared, so both old shortcuts I saw tried are shut. Wearing the gear I had ignored took the Bastion from floor 10 to 19. I never got to my new class: the Fen killed me on floor 28 of 28 with its quest lantern in my pocket.
 
 Third sitting. The ladders came down in about two hours once the Next line walked me through the chain. The Bastion was easy at 63. The odd part was classes: two of mine went from level 1 to 44 while I stood at the job board, and I have never pressed a Paladin button.
@@ -244,6 +246,8 @@ Played the clumsy one: sold the chain shirt, the whole stash including uniques, 
 
 ### Trial: f8-digestive, level 36
 
+I came for the townsfolk and ended up at the bottom of the Deepvault with a brick, a fishing hook and a wolf, none of them a Warrior, Mage or Priest. The museum took fifty stuffed monsters off me in one button and paid me for the favour. Hilde turned Fond and the menu credited a Smokehouse I never built.
+
 Took the Mason out by hand and liked how the Guard just piles up while you stand there, though with one button it was sleepy until Idle took over. Finally spent the gold on roads instead of staring at it. Hard mode did not feel hard, and nothing I poked this time broke.
 
 The ladders had stuck me for two sittings and the Next: line walked me over in under two hours. After that the roads fell one a press. Galecrown knocked me down on floor 9 and I was glad of it, because it made me open my talents again. Fighting the Goblin Chief by hand was the most fun I had all day.
@@ -253,6 +257,8 @@ The contrarian plan worked once teachers existed, and then stopped mattering: Id
 I set out to avoid Warrior, Mage and Priest, but for an hour they were the only classes there were, and they cleared everything up to Thornwick. The Druid finally let me bench the Warrior. Idle with just Waymarkers, dummy and belt walked Thornwick first try, which I enjoyed.
 
 ### Trial: f8-ginger, level 24
+
+Came for the fishing and stayed for a crow called Turnip, who followed me home without my doing anything. The Angler is good fun by hand: hook, then stab. Hanging five of the same koi on one wall felt like cheating, so I said so.
 
 A quiet sitting turned on one small thing: the job bank is shut but a half-finished hunt is a bank too. My level-1 Necromancer walked in alone, finished off the last few Drowned and came out level 34. Bone Spear through three wolves and one getting back up as a skeleton made me grin.
 

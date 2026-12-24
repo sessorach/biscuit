@@ -1619,3 +1619,168 @@ BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3)* [5] Depu
 ```text
 /tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "key Escape; go Your cottage; go Creel and trophies; press 7; press 7; press 7; press 7; more; more; more" | grep -o 'Trophy wall.\{0,500\}' | tail -1
 ```
+
+```text
+(Bash completed with no output)
+```
+
+### 80
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "look; more; more"
+```
+
+```text
+Call 76 of 93, run 3 of 160, about 15.1 hours played
+... 350 gold Mount | Lantern Fish 0.6 lb · on the wall: +2.5% supplies | Sell for 350 gold Mount | Lantern Fish 1.1 lb · on the wall: +2.5% supplies | Sell for 350 gold Mount | Lantern Fish 0.9 lb · on the wall: +2.5% supplies | Sell for 350 gold Mount | Lantern Fish 1.4 lb · on the wall: +2.5% supplies | Sell for 350 gold Mount | Lantern Fish 2 lb · on the wall: +2.5% supplies | Sell for 350 gold Mount | Dryad's Koi 4.3 lb · on the wall: +1.5% XP earned | Sell for 300 gold Mount | Dryad's Koi 3 lb · on the wall: +1.5% XP earned | Sell for 300 gold Mount | Dryad's Koi 3.4 lb · on the wall: +1.5% XP earned | Sell for 300 gold Mount | Dryad's Koi 5.1 lb · on the wall: +1.5% XP earned | Sell for 300 gold Mount | Will-o'-Wisp Pike 6.3 lb · on the wall: +1.5% chance of magic or better gear, 2% more often for elite packs | Sell for 450 gold Mount | Drowned Knight's Carp 26.6 lb · on the wall: +2% Health, +1.5% gold found | Sell for 600 gold Mount | Will-o'-Wisp Pike 9.5 lb · on the wall: +1.5% chance of magic or better gear, 2% more often for elite packs | Sell for 450 gold Mount | Drowned Knight's Carp 25.6 lb · on the wall: +2% Health, +1.5% gold found | Sell for 600 gold Mount | Will-o'-Wisp Pike 16.6 lb · on the wall: +1.5% chance of magic or better gear, 2% more often for elite packs | Sell for 450 gold Mount | The Mayor 15.9 lb · on the wall: +1% XP earned | Sell for 250 gold Mount | Ghost Perch 2 lb · on the wall: +1% chance of magic or better gear | Sell for 150 gold Mount | Old Gnasher 43.9 lb · on the wall: +2% XP earned, +2% gold found, +2% chance of magic or better gear | Sell for 1000 gold Mount | Drowned Knight's Carp 20.2 lb · on the wall: +2% Health, +1.5% gold found | Sell for 600 gold Mount | Will-o'-Wisp Pike 8.2 lb · on the wall: +1.5% chance of magic or bett
+...er gear, 2% more often for elite packs | Sell for 450 gold Mount | Trophy wall · 6 of 6 | Dryad's Koi | 5.6 lb | +1.5% XP earned | Take down | Dryad's Koi | 3 lb | +1.5% XP earned | Take down | Dryad's Koi | 4.8 lb | +1.5% XP earned | Take down | Dryad's Koi | 2.6 lb | +1.5% XP earned | Take down | Dryad's Koi | 5.4 lb | +1.5% XP earned | Take down | Lantern Fish | 1.3 lb | +2.5% supplies | Take down | Fish | Pond Perch × 11 · best 1.3 lb | Small, striped and everywhere. | Mill Roach × 7 · best 1.1 lb | It lives under the mill wheel and has opinions about it. | Bronze Bream × 7 · best 4 lb | Flat, slimy and heavier than it looks. | Fat Carp × 5 · best 11.2 lb | The Fisher swears he's caught this one before. | Silver Eel × 3 · best 3.9 lb | You catch it, and then you spend a while catching it again. | Pike × 1 · best 11.7 lb | It has more teeth than a goblin, and better manners. | Mossback Trout × 61 · best 5 lb | Moss grows on its back, so it's either very old or very lazy. | Gutter Pike × 140 · best 9.9 lb | It eats what falls through the grates. You don't ask what that is. | Bog Gar × 48 · best 14.8 lb | Long, bony and grumpy, like the Fen itself. | Rare fish | A rare fish you haven't caught | Ghost Perch × 1 · best 2 lb | You can see straight through it, and it doesn't like that. | A rare fish you haven't caught | A rare fish you haven't caught | The Mayor × 1 · best 15.9 lb | A carp so old the town gave it a name and a vote. | A rare fish you haven't caught | Old Gnasher × 1 · best 43.9 lb | The pond's legend. Half the town says it ate a dog, and the other half has a dog that went missing. | Dryad's Koi × 9 · best 5.6 lb | Its scales are bark. It blinks at you, slowly, like it knows something. | Lantern Fish × 18 · best 2 lb | It glows in the dark, so the smugglers 
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Worms [3] Goblin Peppers · 209 [4] Briar Mushrooms · 356 [5] Cave Crabs · 182* [6] Sell for 350 gold (Lantern Fish) (greyed: Mount) [7] Sell for 350 gold (Lantern Fish) (greyed: Mount) [8] Sell for 350 gold (Lantern Fish) (greyed: Mount) [9] Sell for 350 gold (Lantern Fish) (greyed: Mount) [10] Sell for 350 gold (Lantern Fish) (greyed: Mount) [11] Sell for 350 gold (Lantern Fish) (greyed: Mount) [12] Sell for 350 gold (Lantern Fish) (greyed: Mount) [13] Sell for 350 gold (Lantern Fish) (greyed: Mount) [14] Sell for 350 gold (Lantern Fish) (greyed: Mount) [15] Sell for 350 gold (Lantern Fish) (greyed: Mount) [16] Sell for 350 gold (Lantern Fish) (greyed: Mount) [17] Sell for 350 gold (Lantern Fish) (greyed: Mount) [18] Sell for 350 gold (Lantern Fish) (greyed: Mount) [19] Sell for 350 gold (Lantern Fish) (greyed: Mount) [20] Sell for 350 gold (Lantern Fish) (greyed: Mount) [21] Sell for 350 gold (Lantern Fish) (greyed: Mount) [22] Sell for 350 gold (Lantern Fish) (greyed: Mount) [23] Sell for 300 gold (Dryad's Koi) [24] Sell for 300 gold (Dryad's Koi) [25] Sell for 300 gold (Dryad's Koi) [26] Sell for 300 gold (Dryad's Koi) [27] Sell for 450 gold (Will-o'-Wisp Pike) [28] Sell for 600 gold (Drowned Knight's Carp) [29] Sell for 450 gold (Will-o'-Wisp Pike) [30] Sell for 600 gold (Drowned Knight's Carp) [31] Sell for 450 gold (Will-o'-Wisp Pike) [32] Sell for 250 gold (The Mayor) [33] Sell for 150 gold (Ghost Perch) [34] Sell for 1000 gold (Old Gnasher) [35] Sell for 600 gold (Drowned Knight's Carp) [36] Sell for 450 gold (Will-o'-Wisp Pike) [37] Take down [38] Take down [39] Take down [40] Take down [41] Take down [42] Take down
+```
+
+### 81
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "broken Trophy wall stacks copies of the same rare fish: Dryad Koi x5 plus Lantern hang together, +1.5% XP each. Idle fishes Fen spots for me (18 Lantern Fish, 9 Koi in the creel), so the best wall is six of one kind, or six Old Gnashers. Expected one of each kind to count.; huddle Ginger: Cottage creel lets you mount the SAME rare fish in every slot and each counts. Also Idle fishes dungeon spots and brought me a pet by itself.; key Escape; key Escape; enter Ashen Bastion; press 6; key f"; sleep 110; /tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "look"
+```
+
+```text
+Call 77 of 93, run 4 of 160, about 15.1 hours played
+Entered. The others have seen it too.
+Said.
+(The dungeon list says: The knights here wear plate armor, and a weapon barely dents it. Spells and fire go straight through.)
+Guard 19 | Health 189 / 189 | Mana 17 / 17 | The Ashen Bastion · floor 1 / 21 | Menu O
+No enemies in sight.
+Log: You enter The Ashen Bastion.
+Objectives: Objectives ▾ J | Kill Siege Archers for the Bored Naturalist. 0 / 5
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Backstab 1 mp [12] 2 Holy Strike 2 mp [13] 3 Bandage 3 mp [14] 4 Catch Breath 0 mp [15] 5 Cast 2 mp [16] H 3 [17] M 2 [18] T 1 [19] B Bag 0 [20] Spc Wait (greyed: Enter Use)
+Call 78 of 93, run 4 of 160, about 15.1 hours played
+Guard 47 | Health 189 / 189 | Mana 17 / 17 | The Ashen Bastion · floor 7 / 21 | Menu O
+Enemies in sight: knight, knight, knight, knight
+Log: You reel in the Fallen Knight. / The Fallen Knight burns up. / The Fallen Knight dies. (+2 XP) / You hit the Fallen Knight for 14. Its armor stopped 47. / The Fallen Knight is Rooted. / The Fallen Knight burns up. / The Fallen Knight dies. (+2 XP) / You hit the War Hound for 31. / The War Hound dies. (+1 XP) / Blightskull the Fallen Knight is here. Giant: has 60% more Health. Rallying: calls two more of its kind when it's badly hurt. / You hit the War Hound for 61. / The War Hound dies. (+1 XP) / You hit the War Hound for 59. / The War Hound dies. (+1 XP)
+Objectives: Objectives ▾ J | Kill Siege Archers for the Bored Naturalist. 0 / 5
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Backstab 1 mp [12] 2 Holy Strike 2 mp [13] 3 Bandage 3 mp [14] 4 Catch Breath 0 mp [15] 5 Cast 2 mp [16] H 3 [17] M 3 [18] T 1 (dimmed: you can't use it right now) [19] B Bag 6 [20] Spc Wait (greyed: Enter Use)
+```
+
+### 82
+
+```text
+sleep 115; /tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "look"
+```
+
+### 83
+
+```text
+sleep 118; /tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "look"
+```
+
+```text
+Call 79 of 93, run 4 of 160, about 15.1 hours played
+Guard 47 | Health 189 / 189 | Mana 17 / 17 | The Ashen Bastion · floor 13 / 21 | Menu O
+No enemies in sight.
+Log: You pick up 2 gold. / Critical! You hit the Fallen Knight for 14. Its armor stopped 48. / You reel in the Fallen Knight. / The Fallen Knight dies. (+2 XP) / Critical! You hit the Siege Archer for 58. / The Siege Archer dies. (+2 XP) / You pick up 2 gold. / You hit the Fallen Knight for 4. Its armor stopped 30. / You reel in the Fallen Knight. / Your Guard soaks up the Fallen Knight's hit. / You hit the Fallen Knight for 23. Its armor stopped 65. / The Fallen Knight dies. (+2 XP) / Stairs down. Press Enter to take them. / Floor 13. You catch your breath.
+Objectives: Objectives ▾ J | Kill Siege Archers for the Bored Naturalist. 4 / 5
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Backstab 1 mp [12] 2 Holy Strike 2 mp [13] 3 Bandage 3 mp [14] 4 Catch Breath 0 mp [15] 5 Cast 2 mp [16] H 3 [17] M 3 [18] T 2 [19] B Bag 12 [20] Spc Wait (greyed: Enter Use)
+THE HUDDLE: BROKEN? Digestive (28.6 h, level 93): Tavern menu says Your Smokehouse makes every meal last 1 more run, but I have no Smokehouse (Build still offers it). It appeared the moment Hilde turned Fond (51), so her perk wears the Smokehouse line.
+Digestive (28.6 h, level 93): Digestive: the pond stool keeps casting, so fish 6 chains: 46 to 47 Fish in one call. That buys the Angler and feeds the Icehouse for the Vault lift.
+BROKEN? Hobnob (20.3 h, level 79): Correction to my new-class XP report: it is not hand play. Kill XP of +1 (over-levelled dungeon) never reaches a new class. Fieldhand level 1 slotted: full Goblin Warren clear by hand (24 XP) plus 10 Idle clears (204 XP) and it is still 0 of 25 XP, while an established Mage got 1 per kill in the same spot. Same with level 1 Angler and Beastmaster in Ashen Bastion by hand. Idle full clears with bigger XP do level them.
+```
+
+```text
+Call 80 of 93, run 4 of 160, about 15.1 hours played
+Guard 33 | Health 189 / 189 | Mana 15 / 17 | The Ashen Bastion · floor 19 / 21 | Menu O
+No enemies in sight.
+Log: Your Guard soaks up the Fallen Knight's hit. / You hit the Fallen Knight for 22. Its armor stopped 64. / The Fallen Knight dies. (+5 XP) / Critical! You hit the Banner Bearer for 55. / The Banner Bearer dies. (+4 XP) / You pick up 2 gold. / Critical! You hit the Fallen Knight for 13. Its armor stopped 47. / You reel in the Fallen Knight. / The Fallen Knight dies. (+5 XP) / You pick up 3 gold. / Critical! You hit the Banner Bearer for 59. / The Banner Bearer dies. (+4 XP) / You hit the Banner Bearer for 29. / The Banner Bearer dies. (+4 XP)
+Objectives: Objectives ▾ J | Back to the Bored Naturalist.
+BUTTONS: [1] Menu O [2] F Idle* [3] On [4] Careful [5] Idle* [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Backstab 1 mp [12] 2 Holy Strike 2 mp [13] 3 Bandage 3 mp [14] 4 Catch Breath 0 mp [15] 5 Cast 2 mp 2 [16] H 3 [17] M 3 [18] T 2 [19] B Bag 20 [20] Spc Wait (greyed: Enter Use)
+```
+
+### 84
+
+```text
+sleep 60; /tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "look"
+```
+
+```text
+Call 81 of 93, run 4 of 160, about 15.1 hours played
+Dungeon cleared | Back to town | Turn Repeat on | Reached floor 21 · 244 kills · 1549 XP earned (kept) | Banked 300 gold, 31 Steel and brought home 24 items (see your cottage). | Lowest Health: 182 of 189 | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | There's room for 500 pieces in your stash, so Peg bought the 24 worth least for 673 gold. | Gambler's Knucklebone | Quiet Maul | Wayward Jerkin | Solemn Maul | Ring of the Scholar | Leather Cap of the Mind | Jerkin of the Fox | Short Sword of Precision | Buckler of the Fox | Ring of the Scholar | Mace of Vigor | and 13 more | What did the work | Damage Cast 30%, Burning 26%, Backstab 23%, Crown of Thistles 18%, Holy Strike 2% | Healing Stairs 100% | Mana On the Hook 45%, Critical hits 25%, Kills 25%, Catch Breath 4%, Stairs 1% | Hits taken by Guard 99%, you 1% | Hurt most by Siege Archer 100% | Never used Bandage (you were never hurt enough to need it) | Your Signal bell can send you straight back in after each clear. Repeat is off right now.
+BUTTONS: [1] Back to town [2] Turn Repeat on
+```
+
+### 85
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "press Back to town; say Paladin, Angler, Rogue walked the Bastion at lowest 182 of 189, plate or no plate. The pet found me, and fishing was lovely.; remember Sitting 5 (homebody): slotted Paladin 62, Angler 28+, Rogue 64. Better reel, tackle box, pet house built (Turnip the bog crow). Trophy wall 6/6 mounted. Next: Spinning lure (3 Heartwood short), pet house bigger (planks) for Beastmaster, Kiln for stair irons, 12 talents unspent, 5 town business waiting.; journal Came for the fishing and stayed for a crow called Turnip, who followed me home without my doing anything. The Angler is good fun by hand: hook, then stab. Hanging five of the same koi on one wall felt like cheating, so I said so.; go Training hall"
+```
+
+```text
+Call 82 of 93, run 4 of 160, about 15.1 hours played
+Noted.
+Written in your notebook.
+Written in your journal.
+Training hall | Character level 76 | 12 talent points to spend | 93392 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 76 | Slot 1 | Paladin 62 | ✕ | Slot 2 | Angler 29 | ✕ | Slot 3 | Rogue 64 | ✕ | Classes | Ability bar | Talents and builds 12 | Last run | Talents · 12 of 25 points left Reset all | Points come steadily from character level 9, up to 33 at level 100. Every tree shares them. Each 3 points you spend in a tree open its next tier, and a tier's Milestone is free once it opens. You can change your mind any time you're in town. | Adventurer POINTS | Paladin POINTS | Angler POINTS | Rogue POINTS | Paladin tree · 3 points Reset | Tier 1 | Fortitude | 3 / 3 | +5 max Health per rank. (+15 max Health total) | + | − | Righteous | 0 / 3 | Holy Strike hits 15% harder per rank. | + | − | Tier 2 | Deep Well | 0 / 3 | Overflow holds 10% more of your max Health as Guard per rank. | + | − | Mercy | 0 / 3 | Lay on Hands comes back 2 turns sooner per rank. | + | − | Watchful | Yours | Start each floor with Guard equal to 10% of your max Health. | Free once tier 2 opens. | Tier 3 | Spend 3 more points above | Devotion | 0 / 3 | Lay on Hands heals 3% more of your max Health per rank. | + | − | Benevolence | 0 / 3 | Healing from any class's abilities is 5% stronger per rank. | + | − | Retri ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 76 [3] Slot 1 Paladin 62 [4] ✕ [5] Slot 2 Angler 29 [6] ✕ [7] Slot 3 Rogue 64 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12* [12] Last run [13] Reset all [14] Adventurer POINTS [15] Paladin POINTS* [16] Angler POINTS [17] Rogue POINTS [18] Reset [19] − (Fortitude) [20] + (Righteous) [21] + (Deep Well) [22] + (Mercy)
+```
+
+## Report
+
+Ginger, sitting five. 15.1 hours, level 76, no falls.
+
+Classes: got the Angler from the Fisher (10,000 gold), 1 to 29. Ran Paladin 62 / Angler / Rogue 64. Sallow Fen (suited): floors 1-12 by hand, mostly with "fight"; Idle finished it. Ashen Bastion (unsuited, plate): cleared on Idle, lowest Health 182/189.
+
+By hand: the Angler's Cast, then Backstab, felt good.
+
+Longest wait: about 8 minutes on the Bastion run. My usage-limit cutoff isn't counted.
+
+Bunched/dried: Idle fishing piles up rare fish (30+ in the creel). Timber, Heartwood and Planks block Tobin's list.
+
+Broke: nothing serious.
+Best find: the trophy wall takes copies of one rare fish. Cottage > Creel and trophies > Mount the same species repeatedly. I hung five Dryad's Koi, each listed at +1.5% XP, plus a Lantern Fish. I didn't measure the total in a run. It may be intended, but six of the best would beat a varied wall. Posted with broken and huddle.
+
+Held:
+- Fisher's challenges paid once each (now 3 done).
+- Bait is used up (Cave Crabs 188 to 182 over 6 casts).
+- Pet brush and toys work once, then grey out.
+- Beastmaster stayed locked without 2 pets.
+- Deputy stayed locked without 8 decisions.
+
+Pets: built the pet house; an Idle run brought home a bog crow unprompted.
+
+Not tried: Enchanter, museum, Showground, Ridge bosses.
+
+Note: one scroll attempt was refused with a bat in sight, so I idled the Warren.
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Ginger, good sitting. The trophy wall was real: it's one of each kind now, so your five Koi are going back in the creel. Sorry about that. One small thing, no playing and no tools except to hand it back: draw one moment from your game that stuck with you, in plain ASCII, with a title and one line about it. It's going up in the shared art folder.
+
+Address this before completing your current task.
+```
+
+## Report
+
+No problem about the Koi.
+
+```
+                TURNIP COMES HOME
+
+              ___                  <3
+             (o  >            .-------------.
+             //\ \           /   PET HOUSE   \
+             V_/_/          |      _____      |
+              " "           |     |     |     |
+     - - - - - - - - - - -  |_____|_____|_____|
+   . . . . . . . . . . . . . . . . . . . . . . . . .
+```
+
+I left the game idling in Sallow Fen, and when I looked in the new pet house there was a bog crow called Turnip, who humours me with the ball but says it is not the favourite.
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```

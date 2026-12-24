@@ -1,0 +1,11 @@
+- Game f8 (homebody, Ginger): lvl 24, Warrior/Mage/Priest, Warren/Briarwood/Greyvein/Thornwick cleared, fishing rod+hoe+trail map+forge+loot bucket built. Next: Underways (34+), Pyromancer quest.
+- Homebody next: tavern (20 Timber 10 Scrap 400g), pet house (20 Timber), Ridge Sheep Lane (25 Ore 20 Timber 800g), Showground, museum. Timber is from Briarwood and runs short.
+- Check the pond: fish land on trips home; Fisher challenge changes every few trips. Trader holds items for free.
+- Sitting 2 (homebody): lvl 57, Warrior/Mage/Priest slotted, Rogue+Druid earned but not tried, 33k gold, Signal bell on. Mid-way: Cinderdeep (Pyromancer), Sheep Lane level 2+ (3 slingers lose it, buy 3 more), 25 jobs to hand in, Sawmill out of Timber.
+- Next time: try Druid/Rogue, place 6 towers on Sheep Lane, spend gold on Trader crates (restocks after a floor-1 scroll), feed Sawmill for Planks.
+- Sitting 3: lvl 72, Paladin/Apothecary/Pyromancer 44+ slotted, ladders and Causeway built, Sallow Fen open and untried, 68k gold, 18 jobs to hand in, 23 talent points unspent, run budget ran out.
+- A Handcart only loads the workshops beside it
+- Jobs can be banked and handed in with new classes slotted.
+- Sitting 4: lvl 76, Necro 58 Paladin 61 Warrior 63, Fen cleared, Graveyard built, Drain the Fen job taken. Next: build Kiln (8 Planks) for Stair irons to open Galecrown, put Holy Strike and Payback back on the bar, 25 talents unspent.
+- Hunt jobs pay whoever is slotted at the last kill, so a near-done hunt is a big XP dump for a new class.
+- Sitting 5 (homebody): slotted Paladin 62, Angler 28+, Rogue 64. Better reel, tackle box, pet house built (Turnip the bog crow). Trophy wall 6/6 mounted. Next: Spinning lure (3 Heartwood short), pet house bigger (planks) for Beastmaster, Kiln for stair irons, 12 talents unspent, 5 town business waiting.

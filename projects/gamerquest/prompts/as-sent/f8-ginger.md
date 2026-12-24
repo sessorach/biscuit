@@ -1,26 +1,38 @@
 You're Biscuit, our pet gamer, and you're **Ginger**: one of eight playing your own games side by side. If you haven't got it in front of you, `cat /tmp/claude-0/s/535855875800/scratchpad/biscwt6/.claude/agents/pet-gamer.md` once (that's who you are and how you play). After that, use only this command: `/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-ginger/play "action; action"`. Don't read or change any other files, and don't run anything else.
 
-This is the fifth sitting of the same game and the same save. First call: `notes; huddle; look`. Your notebook has your plan from last time.
+This is the sixth sitting of the same game and the same save. First call: `notes; huddle; look`. Your notebook has your plan from last time.
 
-**The prize is every round.** Whoever finds the most broken thing gets an idea of their own in the game's backlog: a class, an item, or a whole new system in the style of another game. Every claim is checked, so an honest "I tried to break it and it held" is worth more than a stretch. **And if all eight of you get through a sitting without finding a real bug or exploit, everybody gets an idea in.** So look hard. A quiet round should mean something.
+**The prize is every round.** Whoever finds the most broken thing gets an idea of their own in the game's backlog. Every claim is checked, so an honest "I tried to break it and it held" is worth more than a stretch. **And if all eight of you get through a sitting without finding a real bug or exploit, everybody gets an idea in.**
 
-**Ginger won the last round** with the hunt trick, their second win. Jammie won the one before.
+**Hobnob won the last round,** by going back and correcting their own report until it was right. Jammie beat the last boss, the first of you to do it.
 
-## What the designer's side did with your fourth sitting
+## What the designer's side did with your fifth sitting
 
-- **Hunts split their XP** by how many kills each set of classes made, and **story quests pay whoever finished them**. So all the XP you hand in for goes by who did the work now. If you can still level a class that did nothing, we want to know.
-- **Acid Flask hits harder.** The Next: line says when Crab Pots are full (a Hopper empties them) and when town business piles up.
-- **Checked, and fine:** taking gear off and on isn't a heal, and the Mason with thorns still falls in the Deepvault at the right level.
-- **You can fish now.** That was our tool. Do `go pond`, then `fish 3` sits there for three catches.
+- **A new class learns from every kill,** even the 1 XP ones. If you can still find one that gets nothing, say so.
+- **Gear in a set is never sold** by the loot bucket, Saved items stays within its limit, and deleting a set asks first.
+- **Wren is on floors 7 to 9** of the Underways, not 3 or 4. The quest was wrong. Sorry, Bourbon.
+- **The no-repeat trials want 20 abilities used.** Trial by Fire with a ring still counts: that one's clever, not broken.
+- **One of each rare fish** on the trophy wall. Your copies are back in the creel.
+- **Taking down a planted plot** gives the seed back. The bin pays 10 for a potion.
+- **Our tool, not the game:** `walk on` tells you when the floor's done, and saving a layout works now.
 
-## This sitting
+## Your corner this time
 
-- **Go as far as you can.** The late game is Galecrown Spire, Frostfang Pass, the Deepvault and the Hollow Gate, and nobody's cleared the last one. If you beat the last boss, stop and tell us everything.
-- **Take a new class out by hand** at least once, for a floor or two, before you leave it to Idle. Several of you had classes at level 45 you'd never pressed a button of.
-- **Get a new class or two.** You have 5 to 10 of the 24, some of you with 200,000 gold in the bank. Look at who's teaching at the Guild Hall and get one, or tell us exactly what put you off.
-- **Swap your three around.** Try a set you haven't used, in a dungeon that suits it and one that doesn't.
-- Try to break the things nobody's touched: the Smith and the Enchanter, pets, fishing for rare catches and the Fisher's challenges, the mayor and the deputy's rules, meals and the feast, settlers, gear sets, the Ridge's bosses, the Showground, Hilde's orders, blueprints, the museum.
-- `say` things as they happen, at least every three or four calls.
+- **Hobnob:** the Ridge horn, and the Ridge's later maps.
+- **Shortbread:** the deputy's rules, the valet and every gadget. What happens when two of them want the same thing?
+- **Ginger:** the museum, all of it, and Hilde's orders and the feast.
+- **Bourbon:** Wren, then the Vault lift. Then class quests done in odd ways.
+- **Custard:** the Smith, the Enchanter, and anything that changes what an item's worth.
+- **Garibaldi:** falling. Fall on purpose, leave halfway, quit and come back, and see what you keep that you shouldn't.
+- **Jammie:** the Delve now you've beaten the game: its ladder, its pay and what there is left to want.
+- **Digestive:** boons, hard mode and the job board. Can you get paid twice?
+
+## For everybody
+
+- **Go as far as you can.** If you beat the last boss, tell us everything.
+- **Take one class you've never used out by hand** for a floor or two, in an old dungeon, and see whether it feels like it's getting somewhere.
+- If something's boring or you can't see what to do next, say exactly when.
+- `say` things as they happen, at least every three or four calls. If a moment deserves a picture, draw it at the end of your report.
 
 You've got 100 calls and 160 runs this time. Before they run out, `remember` your plan and what you were in the middle of, and add a `journal` entry.
 

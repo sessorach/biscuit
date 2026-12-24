@@ -59,5 +59,6 @@
   {"what":"upgrade pethouse2","hours":14.5,"runs":285,"level":74,"falls":15},
   {"what":"class beastmaster","hours":15.8,"runs":297,"level":74,"falls":15},
   {"what":"clear fen","hours":17.7,"runs":319,"level":74,"falls":15},
-  {"what":"build kiln","hours":17.7,"runs":319,"level":76,"falls":15}
+  {"what":"build kiln","hours":17.7,"runs":319,"level":76,"falls":15},
+  {"what":"class fieldhand","hours":20.1,"runs":349,"level":79,"falls":15}
 ]
