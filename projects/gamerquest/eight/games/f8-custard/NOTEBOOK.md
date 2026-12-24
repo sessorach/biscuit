@@ -8,3 +8,4 @@
 - Left mid-run on Frostfang floor 5 with weapon, helm, chest, gloves, amulet and Spite ring unequipped: put them back first. Untested lead: equipping plus-Health gear adds current Health; does unequip then equip heal when damaged?
 - Custard sitting 5 end: 26.3h, level 91. Frostfang on Idle = 14k gold and 290 Rime per 10. Have 517 Rime; Vault lift still needs 45 Cold Stores (Icehouse) and 45 Fittings. Slots now Paladin, Pyromancer, Necromancer. Shipping Bin taken down.
 - Money corner held except Peg Fond potion flip (1 gold). Trader no longer restocks on 0-kill trips.
+- Custard sitting 7: Rogue Practical 1 and 2 passed, 3 (troll) not yet, Warrior 1 passed. Bar back to Paladin Pyromancer Necromancer. Reported Shadowstep not stopping the target from hitting. Gold 227k has no big sink; wants are Cold Stores and Fittings for the Vault lift.

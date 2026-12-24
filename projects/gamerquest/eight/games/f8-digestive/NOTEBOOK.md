@@ -8,3 +8,5 @@
 - Sitting 5 (L94, 28.9h): Deepvault CLEARED with Mason/Angler/Druid (wolf, Pack Bond, Barkhide, Thick Fur, Sharp Fangs; Hedgehog Hauberk + Corpse-Candle). Next: Restorer for Gate wards (20 Relics, 6 Lenses, 6 Fittings; buy at Trader), spend 22 talents, hand in jobs.
 - Museum is built, pays gold by bundles. Pond stool chains fish 6. Vault lift took Cold Stores from Frostfang with 40+ Fish.
 - Sitting 6 (L94, 31h): slots Mason/Druid/Necromancer. Menu Down the well is on Stop at landings. Deepvault and Bastion Hard are ticked. Fell on Hard Deepvault floor 20 with no healer. Next: Angler back or a healer, Gate wards need 400 Relics, 40 Restored, 40 Lenses, 65k; Challenge board needs 30 Fittings.
+- Sitting 7 (L94, 31h): Practical done: Mage 1 and 2, Paladin 1. Open: Mage 3 (two blasts plus Mana Shield, ran a mana short), Necromancer 1 (kill rat, raise it). Slots now Mason/Druid/Mage. Town: Hilde 72, Pip 0; settlers can be let in and sent off with no effect on opinions.
+- Correction to Sitting 7 town note: Pip is Fond at 75 and Agnes is the one at 0.

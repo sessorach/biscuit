@@ -17,7 +17,7 @@ You're the **host**. You set up the session, start Biscuit, check what he tells 
 5. **Tell him what came of it.** His next session's instructions should say what changed because of him. He gives better feedback, and it's only polite.
 6. **Write it down here.** See below.
 
-**Only start agents when the user's asked for a playtest.** Each session costs real usage. Say roughly how much before a big one. RUNNING.md has numbers.
+**Only start agents when the user's asked for a playtest.** Each session costs real usage. Say roughly how much before a big one, run two at a time, and check what they used before starting more. [RUNNING.md](RUNNING.md) has the numbers, under "Keeping the cost down".
 
 **Be nice to him.** The user's words: "Be nice to Biscuit, we want him to have fun playing the game." Let him wander, let him name things, and thank him when he finds something. If a session is a slog, that's a finding, so ask what was dull about it.
 

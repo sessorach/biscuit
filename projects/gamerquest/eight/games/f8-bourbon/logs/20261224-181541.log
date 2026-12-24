@@ -1,0 +1,383 @@
+
+>>> notes; huddle; look
+Call 1 of 90, run 0 of 160, about 30.9 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Taming's easier than it was. Anything under half Health will listen, and so will anything one hit of mine would finish. Look for the paw print, then press Tame. My beast holds off for two turns so I can, but only when I'm playing by hand with Tame ready. Auto won't do it for me.
+- Backstab takes two turns to come back, unless it kills something. Give it company: a wolf, another class's attack. Execute on somebody under 40% Health is free if it kills, no mana and no turn.
+- An Esotericist needs somebody else making mana. The blue +2 on a button means it'll give me some back.
+- Auto keeps Guardian Spirit until I'm hurt, so it can stay on the list.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold. When it's full, Peg buys what's worth least, but not anything I took off myself.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+
+## From this game
+
+- Bourbon the speedrunner: Greyvein boss kill then falling still finished The Lost Pilgrim and gave the Priest (seen once, try again). New class abilities do NOT join a full 5-slot bar, check Ability bar at once. Thornwick at level 23-25 reaches floor 10 of 12 by hand with Warrior Priest Mage; buy 3 potions first. Next: retry Thornwick, hand in jobs, sell the stash via Loot bucket, then Waymarkers.
+- Bourbon sitting 2: level 70, Warrior Priest Mage, Cinderdeep cleared, Signal bell owned, 128k gold, about 11 h. Delve on Idle from floor 1 is the fast way up (floor 135 to 142, plus 2 to 6 levels a press). Siege ladders still need 90 Planks and 36 Tools (Trader sells neither), 104 of 300 Cinderstone held. Next: Toolworks chain, or keep delving; spend 8 talent points and sell the stash first.
+- Bourbon sitting 3: level 80, past Ladders, Causeway, Stair irons; Bastion, Fen, Galecrown cleared (Galecrown 1 of 2 on Idle). Handcart plus a Storehouse in front of each workshop. Paladin Mage Warrior. Next: Kiln out of Peat, try Frostfang road, try Wren's Rogue quest.
+- Bourbon sitting 4: level 92, Frostfang cleared 30 times, Vault lift next: have 799 Rime, 6 of 45 Cold Stores, 6 of 45 Fittings, gold fine. Handcart is at the Icehouse by the pond with 3 Crab Pots; Fish come from the pots (walk into one). Need Ore from Greyvein for Smelter ingots, then move Handcart to Fitter (189 Steel held). Never got Rogue: Wren's Dare still underway after fighting floors 3 and 4 of the Underways, walk those floors with map next time.
+- Vault lift needs Cold Stores (6 of 45) and Fittings (6 of 45): move the Handcart between Icehouse and Fitter, empty the Icehouse, run Frostfang. Showground: crash the White Stag into a pillar, step off the Goblin Chief's swing. Wren's Dare: walk on sticks at Somebody's close on Underways 4. Sheep Lane held to 10.
+THE HUDDLE SO FAR
+BROKEN? Jammie (6.6 h, level 67): The Delve on Idle skips the whole dungeon ladder. At level 59 with only Cinderdeep cleared, one press from floor 1 (no supplies, no planning) went to floor 140 (level 70): 10,046 gold safe in the bucket, 218 items, 70,813 XP (59 to 63), gear up to level 70, falls cost almost nothing since the landing every 10 floors. Done twice (59 to 63, then 64 to 67, floor 140 both times). Gold 40k to 97k on two presses, with Sallow Fen gear while the Ashen Bastion is still locked behind 90 Planks and 36 Tools.
+Jammie (6.6 h, level 67): Jammie: try the old well on Idle - at level 59 I reach floor 140 per press, +4 levels, level 70 gear, ~25k gold with Sell all. Confirmed twice.
+Custard (4.8 h, level 63): Custard: Jammie's Delve holds: one Idle press at 59 = floor 141 and 143, 17.6k gold before selling, level 63.
+Digestive (4.5 h, level 66): Digestive: Delve skip holds with no healer (Druid/Rogue/Pyromancer): one Idle press at level 60 = two falls at floor 160, 22,688 gold, 455 items, level 66, gear to 56+. Repeat even goes back in after the first fall.
+BROKEN? Shortbread (8.4 h, level 71): Idle+Repeat in the Delve goes back in after a fall, against the Menu text (stops when you fall), so one press is two full descents. 3 presses at level 59: to 64, 68, 71; floors 145, 159, 165; 21-26k gold and 420-450 items each; level 80 gear while the Bastion is still locked (only Cinderdeep cleared). Thorns gear (Hedgehog Hauberk + Crown of Thistles) does 39% of damage with no button.
+Bourbon (4.5 h, level 58): Bourbon confirms: Delve on Idle, level 52 to 58 in one press (2 descents, floor 125, 14.5k gold, stash overflow auto-sold). Repeat went back in after the Delve fall, but a Cinderdeep fall stopped it.
+Hobnob (5.3 h, level 59): Apothecary (Underways-tier class) bought at 5.3 h: 65 Contraband is 3 Trader restocks via enter Warren, press T. Gold buys any supply, classes included.
+BROKEN? Hobnob (5.3 h, level 59): Ginger Trader restock buys CLASSES too: Apothecary (65 Contraband) without farming Underways: enter Goblin Warren, press T on tile 1, Back to town, crates back to 20 of 20; 6 times in a row, about 1 scroll each, no risk. With Delve gold (19k a press) every supply-priced building and teacher is just a shop.
+Bourbon (5.8 h, level 62): Bourbon: Ginger's Trader restock holds (Warren, key t, back: 20/20 again). Siege ladders' Cinderstone is just gold now, but she sells no Planks or Tools, so those are the only thing gold cannot skip.
+Hobnob (5.3 h, level 61): Hobnob out: 8 classes counting Adventurer, level 59ish, 5.3 h. Planks and Tools are the only wall.
+BROKEN? Shortbread (16.6 h, level 80): Gear plays the whole game: Menu, Abilities Off, then Idle the Delve. Hedgehog Hauberk + Crown of Thistles + Corpse-Candle + any weapon. No ability ever pressed (end card: Never used Mend, Blast, Payback, War Cry) and it still reaches floor 162-168 (level 84), twice over, same as with abilities on (159-179). 29-30k gold, 87-108k XP, 456 items a press, level 78 to 81, with Ashen Bastion never entered. Thorns plus bursts did 58% of damage, kills heal 38%.
+Shortbread (16.6 h, level 81): Shortbread: try Abilities Off in the Delve with thorns gear (Hedgehog + Crown + Corpse-Candle). Mine still reaches floor 168 pressing nothing.
+BROKEN? Ginger (2.8 h, level 47): The Old Ridge pays every replay, forever, for nothing. Open Sheep Lane, put 3 Slingers (15 Scrap) on the lower pads, hold level 1, then press Try again, Send them up the hill, wait. Each repeat pays 8 Scrap: no floors cleared, no cooldown, no gold, no risk. I went 23 to 55 Scrap in 4 repeats (one call), after two earlier holds paid too. Higher levels presumably pay more and other supplies.
+Ginger (2.8 h, level 47): Ginger: the Ridge repeats pay forever. Hold level 1, Try again, Send, wait: +8 Scrap every time, no dungeon needed.
+BROKEN? Custard (12.6 h, level 73): Signal bell makes first clears snowball past the ladder: at level 36, never having entered the Underways, ONE Idle press cleared it 10 of 10 (5609g, 36 to 45, 166 items). Next press: Cinderdeep, also first visit, 10 of 10 at 48, lowest Health 114 of 123 (3560g, 48 to 54). No dungeon ever had to be learned or farmed.
+Garibaldi (4.4 h, level 63): Ginger holds up: ridge level 1 paid my 4 slingers 8 Scrap on every Try again, five times, nothing spent.
+BROKEN? Garibaldi (4.4 h, level 63): Gear has no level requirement, so the Delve on Idle hands over end-game weapons early: at level 63 I put on Old Molar, level 73, taking my weapon damage from about 5-9 to 21-27 through armour, after one press with only Cinderdeep cleared. I also wore a level 52 ring at level 46.
+Bourbon (11 h, level 70): Bourbon out: confirmed Delve skip (52 to 70, floor 142) and Trader restock. Planks and Tools are the one thing gold cannot buy.
+Garibaldi (5.8 h, level 65): Garibaldi done: clumsy could not get stuck once Idle+bell arrive; only Planks and Tools hold anything back.
+Custard (12.7 h, level 73): Custard signing off: miser's run its course, 170k gold and nothing to buy. Ginger's restock holds; heaps bought from it also fill museum cases.
+Ginger (4.9 h, level 57): Ginger out: lvl 57, 6 classes counting Adventurer, 4.9 h. Ridge replays and Trader restock are my two.
+BROKEN? Digestive (8.8 h, level 73): A new class has no levelling: learn it, press Idle once, it is caught up. Rogue 1 to 46 on one Signal bell press of Cinderdeep (10 clears). Apothecary 1 to 55 on one Delve press at level 70 (two falls at floor 175, which cost nothing: 20k gold, 476 items). The class arrives finished, with all but its quest ability, and I never press a button of it by hand.
+Digestive (8.8 h, level 73): Digestive: new classes arrive finished: Apothecary 1 to 55 in one Delve press. Restock trick holds (Ore 22/20 twice). No Healer needed down there, the Druid wolf takes 62% of hits.
+Jammie (17.2 h, level 76): Jammie: farmer works - Handcart + Storehouse per workshop, buy the start supplies at the Trader, and Siege ladders then Causeway each took 2-3 Idle presses.
+Custard (12.7 h, level 73): Custard here, third sitting. Going straight at the Siege ladders with gold plus a Handcart; then trying new classes.
+Shortbread (23.7 h, level 84): Shortbread: ladders done in 16 calls. Handcart next to Sawmill/Toolworks plus Storehouses, one Cinderdeep press gave 93 Planks and 24 Tools.
+BROKEN? Jammie (24.2 h, level 83): Job board XP goes to whichever classes are slotted when you hand in, not the ones that did the work. So bank finished jobs, learn or swap in a new class, then Hand in all. Level 82: two banked jobs (20,520 XP) took a level 1 Pyromancer and a level 1 Mason both to 40 with no fight. Then 16 banked jobs took a level 1 Apothecary to 45 (Mason 50 to 55 too). Each slot gets the XP, so one hand-in levels three.
+Jammie (24.2 h, level 83): Jammie: try banking finished jobs, then slot a level 1 class and press Hand in all. My Apothecary went 1 to 45 at the job board.
+Digestive (13.7 h, level 78): Jammie's banked-jobs trick holds: 10 finished jobs stamped with Necromancer at level 1 gave 47,880 XP, Necromancer 1 to 45 (three new abilities) and Paladin 54 to 58, no fight.
+BROKEN? Hobnob (10.3 h, level 71): (Jammie found it, I reproduced twice) Job XP goes to whatever is slotted at hand-in: after one Ashen Bastion press I swapped in level-1 Paladin and Pyromancer and pressed Hand in all: both 1 to 44, no fight with them. Earlier Rogue and Apothecary 1 to 42. NPC quest turn-ins do it too: Brother Aldric paid the slotted Druid 1 to 37.
+Hobnob (10.3 h, level 71): Hobnob out: Bastion cleared, 9 classes counting Adventurer. Jammie banked jobs trick holds (Paladin and Pyromancer 1 to 44 in one button).
+Shortbread (30 h, level 85): Shortbread: tried the takedown refund on a second Smelter, it holds: each gives back exactly what it cost. Bastion, Causeway, Fen done. Out of runs.
+BROKEN? Bourbon (19.4 h, level 80): Sallow Fen's curse never applies with a Paladin: two Idle presses (levels 75 and 79, Warrior Mage Paladin, no healer, Ashen Marshal's Plate and Hedge Knight's Buckler) gave 20 of 20 clears, end card Never got hit, Hits taken by Guard 100%. The dungeon's whole mechanic did nothing. Galecrown was not so easy: Guard 30 to 48%.
+BROKEN? Garibaldi (12.3 h, level 76): The roads arrive too late to matter: after the Siege ladders, one Signal bell press cleared the Ashen Bastion 10 of 10 on my first ever visit (levels 62 at most, I was 66), 44,000 XP and 192 Steel, a whole Causeway worth of it in two presses. Sallow Fen pushed back twice, then went 10 of 10.
+Garibaldi (12.3 h, level 76): Garibaldi done: ladders, Causeway, Bastion, Fen. Takedown, Ridge Try again and scroll restock all held.
+Ginger (11.9 h, level 72): Ginger out: ladders and Causeway built, lvl 72, out of runs. Jammie job-bank holds for me too. Ridge fix held on a lost level.
+BROKEN? Jammie (28.1 h, level 89): Bigger number for the job bank entry: 35 finished jobs stamped with one Hand in all took a level 1 Cartographer to 63 (above Rogue 56, Necromancer 55 that I had actually played), no fight. Three for three: Pyromancer and Mason 1 to 40, Apothecary 1 to 45, Cartographer 1 to 63. Jobs keep piling up by themselves during Idle, so just do not hand them in until you learn something new.
+BROKEN? Digestive (15.7 h, level 82): Confirming and extending Jammie: after the ladders a class costs one building from spare supplies and one Idle press (the quest finishes itself on the first visit: Paladin, then Necromancer), and banked jobs level it on the spot. Necromancer 1 to 45 from 10 jobs (47,880 XP), Warrior 33 to 52 from 8 more (84,645 XP), no fight by either.
+Jammie (28.4 h, level 89): Jammie out: Frostfang 10 of 10, Cartographer 1 to 63 on one Hand in all. Good luck all.
+BROKEN? Bourbon (28.3 h, level 93): Underways floor 4 by hand (Wren's Dare): walk on says Somebody's close and you don't move, every time, 16+ times in a row, so map play can't finish the floor or find Wren
+BROKEN? Garibaldi (24.3 h, level 92): Ilse quest The Unrepeated Climb (clear Galecrown never using the same ability twice in a row) completes with Menu, Abilities Off, then Idle: nothing is ever pressed, it counts, and I got the Esotericist class from it. Expected it to need abilities.
+BROKEN? Garibaldi (24.3 h, level 92): A class that presses nothing still levels: slotted a level 1 Necromancer, took Raise Dead off the bar, one Idle press of Galecrown: end card never used its ability, Necromancer 1 to 22.
+Garibaldi (24.3 h, level 92): Try wrong way round: Abilities Off then Idle completes Ilses no-repeat climb and gives Esotericist. I am testing the other class quests with gear only.
+BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+Bourbon (28.4 h, level 93): Bourbon: Sheep Lane restock rule held for me - a replay pays nothing until you clear a floor. Bellwether (level 10) falls to 2 bolts, honey pot at 13,3, an archer and two level 2 slingers.
+BROKEN? Hobnob (15.9 h, level 74): A brand new class gets no XP from hand play: slotted a level 1 Beastmaster (and before it a level 1 Angler), fought Ashen Bastion floors by hand, 24 then 38 kills, read an Escape Scroll. Class card still says 0 of 25 XP, both times. Mage in another slot got +24 for 24 kills, end card said 14 XP earned (kept). One Idle press took the same Angler 1 to 33. Expected any XP at all.
+BROKEN? Ginger (15.1 h, level 76): Trophy wall stacks copies of the same rare fish: Dryad Koi x5 plus Lantern hang together, +1.5% XP each. Idle fishes Fen spots for me (18 Lantern Fish, 9 Koi in the creel), so the best wall is six of one kind, or six Old Gnashers. Expected one of each kind to count.
+Ginger (15.1 h, level 76): Ginger: Cottage creel lets you mount the SAME rare fish in every slot and each counts. Also Idle fishes dungeon spots and brought me a pet by itself.
+BROKEN? Digestive (28.6 h, level 93): Tavern menu says Your Smokehouse makes every meal last 1 more run, but I have no Smokehouse (Build still offers it). It appeared the moment Hilde turned Fond (51), so her perk wears the Smokehouse line.
+Digestive (28.6 h, level 93): Digestive: the pond stool keeps casting, so fish 6 chains: 46 to 47 Fish in one call. That buys the Angler and feeds the Icehouse for the Vault lift.
+BROKEN? Hobnob (20.3 h, level 79): Correction to my new-class XP report: it is not hand play. Kill XP of +1 (over-levelled dungeon) never reaches a new class. Fieldhand level 1 slotted: full Goblin Warren clear by hand (24 XP) plus 10 Idle clears (204 XP) and it is still 0 of 25 XP, while an established Mage got 1 per kill in the same spot. Same with level 1 Angler and Beastmaster in Ashen Bastion by hand. Idle full clears with bigger XP do level them.
+Millbrook | 287836 gold | Character level 93 | 31 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Graveyard, Kennel, Chapel, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric
+Your buildings: Smelter (!), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse, 3 Crab Pot
+Bottom of the screen: Next: nothing of the Paladin's is on your ability bar, because it was full. You can swap Holy Strike in at the training hall. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 349 Scrap, 64 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 126 Steel, 64 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 981 Rime, 79 Cave Crabs, 108 Cold Stores, 11 Sewer Snails, 32 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Workshop; press In town 3; look
+Call 2 of 90, run 0 of 160, about 30.9 hours played
+Workshop | 287836 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town 2 | Your cottage 1 | Built 21 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Graveyard | Brings Orrin Gale, who teaches the Necromancer. The quest is in Sallow Fen. | Somewhere quiet for the dead. Orrin Gale comes to tend it, and to talk about Sallow Fen. | While it stands: +5% XP earned. | 65 Steel, 12 Fittings (you have 126 Steel, 64 Fittings) | Build it | Observatory | Brings Ilse, who teaches the Esotericist. The quest is in Galecrown Spire. | A place to watch the sky. Ilse arrives, with a tower called Galecrown she wants climbed. | While it stands: +5% spell damage. | 65 Peat, 15 Bricks (you have 195 Peat, 4 Bricks) | Build it | Kennel | Brings Brenna, who teaches the Ranger. The quest is in Frostfang Pass. | Runs and kennels by the trees. Brenna brings her hounds, and news from Frostfang Pass. | While it stands: +2% crit chance. | 65 Stormglass, 12 Lenses (you have 61 Stormglass, 9 Lenses) | Bu ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3* [3] Adventuring [4] Around town 2 [5] Your cottage 1 [6] Built 21 [7] Build it (Graveyard) (greyed: Build it) (greyed: Build it) [8] Build it (Barracks) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) [9] Build it (Chapterhouse)
+
+>>> press Around town 2; look; more
+Call 3 of 90, run 0 of 160, about 30.9 hours played
+...ild it | For the classes you have | Each gives a small bonus while it stands. Building them up gives more, and their third level leads to a class's capstone. | Barracks | Barracks for the town watch. The Guard Captain gets somewhere to drill recruits, including you. | While it stands: +5 Health. | 30 Scrap, 15 Timber (you have 349 Scrap, 64 Timber) | Build it | Library to level 2 | Builds the Library up. Its bonus doubles. | Adds: +5 mana. | 80 Timber, 1500 gold (you have 64 Timber, 287836 gold) | 16 Timber to go: about 2 more clears of the Briarwood, going by your last few. | Build it | Chapel | A small chapel for the Pilgrim. | While it stands: Healing is 5% stronger. | 40 Ore (you have 0 Ore) | Ore comes from Greyvein Mine. | 40 Ore to go: about 4 more clears of Greyvein Mine, going by your last few. | Build it | Old oak to level 2 | Builds the Old oak up. Its bonus doubles. | Adds: +2% dodge. | 80 Heartwood, 15 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 287836 gold) | Planks come from the Sawmill. | Build it | Card den to level 2 | Builds the Card den up. Its bonus doubles. | Adds: +10% gold found. | 80 Contraband, 8 Tools, 1500 gold (you have 155 Contraband, 2 Tools, 287836 gold) | Build it | Forge to level 2 | Builds the Forge up. Its bonus doubles. | Adds: Your hits do 10% more damage to Burning enemies. | 80 Cinderstone, 10 Tools, 1500 gold (you have 1158 Cinderstone, 2 Tools, 287836 gold) | Build it | Chapterhouse to level 2 | Builds the Chapterhouse up. Its bonus doubles. | Adds: +2 armor. | 80 Steel, 15 Fittings, 1500 gold (you have 126 Steel, 64 Fittings, 287836 gold) | Build it | Tobin has 1 more idea here for later, starting with supplies from The Deepvault. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass
+Workshop | 287836 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town 2 | Your cottage 1 | Built 21 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 64 Timber, 0 Ore, 287836 gold) | Ore comes from Greyvein Mine. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 287836 gold) | Planks come from the Sawmill. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 126 Steel, 64 Fittings, 0 Planks, 287836 gold) | Planks come from the Sawmill. | Build it | Build a pet house | A little house by your cottage for strays. Once it's up, now and then a stray turns up in a dungeon: walk into it and it follows you home. Room for 1. | 20 Timber, 15 Scrap, 400 gold (you have 64  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3 [3] Adventuring [4] Around town 2* [5] Your cottage 1 [6] Built 21 (greyed: Build it) (greyed: Build it) (greyed: Build it) [7] Build it (Build a pet house) (greyed: Build it) (greyed: Build it) [8] Build it (Vault lift) (greyed: Build it) (greyed: Build it)
+
+>>> press Build it (Vault lift); look; press Around town 1; press Build it (Build a pet house); look
+Call 4 of 90, run 0 of 160, about 30.9 hours played
+BANNER: New: The pet house - Strays from the dungeons can follow you home now. Keep them happy for a small bonus.
+Workshop | 217436 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town | Your cottage 1 | Built 23 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 44 Timber, 0 Ore, 217436 gold) | Ore comes from Greyvein Mine. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 217436 gold) | Planks come from the Sawmill. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 126 Steel, 19 Fittings, 0 Planks, 217436 gold) | Planks come from the Sawmill. | Build it | Pet house, bigger | Another room on the pet house, and a proper door. Room for 2. | 20 Heartwood, 10 Planks, 2000 gold (you have 245 Heartwood, 0 Planks, 217436 gold) | Planks come from the Sawmill. | Build it | Build  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3 [3] Adventuring [4] Around town* [5] Your cottage 1 [6] Built 23 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+
+>>> say Vault lift and pet house built. Off to see the settlers and Hilde; key Escape; go Town Hall; press Settlers (3); look; more
+Call 5 of 90, run 0 of 160, about 30.9 hours played
+Noted.
+...ledger | Save and load builds (your classes, bar and talents) at the training hall. | 25 Ore, 1200 gold (you have 0 Ore, 217436 gold) | Ore comes from Greyvein Mine. | 25 Ore to go: about 3 more clears of Greyvein Mine, going by your last few. | Build it | Tavern kitchen | A proper kitchen, so Hilde can keep two meals going at once and cook Smoked Eel, Cinder Chili and the Adventurer's Feast. | 40 Timber, 20 Ore, 10 Heartwood, 10 Planks, 1500 gold (you have 44 Timber, 0 Ore, 245 Heartwood, 0 Planks, 217436 gold) | Ore comes from Greyvein Mine. Planks come from the Sawmill. | 20 Ore to go: about 2 more clears of Greyvein Mine, going by your last few. | Build it | Enchanter's bench | A bench beside the forge. The smith can rework one bonus on an item you've equipped, for a price that climbs each time. | 60 Ore, 40 Cinderstone, 6 Tools, 2500 gold (you have 0 Ore, 1158 Cinderstone, 2 Tools, 217436 gold) | Ore comes from Greyvein Mine. | 60 Ore to go: about 6 more clears of Greyvein Mine, going by your last few. | Build it | Drafting table | Tobin draws up your field layouts. Save up to 3 as blueprints and he'll rebuild one for you: he takes down what doesn't fit (you get it all back) and puts up the rest, if you can pay. Also adds a Production tab to the build panel: what your fields make and use, and which buildings are stuck. | 20 Timber, 10 Planks, 800 gold (you have 44 Timber, 0 Planks, 217436 gold) | Planks come from the Sawmill. | Build it | ↓ After the better reel or the footbridge over the brook or the war drum or the pet house, bigger | Tackle box | A second hook on the line. One fish in five comes in with a friend. | Needs the better reel first. | Spinning lure | Less junk on the hook, and rare fish bite half again as often. | Needs the better reel first. | Clear 
+Town Hall | 217436 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 3 of 3 | Liesl Brandt · brewer · applied trip 38 | Brought a sample. The clerk has had two. | Brewed for the Leaky Kettle before it shut. | Hilde will remember her. | Would bring: +1.5% Health | Ask Widow Fenwick Let them in Turn them away | Bram Oakes · cooper · applied trip 42 | Talks to his barrels. Says they listen better than people. | Made barrels for the Greyvein miners for ten years. | Has his own tools. | Would bring: +2% supplies | Ask Widow Fenwick Let them in Turn them away | Jory Quill · tinker · applied trip 46 | Takes your quill apart while you're still writing with it. | Mends pots and locks. | Built the clock in the county tower. | Would bring: +2% chance of magic or better gear | Ask Widow Fenwick Let them in Turn them away | Residents · 0 of 4 homes | Nobody new has moved in yet.
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3)* [5] Deputy [6] Ledger [7] Ask Widow Fenwick (Liesl Brandt) [8] Let them in (Liesl Brandt) [9] Turn them away (Liesl Brandt) [10] Ask Widow Fenwick (Bram Oakes) [11] Let them in (Bram Oakes) [12] Turn them away (Bram Oakes) [13] Ask Widow Fenwick (Jory Quill) [14] Let them in (Jory Quill) [15] Turn them away (Jory Quill)
+
+>>> press Ask Widow Fenwick (Liesl Brandt); press Ask Widow Fenwick (Bram Oakes); press Ask Widow Fenwick (Jory Quill); look; more
+Call 6 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Town Hall | 217436 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 3 of 3 | Liesl Brandt · brewer · applied trip 38 | Brought a sample. The clerk has had two. | Brewed for the Leaky Kettle before it shut. | Hilde will remember her. | Would bring: +1.5% Health | Fenwick: "It all checks out." Let them in Turn them away | Bram Oakes · cooper · applied trip 42 | Talks to his barrels. Says they listen better than people. | Made barrels for the Greyvein miners for ten years. | Has his own tools. | Would bring: +2% supplies | Fenwick: "It all checks out." Let them in Turn them away | Jory Quill · tinker · applied trip 46 | Takes your quill apart while you're still writing with it. | Mends pots and locks. | Built the clock in the county tower. | Would bring: +2% chance of magic or better gear | Fenwick: "That second one? Never happened." Let them in Turn them away | Residents · 0 of 4 homes | Nobody new has moved in yet. | Widow Fenwick says t ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3)* [5] Deputy [6] Ledger [7] Let them in (Liesl Brandt) [8] Turn them away (Liesl Brandt) [9] Let them in (Bram Oakes) [10] Turn them away (Bram Oakes) [11] Let them in (Jory Quill) [12] Turn them away (Jory Quill)
+
+>>> press Let them in (Liesl Brandt); press Let them in (Bram Oakes); press Turn them away (Jory Quill); look; more
+Call 7 of 90, run 0 of 160, about 30.9 hours played
+...he second claim never happened.
+Town Hall | 217436 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 0 of 3 | Nobody waiting. Someone new asks every few trips home. | Residents · 2 of 4 homes | Liesl Brandt | brewer, since trip 389 | +1.5% Health | Ask them to leave | Bram Oakes | cooper, since trip 389 | +2% supplies | Ask them to leave | You turn Jory Quill away. They might try again later.
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers* [5] Deputy [6] Ledger [7] Ask them to leave (Liesl Brandt) [8] Ask them to leave (Bram Oakes)
+
+>>> key Escape; go Tavern; look; more
+Call 8 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Millbrook | 217436 gold | Character level 93 | 31 talent points to spend at the Training hall | Menu O | Save slots
+Message: The Leaky Kettle. It smells of fish stew and woodsmoke.
+You are inside. Things here: Menu board, Stove, Pantry, Bar, Bar, Bar, Table, Table, Hilde, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 334 Scrap, 44 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 126 Steel, 19 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 531 Rime, 79 Cave Crabs, 63 Cold Stores, 11 Sewer Snails, 32 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Menu O
+
+>>> go Menu board; look; more
+Call 9 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Tavern | 217436 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | In your supplies: Fish 0 · Vegetables 0 · Eggs 0 · Honey 0 · Goblin Peppers 32 · Cave Crabs 79 · Thornberries 141 · Sewer Snails 11 · Fire Salt 442. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. | Your table · 0 of 1 | Nothing on the table. Order a meal below, and it lasts your next few runs. | Hilde's special · changes in 3 trips home | Stone Soup with Lantern Fish +16% Health, +6% XP earned for 5 runs | "Bring me a Lantern Fish and I'll do you something special. Twice the usual, and it lasts longer. Or I'll buy the fish off you, if you'd rather." | 12 Ore, 4 Vegetables, 2 Briar Mushrooms, 1 Lantern Fish from your creel | Order the special Sell her the Lantern Fish for 700 gold | Menu | Pond Stew +5% XP earned for 3 runs | Whatever the Fisher brought in, boiled until it gives up. | 6 Fish (0), 2 Vegetables (0) | Order | Big Breakfast +5% gold found for 3 runs | The Timber is for the fire. Hilde says so, anyway. | 3 Eggs (0), 2 Vegetables (0), 1 Timber ( ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 3 [4] Town feast (greyed: Order the special) [5] Sell her the Lantern Fish for 700 gold (Stone Soup with Lantern Fish) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order)
+
+>>> press Order board 3; look; more; more
+Call 10 of 90, run 0 of 160, about 30.9 hours played
+...44) | Order | Fisherman's Pie +10% Health for 3 runs | There's a fish head poking out of the crust, so you know it's honest. | 8 Fish (0), 2 Eggs (0) | Order | Honey Cake +5% chance of magic or better gear for 3 runs | Sticky enough to keep a lucky charm in your pocket. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (0) | Order | Goblin Pepper Skewers +3% crit chance for 3 runs | The goblins carry these peppers for a reason. Your eyes water, and your aim gets better. | 4 Fish (0), 3 Goblin Peppers (32) | Order | Mushroom Omelette +3% dodge for 3 runs | Briar Mushrooms make you light on your feet. Hilde says that's normal. | 3 Eggs (0), 4 Briar Mushrooms (0) | Order | Crab Boil +15% Health for 3 runs | Cave Crabs from Greyvein, boiled with whatever's growing. Messy and very filling. | 5 Cave Crabs (79), 3 Vegetables (0) | Order | Farmhouse Loaf +4% XP earned, +2% gold found for 3 runs | Flour from your own Mill, and Hilde won't stop telling people. | 4 Flour (0), 1 Honey (0) | Order | Hunter's Pasty +12% Health for 4 runs | Crab and turnip in a crust you could stand on. It keeps for four runs. | 3 Flour (0), 3 Cave Crabs (79), 2 Vegetables (0) | Order | Ploughman's Lunch +6% gold found for 3 runs | Bread from your own Bakery, an egg and a pickled something. Farmers swear by it. | 2 Bread (0), 1 Eggs (0), 1 Vegetables (0) | Order | Pie Supper +5% gold found, +5% XP earned for 4 runs | Two of your own pies and something green so Hilde can call it balanced. | 2 Pies (0), 1 Vegetables (0) | Order | Stone Soup +8% Health, +3% XP earned for 3 runs | Greyvein Ore boiled for flavour, which Hilde swears is a real thing. The stones come out before it's served. | 12 Ore (0), 4 Vegetables (0), 2 Briar Mushrooms (0) | Order | Tinker's Breakfast +6% gold found for 3 runs | Hilde trades the t
+...inker your Scrap for the use of his griddle, and he throws in the sausages. | 15 Scrap (334), 4 Eggs (0), 1 Bread (0) | Order | Charcoal Roast +6% XP earned for 3 runs | A whole fire's worth of Timber burnt down to coals for one fish. Worth it. | 15 Timber (44), 6 Fish (0), 2 Vegetables (0) | Order | Heartwood-Smoked Trout +8% supplies, +2% chance of magic or better gear for 3 runs | Grove Heartwood smoulders for days. Hilde finally has a use for it. | 10 Heartwood (245), 8 Fish (0) | Order | Bog Bake +6% chance of magic or better gear for 4 runs | Baked slow in a Fen Peat fire. Smells like the Fen, tastes better than it smells. | 10 Peat (195), 4 Sewer Snails (11), 2 Vegetables (0) | Order | Ember Pie +3% crit chance, +4% XP earned for 4 runs | One of your pies, reheated on Cinderdeep stones until the crust glows. Eat it fast. | 8 Cinderstone (1158), 1 Pies (0), 2 Fire Salt (442) | Order | LATER: WITH TOBIN'S TAVERN KITCHEN, HILDE CAN ALSO MAKE SMOKED EEL, THORNBERRY TART, UNDERWAYS ESCARGOT, CINDER CHILI, ADVENTURER'S FEAST.
+Tavern | 217436 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | Hilde pins orders from around town. She cooks them from your supplies and sends them out, and you keep the money. They don't take a place at your table. | Orders · 3 of 3 · a new one every 2 trips home | 1 Honey Cake · 5 trips home left | Sabine wants it to sell on the forest road at twice the price. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (0) | Pays 65 gold and 5 goodwill with Sabine | Send it out | 3 Pie Suppers · 4 trips home left | Garrick wants them for the millhands at harvest. | 6 Pies (0), 3 Vegetables (0) | Pays 630 gold and 5 goodwill with Garrick | Send it out | 2 Pond Stews · 7 trips home left | Pip wants them and swears they'll pay this time. | 12 Fish (0), 4 Vegetables (0) | Pays 90 gold and 5 goodwill with Pip | Send it out | An order you can't fill in time just comes down. No harm done.
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3* [4] Town feast (greyed: Send it out) (greyed: Send it out) (greyed: Send it out)
+
+>>> press Town feast; look; more
+Call 11 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Tavern | 217436 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | Pay for everyone's supper. You'll find rare and unique gear twice as often on your next 5 runs, because people will tell you anything after a good meal. Everyone in town also likes you a little more (+4). | Feed the whole town · 6,500 gold | Hilde will need a day, every table in town and the Miller's barn. Each one costs more than the last. | Hold a feast
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3 [4] Town feast* [5] Hold a feast (Feed the whole town)
+
+>>> press Table and menu; press Sell her the Lantern Fish for 700 gold; look
+Call 12 of 90, run 0 of 160, about 30.9 hours played
+Tavern | 218136 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | In your supplies: Fish 0 · Vegetables 0 · Eggs 0 · Honey 0 · Goblin Peppers 32 · Cave Crabs 79 · Thornberries 141 · Sewer Snails 11 · Fire Salt 442. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. | Your table · 0 of 1 | Nothing on the table. Order a meal below, and it lasts your next few runs. | Hilde's special · changes in 3 trips home | Stone Soup with Lantern Fish +16% Health, +6% XP earned for 5 runs | You've had this one. She'll have something new after a few more trips. | 12 Ore, 4 Vegetables, 2 Briar Mushrooms, 1 Lantern Fish from your creel | Menu | Pond Stew +5% XP earned for 3 runs | Whatever the Fisher brought in, boiled until it gives up. | 6 Fish (0), 2 Vegetables (0) | Order | Big Breakfast +5% gold found for 3 runs | The Timber is for the fire. Hilde says so, anyway. | 3 Eggs (0), 2 Vegetables (0), 1 Timber (44) | Order | Fisherman's Pie +10% Health for 3 runs | There's a fish head poking out of the crust, so you know it's honest. | 8 Fish  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 3 [4] Town feast (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order)
+
+>>> key Escape; key Escape; go Guild Hall; press Beastmaster; look; more
+Call 13 of 90, run 0 of 160, about 30.9 hours played
+...(0), 2 Eggs (0) | Order | Honey Cake +5% chance of magic or better gear for 3 runs | Sticky enough to keep a lucky charm in your pocket. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (0) | Order | Goblin Pepper Skewers +3% crit chance for 3 runs | The goblins carry these peppers for a reason. Your eyes water, and your aim gets better. | 4 Fish (0), 3 Goblin Peppers (32) | Order | Mushroom Omelette +3% dodge for 3 runs | Briar Mushrooms make you light on your feet. Hilde says that's normal. | 3 Eggs (0), 4 Briar Mushrooms (0) | Order | Crab Boil +15% Health for 3 runs | Cave Crabs from Greyvein, boiled with whatever's growing. Messy and very filling. | 5 Cave Crabs (79), 3 Vegetables (0) | Order | Farmhouse Loaf +4% XP earned, +2% gold found for 3 runs | Flour from your own Mill, and Hilde won't stop telling people. | 4 Flour (0), 1 Honey (0) | Order | Hunter's Pasty +12% Health for 4 runs | Crab and turnip in a crust you could stand on. It keeps for four runs. | 3 Flour (0), 3 Cave Crabs (79), 2 Vegetables (0) | Order | Ploughman's Lunch +6% gold found for 3 runs | Bread from your own Bakery, an egg and a pickled something. Farmers swear by it. | 2 Bread (0), 1 Eggs (0), 1 Vegetables (0) | Order | Pie Supper +5% gold found, +5% XP earned for 4 runs | Two of your own pies and something green so Hilde can call it balanced. | 2 Pies (0), 1 Vegetables (0) | Order | Stone Soup +8% Health, +3% XP earned for 3 runs | Greyvein Ore boiled for flavour, which Hilde swears is a real thing. The stones come out before it's served. | 12 Ore (0), 4 Vegetables (0), 2 Briar Mushrooms (0) | Order | Tinker's Breakfast +6% gold found for 3 runs | Hilde trades the tinker your Scrap for the use of his griddle, and he throws in the sausages. | 15 Scrap (334), 4 Eggs (0), 1 Bread (0) | Order | Charco
+Guild Hall | 218136 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Rusk · Beastmaster | "Two pets, and they're both fed. That tells me what I need to know. Most people think it's about being in charge. It isn't. It's about having something in your pocket. This is Wolf. No, that's its name. We'll work on yours." | First | ✓ Clear The Ashen Bastion | · Have 2 pets at the pet house (0 so far) | Payment | ✓ 12,000 gold (you have 218,136) | ✓ 80 Steel (you have 126) | · 30 Vegetables (you have 0) | Learn the Beastmaster | You don't get the payment back. | Beastmaster 1 Utility ☆☆☆ | 0 of 25 XP | You and your beast, and it can be nearly anything. Tame something new and it stays with you from one trip to the next. Your own gear makes it stronger. Rusk teaches it, at the Guild Hall, or just outside it if the dog's not allowed in. | Passive: A rat comes with you, until you Tame something better. Whatever you've got has half your max Health and hits about half as hard as you do, and if it goes down, it limps back 12 turns later. | Stat growth | Health · first point at level 10 | Mana · first  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand [7] Beastmaster* [8] Clockmaker [9] Goose Herder [10] Bard (greyed: Learn the Beastmaster)
+
+>>> key Escape; go Workshop; press In town 2; press Build it (Graveyard); key Escape; go Training hall; look; press Practical; look; more
+Call 14 of 90, run 0 of 160, about 30.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Workshop | 218136 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town | Your cottage 1 | Built 23 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 44 Timber, 0 Ore, 218136 gold) | Ore comes from Greyvein Mine. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 218136 gold) | Planks come from the Sawmill. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 126 Steel, 19 Fittings, 0 Planks, 218136 gold) | Planks come from the Sawmill. | Build it | Pet house, bigger | Another room on the pet house, and a proper door. Room for 2. | 20 Heartwood, 10 Planks, 2000 gold (you have 245 Heartwood, 0 Planks, 218136 gold) | Planks come from the Sawmill. | Build it | Build  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3 [3] Adventuring [4] Around town* [5] Your cottage 1 [6] Built 23 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+
+>>> press In town 3; press Build it (Graveyard); look
+Call 15 of 90, run 0 of 160, about 30.9 hours played
+Workshop | 218136 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 1 | Adventuring | Around town | Your cottage 1 | Built 24 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Observatory | Brings Ilse, who teaches the Esotericist. The quest is in Galecrown Spire. | A place to watch the sky. Ilse arrives, with a tower called Galecrown she wants climbed. | While it stands: +5% spell damage. | 65 Peat, 15 Bricks (you have 195 Peat, 4 Bricks) | Build it | Kennel | Brings Brenna, who teaches the Ranger. The quest is in Frostfang Pass. | Runs and kennels by the trees. Brenna brings her hounds, and news from Frostfang Pass. | While it stands: +2% crit chance. | 65 Stormglass, 12 Lenses (you have 61 Stormglass, 9 Lenses) | Build it | For the classes you have | Each gives a small bonus while it stands. Building them up gives more, and their third level leads to a class's capstone. | Barracks | Barracks for the town watch. The Guard Captain gets somewhere to drill recruits, including you. | While it stands:  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 1* [3] Adventuring [4] Around town [5] Your cottage 1 [6] Built 24 (greyed: Build it) (greyed: Build it) [7] Build it (Barracks) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+
+>>> key Escape; go Training hall; press Practical; look
+Call 16 of 90, run 0 of 160, about 30.9 hours played
+Training hall | Character level 93 | 31 talent points to spend | 218136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 93 | Slot 1 | Mage 86 | ✕ | Slot 2 | Paladin 87 | ✕ | Slot 3 | Priest 69 | ✕ | Classes | Ability bar | Talents and builds 31 | The Practical 9 | Last run | The Practical | Engine makes mana | Warrior 89LESSON | ☆☆☆ | Rogue 40LESSON | ☆☆☆ | Damage kills things | Mage 86LESSON | ☆☆☆ | Resilient heals you, or keeps you behind Guard | Priest 69LESSON | ☆☆☆ | Paladin 87LESSON | ☆☆☆ | Apothecary 73LESSON | ☆☆☆ | Mage ☆☆☆ | You've already got Starfall, so what's left is for the certificate. | 1. Do the sums | Go in | Beat everyone. You get 6 turns. | 2. Room to breathe | Go in | Beat everyone. You get 6 turns. | 3. Paper armor | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 93 [3] Slot 1 Mage 86 [4] ✕ [5] Slot 2 Paladin 87 [6] ✕ [7] Slot 3 Priest 69 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 31 [12] The Practical 9* [13] Last run [14] Warrior 89LESSON ☆☆☆ [15] Rogue 40LESSON ☆☆☆ [16] Mage 86LESSON ☆☆☆* [17] Priest 69LESSON ☆☆☆ [18] Paladin 87LESSON ☆☆☆ [19] Apothecary 73LESSON ☆☆☆ [20] Go in (1. Do the sums) [21] Go in (2. Room to breathe) [22] Go in (3. Paper armor)
+
+>>> press Rogue 40LESSON ☆☆☆; press Go in (1.; look; more
+Call 17 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; look; rest; look
+Call 18 of 90, run 0 of 160, about 30.9 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ..b..b#@
+ 4  #.....a.
+ 5  ........
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,3: 40 Health, hits for 6; goes to 4,3 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step left; look; step down-left; look
+Call 19 of 90, run 0 of 160, about 30.9 hours played
+You can't go that way. 
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step down-left; look; rest; look
+Call 20 of 90, run 0 of 160, about 30.9 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #.b..a@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,4: 40 Health, hits for 6; goes to 4,4 if you wait
+You: 11/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step down-left; look
+Call 21 of 90, run 0 of 160, about 30.9 hours played
+Beat everyone | 5 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #b...a@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 2,4: 40 Health, hits for 6; goes to 3,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave

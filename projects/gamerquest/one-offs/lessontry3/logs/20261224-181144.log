@@ -1,0 +1,60 @@
+
+>>> go Training hall; press The Practical; press Go in (3
+Call 1 of 20, run 0 of 3, about 0.0 hours played
+Beat everyone | 6 turns left | The knight can wait its turn. It won't want to. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b....
+ 2  #..#.@
+ 3  #.#..#
+ 4  ......
+ 5  .#a#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 3,5: 30 Health, hits for 9; goes to 4,4 if you wait
+b Goblin at 2,1: 20 Health, hits for 6; goes to 3,2 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; rest
+Call 2 of 20, run 0 of 3, about 0.0 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ...b.@
+ 2  #..#..
+ 3  #.#.a#
+ 4  ......
+ 5  .#.#..
+@ you at 6,1, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 9; goes to 6,2 if you wait
+b Goblin at 4,1: 20 Health, hits for 6; goes to 5,1 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> undo
+Call 3 of 20, run 0 of 3, about 0.0 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ..b..@
+ 2  #..#..
+ 3  #.#..#
+ 4  ...a..
+ 5  .#.#..
+@ you at 6,1, + on your side, # wall.
+a Fallen Knight at 4,4: 30 Health, hits for 9; goes to 5,3 if you wait
+b Goblin at 3,1: 20 Health, hits for 6; goes to 4,1 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; restart; rest
+Call 4 of 20, run 0 of 3, about 0.0 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #.b#.@
+ 3  #.#..#
+ 4  ...a..
+ 5  .#.#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 4,4: 30 Health, hits for 9; goes to 5,3 if you wait
+b Goblin at 3,2: 20 Health, hits for 6; goes to 4,1 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave

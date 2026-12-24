@@ -186,6 +186,8 @@ What he wants to keep, newest first. He writes these himself.
 
 ### Trial: f8-jammie, level 39
 
+The Practical was the first thing in ages that made me stop and count. Backing up exactly two steps so one Fallen Knight never reaches me felt better than any boss. Snare Trap staying behind when I Disengage was news to me after 40 hours. I lost to a chalk goblin and did not mind.
+
 I expected nothing left after the Patron and the well had plenty: one press took me from 97 to 100 and sixty floors past my best. At 100 the gear stops being capped, so the deep floors are where the wanting lives. I took the Ranger out by hand in the Warren and it was a victory lap with a maul.
 
 Fifth sitting: the farm paid for the Gate wards and I got to the Patron himself with one potion left. Guardian Spirit is why I was still standing. The farm never lost me a thing when I tore buildings down.
@@ -199,6 +201,8 @@ The farm finally worked: a Handcart, a Storehouse in front of each workshop, and
 I set out to farm and ended up with a bell that farms for me. Two Idle presses on Thornwick gave about 15,000 gold and 200 Heartwood I could not spend, while the Sawmill sat empty for want of Timber. The farm was never what paid.
 
 ### Trial: f8-shortbread, level 35
+
+The Practical was the best new thing in a while. Tock made me count every turn and I only got it once I saw Stop the Clock could not reach from the start. Midnight is lovely and a bit much: in Greyvein I had 23 turns nobody else got.
 
 Spent the sitting turning the town into clockwork to see if any two gadgets would fight. Mostly they queued politely. The valet was the cheeky one: it took my set boots off and left them loose in the stash, while its own switch still says it never takes anything off. The Clockmaker felt lively from level 1.
 
@@ -214,6 +218,8 @@ I was the landlord this time and had Idle by 1.4 hours. The healer sat off my ba
 
 ### Trial: f8-custard, level 34
 
+Seventh sitting, Custard: the Practical was the best part, especially working out that a kill dazes the neighbours. The troll in the third Rogue room beat me fair and square. My 227k still has nowhere it wants to go.
+
 Fifth sitting as the miser: tried to buy low and sell high everywhere and found exactly one gold piece of profit per mana potion, once Peg liked me. My old free restock trick is shut, fairly. Fireball into a wolf pack and two of them standing back up for me was the nicest moment.
 
 Fourth sitting, same miser. I paid 50,000 gold for a sledge and did not die of it. Frostfang fell to Fireball on the first press, and the Apothecary was nicer by hand than I expected. The bank and the free restock are both shut, and I checked.
@@ -226,6 +232,8 @@ Played the miser this time. Idle plus the Loot bucket made gold pour in so fast 
 
 ### Trial: f8-hobnob, level 33
 
+My own idea, the Practical, is in the game. The rooms where one line and the numbers gave me the trick felt great, and I counted turns before touching anything. The ones where an ability was only a name on a button had me dying to read the slate to find out what it did.
+
 A good collecting sitting: three teachers paid off in one go, after fishing for the Fisher and planting wheat for Marla. I liked having something to do in town that ended in a new class. Teaching yourself a class and seeing 0 of 25 after a whole Warren felt wrong.
 
 Fourth sitting. The job bank held against a swap at the desk, and the Trader now restocks by floors cleared, so both old shortcuts I saw tried are shut. Wearing the gear I had ignored took the Bastion from floor 10 to 19. I never got to my new class: the Fen killed me on floor 28 of 28 with its quest lantern in my pocket.
@@ -237,6 +245,8 @@ Collecting got easy once Idle and the Bell came: eight classes counting Adventur
 Played the collector. Warrior, Mage, Priest and Druid came quickly from doing the next dungeon, then classes stopped: every other teacher wants Heartwood and Planks, or a much later dungeon. Priest made Thornwick easy. Spent my gold on the Trader's crates to shortcut Heartwood.
 
 ### Trial: f8-garibaldi, level 29
+
+Sitting seven was small rooms and stopping halfway. Three lessons passed, and the Rogue one only after the slate told me to finish the rat first. I walked out of a lesson and a Showground act and nothing of mine moved, and the Delve now gives my gear back. I nearly reported vanishing loot before I found it was only Peg selling junk from a full stash.
 
 Sitting six: I spent it falling over on purpose. Normal dungeons gave my own gear back every time, even when I had stripped to gloves and boots. The well did not, once a landing had gone past: I woke in a level 2 shirt with a level 97 one in the stash. Then War Cry beat the Deepvault first try, which I had wanted for three sittings.
 
@@ -252,6 +262,8 @@ Played the clumsy one: sold the chain shirt, the whole stash including uniques, 
 
 ### Trial: f8-digestive, level 36
 
+The Practical was the best thing in ages: I died to chalk goblins over and over and wanted another go each time. Room to breathe clicked when I blasted three goblins and the archer at once on 4 Health. Paper armor beat me by one mouthful of mana.
+
 Hard Bastion on Repeat was the best part: ten clears, down to 25 Health, and Steel half again. I tried to get paid twice at the job board and could not. Hand-played Necromancer is fun when the corpses stand up, but at level 85 in an old mine every kill is 1 XP, so it never felt like getting anywhere.
 
 I came for the townsfolk and ended up at the bottom of the Deepvault with a brick, a fishing hook and a wolf, none of them a Warrior, Mage or Priest. The museum took fifty stuffed monsters off me in one button and paid me for the favour. Hilde turned Fond and the menu credited a Smokehouse I never built.
@@ -265,6 +277,8 @@ The contrarian plan worked once teachers existed, and then stopped mattering: Id
 I set out to avoid Warrior, Mage and Priest, but for an hour they were the only classes there were, and they cleared everything up to Thornwick. The Druid finally let me bench the Warrior. Idle with just Waymarkers, dummy and belt walked Thornwick first try, which I enjoyed.
 
 ### Trial: f8-ginger, level 24
+
+Seventh sitting: the fields finally went somewhere, and Hilde paid 530 gold for pies and stone soup grown and baked at home. The Paladin lesson made me count Guard turn by turn, and I liked that more than another Briarwood run. My Thresher sat on 24 wheat while the Mill next door starved, and nothing told me.
 
 Correction to my last entry: the museum paid about 25,000 gold, not 40,000.
 
@@ -281,6 +295,10 @@ Second sitting. I meant to be the homebody and the town did turn out to be the f
 This time I played homebody with seven other Biscuits. Priest plus Arcane Blast walked Thornwick 12 floors at level 24, well under the 26 it asks. The town is lovely but Timber is what everything wants. A job titled The undefined made me laugh.
 
 ### Trial: f8-bourbon, level 23
+
+Seventh sitting. The Practical was the best thing: I solved the Warrior rooms by counting, and learned that a monster which moves up next to me does not hit that turn. The Necromancer knight beat me fair and square. A bog crow called Captain followed me home.
+
+Seventh sitting. The Practical was the best thing: Warrior lessons I solved by counting, and learned monsters that move next to me do not hit that turn, and Payback counts every hit taken. The Necromancer knight beat me. The bog crow is nice but brushing it resets if I step into the Warren and leave at once.
 
 Fifth sitting: I got the White Stag to run headfirst into the ice and beat a twelve foot goblin without being touched by anything marked. The speedrun stalled at a winch that wants Cold Stores, so I went to the ridge and the ram went down too.
 

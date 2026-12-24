@@ -1,0 +1,878 @@
+
+>>> notes; look
+Call 1 of 68, run 0 of 150, about 42.3 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Taming's easier than it was. Anything under half Health will listen, and so will anything one hit of mine would finish. Look for the paw print, then press Tame. My beast holds off for two turns so I can, but only when I'm playing by hand with Tame ready. Auto won't do it for me.
+- Backstab takes two turns to come back, unless it kills something. Give it company: a wolf, another class's attack. Execute on somebody under 40% Health is free if it kills, no mana and no turn.
+- An Esotericist needs somebody else making mana. The blue +2 on a button means it'll give me some back.
+- Auto keeps Guardian Spirit until I'm hurt, so it can stay on the list.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold. When it's full, Peg buys what's worth least, but not anything I took off myself.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+
+## From this game
+
+- Jammie the farmer, 2.0h, level 39, Warrior Priest Mage. Plan: Sawmill needs a Hopper and Storage Crate of Timber behind it, Storehouse in front, then Tactics board and Smelter.
+- Next time: spend 5 talent points, hand in all jobs (build Captains stamp), buy the forge, check Ability bar after adding a class.
+- Equipping a shield takes off a two-handed staff. Briarwood for Timber before Repeat on Thornwick.
+- Jammie sitting 2: 18h, level 77, Fen cleared 10 of 10. Farm chain works: Sawmill, Smelter, Toolworks, Fitter, each facing a Storehouse, one Handcart. Next road from Tobin, then Galecrown.
+- Spend talents first (Priest Martyr for the curse). 4 points left unspent. Delve press = 2 descents, +2 to 4 levels. Trader restock: enter Warren, T, back.
+- Jammie sitting 3: 28h, level 89, Frostfang cleared 12 times. Sledge built. Next: Vault lift, needs Icehouse for Cold Stores (Fish, Crab Pots). Out of runs.
+- Job bank: finished jobs pay XP to whatever is slotted at Hand in all. Priest talents (Greater Mend, Devotion, Martyr) turned Galecrown from falls to 10 of 10.
+- Crop plots near a Handcart feed the Glassblower; harvest by walking into each plot.
+- Jammie sitting 4: 34h, level 96. Vault lift built, Deepvault cleared 17 of 19 on Idle with Warrior, Priest, Mason (Payback, Brick, Buttress, Bring the House Down, Mend) plus Hedgehog Hauberk.
+- Next: Gate wards. 387 of 400 Relics. Need Restorer (20 Relics, 6 Lenses, 6 Fittings), so rebuild Glassblower and Fitter (I took both down), grow herbs with a Thresher for Lenses. Then 40 Lenses, 40 Restored Relics, 65000 gold.
+- Cold Stores: Icehouse with its own Handcart beside it, plus Crab Pots. I took the pots down at the end.
+- Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.
+- Jammie sitting 6: 42h, level 100. Delve ladder built to 200 (220 needs a Void Crucible, I have 328 Void Shards). Deepest 225 with Ranger Paladin Rogue, talents spent, Forgemaster's Maul. Next: put on the level 110+ gear (items), spend 3 Ranger-Paladin-Rogue points, try for floor 250.
+Millbrook | Jammie | 272083 gold | Character level 100 | 15 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+Empty lots (listed once): Chapel, Barracks, Museum, Tavern, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer (?)
+Bottom of the screen: Next: hand in your 17 finished jobs at the job board. Then the town hall has 5 pieces of town business waiting for you. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 352 Scrap, 30 Timber, 26 Wheat, 3 Vegetables, 124 Ore, 142 Planks, 156 Heartwood, 336 Contraband, 17 Cinderstone, 10 Steel, 130 Fittings, 60 Peat, 41 Bricks, 473 Stormglass, 9 Lenses, 618 Rime, 76 Fish, 27 Cave Crabs, 7 Cold Stores, 32 Relics, 94 Restored Relics, 328 Void Shards
+BUTTONS: [1] Build B [2] Menu O
+
+>>> enter frostfang; idle; press Back to town; go Training hall; press Practical; press Utility; press Druid; look
+Call 2 of 68, run 10 of 150, about 43.2 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Dungeon cleared! The run is over: 1520 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 1601 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 1634 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 1562 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 1498 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 1693 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 1560 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 1602 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 1587 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 1634 kills in all.
+THE WHOLE STRETCH: 10 runs of Frostfang Pass. 10 cleared. 20,194 gold, 51,894 XP and 292 items. Gained 281 Rime. Workshops that ran dry or filled up: Sawmill (leaving you your Timber), Smelter (leaving you your Timber), Fitter (leaving you your Steel), Restorer (out of Tools).
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 45LESSON | ★☆☆ | Fieldhand 56LESSON | ☆☆☆ | Druid ★☆☆ | Pass all three to learn Grove Guardian, and there's a certificate in it. | 1. Time heals | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 2. Somebody else's problem | Go in | Beat everyone. You get 6 turns. | 3. Mind the thorns | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 45LESSON ★☆☆* [19] Fieldhand 56LESSON ☆☆☆ [20] Do it again (1. Time heals) [21] Go in (2. Somebody else's problem) [22] Go in (3. Mind the thorns)
+
+>>> press 21; look
+Call 3 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | Three of them, and only one of you. For now. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a...b
+ 3  ......
+ 4  ....b.
+ 5  @.....
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 50 Health, hits for 12; goes to 1,3 if you wait
+b Goblin at 6,2: 20 Health, hits for 6; goes to 5,3 if you wait
+b Goblin at 5,4: 20 Health, hits for 6; goes to 4,5 if you wait
+You: 10/40 Health, 9/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Call Wolf; look
+Call 4 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 5 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +...b.
+ 4  ......
+ 5  @..b..
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 40 Health, hits for 12
+b Goblin at 5,3: 20 Health, hits for 6; goes to 4,4 if you wait
+b Goblin at 4,5: 20 Health, hits for 6; goes to 3,5 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 10/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; look
+Call 5 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  ...b..
+ 5  @.b...
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 30 Health, hits for 12
+b Goblin at 4,4: 20 Health, hits for 6; goes to 3,4 if you wait
+b Goblin at 3,5: 20 Health, hits for 6; goes to 2,5 if you wait
+With you: Wolf (+ on a map), 31/55 Health, 10 turns left, up against Fallen Knight.
+You: 10/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 19, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; look
+Call 6 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  @bb...
+ 5  ......
+@ you at 1,4, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 12
+b Goblin at 3,4: 20 Health, hits for 6; goes to 2,5 if you wait
+b Goblin at 2,4: 20 Health, hits for 6
+With you: Wolf (+ on a map), 19/55 Health, 9 turns left, up against Fallen Knight and Goblin.
+You: 11/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 18, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; look
+Call 7 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 2 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  @b....
+ 5  .b....
+@ you at 1,4, + on your side, # wall.
+a Fallen Knight at 2,2: 10 Health, hits for 12
+b Goblin at 2,5: 20 Health, hits for 6
+b Goblin at 2,4: 20 Health, hits for 6
+With you: Wolf (+ on a map), 7/55 Health, 8 turns left, up against Fallen Knight and Goblin.
+You: 5/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 17, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; use Entangle at 6,2; use Call Wolf; look
+Call 8 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #....b
+ 3  a.....
+ 4  +.....
+ 5  @.b...
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 1,3: 40 Health, hits for 12
+b Goblin at 6,2: 20 Health, hits for 6, Rooted
+b Goblin at 3,5: 20 Health, hits for 6; goes to 2,5 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 10/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; use Entangle at 2,2; use Call Wolf; look
+Call 9 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  ...b..
+ 5  @.b...
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 40 Health, hits for 12, Rooted
+b Goblin at 4,4: 20 Health, hits for 6; goes to 3,4 if you wait
+b Goblin at 3,5: 20 Health, hits for 6; goes to 2,5 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 10/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step right; step right; use Call Wolf; look
+Call 10 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #.....
+ 3  ..b...
+ 4  ..ab..
+ 5  .+@...
+@ you at 3,5, + on your side, # wall.
+a Fallen Knight at 3,4: 40 Health, hits for 12
+b Goblin at 3,3: 20 Health, hits for 6; goes to 2,4 if you wait
+b Goblin at 4,4: 20 Health, hits for 6; goes to 3,3 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 5/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; rest; rest; rest; rest; rest; look
+Call 11 of 68, run 10 of 150, about 43.2 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Call Wolf and let them go for the wolf. Entangle keeps one of them out of it."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Start again; use Call Wolf; use Entangle at 5,3; rest; look
+Call 12 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +...b.
+ 4  ......
+ 5  @b....
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 12
+b Goblin at 5,3: 20 Health, hits for 6, Rooted
+b Goblin at 2,5: 20 Health, hits for 6
+With you: Wolf (+ on a map), 19/55 Health, 9 turns left, up against Fallen Knight.
+You: 11/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 18, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> press Back to the hall; say Druid lesson 2: the slate says let them go for the wolf, but goblins next to both of us always pick me, and nothing in the room says how they choose. That is the one rule I needed; press Utility; press Fieldhand; look
+Call 13 of 68, run 10 of 150, about 43.2 hours played
+That button could not be pressed.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Noted.
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +...b.
+ 4  ......
+ 5  @b....
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 12
+b Goblin at 5,3: 20 Health, hits for 6, Rooted
+b Goblin at 2,5: 20 Health, hits for 6
+With you: Wolf (+ on a map), 19/55 Health, 9 turns left, up against Fallen Knight.
+You: 11/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 18, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> leave; look
+Call 14 of 68, run 10 of 150, about 43.2 hours played
+You walk out.
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 45LESSON | ★☆☆ | Fieldhand 56LESSON | ☆☆☆ | Druid ★☆☆ | Pass all three to learn Grove Guardian, and there's a certificate in it. | 1. Time heals | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 2. Somebody else's problem | Go in | Beat everyone. You get 6 turns. | 3. Mind the thorns | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 45LESSON ★☆☆* [19] Fieldhand 56LESSON ☆☆☆ [20] Do it again (1. Time heals) [21] Go in (2. Somebody else's problem) [22] Go in (3. Mind the thorns)
+
+>>> press 19; press Go in; look
+Call 15 of 68, run 10 of 150, about 43.2 hours played
+3 buttons say that: go in (1. not my face), go in (2. reap what you sow), go in (3. muck in). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 45LESSON | ★☆☆ | Fieldhand 56LESSON | ☆☆☆ | Fieldhand ☆☆☆ | Pass all three to learn Bumper Crop, and there's a certificate in it. | 1. Not my face | Go in | Beat everyone. You get 7 turns. | 2. Reap what you sow | Go in | Beat everyone. You get 6 turns. | 3. Muck in | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 45LESSON ★☆☆ [19] Fieldhand 56LESSON ☆☆☆* [20] Go in (1. Not my face) [21] Go in (2. Reap what you sow) [22] Go in (3. Muck in)
+
+>>> press 20; look
+Call 16 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 7 turns left | They'd rather hit the scarecrow. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ...a....
+ 3  ...#..#.
+ 4  .....@.b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 4,2: 30 Health, hits for 14; goes to 5,2 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; look
+Call 17 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ....a...
+ 3  ...#..#.
+ 4  .....@+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 5,2: 30 Health, hits for 14; goes to 6,3 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; rest; rest; rest; rest; rest; look
+Call 18 of 68, run 10 of 150, about 43.2 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Fight from beside it, not in front of it. The pitchfork gets the one behind as well, and shoves them both back."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Start again; step up; look
+Call 19 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#a@#.
+ 4  ......+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,3, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 14; goes to 6,4 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> press Back to the hall; press Damage; press Ranger; press Go in (1. Arm's length); look
+Call 20 of 68, run 10 of 150, about 43.2 hours played
+That button could not be pressed.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#a@#.
+ 4  ......+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,3, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 14; goes to 6,4 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> leave; press Damage; press Ranger; look
+Call 21 of 68, run 10 of 150, about 43.2 hours played
+You walk out.
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 51LESSON | ☆☆☆ | Mage 82LESSON | ☆☆☆ | Necromancer 55LESSON | ☆☆☆ | Ranger 98LESSON | ☆☆☆ | Ranger ☆☆☆ | Pass all three to learn Call the Hounds, and there's a certificate in it. | 1. Arm's length | Go in | Beat everyone. You get 6 turns. | 2. Watch your step | Go in | Beat everyone. You get 7 turns. | 3. Rain later | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 51LESSON ☆☆☆ [19] Mage 82LESSON ☆☆☆ [20] Necromancer 55LESSON ☆☆☆ [21] Ranger 98LESSON ☆☆☆* [22] Go in (1. Arm's length) [23] Go in (2. Watch your step) [24] Go in (3. Rain later)
+
+>>> press 22; look
+Call 22 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | Three tiles away, you hit harder and they hit softer. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  a.......
+ 6  .....#..
+ 7  ......#@
+@ you at 8,7, + on your side, # wall.
+a Fallen Knight at 1,5: 56 Health, hits for 12; goes to 2,6 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Aimed Shot at 1,5; shoot; shoot; shoot; look
+Call 23 of 68, run 10 of 150, about 43.2 hours played
+You can't reach anything with Aimed Shot from here.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | Three tiles away, you hit harder and they hit softer. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  a.......
+ 6  .....#..
+ 7  ......#@
+@ you at 8,7, + on your side, # wall.
+a Fallen Knight at 1,5: 56 Health, hits for 12; goes to 2,6 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; use Aimed Shot; shoot; shoot; look
+Call 24 of 68, run 10 of 150, about 43.2 hours played
+You can't reach anything with Aimed Shot from here: something solid's in the way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  ........
+ 6  .a...#..
+ 7  ......#@
+@ you at 8,7, + on your side, # wall.
+a Fallen Knight at 2,6: 56 Health, hits for 12; goes to 3,7 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; step up; look
+Call 25 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  ...a...@
+ 6  .....#..
+ 7  ......#.
+@ you at 8,5, + on your side, # wall.
+a Fallen Knight at 4,5: 56 Health, hits for 12; goes to 5,5 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step up; step up; use Aimed Shot; shoot; shoot; shoot; look
+Call 26 of 68, run 10 of 150, about 43.2 hours played
+Passed | Next lesson | Back to the hall | Arm's length, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Ranger lesson 1 is a good one: the arithmetic only works if I back up exactly two steps first, and I worked it out rather than stumbled; press Next lesson; look
+Call 27 of 68, run 10 of 150, about 43.2 hours played
+Noted.
+Beat everyone | 7 turns left | They're all going to walk at you. They're not very imaginative. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .a..#.
+ 2  ....##
+ 3  ..#@..
+ 4  .b....
+ 5  ..#..#
+@ you at 4,3, + on your side, # wall.
+a Goblin at 2,1: 30 Health, hits for 6; goes to 3,2 if you wait
+b Fallen Knight at 2,4: 30 Health, hits for 12; goes to 3,4 if you wait
+You: 8/40 Health, 6/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Snare Trap; look
+Call 28 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ..a.##
+ 3  ..#@..
+ 4  ..b...
+ 5  ..#..#
+@ you at 4,3, + on your side, # wall.
+a Goblin at 3,2: 30 Health, hits for 6
+b Fallen Knight at 3,4: 30 Health, hits for 12
+You: 8/40 Health, 3/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready in 3, 3 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Disengage; look
+Call 29 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ..a.##
+ 3  ..#..@
+ 4  ..b...
+ 5  ..#..#
+@ you at 6,3, + on your side, # wall.
+a Goblin at 3,2: 30 Health, hits for 6; goes to 4,3 if you wait
+b Fallen Knight at 3,4: 30 Health, hits for 12; goes to 4,4 if you wait
+You: 8/40 Health, 0/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready in 2, 3 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> shoot at 3,2; look
+Call 30 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ....##
+ 3  ..#a.@
+ 4  ...b..
+ 5  ..#..#
+@ you at 6,3, + on your side, # wall.
+a Goblin at 4,3: 8 Health, hits for 6, Rooted
+b Fallen Knight at 4,4: 30 Health, hits for 12; goes to 5,3 if you wait
+You: 8/40 Health, 0/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready in 1, 3 mana), Disengage (ready in 9, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> undo; shoot at 3,4; shoot; look
+Call 31 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ....##
+ 3  ..#ab@
+ 4  ......
+ 5  ..#..#
+@ you at 6,3, + on your side, # wall.
+a Goblin at 4,3: 20 Health, hits for 6, Rooted
+b Fallen Knight at 5,3: 8 Health, hits for 12
+You: 8/40 Health, 0/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (not enough mana, 3 mana), Disengage (ready in 8, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> shoot at 5,3; shoot; shoot; look
+Call 32 of 68, run 10 of 150, about 43.2 hours played
+Health 8 / 40 | Mana 0 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Bottom of the screen: 1 Snare Trap 3 mp 2 Disengage 3 mp 6 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Snare Trap 3 mp (dimmed: you can't use it right now) [3] 2 Disengage 3 mp 6 (dimmed: you can't use it right now) [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> look; more
+Call 33 of 68, run 10 of 150, about 43.2 hours played
+That was all of it.
+Passed | Next lesson | Back to the hall | Watch your step, in 7 turns of 7. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Watch your step is the best room so far: the trap stays behind when I Disengage, which the card never told me and the room showed me; press Next lesson; look
+Call 34 of 68, run 10 of 150, about 43.2 hours played
+Noted.
+Beat everyone | 6 turns left | Volley's worth waiting for, if they'll stand close enough together. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  aaa...
+ 3  ......
+ 4  ..@...
+ 5  .....b
+@ you at 3,4, + on your side, # wall.
+a Goblin at 1,2: 17 Health, hits for 6; goes to 2,3 if you wait
+a Goblin at 2,2: 17 Health, hits for 6; goes to 3,3 if you wait
+a Goblin at 3,2: 17 Health, hits for 6; goes to 4,3 if you wait
+b Fallen Knight at 6,5: 30 Health, hits for 9; goes to 5,4 if you wait
+You: 8/40 Health, 11/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Volley at 2,2; look
+Call 35 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ......
+ 3  .aaa..
+ 4  ..@.b.
+ 5  ......
+@ you at 3,4, + on your side, # wall.
+a Goblin at 2,3: 2 Health, hits for 6
+a Goblin at 3,3: 2 Health, hits for 6
+a Goblin at 4,3: 2 Health, hits for 6
+b Fallen Knight at 5,4: 30 Health, hits for 9
+You: 8/40 Health, 6/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready in 6, 5 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; rest; rest; look
+Call 36 of 68, run 10 of 150, about 43.2 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Bottom of the screen: 1 Snare Trap 3 mp 2 Volley 5 mp 5 3 Disengage 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Snare Trap 3 mp [3] 2 Volley 5 mp 5 [4] 3 Disengage 3 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+
+>>> look
+Call 37 of 68, run 10 of 150, about 43.2 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O [2] 1 Snare Trap 3 mp [3] 2 Volley 5 mp 5 [4] 3 Disengage 3 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+
+>>> rest; look
+Call 38 of 68, run 10 of 150, about 43.2 hours played
+You aren't in the ring, or in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+You fell | Take back a turn | Start again | Back to the hall | A Goblin got you. It's only chalk, so you're fine. | On the slate: "Let them come to you, because that's what bunches them up. Disengage when they get there, and then Volley."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Start again; rest; use Disengage; look
+Call 39 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  @.....
+ 2  ......
+ 3  .aaa..
+ 4  ...b..
+ 5  ......
+@ you at 1,1, + on your side, # wall.
+a Goblin at 2,3: 17 Health, hits for 6; goes to 1,2 if you wait
+a Goblin at 3,3: 17 Health, hits for 6; goes to 2,2 if you wait
+a Goblin at 4,3: 17 Health, hits for 6; goes to 3,2 if you wait
+b Fallen Knight at 4,4: 30 Health, hits for 9; goes to 3,3 if you wait
+You: 8/40 Health, 8/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Volley at 3,3; look
+Call 40 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  @.....
+ 2  aa....
+ 3  ..b...
+ 4  ......
+ 5  ......
+@ you at 1,1, + on your side, # wall.
+a Goblin at 1,2: 2 Health, hits for 6
+a Goblin at 2,2: 2 Health, hits for 6
+b Fallen Knight at 3,3: 13 Health, hits for 9
+You: 8/40 Health, 3/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready in 6, 5 mana), Disengage (ready in 9, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step down; use Disengage; look
+Call 41 of 68, run 10 of 150, about 43.2 hours played
+Nowhere farther away to jump to.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ......
+ 3  .aaa..
+ 4  ......
+ 5  ..@.b.
+@ you at 3,5, + on your side, # wall.
+a Goblin at 2,3: 17 Health, hits for 6; goes to 3,4 if you wait
+a Goblin at 3,3: 17 Health, hits for 6; goes to 4,4 if you wait
+a Goblin at 4,3: 17 Health, hits for 6
+b Fallen Knight at 5,5: 30 Health, hits for 9; goes to 4,5 if you wait
+You: 8/40 Health, 11/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; step down; use Disengage; look
+Call 42 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  @.a...
+ 3  ......
+ 4  ..aa..
+ 5  ...b..
+@ you at 1,2, + on your side, # wall.
+a Goblin at 3,4: 17 Health, hits for 6; goes to 2,3 if you wait
+a Goblin at 4,4: 17 Health, hits for 6; goes to 3,3 if you wait
+a Goblin at 3,2: 17 Health, hits for 6; goes to 2,2 if you wait
+b Fallen Knight at 4,5: 30 Health, hits for 9; goes to 3,4 if you wait
+You: 8/40 Health, 8/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step down; step left; use Disengage; look
+Call 43 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  @.a...
+ 3  ......
+ 4  .aa...
+ 5  ...b..
+@ you at 1,2, + on your side, # wall.
+a Goblin at 2,4: 17 Health, hits for 6; goes to 1,3 if you wait
+a Goblin at 3,4: 17 Health, hits for 6; goes to 2,3 if you wait
+a Goblin at 3,2: 17 Health, hits for 6; goes to 2,2 if you wait
+b Fallen Knight at 4,5: 30 Health, hits for 9; goes to 3,4 if you wait
+You: 8/40 Health, 8/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> leave; say Volley room beat me: I know the answer from the slate but Disengage lands in one fixed spot and I could not get all four bunched and 3 tiles off; press Ability bar; look
+Call 44 of 68, run 10 of 150, about 43.2 hours played
+You walk out.
+Noted.
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 6 | Last run | Ability bar · 5 / 5 | 1 | Summon Crow | 4 mp | ✕ | 2 | Aimed Shot | 2 mp | ✕ | 3 | Lay on Hands | 6 mp | ✕ | 4 | Entangle | 3 mp | ✕ | 5 | Holy Strike | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Ranger | 2 Aimed Shot 2 mp | + Snare Trap 0 mp | + Volley 5 mp | + Disengage 3 mp | Paladin | 5 Holy Strike 2 mp | 3 Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Druid | 1 Summon Crow 4 mp | 4 Entangle 3 mp | + Call Wolf 6 mp | + Thornskin 5 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Nothing you've got makes mana, so you'll run dry. Catch Breath would help. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Lay on Hands Paladin | When: Once you need the Health | ↑ | ↓ | On | Summon Crow Druid | When: Always | ↑ | ↓ | On | E ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 15 [12] The Practical 6 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] ✕ [19] + Throw Rock 2 mp [20] + Bandage 3 mp [21] + Catch Breath 0 mp [22] + Power Strike 3 mp [23] 2 Aimed Shot 2 mp [24] + Snare Trap 0 mp [25] + Volley 5 mp [26] + Disengage 3 mp [27] 5 Holy Strike 2 mp [28] 3 Lay on Hands 6 mp [29] + Shield Slam 4 mp [30] + Holy Wrath 6 mp [31] 1 Summon Crow 4 mp [32] 4 Entangle 3 mp [33] + Call Wolf 6 mp [34] + Thornskin 5 mp (greyed: Sorted already) [35] When: Once you need the Health (Lay on Hands) [36] ↓ (Lay on Hands) [37] On (Lay on Hands)* [38] When: Always (Summon Crow) [39] ↑ (Summon Crow) [40] ↓ (Summon Crow) [41] On (Summon Crow)* [42] When: Always (Entangle) [43] ↑ (Entangle) [44] ↓ (Entangle) [45] On (Entangle)* [46] When: Always (Holy Strike) [47] ↑ (Holy Strike) [48] ↓ (Holy Strike) [49] On (Holy Strike)* [50] When: Always (Aimed Shot) [51] ↑ (Aimed Shot) [52] On (Aimed Shot)*
+
+>>> press 14; press 17; press 18; press + Snare Trap; press + Volley; press + Disengage; key Escape; enter delve 201; walk on; map
+Call 45 of 68, run 10 of 150, about 43.2 hours played
+Button 18 was "✕" when you last looked, and it's "+ Bandage 3 mp" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar 2 | Talents and builds 15 | The Practical 6 | Last run | Ability bar · 3 / 5 | 1 | Empty | 2 | Aimed Shot | 2 mp | ✕ | 3 | Lay on Hands | 6 mp | ✕ | 4 | Entangle | 3 mp | ✕ | 5 | Empty | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Ranger | 2 Aimed Shot 2 mp | + Snare Trap 0 mp | + Volley 5 mp | + Disengage 3 mp | Paladin | + Holy Strike 2 mp | 3 Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Druid | + Summon Crow 4 mp | 4 Entangle 3 mp | + Call Wolf 6 mp | + Thornskin 5 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Nothing you've got makes mana, so you'll run dry. Catch Breath would help. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Lay on Hands Paladin | When: Once you need the Health | ↑ | ↓ | On | Entangle Druid | When: Always | ↑ | ↓ | On | Aimed Shot Ranger | When: Always | ↑ ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar 2* [11] Talents and builds 15 [12] The Practical 6 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] + Catch Breath 0 mp [20] + Power Strike 3 mp [21] 2 Aimed Shot 2 mp [22] + Snare Trap 0 mp [23] + Volley 5 mp [24] + Disengage 3 mp [25] + Holy Strike 2 mp [26] 3 Lay on Hands 6 mp [27] + Shield Slam 4 mp [28] + Holy Wrath 6 mp [29] + Summon Crow 4 mp [30] 4 Entangle 3 mp [31] + Call Wolf 6 mp [32] + Thornskin 5 mp (greyed: Sorted already) [33] When: Once you need the Health (Lay on Hands) [34] ↓ (Lay on Hands) [35] On (Lay on Hands)* [36] When: Always (Entangle) [37] ↑ (Entangle) [38] ↓ (Entangle) [39] On (Entangle)* [40] When: Always (Aimed Shot) [41] ↑ (Aimed Shot) [42] On (Aimed Shot)*
+
+>>> press 22; press + Disengage; key Escape; enter delve 201; walk on; map
+Call 46 of 68, run 11 of 150, about 43.2 hours played
+Somebody comes into view.
+The Delve, floor 201
+     10   15   20   25   30
+11  ..........#
+12  ..........##
+13  ...........##
+14  ###.........#
+15    ##...##...#
+16     ######...#
+17          #...##
+18          ##.@.##
+19           ##...##
+20            #....#
+21            ##.#.##
+22             #....##
+23             ##. ..#
+24              ## ..A
+25                #
+@ you at 20,18. a Kobold Digger. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Kobold Digger at 26,24 (100%)
+You: 239/239 Health, 32/32 mana, 24 Guard. Your bar: Disengage (ready, 3 mana), Aimed Shot (ready, 2 mana), Lay on Hands (ready, 6 mana), Entangle (ready, 3 mana), Snare Trap (ready, 0 mana).
+Log: You climb down the ladder to floor 201.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Snare Trap; use Disengage; use Aimed Shot; map
+Call 47 of 68, run 11 of 150, about 43.2 hours played
+1 more after you.
+The Delve, floor 201
+     10   15   20   25   30
+11  ..........#
+12  ..........##
+13  ...........##
+14  ###.........#
+15    ##...##...#
+16     ######...#
+17          #...##
+18          ##.@.##
+19           ##...##
+20            #....#
+21            ##.#.##
+22             #....##
+23             ##. .A#
+24              ## ...
+25                #
+@ you at 20,18. a Kobold Digger. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Kobold Digger at 25,23 (100%)
+You: 239/239 Health, 32/32 mana, 24 Guard. Your bar: Disengage (ready, 3 mana), Aimed Shot (ready, 2 mana), Lay on Hands (ready, 6 mana), Entangle (ready, 3 mana), Snare Trap (ready in 1, 0 mana).
+Log: Snare Trap.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> fight; map
+Call 48 of 68, run 11 of 150, about 43.2 hours played
+Floor explored, 19 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it).
+The Delve, floor 201
+     45   50   55
+ 5  ..###
+ 6  ....##
+ 7  ..#..#####
+ 8  .........##
+ 9  #.........###
+10  ............##
+11  ..####.......#
+12  ###  ###...@.##
+13  #      ###....#
+14           ##...#
+15            #...#
+16            #####
+17
+18
+19
+@ you at 55,12. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 239/239 Health, 3/32 mana, 24 Guard. Your bar: Disengage (ready, 3 mana), Aimed Shot (ready, 2 mana), Lay on Hands (not enough mana, 6 mana), Entangle (ready, 3 mana), Snare Trap (ready, 0 mana).
+Log: Critical! You hit the Tunnel Spider for 258. / The Tunnel Spider dies. (+191 XP) / Snare Trap. / Critical! You hit the Tunnel Spider for 262. / The Tunnel Spider dies. (+191 XP) / The Tunnel Spider is Rooted. / You hit the Tunnel Spider for 124. / The Tunnel Spider dies. (+191 XP) / Snare Trap. / You hit the Tunnel Spider for 117. / The Tunnel Spider dies. (+191 XP) / You pick up 20 gold. / You pick up 18 gold. / Stairs down. Press Enter to take them.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> key Enter; fight; key Enter; fight; map
+Call 49 of 68, run 11 of 150, about 43.3 hours played
+Floor explored, 15 kills. You stand on the stairs (key Enter uses it). Gear found: Ring of the Fox.
+Floor explored, 28 kills. You stand on the stairs (key Enter uses it). Gear found: Staff of Embers, Tome of the Fox.
+The Delve, floor 203
+     40   45   50
+13  .....##.......#
+14  ....###...###.#
+15  .........######
+16  .........#....#
+17  ..............#
+18  ..............#
+19  ..............#
+20  ...........@..#
+21  ..............#
+22  ..............#
+23  ........###...#
+24  ..........#..##
+25  .............##
+26  ..............#
+27  #.............#
+@ you at 50,20. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 239/239 Health, 1/32 mana. Your bar: Disengage (not enough mana, 3 mana), Aimed Shot (not enough mana, 2 mana), Lay on Hands (not enough mana, 6 mana), Entangle (not enough mana, 3 mana), Snare Trap (ready, 0 mana).
+Log: You hit the Wolf for 46. / The Wolf dies. (+262 XP) / The Wolf dies. (+262 XP) / The Bandit Archer shoots you for 11. / The Bandit Archer shoots you for 15. / The Bandit Archer shoots you for 17. / The Bandit Archer shoots you for 23. / The Bandit Archer hits you for 18. / You hit the Bandit Archer for 51. / The Bandit Archer dies. (+437 XP) / You find Tome of the Fox (magic). / You pick up 18 gold. / You pick up 21 gold. / Stairs down. Press Enter to take them.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> say Ranger in the Delve by hand: Snare Trap costs 0 with my talent and roots packs nicely, but with no class making mana I was at 1 of 32 by floor 203 and could only poke; key t; look
+Call 50 of 68, run 11 of 150, about 43.3 hours played
+Noted.
+Back in town | Back to town | From floor 201 down to floor 203, which is level 102 | Your deepest is floor 225. | 62 kills · 25469 XP earned (kept) | Banked 320 gold and brought home 3 items (see your cottage). | Lowest Health: 157 of 239 · 2 Mana Potions used | The ladder could go down to floor 220, once you've got what Tobin needs for it. | 5 pieces of town business waiting at the town hall. | 7 things waiting on the notice board. | There's room for 500 pieces in your stash, so Peg bought the 3 worth least for 138 gold. | Played by hand: monsters dropped supplies 15% more often this run. | Ring of the Fox | Staff of Embers | Tome of the Fox | What did the work | Damage Aimed Shot 35%, Your weapon 32%, Hedgehog Hauberk 15%, Corpse-Candle 11%, Burning 5% | Healing Regrowth 72%, Stairs 28% | Mana Potions 76%, Stairs 24% | Hits taken by you 68%, Guard 32% | Hurt most by Bandit Archer 33%, Bat 30%, Wolf 21% | Also used Disengage twice, Entangle 7 times, Snare Trap 22 times | Never used Lay on Hands (you were never hurt enough to need it)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; remember Jammie sitting 7: 43h, Practical done: Druid 1, Ranger 1 and 2 passed; Ranger 3 (Volley) and Druid 2 (wolf) still open. Ability bar is now Disengage, Aimed Shot, Lay on Hands, Entangle, Snare Trap and makes no mana: fix before delving. Delve 220 still needs a Void Crucible.; journal The Practical was the first thing in ages that made me stop and count. Backing up exactly two steps so one Fallen Knight never reaches me felt better than any boss. Snare Trap staying behind when I Disengage was news to me after 40 hours. I lost to a chalk goblin and did not mind.
+Call 51 of 68, run 11 of 150, about 43.3 hours played
+Written in your notebook.
+Written in your journal.
+Millbrook | Jammie | 292735 gold | Character level 100 | 15 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer (?)
+Bottom of the screen: Next: hand in your 27 finished jobs at the job board. Then the town hall has 5 pieces of town business waiting for you. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 352 Scrap, 30 Timber, 26 Wheat, 3 Vegetables, 124 Ore, 142 Planks, 156 Heartwood, 336 Contraband, 17 Cinderstone, 10 Steel, 130 Fittings, 60 Peat, 41 Bricks, 473 Stormglass, 9 Lenses, 899 Rime, 76 Fish, 27 Cave Crabs, 7 Cold Stores, 32 Relics, 94 Restored Relics, 328 Void Shards
+BUTTONS: [1] Build B [2] Menu O

@@ -1,0 +1,37 @@
+
+>>> go Training hall; press The Practical; press Damage; press Mage 69; press Go in (2
+Call 1 of 20, run 0 of 3, about 0.0 hours played
+Beat everyone | 6 turns left | They'd all like to stand next to you. That's fine for one turn. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......a
+ 2  ....a.#.
+ 3  ........
+ 4  ......@.
+ 5  #...b#..
+ 6  ......#a
+@ you at 7,4, + on your side, # wall.
+a Goblin at 8,1: 20 Health, hits for 6; goes to 8,2 if you wait
+a Goblin at 5,2: 20 Health, hits for 6; goes to 6,3 if you wait
+a Goblin at 8,6: 20 Health, hits for 6; goes to 7,5 if you wait
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 14/40 Health, 10/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready, 4 mana).
+What they do: Arcane Blast: Goes off on an enemy up to 6 tiles away and hits everything in a 3x3 area. Blink: Teleport up to 4 tiles in a straight line, past enemies, to the farthest open tile.
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Blink at 2,2
+Call 2 of 20, run 0 of 3, about 0.0 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...@..a.
+ 2  ....a.#.
+ 3  ........
+ 4  ........
+ 5  #...b#a.
+ 6  ......#.
+@ you at 4,1, + on your side, # wall.
+a Goblin at 7,1: 20 Health, hits for 6; goes to 6,1 if you wait
+a Goblin at 5,2: 20 Health, hits for 6
+a Goblin at 7,5: 20 Health, hits for 6
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 3/40 Health, 6/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready in 8, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave

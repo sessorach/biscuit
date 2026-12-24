@@ -1,0 +1,682 @@
+
+>>> notes; look
+Call 1 of 68, run 0 of 150, about 44.0 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Taming's easier than it was. Anything under half Health will listen, and so will anything one hit of mine would finish. Look for the paw print, then press Tame. My beast holds off for two turns so I can, but only when I'm playing by hand with Tame ready. Auto won't do it for me.
+- Backstab takes two turns to come back, unless it kills something. Give it company: a wolf, another class's attack. Execute on somebody under 40% Health is free if it kills, no mana and no turn.
+- An Esotericist needs somebody else making mana. The blue +2 on a button means it'll give me some back.
+- Auto keeps Guardian Spirit until I'm hurt, so it can stay on the list.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold. When it's full, Peg buys what's worth least, but not anything I took off myself.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+
+## From this game
+
+- Landlord game at 1.7h: level about 35, Idle bought at 1.4h (Thornwick idles fine with Mend and Arcane Blast on the bar). Signal bell next: have Heartwood and gold, need 10 Planks, so 16 Timber from Briarwood into the Sawmill, then build it and turn Repeat On.
+- A new class is NOT added to a full bar. Check Ability bar after every new class. Spend talent points (some unspent).
+- Loot bucket not needed early: gear stand Sell all pays well. A play call takes only 16 actions.
+- Sitting 2 end: level 84, 350k gold, Delve floor 188. Signal bell built by buying Timber at the Trader. Restock her crates free: enter Goblin Warren, key T, Back to town.
+- Delve on Idle gives about 30k gold, 110k XP and 450 items a press, even with Abilities Off in thorns gear (Hedgehog Hauberk, Crown of Thistles, Corpse-Candle). Turn Abilities back On for bosses.
+- Siege ladders to the Bastion need 90 Planks and 36 Tools, which gold cannot buy. Next: build Smelter and Toolworks with a Handcart if I want the road; Pyromancer unlocked, Wren has a quest.
+- Sitting 3 end: level 85, 410k gold. Cleared Ashen Bastion and Sallow Fen. Next: Stair irons to Galecrown Spire (needs a Kiln for Bricks; have 208 Peat). Toolworks was taken down (it stole ingots from the Fitter), rebuild it for tools.
+- Workshop chain that works: Handcart touching Sawmill, Smelter, Fitter and each facing a Storehouse, then press Idle on the newest dungeon. Turn Repeat on again if it is off.
+- Bank finished jobs, slot a new class, then Hand in all: Apothecary went 1 to 54.
+- Sitting 4 end: level 93ish. Spire, Frostfang, Deepvault cleared (vault 1 of 2 with Warrior, Paladin, Druid). Next: Hollow Gate wards need 400 Relics; hand in jobs; 11 talent points unspent.
+- Story quest turn-ins still pay whoever is slotted at the chat, so save them for a new class. Job board jobs do not any more.
+- Sitting 5 end: level 94, 400k gold, War drum built (Hard checkbox on dungeon list; Fen and Deepvault left on Hard), Angler 62 learned, gear rack built with sets gold and b, Saved items 24 of 20. Next: challenge board needs 30 Fittings; Gate wards need 400 Relics (have 74).
+- Loot bucket sells starred gear-set pieces that are in the stash. Set rack buttons move around: X deletes a set with no confirm, so look before pressing a number.
+- Sitting 6 end: level 95. Deputy hired (Fair, stores add-on), valet+ledger+eye not tags, sorting hatch, order bell, pigeon post, board warden, rod. Clockmaker 3 in slot 3 instead of Angler 64 - swap back. Valet upgrades are ON with a Rare-to-Sell gear rule, turn off before trusting sets.
+- Next: valet tags, order spike vs dumbwaiter vs deputy reserve still untested (need Planks, Bread, 10 Lenses). Bread comes from Mill (hand fill) then Bakery; Smelter needs emptying by hand or Fitter and Toolworks stall.
+Millbrook | Shortbread | 391130 gold | Character level 95 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board, Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall, Tavern, The Old Ridge, Signpost (!), The old well
+Empty lots (listed once): Observatory, Kennel, Library, Chapel, Barracks, Museum, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: 2 Handcart, 5 Storehouse, Fitter (?), Herbalist (!), 3 Crop Plot (!), Thresher (!), Icehouse (?), Crab Pot, Smelter (!), Toolworks (?), Bakery (!), Sawmill (!), Mill (?)
+Bottom of the screen: Next: equip the better gear in your cottage (1 piece, at the gear stand). Then Gate wards from Tobin (under Around town) opens the way to the Hollow Gate. You need a Restorer to make Restored Relics, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 516 Scrap, 633 Timber, 49 Ore, 301 Heartwood, 29 Contraband, 633 Cinderstone, 1 Tools, 386 Steel, 16 Fittings, 918 Peat, 11 Bricks, 224 Thornberries, 523 Fish, 34 Stormglass, 6 Herbs, 9 Lenses, 50 Rime, 253 Cold Stores, 74 Relics, 375 Goblin Peppers, 516 Briar Mushrooms, 2 Cave Crabs, 219 Fire Salt
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Training hall; press Practical; press Utility; press Clockmaker 49; press Go in (2. Tock); rest
+Call 2 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  #....
+ 2  ...b.
+ 3  #..#.
+ 4  @#..#
+ 5  .a.#.
+@ you at 1,4, + on your side, # wall.
+a Snow Troll at 2,5: 40 Health, hits for 14
+b Goblin at 4,2: 20 Health, hits for 6
+You: 10/40 Health, 7/20 mana. Your bar: Spring Shot (ready, 2 mana), Stop the Clock (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Stop the Clock at 2,5
+Call 3 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  #....
+ 2  .....
+ 3  #.b#.
+ 4  @#..#
+ 5  .a.#.
+@ you at 1,4, + on your side, # wall.
+a Snow Troll at 2,5: 40 Health, hits for 14, Stunned
+b Goblin at 3,3: 20 Health, hits for 6; goes to 2,3 if you wait
+You: 10/40 Health, 2/20 mana. Your bar: Spring Shot (ready, 2 mana), Stop the Clock (ready in 10, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Spring Shot at 2,5
+Call 4 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  #....
+ 2  .....
+ 3  #b.#.
+ 4  @#..#
+ 5  .a.#.
+@ you at 1,4, + on your side, # wall.
+a Snow Troll at 2,5: 28 Health, hits for 14, Stunned
+b Goblin at 2,3: 20 Health, hits for 6
+You: 10/40 Health, 0/20 mana. Your bar: Spring Shot (ready in 2, 2 mana), Stop the Clock (ready in 9, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; use Spring Shot at 5,1; use Stop the Clock at 2,5
+Call 5 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  #....
+ 2  ...b.
+ 3  #..#.
+ 4  @#..#
+ 5  .a.#.
+@ you at 1,4, + on your side, # wall.
+a Snow Troll at 2,5: 40 Health, hits for 14, Stunned
+b Goblin at 4,2: 8 Health, hits for 6
+You: 10/40 Health, 0/20 mana. Your bar: Spring Shot (ready in 1, 2 mana), Stop the Clock (ready in 10, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step down-right; step down-right; step down-right
+Call 6 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 2 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  #....
+ 2  .....
+ 3  #b.#.
+ 4  @#..#
+ 5  .a.#.
+@ you at 1,4, + on your side, # wall.
+a Snow Troll at 2,5: 10 Health, hits for 14
+b Goblin at 2,3: 8 Health, hits for 6
+You: 10/40 Health, 0/20 mana. Your bar: Spring Shot (not enough mana, 2 mana), Stop the Clock (ready in 7, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step down-right; step up-right; more
+Call 7 of 68, run 0 of 150, about 44.0 hours played
+Passed | Next lesson | Back to the hall | Tock, in 7 turns of 7. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Tock: I solved it by counting. Stop cannot see the troll from the start, so shoot the goblin first. Nice room.; press Next lesson; more
+Call 8 of 68, run 0 of 150, about 44.0 hours played
+Noted.
+That was all of it.
+Beat everyone | 6 turns left | You can have those last few turns back, with the Health you had. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  ..a..
+ 2  ....#
+ 3  @.##.
+ 4  ..#..
+@ you at 1,3, + on your side, # wall.
+a Fallen Knight at 3,1: 40 Health, hits for 14; goes to 2,2 if you wait
+You: 14/40 Health, 12/20 mana. Your bar: Stop the Clock (ready, 5 mana), Overwind (ready, 4 mana), Rewind (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; use Stop the Clock; step up-right; step up-right
+Call 9 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 2 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  .....
+ 2  .a..#
+ 3  @.##.
+ 4  ..#..
+@ you at 1,3, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 14, Stunned
+You: 14/40 Health, 7/20 mana. Your bar: Stop the Clock (ready in 8, 5 mana), Overwind (ready, 4 mana), Rewind (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up-right; step up-right; more
+Call 10 of 68, run 0 of 150, about 44.0 hours played
+Clock 1 | Health 14 / 40 | Mana 7 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost (!)
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Stop the Clock 5 mp 7 2 Overwind 4 mp 3 Rewind 6 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Stop the Clock 5 mp 7 [3] 2 Overwind 4 mp [4] 3 Rewind 6 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+
+>>> look; more
+Call 11 of 68, run 0 of 150, about 44.0 hours played
+That was all of it.
+Passed | Back to the hall | Again, from the top, in 6 turns of 6. ★★★ | That's all three. You've learned Midnight, and the certificate's on your cottage wall.
+BUTTONS: [1] Back to the hall
+
+>>> say Midnight learned. Lesson 3 was the easiest of the three: stop him as he arrives and hit four times. Overwind and Rewind never needed.; press Back to the hall; press Ability bar; more; more
+Call 12 of 68, run 0 of 150, about 44.0 hours played
+Noted.
+That was all of it.
+That was all of it.
+Training hall | Character level 95 | 12 talent points to spend | 391130 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 95 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Warrior 84 | ✕ | Slot 3 | Clockmaker 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 6 | Last run | Ability bar · 5 / 5 | 1 | Holy Strike | 2 mp | ✕ | 2 | Spring Shot | 2 mp | ✕ | 3 | War Cry | 4 mp | ✕ | 4 | Payback | 3 mp | ✕ | 5 | Catch Breath | 0 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 5 Catch Breath 0 mp | + Power Strike 3 mp | Paladin | 1 Holy Strike 2 mp | + Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Warrior | 4 Payback 3 mp | 3 War Cry 4 mp | + Charge 4 mp | + Cleave 3 mp | Clockmaker | 2 Spring Shot 2 mp | + Stop the Clock 5 mp | + Overwind 4 mp | + Rewind 6 mp | + Midnight 10 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | War Cry Warrior | When: Would hit 2+, or a boss | ↑ | ↓ | On | Catch Breath Adventurer | When: Once you need the mana | ↑ | ↓ | On | Payback Warrior | When: Always | ↑ | ↓ | On  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 12 [12] The Practical 6 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] ✕ [19] + Throw Rock 2 mp [20] + Bandage 3 mp [21] 5 Catch Breath 0 mp [22] + Power Strike 3 mp [23] 1 Holy Strike 2 mp [24] + Lay on Hands 6 mp [25] + Shield Slam 4 mp [26] + Holy Wrath 6 mp [27] 4 Payback 3 mp [28] 3 War Cry 4 mp [29] + Charge 4 mp [30] + Cleave 3 mp [31] 2 Spring Shot 2 mp [32] + Stop the Clock 5 mp [33] + Overwind 4 mp [34] + Rewind 6 mp [35] + Midnight 10 mp (greyed: Sorted already) [36] When: Would hit 2+, or a boss (War Cry) [37] ↓ (War Cry) [38] On (War Cry)* [39] When: Once you need the mana (Catch Breath) [40] ↑ (Catch Breath) [41] ↓ (Catch Breath) [42] On (Catch Breath)* [43] When: Always (Payback) [44] ↑ (Payback) [45] ↓ (Payback) [46] On (Payback)* [47] When: Always (Holy Strike) [48] ↑ (Holy Strike) [49] ↓ (Holy Strike) [50] On (Holy Strike)* [51] When: Always (Spring Shot) [52] ↑ (Spring Shot) [53] On (Spring Shot)*
+
+>>> press 16; press + Midnight 10 mp; press Classes; press Utility; press Clockmaker 49; more; more
+Call 13 of 68, run 0 of 150, about 44.0 hours played
+...| Holy Strike Paladin | When: Always | ↑ | ↓ | On | Spring Shot Clockmaker | When: Always | ↑ | ↓ | On
+That was all of it.
+Training hall | Character level 95 | 12 talent points to spend | 391130 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 95 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Warrior 84 | ✕ | Slot 3 | Clockmaker 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 6 | Last run | Classes | Adventurer 95POINTS | always | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 62 | Clockmaker 49POINTS | slot 3 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Clockmaker out | Clockmaker 49 Utility ★★★ | 0 of 2,425 XP | It'll catch up. The XP it takes your Paladin to go up one level would take the Clockmaker to level 63. | Gets more turns than everybody else. You'll know when one's coming, so you can save something up for it. Hettie Cogg teaches it at the Guild Hall, and she'd like to know what you did to that clock. | Passive: Every sixth turn of a fight is yours. You get your go, and nobody else gets theirs. | Stat growth | +2 Health · next point at level 61 | +1 mana · next point at level 68 | Weapon damage · first point at level 73 | Spell power · first point at level 73 | +0% crit ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 12 [12] The Practical 6 [13] Last run [14] Adventurer 95POINTS always [15] Engine [16] Damage [17] Resilient [18] Utility* [19] Druid 62 [20] Clockmaker 49POINTS slot 3* [21] Take Clockmaker out
+
+>>> more
+Call 14 of 68, run 0 of 150, about 44.0 hours played
+... per level (+1.5% for you) | Spring Shot ON YOUR BAR 2 mana · 2 turn cooldown | A spring to the head from up to 5 tiles away, for 120% of your weapon damage or your spell power, whichever's bigger. It's Slowed for 4 turns, and only gets every other go. | Damage 30–36 (120% of your weapon's 25–30) | Stop the Clock 5 mana · 10 turn cooldown | An enemy up to 6 tiles away stops dead for 4 turns. Bosses only stop for 1. | Overwind 4 mana · 12 turn cooldown | Doesn't take a turn, and neither do the next 2 abilities you use. | Rewind 6 mana · 20 turn cooldown | Go back 4 turns. You're where you were, with the Health and mana you had, if you had more. Nobody else goes back with you. | Midnight ON YOUR BAR 10 mana · 40 turn cooldown | The clock strikes. You get the next 3 turns to yourself.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 12 [12] The Practical 6 [13] Last run [14] Adventurer 95POINTS always [15] Engine [16] Damage [17] Resilient [18] Utility* [19] Druid 62 [20] Clockmaker 49POINTS slot 3* [21] Take Clockmaker out
+
+>>> press Clockmaker 49; more; more
+Call 15 of 68, run 0 of 150, about 44.0 hours played
+... per level (+1.5% for you) | Spring Shot ON YOUR BAR 2 mana · 2 turn cooldown | A spring to the head from up to 5 tiles away, for 120% of your weapon damage or your spell power, whichever's bigger. It's Slowed for 4 turns, and only gets every other go. | Damage 30–36 (120% of your weapon's 25–30) | Stop the Clock 5 mana · 10 turn cooldown | An enemy up to 6 tiles away stops dead for 4 turns. Bosses only stop for 1. | Overwind 4 mana · 12 turn cooldown | Doesn't take a turn, and neither do the next 2 abilities you use. | Rewind 6 mana · 20 turn cooldown | Go back 4 turns. You're where you were, with the Health and mana you had, if you had more. Nobody else goes back with you. | Midnight ON YOUR BAR 10 mana · 40 turn cooldown | The clock strikes. You get the next 3 turns to yourself.
+That was all of it.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 12 [12] The Practical 6 [13] Last run [14] Adventurer 95POINTS always [15] Engine [16] Damage [17] Resilient [18] Utility* [19] Druid 62 [20] Clockmaker 49POINTS slot 3* [21] Take Clockmaker out
+
+>>> press Ability bar; press Classes; press Utility; more; more
+Call 16 of 68, run 0 of 150, about 44.0 hours played
+... per level (+1.5% for you) | Spring Shot ON YOUR BAR 2 mana · 2 turn cooldown | A spring to the head from up to 5 tiles away, for 120% of your weapon damage or your spell power, whichever's bigger. It's Slowed for 4 turns, and only gets every other go. | Damage 30–36 (120% of your weapon's 25–30) | Stop the Clock 5 mana · 10 turn cooldown | An enemy up to 6 tiles away stops dead for 4 turns. Bosses only stop for 1. | Overwind 4 mana · 12 turn cooldown | Doesn't take a turn, and neither do the next 2 abilities you use. | Rewind 6 mana · 20 turn cooldown | Go back 4 turns. You're where you were, with the Health and mana you had, if you had more. Nobody else goes back with you. | Midnight ON YOUR BAR 10 mana · 40 turn cooldown | The clock strikes. You get the next 3 turns to yourself.
+That was all of it.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 12 [12] The Practical 6 [13] Last run [14] Adventurer 95POINTS always [15] Engine [16] Damage [17] Resilient [18] Utility* [19] Druid 62 [20] Clockmaker 49POINTS slot 3* [21] Take Clockmaker out
+
+>>> press The Practical; press Resilient; press Paladin 84; press Go in (1. Too much of a good thing); more
+Call 17 of 68, run 0 of 150, about 44.0 hours played
+... per level (+1.5% for you) | Spring Shot ON YOUR BAR 2 mana · 2 turn cooldown | A spring to the head from up to 5 tiles away, for 120% of your weapon damage or your spell power, whichever's bigger. It's Slowed for 4 turns, and only gets every other go. | Damage 30–36 (120% of your weapon's 25–30) | Stop the Clock 5 mana · 10 turn cooldown | An enemy up to 6 tiles away stops dead for 4 turns. Bosses only stop for 1. | Overwind 4 mana · 12 turn cooldown | Doesn't take a turn, and neither do the next 2 abilities you use. | Rewind 6 mana · 20 turn cooldown | Go back 4 turns. You're where you were, with the Health and mana you had, if you had more. Nobody else goes back with you. | Midnight ON YOUR BAR 10 mana · 40 turn cooldown | The clock strikes. You get the next 3 turns to yourself.
+Beat everyone | 6 turns left | Healing past full isn't wasted. It turns into Guard. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......@.
+ 3  ..a...#.
+ 4  ........
+ 5  ..###...
+ 6  ....#...
+@ you at 7,2, + on your side, # wall.
+a Snow Troll at 3,3: 40 Health, hits for 16; goes to 4,2 if you wait
+You: 34/40 Health, 6/20 mana. Your bar: Lay on Hands (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Lay on Hands; rest
+Call 18 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ....a.@.
+ 3  ......#.
+ 4  ........
+ 5  ..###...
+ 6  ....#...
+@ you at 7,2, + on your side, # wall.
+a Snow Troll at 5,2: 40 Health, hits for 16; goes to 6,2 if you wait
+You: 40/40 Health, 0/20 mana, 10 Guard. Your bar: Lay on Hands (ready in 14, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; step left; step left; step left; step left; more
+Call 19 of 68, run 0 of 150, about 44.0 hours played
+Out of turns | Take back a turn | Start again | Back to the hall | Beat everyone: you had 6 turns for it. | On the slate: "Use Lay on Hands before you need it. What you don't need becomes Guard, and it's going to hit you hard."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Start again; use Lay on Hands; step left; step left; step left; step left; step left; more
+Call 20 of 68, run 0 of 150, about 44.0 hours played
+Health 2 / 40 | Mana 0 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost (!)
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Lay on Hands 6 mp 11 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Lay on Hands 6 mp 11 (dimmed: you can't use it right now) [3] Z Undo [4] R Restart [5] Spc Wait [6] Walk out
+
+>>> look; more
+Call 21 of 68, run 0 of 150, about 44.0 hours played
+That was all of it.
+Passed | Next lesson | Back to the hall | Too much of a good thing, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Paladin lesson 1: the room teaches Guard well, you walk in and it just works.; press Next lesson; more
+Call 22 of 68, run 0 of 150, about 44.0 hours played
+Noted.
+That was all of it.
+Beat everyone | 7 turns left | Holy Strike builds Guard. Shield Slam throws it at them. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  b.......
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  a..#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 1,6: 50 Health, hits for 9; goes to 2,7 if you wait
+b Goblin at 1,1: 20 Health, hits for 6; goes to 2,2 if you wait
+You: 14/40 Health, 10/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; use Holy Strike at 2,7; step left
+Call 23 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ..b.....
+ 5  ........
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 22 Health, hits for 9
+b Goblin at 3,4: 20 Health, hits for 6
+You: 5/40 Health, 8/20 mana. Your bar: Holy Strike (ready in 1, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; use Shield Slam at 2,7; use Holy Strike at 2,7
+Call 24 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ..b.....
+ 5  ........
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 22 Health, hits for 9
+b Goblin at 3,4: 20 Health, hits for 6; goes to 3,5 if you wait
+You: 14/40 Health, 4/20 mana. Your bar: Holy Strike (ready in 2, 2 mana), Shield Slam (ready in 5, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; use Holy Strike at 2,7; step left; use Shield Slam at 2,7
+Call 25 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ..b.....
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 12 Health, hits for 9
+b Goblin at 3,5: 20 Health, hits for 6
+You: 5/40 Health, 4/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready in 6, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Holy Strike at 2,7
+Call 26 of 68, run 0 of 150, about 44.0 hours played
+Beat everyone | 2 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  ..a#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Goblin at 3,6: 20 Health, hits for 6
+You: 5/40 Health, 2/20 mana, 9 Guard. Your bar: Holy Strike (ready in 2, 2 mana), Shield Slam (ready in 5, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; step up; more
+Call 27 of 68, run 0 of 150, about 44.0 hours played
+Guard 3 | Health 5 / 40 | Mana 2 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost (!)
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Holy Strike 2 mp 1 2 Shield Slam 4 mp 4 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Holy Strike 2 mp 1 [3] 2 Shield Slam 4 mp 4 (dimmed: you can't use it right now) [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> look; more; press Next lesson; more
+Call 28 of 68, run 0 of 150, about 44.0 hours played
+That was all of it.
+That was all of it.
+Beat everyone | 7 turns left | The archer's staying back, and the rest aren't. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ..#....
+ 2  ......#
+ 3  .....aa
+ 4  #......
+ 5  @#.c...
+ 6  ..b#.a.
+@ you at 1,5, + on your side, # wall.
+a Goblin at 6,3: 16 Health, hits for 6; goes to 5,4 if you wait
+a Goblin at 7,3: 16 Health, hits for 6; goes to 6,4 if you wait
+a Goblin at 6,6: 16 Health, hits for 6; goes to 5,5 if you wait
+b Fallen Knight at 3,6: 40 Health, hits for 9; goes to 2,6 if you wait
+c Siege Archer at 4,5: 20 Health, hits for 5, shoots 5
+You: 10/40 Health, 18/20 mana. Your bar: Holy Strike (ready, 2 mana), Lay on Hands (ready, 6 mana), Shield Slam (ready, 4 mana), Holy Wrath (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> say Paladin lesson 2 took me three tries and I had to plan it, best room so far. Holy Strike for Guard before the knight can eat it.; press Back to the hall; leave; key Escape; go Guild Hall; press Utility; press Goose Herder; more
+Call 29 of 68, run 0 of 150, about 44.0 hours played
+Noted.
+That button could not be pressed.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | The archer's staying back, and the rest aren't. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ..#....
+ 2  ......#
+ 3  .....aa
+ 4  #......
+ 5  @#.c...
+ 6  ..b#.a.
+@ you at 1,5, + on your side, # wall.
+a Goblin at 6,3: 16 Health, hits for 6; goes to 5,4 if you wait
+a Goblin at 7,3: 16 Health, hits for 6; goes to 6,4 if you wait
+a Goblin at 6,6: 16 Health, hits for 6; goes to 5,5 if you wait
+b Fallen Knight at 3,6: 40 Health, hits for 9; goes to 2,6 if you wait
+c Siege Archer at 4,5: 20 Health, hits for 5, shoots 5
+You: 10/40 Health, 18/20 mana. Your bar: Holy Strike (ready, 2 mana), Lay on Hands (ready, 6 mana), Shield Slam (ready, 4 mana), Holy Wrath (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> leave; key Escape; go Guild Hall; press Utility; press Goose Herder; more
+Call 30 of 68, run 0 of 150, about 44.0 hours played
+You walk out.
+That was all of it.
+Guild Hall | 391130 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | learned | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | The goose · Goose Herder | The goose looks at you. It's been in the Guild Hall for a while now and nobody's been able to get it out. The gold's for the damage. The bread's for the goose. The Rime's for the bite. | First | ✓ Clear Frostfang Pass | ✓ Be found by a goose | Payment | ✓ 24,000 gold (you have 391,130) | · 90 Rime (you have 50) | · 40 Bread (you have 0) | Learn the Goose Herder | You don't get the payment back. | Goose Herder 1 Utility ☆☆☆ | 0 of 25 XP | Keeps enemies busy with a goose. An enemy that's busy isn't paying attention to you, which a Rogue will like. It has one attack and nothing to heal with, so bring it along for the goose. | Passive: You have a goose. Every 2 turns it nips the nearest enemy within 3 tiles for 10% of your weapon damage or your spell power, whichever's bigger, and that enemy loses its next turn to it. Bosses ignore it. Nothing can hurt it, though plenty of things will try. | Stat growth | Health · first point at level 13 | Mana · first point at level 37 | Weapon damag ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand [7] Beastmaster [8] Clockmaker learned [9] Goose Herder* [10] Bard (greyed: Learn the Goose Herder)
+
+>>> key Escape; enter Greyvein Mine; fight; key Enter; fight; key Enter; fight; key Enter; fight; key Enter; fight; more
+Call 31 of 68, run 1 of 150, about 44.1 hours played
+Floor explored, 10 kills. You stand on the stairs (key Enter uses it). Gear found: Bow of Precision.
+Floor explored, 13 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Sharp Greataxe, Tome.
+Floor explored, 14 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Greataxe of Precision, Cobbler's Last Hope, Ring of the Mind, Hand Axe of the Mind, Faithful Chain Shirt, Boots, Jerkin of Embers.
+Floor explored, 10 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Buckler.
+Floor explored, 9 kills, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Buckler of the Mind, Sharp Hand Axe, Hollow Maul, Abbot's Censer, Ring of Precision.
+...e · first point at level 73 | Spell power · first point at level 91 | Honk 3 mana · 10 turn cooldown | The goose has a go at everything within 4 tiles of you. They're busy with it for 2 turns. | STILL TO COME | Pinch at level 10 | Bread at level 25 | Throw Goose at level 40 | The Rest of Them from the Practical
+Payback +125% | Clock 6 | Guard 57 | Health 226 / 230 | Mana 9 / 18 | Greyvein Mine · floor 5 / 5 | Menu O
+No enemies in sight.
+Log: The Skeleton dies. (+1 XP) / Catch Breath. / You pick up 8 gold. / You pick up a Mana Potion. / The way home. Press Enter to leave with your loot.
+Objectives: Objectives ▾ J | The Emberwood Staff Kill the Hollow Abbot with the Emberwood Staff in your hands. | Bounty: clear Greyvein Mine again | Spider Season Ready for turn-in | Helped the Nervous Cartographer Ready for turn-in
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Holy Strike 2 mp [12] 2 Spring Shot 2 mp [13] 3 Midnight 10 mp [14] 4 Payback 3 mp [15] 5 Catch Breath 0 mp 3 kills [16] H 10 [17] M 5 [18] T 1 [19] B Bag 16 [20] Spc Wait [21] Enter Go home
+
+>>> key Enter; more
+Call 32 of 68, run 1 of 150, about 44.1 hours played
+That was all of it.
+Dungeon cleared | Back to town | Reached floor 5 · 56 kills · 56 XP earned (kept) | Banked 160 gold, 12 Ore, 10 Cave Crabs and brought home 16 items (see your cottage). | Never got hit · 5 Mana Potions used | The smith pinned something new on the notice board. | The clockwork rod brought in 2 Fish and 1 rare fish for your creel. | Your gear rules sold 1 item you brought home, for 10 gold. | The pigeon post cashed in 3 finished jobs for 180 gold and 745 XP, and took 2 new ones. | There's room for 500 pieces in your stash, so Peg bought the 15 worth least for 245 gold. | Spider Season done. Hand it in at the job board. | Helped the Nervous Cartographer done. Hand it in at the job board. | Played by hand: monsters dropped supplies 15% more often this run. | Close the Dig done. Hand it in at the job board. | Abbot's Censer | Cobbler's Last Hope | Hollow Maul | Faithful Chain Shirt | Sharp Hand Axe | Buckler of the Mind | Ring of Precision | Hand Axe of the Mind | Greataxe of Precision | Ring of the Mind | Jerkin of Embers | and 5 more | What did the work | Damage Spring Shot 72%, Holy Strike 16%, Retribution 10%, Crown of Thistles 2% | Healing Leech Ring 80%, Holy Strike 20% | Mana Potions 41%, Catch Breath 35%, Getting hit 13%, Stairs 11% | Hits taken by Guard 100% | Also used Midnight twice | Turns nobody else got 23 | Never used Payback (Spring Shot always goes first)
+BUTTONS: [1] Back to town
+
+>>> look
+Call 33 of 68, run 1 of 150, about 44.1 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; go Training hall; press Last run; more; more
+Call 34 of 68, run 1 of 150, about 44.1 hours played
+That was all of it.
+That was all of it.
+Training hall | Character level 95 | 12 talent points to spend | 391725 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 95 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Warrior 84 | ✕ | Slot 3 | Clockmaker 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 4 | Last run | Your last run | Greyvein Mine, floor 5 of 5. You cleared it. | Damage 282 | Spring Shot | 204 · 72% | Holy Strike | 46 · 16% | Retribution | 27 · 10% | Crown of Thistles | 5 · 2% | Healing 15 | Leech Ring | 12 · 80% | Holy Strike | 3 · 20% | Mana 110 | Potions | 45 · 41% | Catch Breath | 39 · 35% | Getting hit | 14 · 13% | Stairs | 12 · 11% | Hits taken by 7 | Guard | 7 · 100% | Also used: Midnight twice. | Turns nobody else got: 23. | Never used: Payback (Spring Shot always goes first).
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 4 [13] Last run*
+
+>>> say Midnight used twice in five Greyvein floors and I had 23 turns nobody else got. In an old dungeon it feels silly-strong.; press The Practical; press Resilient; press Paladin 84; press Go in (3. Big finish); rest
+Call 35 of 68, run 1 of 150, about 44.1 hours played
+Noted.
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ..#....
+ 2  ......#
+ 3  .......
+ 4  #...aa.
+ 5  @#.ca..
+ 6  .b.#...
+@ you at 1,5, + on your side, # wall.
+a Goblin at 5,4: 16 Health, hits for 6; goes to 4,4 if you wait
+a Goblin at 6,4: 16 Health, hits for 6; goes to 5,4 if you wait
+a Goblin at 5,5: 16 Health, hits for 6
+b Fallen Knight at 2,6: 40 Health, hits for 9
+c Siege Archer at 4,5: 20 Health, hits for 5, shoots 5
+You: 5/40 Health, 18/20 mana. Your bar: Holy Strike (ready, 2 mana), Lay on Hands (ready, 6 mana), Shield Slam (ready, 4 mana), Holy Wrath (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step down; use Lay on Hands
+Call 36 of 68, run 1 of 150, about 44.1 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ..#....
+ 2  ......#
+ 3  .......
+ 4  #..a...
+ 5  .#.ca..
+ 6  @b.#a..
+@ you at 1,6, + on your side, # wall.
+a Goblin at 4,4: 16 Health, hits for 6; goes to 3,5 if you wait
+a Goblin at 5,5: 16 Health, hits for 6; goes to 4,4 if you wait
+a Goblin at 5,6: 16 Health, hits for 6
+b Fallen Knight at 2,6: 40 Health, hits for 9
+c Siege Archer at 4,5: 20 Health, hits for 5, shoots 5
+You: 13/40 Health, 12/20 mana. Your bar: Holy Strike (ready, 2 mana), Lay on Hands (ready in 15, 6 mana), Shield Slam (ready, 4 mana), Holy Wrath (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Shield Slam at 2,6
+Call 37 of 68, run 1 of 150, about 44.1 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ..#....
+ 2  ......#
+ 3  .......
+ 4  #..a...
+ 5  .#ac...
+ 6  @b.#a..
+@ you at 1,6, + on your side, # wall.
+a Goblin at 3,5: 16 Health, hits for 6
+a Goblin at 4,4: 16 Health, hits for 6
+a Goblin at 5,6: 16 Health, hits for 6
+b Fallen Knight at 2,6: 30 Health, hits for 9
+c Siege Archer at 4,5: 20 Health, hits for 5, shoots 5
+You: 8/40 Health, 8/20 mana. Your bar: Holy Strike (ready, 2 mana), Lay on Hands (ready in 14, 6 mana), Shield Slam (ready in 6, 4 mana), Holy Wrath (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest
+Call 38 of 68, run 1 of 150, about 44.1 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Holy Wrath reaches everyone and heals you for each of them, so it's best while they're all still up."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Back to the hall; press Engine; press Damage
+Call 39 of 68, run 1 of 150, about 44.1 hours played
+Training hall | Character level 95 | 12 talent points to spend | 391725 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 95 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Warrior 84 | ✕ | Slot 3 | Clockmaker 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 4 | Last run | The Practical | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 48LESSON | ☆☆☆ | Mage 89LESSON | ☆☆☆ | Necromancer 51LESSON | ☆☆☆ | Paladin ★★☆ | Pass all three to learn Divine Shield, and there's a certificate in it. | 1. Too much of a good thing | Passed ★ | Do it again | Beat everyone. You get 6 turns. | 2. Save it up, then spend it | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 3. Big finish | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 4* [13] Last run [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 48LESSON ☆☆☆ [19] Mage 89LESSON ☆☆☆ [20] Necromancer 51LESSON ☆☆☆ [21] Do it again (1. Too much of a good thing) [22] Do it again (2. Save it up, then spend it) [23] Go in (3. Big finish)
+
+>>> press Pyromancer 48; press 21; more
+Call 40 of 68, run 1 of 150, about 44.1 hours played
+Button 21 was "Do it again (1. Too much of a good thing)" when you last looked, and it's "Go in (1. Let it burn)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 95 | 12 talent points to spend | 391725 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 95 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Warrior 84 | ✕ | Slot 3 | Clockmaker 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 4 | Last run | The Practical | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 48LESSON | ☆☆☆ | Mage 89LESSON | ☆☆☆ | Necromancer 51LESSON | ☆☆☆ | Pyromancer ☆☆☆ | Pass all three to learn Firestorm, and there's a certificate in it. | 1. Let it burn | Go in | Beat everyone. You get 6 turns. | 2. Pass it on | Go in | Beat everyone. You get 5 turns. | 3. Chain reaction | Go in | Beat everyone. You get 5 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 4* [13] Last run [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 48LESSON ☆☆☆* [19] Mage 89LESSON ☆☆☆ [20] Necromancer 51LESSON ☆☆☆ [21] Go in (1. Let it burn) [22] Go in (2. Pass it on) [23] Go in (3. Chain reaction)
+
+>>> press 21; more
+Call 41 of 68, run 1 of 150, about 44.1 hours played
+That was all of it.
+Beat everyone | 6 turns left | Anything on fire takes a bit more from you, and keeps taking it after you've moved on. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  b.a...
+ 3  .#...#
+ 4  .@....
+ 5  ......
+@ you at 2,4, + on your side, # wall.
+a Goblin at 3,2: 29 Health, hits for 6; goes to 3,3 if you wait
+b Sewer Rat at 1,2: 22 Health, hits for 3; goes to 1,3 if you wait
+You: 14/40 Health, 3/20 mana. Your bar: Firebolt (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Firebolt at 3,2
+Call 42 of 68, run 1 of 150, about 44.1 hours played
+You can't reach anything with Firebolt from here: something solid's in the way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | Anything on fire takes a bit more from you, and keeps taking it after you've moved on. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  b.a...
+ 3  .#...#
+ 4  .@....
+ 5  ......
+@ you at 2,4, + on your side, # wall.
+a Goblin at 3,2: 29 Health, hits for 6; goes to 3,3 if you wait
+b Sewer Rat at 1,2: 22 Health, hits for 3; goes to 1,3 if you wait
+You: 14/40 Health, 3/20 mana. Your bar: Firebolt (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; use Firebolt at 3,3
+Call 43 of 68, run 1 of 150, about 44.1 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ......
+ 3  b#a..#
+ 4  .@....
+ 5  ......
+@ you at 2,4, + on your side, # wall.
+a Goblin at 3,3: 15 Health, hits for 6, Burning
+b Sewer Rat at 1,3: 22 Health, hits for 3
+You: 5/40 Health, 0/20 mana. Your bar: Firebolt (not enough mana, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step down-right
+Call 44 of 68, run 1 of 150, about 44.1 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ......
+ 3  .#...#
+ 4  .ba...
+ 5  ..@...
+@ you at 3,5, + on your side, # wall.
+a Goblin at 3,4: 11 Health, hits for 6, Burning
+b Sewer Rat at 2,4: 22 Health, hits for 3
+You: 5/40 Health, 0/20 mana. Your bar: Firebolt (not enough mana, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> leave; remember Sitting 7 end: level 95. Clockmaker 49 has Midnight (3 lessons, on bar, War Cry off it). Paladin lessons 1 and 2 passed, 3 Big finish not solved (Wrath while all still up). Pyromancer lesson 1 not solved.; remember Next: put War Cry back if wanted, swap Angler in, turn off valet upgrades, finish Paladin lesson 3 for Divine Shield.; journal The Practical was the best new thing in a while. Tock made me count every turn and I only got it once I saw Stop the Clock could not reach from the start. Midnight is lovely and a bit much: in Greyvein I had 23 turns nobody else got.; say Held: lesson gates at class level 10 and 20 kept a level 3 Clockmaker from lessons 2 and 3 until it had levelled.
+Call 45 of 68, run 1 of 150, about 44.1 hours played
+You walk out.
+Written in your notebook.
+Written in your notebook.
+Written in your journal.
+Noted.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 95 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Warrior 84 [6] ✕ [7] Slot 3 Clockmaker 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 4* [13] Last run [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 48LESSON ☆☆☆* [19] Mage 89LESSON ☆☆☆ [20] Necromancer 51LESSON ☆☆☆ [21] Go in (1. Let it burn) [22] Go in (2. Pass it on) [23] Go in (3. Chain reaction)

@@ -1,0 +1,77 @@
+
+>>> go Training hall; press The Practical
+Call 1 of 20, run 0 of 3, about 0.0 hours played
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 66LESSON | ★★★ | Rogue 47LESSON | ★★★ | Angler 64LESSON | ★★★ | Angler ★★★ | Pass all three to learn The Big One, and there's a certificate in it. | 1. Something on the line | Go in | Beat everyone. You get 7 turns. | 2. The whole catch | Go in | Have 4 enemies Rooted at once. You get 3 turns. | 3. Gone fishing | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ★★★ [19] Rogue 47LESSON ★★★ [20] Angler 64LESSON ★★★* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+
+>>> look
+Call 2 of 20, run 0 of 3, about 0.0 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ★★★ [19] Rogue 47LESSON ★★★ [20] Angler 64LESSON ★★★* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+
+>>> press Go in
+Call 3 of 20, run 0 of 3, about 0.0 hours played
+3 buttons say that: go in (1. something on the line), go in (2. the whole catch), go in (3. gone fishing). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ★★★ [19] Rogue 47LESSON ★★★ [20] Angler 64LESSON ★★★* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+
+>>> step up; rest; undo; undo; look
+Call 4 of 20, run 0 of 3, about 0.0 hours played
+You aren't in the ring, or in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ★★★ [19] Rogue 47LESSON ★★★ [20] Angler 64LESSON ★★★* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+
+>>> rest; rest; rest; rest; rest; rest; rest; rest
+Call 5 of 20, run 0 of 3, about 0.0 hours played
+You aren't in the ring, or in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ★★★ [19] Rogue 47LESSON ★★★ [20] Angler 64LESSON ★★★* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+
+>>> press Start again; leave
+Call 6 of 20, run 0 of 3, about 0.0 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ★★★ [19] Rogue 47LESSON ★★★ [20] Angler 64LESSON ★★★* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+
+>>> press 21
+Call 7 of 20, run -400 of 3, about -6.7 hours played
+Beat everyone | 7 turns left | You've got one cast in you. Landing something pays you back. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  b......
+ 2  ..#.a..
+ 3  #.....a
+ 4  .......
+ 5  @......
+@ you at 1,5, + on your side, # wall.
+a Siege Archer at 5,2: 12 Health, hits for 5, shoots 5
+a Siege Archer at 7,3: 12 Health, hits for 5, shoots 5; goes to 6,4 if you wait
+b Goblin at 1,1: 32 Health, hits for 6; goes to 1,2 if you wait
+You: 32/40 Health, 2/20 mana. Your bar: Cast (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; rest; undo; undo; look
+Call 8 of 20, run -400 of 3, about -6.7 hours played
+There are no turns to take back.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, it costs you 16 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  ..#.a..
+ 3  #b.....
+ 4  @....a.
+ 5  .......
+@ you at 1,4, + on your side, # wall.
+a Siege Archer at 5,2: 12 Health, hits for 5, shoots 5
+a Siege Archer at 6,4: 12 Health, hits for 5, shoots 5
+b Goblin at 2,3: 32 Health, hits for 6
+You: 17/40 Health, 8/20 mana. Your bar: Cast (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; rest; rest; rest; rest; rest; rest; rest
+Call 9 of 20, run -401 of 3, about -6.7 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Siege Archer got you. It's only chalk, so you're fine. | On the slate: "Hook the archer. Getting an enemy next to you gives you 6 mana, and that's three more casts."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall

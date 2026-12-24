@@ -47,21 +47,42 @@ Start from a page in [prompts/](prompts) and fill in the blanks. A good one has:
 | **Kind of agent** | A general-purpose one with a shell, in the background |
 | **Size of model** | The middle size. The smallest one is cheaper and fine for "is this confusing?", but it doesn't change its mind when it's stuck |
 | **Calls** | 45 to 75 for a one-off with a few questions, 90 for a full session |
-| **Cost** | About 150,000 to 200,000 tokens for a session |
+| **Cost** | About 5 to 9 million tokens for a full session started fresh, and up to 14 million carried on from an old chat. Nearly all of it is rereading. See "Keeping the cost down" |
 | **Time** | 5 to 15 minutes |
-| **How many at once** | Up to eight. Past that, the browsers slow each other down on a small machine |
+| **How many at once** | Two, then see what they used. A small machine can manage eight, but your user's allowance might not |
 
 Give each one his own save, his own port and his own folder.
 
-If he's cut off by a usage limit, send him a message to carry on. He picks up from his save. Check the game's still running first, because a restarted machine takes the game down with it.
+If he's cut off by a usage limit, start a new one on the same save. Sending the old one a message works too, but it loads his whole chat again. Check the game's still running first, because a restarted machine takes the game down with it.
 
-A new agent with good notes does about as well as an old one brought back, and costs less, so start a new one for each sitting.
+### Keeping the cost down
+
+**He rereads his whole chat every time he makes a move.** So the cost is roughly how long his chat is times how many calls he makes, and it's far more than the token count on his report, which is only about how long the chat got.
+
+We found this out the hard way. Eight of them, two sittings on the same day:
+
+| | Started fresh | Carried on from an old chat |
+|---|---|---|
+| Chat size at the start | 54,000 each | 166,000 to 235,000 each |
+| Calls, all eight | 577 | 428 |
+| Average reread per call | 122,000 | 219,000 |
+| Total reread | 70 million | 94 million |
+
+The second one used half of the user's five hours in about 15 minutes. What we do now:
+
+1. **Start a new agent for each sitting.** His save and his notebook carry over, and a new one with good notes does about as well. Don't bring an old one back to play. One short question at the end, like a winner's idea, is fine.
+2. **Run two at a time,** not eight.
+3. **Check what they used before starting more.** `python3 tools/usage.py <the folder with their .jsonl files>` adds it up. Tell the user the number and let them decide.
+4. **Only send him where an opinion matters:** is it fun, is it confusing, where did he get stuck. If a script can answer it, like balance or whether a puzzle can be solved, use a script.
+5. **Run the session from a short chat of your own.** You reread yours too, every time a report comes in. Wait until they're all back and go through them together. Start a new chat for a new round, and leave it a note.
+
+Keep his screens short as well. Anything you print once gets paid for on every call after it.
 
 ## 4. Eight of him
 
 Give them names so you can tell them apart. Ours are Hobnob, Shortbread, Ginger, Bourbon, Custard, Garibaldi, Jammie and Digestive.
 
-- **A huddle.** One shared file they can read and post to while they play. New messages turn up under the screen.
+- **A huddle.** One shared file they all post to while they play. Keep every word of it, because it's the best reading in here, but don't have them read it back. Each one only skims what's new since they last looked: three short lines every ten calls, with competition entries first.
 - **Different angles.** Offer a list and let them sort out who's doing what. They'll argue about it for a minute, and then stick to it.
 - **A corner each.** From about the third sitting, give each one a part of the project to try to break, on top of their usual style.
 - **A competition.** Whoever finds the most broken thing wins, and you check every claim yourself. Ours win an idea in the game's backlog, in their own words, with the host's notes on it. If a whole round goes by with nothing really broken, everybody gets one.

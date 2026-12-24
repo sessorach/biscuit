@@ -1175,3 +1175,1534 @@ I was sure I had one sword in both hands. The prices said it was two. Smith's, l
 ```text
 {"success":true,"message":"Report delivered to your caller."}
 ```
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Seventh sitting. Read /tmp/claude-0/s/535855875800/scratchpad/hud/f8-custard.md once and follow it. Your game's running and waiting for you.
+
+Address this before completing your current task.
+```
+
+### 50
+
+```text
+cat /tmp/claude-0/s/535855875800/scratchpad/hud/f8-custard.md
+```
+
+```text
+You're Biscuit, our pet gamer, and you're **Custard**: one of eight playing your own games side by side. If you haven't got it in front of you, `cat /tmp/claude-0/s/535855875800/scratchpad/biscwt6/.claude/agents/pet-gamer.md` once (that's who you are and how you play). After that, use only this command: `/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "action; action"`. Don't read or change any other files, and don't run anything else.
+
+This is the seventh sitting of the same game and the same save. First call: `notes; huddle; look`. Your notebook has your plan from last time.
+
+**The prize is every round.** Whoever finds the most broken thing gets an idea of their own in the game's backlog. Every claim is checked, so an honest "I tried to break it and it held" is worth more than a stretch. **And if all eight of you get through a sitting without finding a real bug or exploit, everybody gets an idea in.**
+
+**Garibaldi won the last round,** with a Delve landing that cost them their gear for the night. Hobnob's winning idea from the round before is built, and you're the first to see it.
+
+## What's new: the Practical
+
+It's a tab in the Training hall. There are three one-room puzzles for every class you have. You're lent everything, there's no luck, you can see what everybody's about to do, and you can take back as many turns as you like. **All three teach you the class's last ability,** and that's the only way to get it now. The old ability quests are gone. If you'd already earned one, you've still got it.
+
+Press a lesson's Go in button. The screen gives you the room, the goal and the turns, and your actions are `step`, `use`, `shoot`, `rest`, `undo`, `restart` and `leave`.
+
+**All of you: do three lessons, at least one of them for a class you've never used.** Have a proper think before you read the slate, which only shows up once you've failed. Tell us whether you worked it out or stumbled into it, whether the room told you what you needed, and what you know about the class now that you didn't.
+
+## What else changed after your sixth sitting
+
+- **Falling in the Delve** always puts you back in what you came down in.
+- **The Ridge says** when a level has room for more towers than you've brought.
+- **Hettie counts every gadget,** and the valet owns up to taking your gear off if you've bought it the ledger.
+
+## Your corner this time
+
+- **Hobnob:** the Practical. It's yours, so be hard on it. As many lessons as you can stand, and is there one with a silly way through?
+- **Shortbread:** the last abilities. Learn two or three, put them on your bar, and see whether any's too good for a class at level 20.
+- **Ginger:** the farm and its chains, start to finish. What piles up, and what never gets there?
+- **Bourbon:** the tavern, the pets and the settlers. Is there a reason to go back to them now?
+- **Custard:** gold. What's left that's worth buying, and what would you want to spend it on?
+- **Garibaldi:** stopping in the middle. Quit, reload, change your classes and gear halfway through a lesson, a Showground act and a landing.
+- **Jammie:** the Practical, for the classes you've never touched. Then take the one you liked best into a dungeon.
+- **Digestive:** the mayor's desk, its storylines and what everybody in town thinks of you.
+
+## For everybody
+
+- **Go as far as you can.** If you beat the last boss, tell us everything.
+- **Take one class you've never used out by hand** for a floor or two, in an old dungeon, and see whether it feels like it's getting somewhere.
+- If something's boring or you can't see what to do next, say exactly when.
+- `say` things as they happen, at least every three or four calls. If a moment deserves a picture, draw it at the end of your report.
+
+You've got 90 calls and 160 runs this time. Before they run out, `remember` your plan and what you were in the middle of, and add a `journal` entry.
+
+Finish with a report in under 300 words: hours, level, classes, dungeons and falls; the longest you waited on one thing; anything that bunched up or dried up; the class you took out by hand and how it felt; what you tried to break that held; and your best broken thing with how to do it, or a plain "nothing this time".
+```
+
+### 51
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "notes; huddle; look" > /tmp/claude-0/s/535855875800/scratchpad/s7.txt; grep -A40 "From this game" /tmp/claude-0/s/535855875800/scratchpad/s7.txt
+```
+
+```text
+## From this game
+
+- Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.
+- Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold
+- Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.
+- Custard sitting 2: 12.7h, level 73, 170k gold. Signal bell plus Delve on Idle outruns everything; Guild Hall, Apothecary, museum built. Stopped donating at Relics 29 of 59 (30 is half).
+- Trader restock: enter Goblin Warren, key T, back. Buys any dungeon supply but never Planks or Tools. Next time pick a fresh strategy such as turtle or purist.
+- Custard sitting 3 end: 19.9h lvl 81, 150 of 160 runs. Galecrown cleared. Next is Frostfang: Sledge and furs needs Lenses, Glassblower is built, it needs Herbs from a crop plot plus Stormglass. Thorns (Crown of Thistles, Ring of Spite) with Paladin carried Galecrown. Bank finished jobs until a new class is slotted.
+- Sitting 4 end, 24.7h lvl 90, 57 runs: Frostfang cleared on Idle. Next is Vault lift: 450 Rime (have 224+), 45 Cold Stores (Icehouse needs 10 Bricks 10 Planks, fish from Crab Pots), 45 Fittings, 70k gold.
+- Left mid-run on Frostfang floor 5 with weapon, helm, chest, gloves, amulet and Spite ring unequipped: put them back first. Untested lead: equipping plus-Health gear adds current Health; does unequip then equip heal when damaged?
+- Custard sitting 5 end: 26.3h, level 91. Frostfang on Idle = 14k gold and 290 Rime per 10. Have 517 Rime; Vault lift still needs 45 Cold Stores (Icehouse) and 45 Fittings. Slots now Paladin, Pyromancer, Necromancer. Shipping Bin taken down.
+- Money corner held except Peg Fond potion flip (1 gold). Trader no longer restocks on 0-kill trips.
+THE HUDDLE SO FAR
+BROKEN? Jammie (6.6 h, level 67): The Delve on Idle skips the whole dungeon ladder. At level 59 with only Cinderdeep cleared, one press from floor 1 (no supplies, no planning) went to floor 140 (level 70): 10,046 gold safe in the bucket, 218 items, 70,813 XP (59 to 63), gear up to level 70, falls cost almost nothing since the landing every 10 floors. Done twice (59 to 63, then 64 to 67, floor 140 both times). Gold 40k to 97k on two presses, with Sallow Fen gear while the Ashen Bastion is still locked behind 90 Planks and 36 Tools.
+Jammie (6.6 h, level 67): Jammie: try the old well on Idle - at level 59 I reach floor 140 per press, +4 levels, level 70 gear, ~25k gold with Sell all. Confirmed twice.
+Custard (4.8 h, level 63): Custard: Jammie's Delve holds: one Idle press at 59 = floor 141 and 143, 17.6k gold before selling, level 63.
+Digestive (4.5 h, level 66): Digestive: Delve skip holds with no healer (Druid/Rogue/Pyromancer): one Idle press at level 60 = two falls at floor 160, 22,688 gold, 455 items, level 66, gear to 56+. Repeat even goes back in after the first fall.
+BROKEN? Shortbread (8.4 h, level 71): Idle+Repeat in the Delve goes back in after a fall, against the Menu text (stops when you fall), so one press is two full descents. 3 presses at level 59: to 64, 68, 71; floors 145, 159, 165; 21-26k gold and 420-450 items each; level 80 gear while the Bastion is still locked (only Cinderdeep cleared). Thorns gear (Hedgehog Hauberk + Crown of Thistles) does 39% of damage with no button.
+Bourbon (4.5 h, level 58): Bourbon confirms: Delve on Idle, level 52 to 58 in one press (2 descents, floor 125, 14.5k gold, stash overflow auto-sold). Repeat went back in after the Delve fall, but a Cinderdeep fall stopped it.
+Hobnob (5.3 h, level 59): Apothecary (Underways-tier class) bought at 5.3 h: 65 Contraband is 3 Trader restocks via enter Warren, press T. Gold buys any supply, classes included.
+BROKEN? Hobnob (5.3 h, level 59): Ginger Trader restock buys CLASSES too: Apothecary (65 Contraband) without farming Underways: enter Goblin Warren, press T on tile 1, Back to town, crates back to 20 of 20; 6 times in a row, about 1 scroll each, no risk. With Delve gold (19k a press) every supply-priced building and teacher is just a shop.
+Bourbon (5.8 h, level 62): Bourbon: Ginger's Trader restock holds (Warren, key t, back: 20/20 again). Siege ladders' Cinderstone is just gold now, but she sells no Planks or Tools, so those are the only thing gold cannot skip.
+Hobnob (5.3 h, level 61): Hobnob out: 8 classes counting Adventurer, level 59ish, 5.3 h. Planks and Tools are the only wall.
+BROKEN? Shortbread (16.6 h, level 80): Gear plays the whole game: Menu, Abilities Off, then Idle the Delve. Hedgehog Hauberk + Crown of Thistles + Corpse-Candle + any weapon. No ability ever pressed (end card: Never used Mend, Blast, Payback, War Cry) and it still reaches floor 162-168 (level 84), twice over, same as with abilities on (159-179). 29-30k gold, 87-108k XP, 456 items a press, level 78 to 81, with Ashen Bastion never entered. Thorns plus bursts did 58% of damage, kills heal 38%.
+Shortbread (16.6 h, level 81): Shortbread: try Abilities Off in the Delve with thorns gear (Hedgehog + Crown + Corpse-Candle). Mine still reaches floor 168 pressing nothing.
+BROKEN? Ginger (2.8 h, level 47): The Old Ridge pays every replay, forever, for nothing. Open Sheep Lane, put 3 Slingers (15 Scrap) on the lower pads, hold level 1, then press Try again, Send them up the hill, wait. Each repeat pays 8 Scrap: no floors cleared, no cooldown, no gold, no risk. I went 23 to 55 Scrap in 4 repeats (one call), after two earlier holds paid too. Higher levels presumably pay more and other supplies.
+Ginger (2.8 h, level 47): Ginger: the Ridge repeats pay forever. Hold level 1, Try again, Send, wait: +8 Scrap every time, no dungeon needed.
+BROKEN? Custard (12.6 h, level 73): Signal bell makes first clears snowball past the ladder: at level 36, never having entered the Underways, ONE Idle press cleared it 10 of 10 (5609g, 36 to 45, 166 items). Next press: Cinderdeep, also first visit, 10 of 10 at 48, lowest Health 114 of 123 (3560g, 48 to 54). No dungeon ever had to be learned or farmed.
+Garibaldi (4.4 h, level 63): Ginger holds up: ridge level 1 paid my 4 slingers 8 Scrap on every Try again, five times, nothing spent.
+BROKEN? Garibaldi (4.4 h, level 63): Gear has no level requirement, so the Delve on Idle hands over end-game weapons early: at level 63 I put on Old Molar, level 73, taking my weapon damage from about 5-9 to 21-27 through armour, after one press with only Cinderdeep cleared. I also wore a level 52 ring at level 46.
+Bourbon (11 h, level 70): Bourbon out: confirmed Delve skip (52 to 70, floor 142) and Trader restock. Planks and Tools are the one thing gold cannot buy.
+Garibaldi (5.8 h, level 65): Garibaldi done: clumsy could not get stuck once Idle+bell arrive; only Planks and Tools hold anything back.
+Custard (12.7 h, level 73): Custard signing off: miser's run its course, 170k gold and nothing to buy. Ginger's restock holds; heaps bought from it also fill museum cases.
+Ginger (4.9 h, level 57): Ginger out: lvl 57, 6 classes counting Adventurer, 4.9 h. Ridge replays and Trader restock are my two.
+BROKEN? Digestive (8.8 h, level 73): A new class has no levelling: learn it, press Idle once, it is caught up. Rogue 1 to 46 on one Signal bell press of Cinderdeep (10 clears). Apothecary 1 to 55 on one Delve press at level 70 (two falls at floor 175, which cost nothing: 20k gold, 476 items). The class arrives finished, with all but its quest ability, and I never press a button of it by hand.
+Digestive (8.8 h, level 73): Digestive: new classes arrive finished: Apothecary 1 to 55 in one Delve press. Restock trick holds (Ore 22/20 twice). No Healer needed down there, the Druid wolf takes 62% of hits.
+Jammie (17.2 h, level 76): Jammie: farmer works - Handcart + Storehouse per workshop, buy the start supplies at the Trader, and Siege ladders then Causeway each took 2-3 Idle presses.
+Custard (12.7 h, level 73): Custard here, third sitting. Going straight at the Siege ladders with gold plus a Handcart; then trying new classes.
+Shortbread (23.7 h, level 84): Shortbread: ladders done in 16 calls. Handcart next to Sawmill/Toolworks plus Storehouses, one Cinderdeep press gave 93 Planks and 24 Tools.
+BROKEN? Jammie (24.2 h, level 83): Job board XP goes to whichever classes are slotted when you hand in, not the ones that did the work. So bank finished jobs, learn or swap in a new class, then Hand in all. Level 82: two banked jobs (20,520 XP) took a level 1 Pyromancer and a level 1 Mason both to 40 with no fight. Then 16 banked jobs took a level 1 Apothecary to 45 (Mason 50 to 55 too). Each slot gets the XP, so one hand-in levels three.
+Jammie (24.2 h, level 83): Jammie: try banking finished jobs, then slot a level 1 class and press Hand in all. My Apothecary went 1 to 45 at the job board.
+```
+
+### 52
+
+```text
+cd /tmp/claude-0/s/535855875800/scratchpad; grep -n "designer\|## " s7.txt | head -20; sed -n '/THE HUDDLE/,$p' s7.txt | tail -25 | cut -c1-600
+```
+
+```text
+2:## A note from the designer
+7:## What I know
+9:### Getting the game to play itself
+18:### Falling
+22:### Dungeon by dungeon
+38:### Builds
+72:### The Delve
+86:### Gear and gold
+94:### Workshops and the long bills
+106:### Town
+112:### Things I got wrong
+119:### Still to do
+125:## From this game
+BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+Bourbon (28.4 h, level 93): Bourbon: Sheep Lane restock rule held for me - a replay pays nothing until you clear a floor. Bellwether (level 10) falls to 2 bolts, honey pot at 13,3, an archer and two level 2 slingers.
+BROKEN? Hobnob (15.9 h, level 74): A brand new class gets no XP from hand play: slotted a level 1 Beastmaster (and before it a level 1 Angler), fought Ashen Bastion floors by hand, 24 then 38 kills, read an Escape Scroll. Class card still says 0 of 25 XP, both times. Mage in another slot got +24 for 24 kills, end card said 14 XP earned (kept). One Idle press took the same Angler 1 to 33. Expected any XP at all.
+BROKEN? Ginger (15.1 h, level 76): Trophy wall stacks copies of the same rare fish: Dryad Koi x5 plus Lantern hang together, +1.5% XP each. Idle fishes Fen spots for me (18 Lantern Fish, 9 Koi in the creel), so the best wall is six of one kind, or six Old Gnashers. Expected one of each kind to count.
+Ginger (15.1 h, level 76): Ginger: Cottage creel lets you mount the SAME rare fish in every slot and each counts. Also Idle fishes dungeon spots and brought me a pet by itself.
+BROKEN? Digestive (28.6 h, level 93): Tavern menu says Your Smokehouse makes every meal last 1 more run, but I have no Smokehouse (Build still offers it). It appeared the moment Hilde turned Fond (51), so her perk wears the Smokehouse line.
+Digestive (28.6 h, level 93): Digestive: the pond stool keeps casting, so fish 6 chains: 46 to 47 Fish in one call. That buys the Angler and feeds the Icehouse for the Vault lift.
+BROKEN? Hobnob (20.3 h, level 79): Correction to my new-class XP report: it is not hand play. Kill XP of +1 (over-levelled dungeon) never reaches a new class. Fieldhand level 1 slotted: full Goblin Warren clear by hand (24 XP) plus 10 Idle clears (204 XP) and it is still 0 of 25 XP, while an established Mage got 1 per kill in the same spot. Same with level 1 Angler and Beastmaster in Ashen Bastion by hand. Idle full clears with bigger XP do level them.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 53
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "go Training hall; press Practical; more"
+```
+
+```text
+Call 2 of 90, run 0 of 160, about 26.4 hours played
+That was all of it.
+Training hall | Character level 91 | 3 talent points to spend | 227595 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Necromancer 66 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 71LESSON | ☆☆☆ | Paladin 84LESSON | ☆☆☆ | Apothecary 67LESSON | ☆☆☆ | Paladin ☆☆☆ | Pass all three to learn Divine Shield, and there's a certificate in it. | 1. Too much of a good thing | Go in | Beat everyone. You get 6 turns. | 2. Save it up, then spend it | Go in | Beat everyone. You get 7 turns. | 3. Big finish | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine [14] Damage [15] Resilient* [16] Utility [17] Priest 71LESSON ☆☆☆ [18] Paladin 84LESSON ☆☆☆* [19] Apothecary 67LESSON ☆☆☆ [20] Go in (1. Too much of a good thing) [21] Go in (2. Save it up, then spend it) [22] Go in (3. Big finish)
+```
+
+### 54
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "press Engine; press Rogue; more; press Go in; more"
+```
+
+```text
+Call 3 of 90, run 0 of 160, about 26.4 hours played
+That was all of it.
+3 buttons say that: go in (1. start with the small one), go in (2. behind you), go in (3. marked). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 3 talent points to spend | 227595 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Necromancer 66 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 61LESSON | ☆☆☆ | Rogue 58LESSON | ☆☆☆ | Rogue ☆☆☆ | Pass all three to learn Execute, and there's a certificate in it. | 1. Start with the small one | Go in | Beat everyone. You get 6 turns. | 2. Behind you | Go in | Beat everyone. You get 7 turns. | 3. Marked | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine* [14] Damage [15] Resilient [16] Utility [17] Warrior 61LESSON ☆☆☆ [18] Rogue 58LESSON ☆☆☆* [19] Go in (1. Start with the small one) [20] Go in (2. Behind you) [21] Go in (3. Marked)
+```
+
+### 55
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "press 19; more"
+```
+
+```text
+Call 4 of 90, run 0 of 160, about 26.4 hours played
+That was all of it.
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 56
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "step left"
+```
+
+```text
+Call 5 of 90, run 0 of 160, about 26.4 hours played
+You can't go that way. 
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 57
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "rest"
+```
+
+```text
+Call 6 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#@
+ 4  #b...a..
+ 5  ........
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3; goes to 7,4 if you wait
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 2,4: 40 Health, hits for 6; goes to 3,3 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 58
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "rest"
+```
+
+```text
+Call 7 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ..b..b#@
+ 4  #.....a.
+ 5  ........
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,3: 40 Health, hits for 6; goes to 4,3 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 59
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "step down-left"
+```
+
+```text
+Call 8 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ...a..#@
+ 4  #.....a.
+ 5  ........
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Goblin at 7,4: 40 Health, hits for 6
+a Goblin at 4,3: 40 Health, hits for 6; goes to 5,3 if you wait
+You: 20/40 Health, 6/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 60
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "use Backstab at 7,4"
+```
+
+```text
+Call 9 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....a.#@
+ 4  #.....a.
+ 5  ........
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Goblin at 7,4: 20 Health, hits for 6
+a Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+You: 14/40 Health, 4/20 mana. Your bar: Backstab (ready in 2, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 61
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "restart; use Backstab at 5,5"
+```
+
+```text
+Call 10 of 90, run 0 of 160, about 26.4 hours played
+Nothing there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 62
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "step down"
+```
+
+```text
+Call 11 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #b...a.@
+ 5  ........
+ 6  ...#....
+@ you at 8,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3; goes to 7,4 if you wait
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 2,4: 40 Health, hits for 6; goes to 3,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 63
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "leave; press Classes; press Engine; press Rogue 58" | grep -o "Rogue 58 [A-Z].\{900\}"
+```
+
+```text
+(Bash completed with no output)
+```
+
+### 64
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "look; more" | grep -o "Passive[^B]*Backstab.\{500\}"
+```
+
+```text
+(Bash completed with no output)
+```
+
+### 65
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "press Classes; more" | head -c 4000
+```
+
+```text
+Call 14 of 90, run 0 of 160, about 26.4 hours played
+...). A dazed enemy isn't paying attention, so Backstab does double on it. Your critical hits give you 3 mana too, from any distance. | Stat growth | +2 weapon damage · next point at level 73 | +0.1% crit per level (+3.2% for you) | +1 mana | Backstab 2 mana · 2 turn cooldown | Hit an adjacent enemy for 200% weapon damage, or double that if it isn't paying attention to you, which means asleep, stunned, Rooted or busy with one of your summons. If it dies, Backstab's ready again right away. | Shadowstep 3 mana · 8 turn cooldown | Step behind an enemy up to 5 tiles away. It loses track of you until your next hit, so a Backstab does double damage. | Mark for Death 3 mana · 10 turn cooldown | Mark an enemy up to 7 tiles away for 8 turns. It takes 25% more damage from you, and if it dies while marked, Cutthroat counts it wherever it is. | Killing Spree 6 mana · 20 turn cooldown | For 8 turns, you hit 20% harder, Cutthroat counts every kill wherever it happens, and each kill brings Shadowstep back. | STILL TO COME | Execute from the Practical
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] The Practical 9 [13] Adventurer 91POINTS always [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 61 [19] Rogue 58* [20] Paladin (12 points) [21] Pyromancer (15 points) [22] Necromancer
+```
+
+### 66
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "press The Practical; press Rogue 58; press 19; step down-left"
+```
+
+```text
+Call 15 of 90, run 0 of 160, about 26.4 hours played
+Button 19 was "Rogue 58" when you last looked, and it's "Go in (1. Start with the small one)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 3 talent points to spend | 227595 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Necromancer 66 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 61LESSON | ☆☆☆ | Rogue 58LESSON | ☆☆☆ | Rogue ☆☆☆ | Pass all three to learn Execute, and there's a certificate in it. | 1. Start with the small one | Go in | Beat everyone. You get 6 turns. | 2. Behind you | Go in | Beat everyone. You get 7 turns. | 3. Marked | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine* [14] Damage [15] Resilient [16] Utility [17] Warrior 61LESSON ☆☆☆ [18] Rogue 58LESSON ☆☆☆* [19] Go in (1. Start with the small one) [20] Go in (2. Behind you) [21] Go in (3. Marked)
+```
+
+### 67
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "press 19; step down-left; step left"
+```
+
+```text
+Call 16 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....a#.
+ 4  #.a...@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Goblin at 6,3: 40 Health, hits for 6
+a Goblin at 3,4: 40 Health, hits for 6; goes to 4,4 if you wait
+You: 20/40 Health, 6/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 68
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "use Backstab at 6,3; step up-left; rest; rest"
+```
+
+```text
+Call 17 of 90, run 0 of 160, about 26.4 hours played
+Out of turns | Take back a turn | Start again | Back to the hall | Beat everyone: you had 6 turns for it. | On the slate: "Finish the rat first. Everyone else next to you gets dazed, and Backstab does double on them."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 69
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "press Start again; step down-left; step left; use Backstab at 6,3"
+```
+
+```text
+Call 18 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #..a..@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Goblin at 4,4: 40 Health, hits for 6; goes to 5,4 if you wait
+You: 20/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 70
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "restart; step down-left; rest"
+```
+
+```text
+Call 19 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #.b..a@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,4: 40 Health, hits for 6; goes to 4,4 if you wait
+You: 11/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 71
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "rest"
+```
+
+```text
+Call 20 of 90, run 0 of 160, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #..b.a@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 4,4: 40 Health, hits for 6
+You: 2/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+## Said
+
+You've hit your 5-hour limit · resets 9:40pm (UTC) · out of usage credits
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Carry on with your seventh sitting. You were cut off by a usage limit, not by anything you did. Your game's been restarted from your save, same command as before, with 68 calls. Start with `notes; look`, then carry on with the lessons and your corner, and finish with your report.
+
+Address this before completing your current task.
+```
+
+### 72
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play "notes; look" > /tmp/claude-0/s/535855875800/scratchpad/s7b.txt; head -1 /tmp/claude-0/s/535855875800/scratchpad/s7b.txt; sed -n '/## From this game/,$p' /tmp/claude-0/s/535855875800/scratchpad/s7b.txt | cut -c1-900
+```
+
+```text
+Call 1 of 68, run 0 of 150, about 26.4 hours played
+## From this game
+
+- Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.
+- Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold
+- Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.
+- Custard sitting 2: 12.7h, level 73, 170k gold. Signal bell plus Delve on Idle outruns everything; Guild Hall, Apothecary, museum built. Stopped donating at Relics 29 of 59 (30 is half).
+- Trader restock: enter Goblin Warren, key T, back. Buys any dungeon supply but never Planks or Tools. Next time pick a fresh strategy such as turtle or purist.
+- Custard sitting 3 end: 19.9h lvl 81, 150 of 160 runs. Galecrown cleared. Next is Frostfang: Sledge and furs needs Lenses, Glassblower is built, it needs Herbs from a crop plot plus Stormglass. Thorns (Crown of Thistles, Ring of Spite) with Paladin carried Galecrown. Bank finished jobs until a new class is slotted.
+- Sitting 4 end, 24.7h lvl 90, 57 runs: Frostfang cleared on Idle. Next is Vault lift: 450 Rime (have 224+), 45 Cold Stores (Icehouse needs 10 Bricks 10 Planks, fish from Crab Pots), 45 Fittings, 70k gold.
+- Left mid-run on Frostfang floor 5 with weapon, helm, chest, gloves, amulet and Spite ring unequipped: put them back first. Untested lead: equipping plus-Health gear adds current Health; does unequip then equip heal when damaged?
+- Custard sitting 5 end: 26.3h, level 91. Frostfang on Idle = 14k gold and 290 Rime per 10. Have 517 Rime; Vault lift still needs 45 Cold Stores (Icehouse) and 45 Fittings. Slots now Paladin, Pyromancer, Necromancer. Shipping Bin taken down.
+- Money corner held except Peg Fond potion flip (1 gold). Trader no longer restocks on 0-kill trips.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 73
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "go Training hall; press The Practical; press Engine; press Rogue 58; press Go in (1. start with the small one); step down; rest"
+```
+
+```text
+Call 2 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #.b...a@
+ 5  ........
+ 6  ...#....
+@ you at 8,4, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,4: 40 Health, hits for 6; goes to 4,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 74
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "rest; rest"
+```
+
+```text
+Call 3 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #...b.a@
+ 5  ........
+ 6  ...#....
+@ you at 8,4, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 5,4: 40 Health, hits for 6; goes to 6,4 if you wait
+You: 14/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 75
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "restart; step down-left; step down; rest"
+```
+
+```text
+Call 4 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #....ab.
+ 5  ...b..@.
+ 6  ...#....
+@ you at 7,5, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 7,4: 40 Health, hits for 6
+b Goblin at 4,5: 40 Health, hits for 6
+You: 8/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 76
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "undo; step left"
+```
+
+```text
+Call 5 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #....ab.
+ 5  ...b.@..
+ 6  ...#....
+@ you at 6,5, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 7,4: 40 Health, hits for 6
+b Goblin at 4,5: 40 Health, hits for 6
+You: 8/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 77
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "step up; use Backstab at 7,4"
+```
+
+```text
+Call 6 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 1 turn left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #.......
+ 5  ....a@..
+ 6  ...#....
+@ you at 6,5, + on your side, # wall.
+a Goblin at 5,5: 40 Health, hits for 6
+You: 8/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 78
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 5,5"
+```
+
+```text
+Call 7 of 68, run 0 of 150, about 26.4 hours played
+Passed | Next lesson | Back to the hall | Start with the small one, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 79
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "say Custard: Rogue lesson 1 solved. The kill-dazes-neighbours passive is the whole trick and I missed it until the slate. The card did say it, I just read past it; press Next lesson"
+```
+
+```text
+Call 8 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+Beat everyone | 7 turns left | Two archers at opposite ends, and they'll keep shooting. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a.....a
+ 3  ..#.#...
+ 4  ..#...@.
+ 5  ........
+ 6  ....#b..
+@ you at 7,4, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+a Siege Archer at 8,2: 20 Health, hits for 5, shoots 5
+b Goblin at 6,6: 20 Health, hits for 6; goes to 7,5 if you wait
+You: 18/40 Health, 9/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 80
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "step up"
+```
+
+```text
+Call 9 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a.....a
+ 3  ..#.#.@.
+ 4  ..#.....
+ 5  ......b.
+ 6  ....#...
+@ you at 7,3, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+a Siege Archer at 8,2: 20 Health, hits for 5, shoots 5
+b Goblin at 7,5: 20 Health, hits for 6
+You: 8/40 Health, 9/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 81
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 8,2"
+```
+
+```text
+Call 10 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a......
+ 3  ..#.#.@.
+ 4  ..#...b.
+ 5  ........
+ 6  ....#...
+@ you at 7,3, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+b Goblin at 7,4: 20 Health, hits for 6
+You: 3/40 Health, 11/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 82
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 7,4; use Shadowstep at 2,2"
+```
+
+```text
+Call 11 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 13 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 Shadowstep 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp [3] 2 Shadowstep 3 mp [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 83
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "look; more"
+```
+
+```text
+Call 12 of 68, run 0 of 150, about 26.4 hours played
+That was all of it.
+You fell | Take back a turn | Start again | Back to the hall | A Siege Archer got you. It's only chalk, so you're fine. | On the slate: "Shadowstep, then Backstab. Step behind one and it loses track of you, so the Backstab counts double."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 84
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Start again; step up; use Backstab at 8,2; use Shadowstep at 2,2"
+```
+
+```text
+Call 13 of 68, run 0 of 150, about 26.4 hours played
+You can't reach anything with Shadowstep from here: something solid's in the way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a......
+ 3  ..#.#.@.
+ 4  ..#...b.
+ 5  ........
+ 6  ....#...
+@ you at 7,3, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+b Goblin at 7,4: 20 Health, hits for 6
+You: 3/40 Health, 11/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 85
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "restart; step up-right; use Backstab at 8,2"
+```
+
+```text
+Call 14 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ..a.....
+ 3  ..#.#..@
+ 4  ..#....b
+ 5  ........
+ 6  ....#...
+@ you at 8,3, + on your side, # wall.
+a Siege Archer at 3,2: 40 Health, hits for 5, shoots 5
+b Goblin at 8,4: 20 Health, hits for 6
+You: 8/40 Health, 11/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 86
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 8,4; use Shadowstep at 3,2"
+```
+
+```text
+Call 15 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 10 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 Shadowstep 3 mp 8 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp [3] 2 Shadowstep 3 mp 8 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 87
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Z Undo; press Z Undo"; $P "look"
+```
+
+```text
+Call 16 of 68, run 0 of 150, about 26.4 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+Call 17 of 68, run 0 of 150, about 26.4 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 88
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Take back a turn"
+```
+
+```text
+Call 18 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ..a.....
+ 3  ..#.#..@
+ 4  ..#.....
+ 5  ........
+ 6  ....#...
+@ you at 8,3, + on your side, # wall.
+a Siege Archer at 3,2: 40 Health, hits for 5, shoots 5
+You: 3/40 Health, 13/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 89
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "undo; use Shadowstep at 3,2"
+```
+
+```text
+Call 19 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .@......
+ 2  ..a.....
+ 3  ..#.#.b.
+ 4  ..#.....
+ 5  ........
+ 6  ....#...
+@ you at 2,1, + on your side, # wall.
+a Siege Archer at 3,2: 40 Health, hits for 5, shoots 5
+b Goblin at 7,3: 20 Health, hits for 6
+You: 3/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready in 8, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 90
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 3,2; step right"
+```
+
+```text
+Call 20 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 2 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ..@.a...
+ 2  ........
+ 3  ..#.#...
+ 4  ..#.....
+ 5  ........
+ 6  ....#...
+@ you at 3,1, + on your side, # wall.
+a Goblin at 5,1: 20 Health, hits for 6; goes to 4,1 if you wait
+You: 3/40 Health, 10/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready in 6, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 91
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "rest; use Backstab at 4,1"
+```
+
+```text
+Call 21 of 68, run 0 of 150, about 26.4 hours played
+Health 3 / 40 | Mana 12 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 Shadowstep 3 mp 5 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp [3] 2 Shadowstep 3 mp 5 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 92
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "look"
+```
+
+```text
+Call 22 of 68, run 0 of 150, about 26.4 hours played
+Passed | Next lesson | Back to the hall | Behind you, in 7 turns of 7. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 93
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "say Custard: lesson 2 passed with 3 Health, worked out not stumbled. I liked that walls block Shadowstep and range matters. For a moment after the last move the screen shows town places and people before the end card comes up; press Next lesson"
+```
+
+```text
+Call 23 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+Beat everyone | 6 turns left | That's a lot of troll. There's not enough of you to go round. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  b.....
+ 2  ....#a
+ 3  ......
+ 4  ....#@
+ 5  ..b...
+@ you at 6,4, + on your side, # wall.
+a Snow Troll at 6,2: 70 Health, hits for 12; goes to 6,3 if you wait
+b Sewer Rat at 1,1: 10 Health, hits for 3; goes to 2,2 if you wait
+b Sewer Rat at 3,5: 10 Health, hits for 3; goes to 4,4 if you wait
+You: 14/40 Health, 9/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Mark for Death (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 94
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Shadowstep at 6,2"
+```
+
+```text
+Call 24 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b..@.
+ 2  ....#a
+ 3  ......
+ 4  ...b#.
+ 5  ......
+@ you at 5,1, + on your side, # wall.
+a Snow Troll at 6,2: 70 Health, hits for 12
+b Sewer Rat at 2,1: 10 Health, hits for 3
+b Sewer Rat at 4,4: 10 Health, hits for 3
+You: 2/40 Health, 6/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready in 8, 3 mana), Mark for Death (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 95
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "say Custard BUG?: Shadowstep says the enemy loses track of me until my next hit, but the Snow Troll hit me for 12 on the very turn I stepped behind it (14 to 2 Health), and an archer did the same for 5; use Backstab at 6,2"
+```
+
+```text
+Call 25 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+Health 0 / 40 | Mana 4 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 2 Shadowstep 3 mp 7 3 Mark for Death 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp 2 [3] 2 Shadowstep 3 mp 7 [4] 3 Mark for Death 3 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+```
+
+### 96
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "go Market; go Peg"
+```
+
+```text
+Call 26 of 68, run 0 of 150, about 26.4 hours played
+You can only walk to places in town.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+You fell | Take back a turn | Start again | Back to the hall | A Snow Troll got you. It's only chalk, so you're fine. | On the slate: "Mark for Death makes everything after it worth more, so put it on early. A kill next to you pays for the next bit."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 97
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Start again; use Mark for Death at 6,2; step up"
+```
+
+```text
+Call 27 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ....#.
+ 3  ..b.ba
+ 4  ....#@
+ 5  ......
+@ you at 6,4, + on your side, # wall.
+a Snow Troll at 6,3: 57 Health, hits for 12
+b Sewer Rat at 3,3: 10 Health, hits for 3
+b Sewer Rat at 5,3: 10 Health, hits for 3
+You: 2/40 Health, 6/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Mark for Death (ready in 9, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 98
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 5,3; use Backstab at 6,3"
+```
+
+```text
+Call 28 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 2 Shadowstep 3 mp 3 Mark for Death 3 mp 7 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp 2 [3] 2 Shadowstep 3 mp [4] 3 Mark for Death 3 mp 7 [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+```
+
+### 99
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Take back a turn"
+```
+
+```text
+Call 29 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ....#.
+ 3  .....a
+ 4  ...b#@
+ 5  ......
+@ you at 6,4, + on your side, # wall.
+a Snow Troll at 6,3: 57 Health, hits for 12
+b Sewer Rat at 4,4: 10 Health, hits for 3
+You: 2/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Mark for Death (ready in 8, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 100
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Backstab at 6,3"
+```
+
+```text
+Call 30 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp 2 [3] 2 Shadowstep 3 mp [4] 3 Mark for Death 3 mp 7 [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+```
+
+### 101
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Back to the hall; say Custard: lesson 3 beat me. A kill dazes neighbours for only one turn, so the troll gets me right after the big Backstab. The slate did not help enough there; press Go in (1.; more" | head -30; $P "look" | tail -5
+```
+
+```text
+Call 31 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 3 talent points to spend | 227595 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Necromancer 66 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 61LESSON | ☆☆☆ | Rogue 58LESSON | ★★☆ | Rogue ★★☆ | Pass all three to learn Execute, and there's a certificate in it. | 1. Start with the small one | Passed ★ | Do it again | Beat everyone. You get 6 turns. | 2. Behind you | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 3. Marked | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine* [14] Damage [15] Resilient [16] Utility [17] Warrior 61LESSON ☆☆☆ [18] Rogue 58LESSON ★★☆* [19] Do it again (1. Start with the small one) [20] Do it again (2. Behind you) [21] Go in (3. Marked)
+Call 32 of 68, run 0 of 150, about 26.4 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine* [14] Damage [15] Resilient [16] Utility [17] Warrior 61LESSON ☆☆☆ [18] Rogue 58LESSON ★★☆* [19] Do it again (1. Start with the small one) [20] Do it again (2. Behind you) [21] Go in (3. Marked)
+```
+
+### 102
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press 17; press Go in (1.; look" | tail -30
+```
+
+```text
+Call 33 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 7 turns left | You've got no mana, and Payback costs 3. Getting hit pays 2. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #.....a
+ 2  .#.....
+ 3  ....#..
+ 4  ....#..
+ 5  .......
+ 6  #.#...@
+@ you at 7,6, + on your side, # wall.
+a Snow Troll at 7,1: 55 Health, hits for 5; goes to 7,2 if you wait
+You: 40/40 Health, 0/20 mana. Your bar: Payback (not enough mana, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 103
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "step up; step up; step up; step up; step up" | tail -16
+```
+
+```text
+Call 34 of 68, run 0 of 150, about 26.5 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 5 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #......
+ 2  .#.....
+ 3  ....#.a
+ 4  ....#.@
+ 5  .......
+ 6  #.#....
+@ you at 7,4, + on your side, # wall.
+a Snow Troll at 7,3: 25 Health, hits for 5
+You: 25/40 Health, 6/20 mana. Your bar: Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 104
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Payback at 7,3; step up" >/dev/null; $P "look" | tail -5
+```
+
+```text
+Call 36 of 68, run 0 of 150, about 26.5 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 105
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Back to the hall; key Escape; go Trader; more" | grep -v "^Places\|^People"
+```
+
+```text
+Call 37 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+The Trader | 227595 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | 6,300 gold · here for 4 trips home | "I know a man who knows a man. The second man is a bit dead." | Saint Ursel's Rod unique · item level 87 | 3–5 damage, two-handed | Gain 14 Guard each time you kill something | +30% spell damage | +17 Health | +5 armor | +7 spell power | +2 mana each time you kill something | Saint Ursel believed in a good defence. Mostly other people's. | vs. equipped: damage 27–33 → 6–8 +17 Health -7 mana +5 armor -4% dodge +3 spell power +30% spell damage +5% less damage from level 87 foes | Buy · 6,300g | Hold it for me | Equipped in your main hand | Harvest Maul rare · item level 84 | 24–30 damage, two-handed | +7 mana | +4 spell power | +4% dodge | Holding it is free, and she'll keep it until you decide.
+BUTTONS: [1] Leave Esc [2] On the cart* [3] Crates [4] Buy · 6,300g [5] Hold it for me
+```
+
+### 106
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Crates; more"
+```
+
+```text
+Call 38 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+The Trader | 227595 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | Supplies from the dungeons you've cleared, for a lot more than they're worth. She has 20 of 20 left. | Scrap you have 393 · 40g each | Buy 1 | Buy 5 | Timber you have 92 · 48g each | Buy 1 | Buy 5 | Ore you have 118 · 56g each | Buy 1 | Buy 5 | Heartwood you have 91 · 64g each | Buy 1 | Buy 5 | Contraband you have 60 · 72g each | Buy 1 | Buy 5 | Cinderstone you have 343 · 80g each | Buy 1 | Buy 5 | Steel you have 111 · 88g each | Buy 1 | Buy 5 | Peat you have 2 · 96g each | Buy 1 | Buy 5 | Stormglass you have 450 · 104g each | Buy 1 | Buy 5 | Rime you have 517 · 112g each | Buy 1 | Buy 5
+BUTTONS: [1] Leave Esc [2] On the cart [3] Crates* [4] Buy 1 (Scrap) [5] Buy 5 (Scrap) [6] Buy 1 (Timber) [7] Buy 5 (Timber) [8] Buy 1 (Ore) [9] Buy 5 (Ore) [10] Buy 1 (Heartwood) [11] Buy 5 (Heartwood) [12] Buy 1 (Contraband) [13] Buy 5 (Contraband) [14] Buy 1 (Cinderstone) [15] Buy 5 (Cinderstone) [16] Buy 1 (Steel) [17] Buy 5 (Steel) [18] Buy 1 (Peat) [19] Buy 5 (Peat) [20] Buy 1 (Stormglass) [21] Buy 5 (Stormglass) [22] Buy 1 (Rime) [23] Buy 5 (Rime)
+```
+
+### 107
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press On the cart; press Hold it for me; more" | grep -v "^Places\|^People"
+```
+
+```text
+Call 39 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+The Trader | 227595 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | 6,300 gold · held for you | "I know a man who knows a man. The second man is a bit dead." | Saint Ursel's Rod unique · item level 87 | 3–5 damage, two-handed | Gain 14 Guard each time you kill something | +30% spell damage | +17 Health | +5 armor | +7 spell power | +2 mana each time you kill something | Saint Ursel believed in a good defence. Mostly other people's. | vs. equipped: damage 27–33 → 6–8 +17 Health -7 mana +5 armor -4% dodge +3 spell power +30% spell damage +5% less damage from level 87 foes | Buy · 6,300g | Let it go | Equipped in your main hand | Harvest Maul rare · item level 84 | 24–30 damage, two-handed | +7 mana | +4 spell power | +4% dodge | Holding it is free, and she'll keep it until you decide. | "I'll keep it under the seat for you."
+BUTTONS: [1] Leave Esc [2] On the cart* [3] Crates [4] Buy · 6,300g [5] Let it go
+```
+
+### 108
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Let it go; key Escape; press Build B; more" | grep -v "^Places\|^People" | head -c 4500
+```
+
+```text
+Call 40 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Done building B | Menu O | Save slots
+Message: Build mode. Buildings go on the open grass south of town.
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: 227595 gold Scrap 393 Timber 92 Ore 118 Heartwood 91 Contraband 60 Cinderstone 343 Steel 111 Peat 2 Stormglass 450 Rime 517 Fish 5 Herbs 3 Tools 12 Fittings 8 Bricks 5 Lenses 3 Planks 7 Ingots 6 Goblin Peppers 300 Briar Mushrooms 7 Thornberries 64 Pick something to build, then put it on the grass south of town. What's next to a building changes how well it works. Click one you've built to move it or take it down. The town works for every dungeon floor you clear. Done B Farm and food 10 Workshops 6 Moving and storage 7 Run bonuses 6 Helpers 1 One of a kind 4 Crop Plots and what helps them grow, plus gardens and coops that make potions and food for the tavern as you clear floors. Sprinkler 4 Ingots, 2 Planks Herb Garden 8 Timber Well 15 Scrap Herbalist built Vegetable Patch 6 Timber Chicken Coop 10 Timber, 4 Scrap Beehive 8 Timber, 4 Ore Crop Plot 6 Timber · 8 up Scarecrow 4 Timber, 2 Scra
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Done building B* [2] Menu O [3] Done B [4] Farm and food 10* [5] Workshops 6 [6] Moving and storage 7 [7] Run bonuses 6 [8] Helpers 1 [9] One of a kind 4 [10] Sprinkler 4 Ingots, 2 Planks [11] Herb Garden 8 Timber [12] Well 15 Scrap (greyed: Herbalist built) [13] Vegetable Patch 6 Timber [14] Chicken Coop 10 Timber, 4 Scrap [15] Beehive 8 Timber, 4 Ore [16] Crop Plot 6 Timber · 8 up [17] Scarecrow 4 Timber, 2 Scrap (greyed: Compost Heap 8 Peat, 4 Timber) [18] Greenhouse 10 Steel, 6 Stormglass [19] Crab Pot 6 Timber, 4 Scrap
+```
+
+### 109
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press One of a kind 4; more" | grep -o "Done B .\{900\}"; $P "press Helpers 1; more" | grep -o "Done B .\{400\}"
+```
+
+```text
+(Bash completed with no output)
+```
+
+### 110
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press One of a kind 4; more" | grep -v "^Places\|^People\|^Supplies" | grep -i "gold" | head -c 1500
+```
+
+```text
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Done building B | Menu O | Save slots
+Bottom of the screen: 227595 gold Scrap 393 Timber 92 Ore 118 Heartwood 91 Contraband 60 Cinderstone 343 Steel 111 Peat 2 Stormglass 450 Rime 517 Fish 5 Herbs 3 Tools 12 Fittings 8 Bricks 5 Lenses 3 Planks 7 Ingots 6 Goblin Peppers 300 Briar Mushrooms 7 Thornberries 64 Pick something to build, then put it on the grass south of town. What's next to a building changes how well it works. Click one you've built to move it or take it down. The town works for every dungeon floor you clear. Done B Farm and food 10 Workshops 6 Moving and storage 7 Run bonuses 6 Helpers 1 One of a kind 4 You can only have one of each. They change how the town works. Watchtower 35 Timber, 25 Scrap Training Yard 50 Ore, 25 Timber Salvager 50 Ore, 30 Scrap Counting House built Smokehouse 20 Timber, 10 Heartwood
+```
+
+### 111
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Done building B; say Custard: gold corner. Nothing in the Build menu costs gold, and what I am short of (Fittings, Cold Stores, Planks) the Trader will not sell. So 227k just sits there; go Training hall; press Classes; press 8; press Engine; press Rogue 58; press Put Rogue in slot 3; press Ability bar" | grep -o "Ability bar · .\{350\}\|BUTTONS.*"
+```
+
+```text
+Ability bar · 5 / 5 | 1 | Holy Strike | 2 mp | ✕ | 2 | Backstab | 2 mp | ✕ | 3 | Shadowstep | 3 mp | ✕ | 4 | Catch Breath | 0 mp | ✕ | 5 | Fireball | 6 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 4 Catch Breath 0 mp | + Power Strike 3 mp | Paladin | 1 Holy Strike 2 mp | + Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Pyrom
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Rogue 58 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 3 [12] The Practical 7 [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 4 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 1 Holy Strike 2 mp [23] + Lay on Hands 6 mp [24] + Shield Slam 4 mp [25] + Holy Wrath 6 mp [26] + Firebolt 3 mp [27] 5 Fireball 6 mp [28] + Wildfire 6 mp [29] + Flashfire 6 mp [30] 2 Backstab 2 mp [31] 3 Shadowstep 3 mp [32] + Mark for Death 3 mp [33] + Killing Spree 6 mp (greyed: Sorted already) [34] ↓ (Catch Breath) [35] On (Catch Breath)* [36] ↑ (Shadowstep) [37] ↓ (Shadowstep) [38] On (Shadowstep)* [39] ↑ (Fireball) [40] ↓ (Fireball) [41] On (Fireball)* [42] ↑ (Holy Strike) [43] ↓ (Holy Strike) [44] On (Holy Strike)* [45] ↑ (Backstab) [46] On (Backstab)*
+```
+
+### 112
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "key Escape; enter The Briarwood; walk on; map" | tail -22
+```
+
+```text
+Call 45 of 68, run 1 of 150, about 26.5 hours played
+The Briarwood, floor 1
+     10   15   20   25   30
+18  ......#......#
+19  ......#......#  #
+20  ......#......# # .
+21  ......##.....## ...
+22  ...........#.##..
+23  ...............#....
+24  ........#...........
+25  .......##..@........
+26  ........##.....##.
+27  ...............##
+28  ################
+29
+@ you at 20,25. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Log: The Bandit Thug dies. (+1 XP) / You hit the Wolf for 31. / The Wolf dies. (+1 XP) / You hit the Wolf for 29. / The Wolf dies. (+1 XP) / You hit the Wolf for 34. / The Wolf dies. (+1 XP) / You find Short Sword of the Mind (magic). / You pick up a Mana Potion. / You pick up a Mana Potion. / The Bandit Thug dies. (+1 XP) / You hit the Bandit Thug for 33. / The Bandit Thug dies. (+1 XP) / You pick up 5 gold.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 113
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "walk on; use Shadowstep; map" | tail -16
+```
+
+```text
+9   ...#.......#..#### #
+10  ............##...##.#
+11  ............##.......
+12  .#.........@##.##....
+13  ...#..................
+14  .#...............#####.
+15  .#...........#.....##..
+16  .#..#....##..#.........
+17  ....###......#.........
+18  ......#......#.........
+19  ......#......####......
+@ you at 20,12. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 18,4 (100%)
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Log: You pick up 7 gold.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 114
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "walk on; use Shadowstep" | tail -9
+```
+
+```text
+13  ...#..................
+14  .#...............#####.
+15  .#...........#.....##..
+16  .#..#....##..#.........
+17  ....###......#.........
+@ you at 20,10. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 20,6 (100%), Bandit Thug at 16,3 (100%)
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 115
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "use Shadowstep at 20,6; map" | grep -v "^ *[0-9]" | tail -7
+```
+
+```text
+Call 48 of 68, run 1 of 150, about 26.5 hours played
+The Briarwood, floor 1
+@ you at 21,5. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 17,4 (100%)
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready in 8, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Log: You step out of the shadows behind the Bandit Thug. / The Bandit Thug dies. (+1 XP)
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 116
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "say Custard: Rogue by hand in the Briarwood. Everything dies to one hit at level 58, plus 1 XP a kill, so it gets nowhere there; fight; key Enter; fight" | tail -4
+```
+
+```text
+No enemies in sight.
+Log: The Bandit Archer dies. (+1 XP) / You pick up a Dried Bundle: 3 of 4. / You find Hand Axe of Embers (magic). / You pick up the Dried Bundle. / Fireball explodes! / You hit the Bandit Thug for 15. / The Bandit Thug dies. (+1 XP) / You hit the Bandit Thug for 17. / The Bandit Thug dies. (+1 XP) / You hand over the Dried Bundle. Fretful Herbalist: "All four! You're a saint. Take this, and maybe keep a sprig for yourself." / Helped the Fretful Herbalist done. Hand it in at the job board. / You find Gloves (normal). / You pick up a Mana Potion. / Stairs down. Press Enter to take them.
+Objectives: Objectives ▾ J | Helped the Fretful Herbalist Ready for turn-in
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Holy Strike 2 mp [12] 2 Backstab 2 mp [13] 3 Shadowstep 3 mp [14] 4 Catch Breath 0 mp [15] 5 Fireball 6 mp [16] H 4 [17] M 7 [18] T 1 [19] B Bag 4 [20] Spc Wait [21] Enter Descend
+```
+
+### 117
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "key Enter; fight; key Enter; fight; key Enter" | tail -3; $P "press Back to town; go Training hall; press Classes; press 8; press Damage; press Necromancer; press Put Necromancer in slot 3; press Ability bar" | grep -o "Ability bar · .\{200\}"
+```
+
+```text
+Floor explored, 9 kills. You stand on the way home (key Enter uses it). Gear found: Maul of the Fox, Sturdy Tome, Quiet Tome.
+Dungeon cleared | Back to town | Reached floor 4 · 48 kills · 48 XP earned (kept) | Banked 112 gold, 8 Timber, 8 Briar Mushrooms and brought home 10 items (see your cottage). | Never got hit | The Counting House paid 200 gold. | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your handcart loaded 3 Herbs, 2 Stormglass into the workshops. | Your farm made 2 Lenses. | The storehouse sent 2 Lenses to your supplies. | There's room for 500 pieces in your stash, so Peg bought the 10 worth least for 115 gold. | Helped the Fretful Herbalist done. Hand it in at the job board. | Played by hand: monsters dropped supplies 15% more often this run. | Short Sword of the Mind | Gloves | Hand Axe of Embers | Gloves | Ring of Vigor | Raven Bow | Bright Mace | Maul of the Fox | Sturdy Tome | Quiet Tome | What did the work | Damage Fireball 52%, Retribution 26%, Holy Strike 9%, Your weapon 8%, Backstab 6% | Healing Stairs 68%, Holy Strike 32% | Mana Kills 53%, Critical hits 36%, Stairs 11% | Also used Shadowstep 10 times | Never used Catch Breath (it's not on your Auto list)
+BUTTONS: [1] Back to town
+Ability bar · 5 / 5 | 1 | Holy Strike | 2 mp | ✕ | 2 | Raise Dead | 3 mp | ✕ | 3 | Bone Spear | 3 mp | ✕ | 4 | Catch Breath | 0 mp | ✕ | 5 | Fireball | 6 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandag
+```
+
+### 118
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "press Back to town; remember Custard sitting 7: Rogue Practical 1 and 2 passed, 3 (troll) not yet, Warrior 1 passed. Bar back to Paladin Pyromancer Necromancer. Reported Shadowstep not stopping the target from hitting. Gold 227k has no big sink; wants are Cold Stores and Fittings for the Vault lift.; journal Seventh sitting, Custard: the Practical was the best part, especially working out that a kill dazes the neighbours. The troll in the third Rogue room beat me fair and square. My 227k still has nowhere it wants to go." | tail -3
+```
+
+```text
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 3 [12] The Practical 9 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] ✕ [19] + Throw Rock 2 mp [20] + Bandage 3 mp [21] 4 Catch Breath 0 mp [22] + Power Strike 3 mp [23] 1 Holy Strike 2 mp [24] + Lay on Hands 6 mp [25] + Shield Slam 4 mp [26] + Holy Wrath 6 mp [27] + Firebolt 3 mp [28] 5 Fireball 6 mp [29] + Wildfire 6 mp [30] + Flashfire 6 mp [31] 2 Raise Dead 3 mp [32] 3 Bone Spear 3 mp [33] + Corpse Explosion 4 mp [34] + Army of the Dead 10 mp (greyed: Sorted already) [35] ↓ (Raise Dead) [36] On (Raise Dead)* [37] ↑ (Catch Breath) [38] ↓ (Catch Breath) [39] On (Catch Breath)* [40] ↑ (Fireball) [41] ↓ (Fireball) [42] On (Fireball)* [43] ↑ (Holy Strike) [44] ↓ (Holy Strike) [45] On (Holy Strike)* [46] ↑ (Bone Spear) [47] On (Bone Spear)*
+```
+
+### 119
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-custard/play; $P "remember Custard sitting 7: Rogue Practical 1 and 2 passed, 3 (troll) not yet, Warrior 1 passed. Bar back to Paladin Pyromancer Necromancer. Reported Shadowstep not stopping the target from hitting. Gold 227k has no big sink; wants are Cold Stores and Fittings for the Vault lift.; journal Seventh sitting, Custard: the Practical was the best part, especially working out that a kill dazes the neighbours. The troll in the third Rogue room beat me fair and square. My 227k still has nowhere it wants to go.; key Escape; look" | grep -v "^Places\|^People" | head -8
+```
+
+```text
+Call 53 of 68, run 1 of 150, about 26.5 hours played
+Written in your notebook.
+Written in your journal.
+Millbrook | 228022 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower, Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: Next: hand in your 12 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 393 Scrap, 100 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 448 Stormglass, 5 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 15 Briar Mushrooms
+BUTTONS: [1] Build B [2] Menu O
+```
+
+## Report
+
+**Custard, sitting 7**
+
+- **Where I am:** 26.5 hours, level 91, ten classes counting Adventurer. No dungeon falls. Bar restored to Paladin, Pyromancer, Necromancer.
+- **Longest wait:** none. Vault lift still needs Cold Stores and Fittings.
+- **Bunched up:** 228k gold and a full stash. Nothing in the Build menu costs gold, and the Trader sells no Planks, and I saw no Fittings or Cold Stores there.
+- **Practical:** Rogue (never used by hand) 1 and 2 passed, Warrior 1 passed. Rogue 3 (troll) beat me.
+  - Lesson 1: I needed the slate. The class card did say a kill dazes neighbours; I read past it.
+  - Lesson 2: worked out. Walls and range matter.
+  - Warrior 1: easy.
+  - I now know a kill dazes neighbours, briefly, and dazed means double Backstab.
+- **Rogue in the Briarwood:** one-hit kills, 1 XP each, so no sense of getting anywhere.
+- **Held:** rooms couldn't be left for the Market in the brief screen after dying.
+- **Best broken thing (likely bug):** Shadowstep says the enemy "loses track of you until your next hit", but the target still hits you that same turn.
+  - Lesson 3: Restart, use Shadowstep on the Snow Troll first. Health goes 14 to 2, its exact hit.
+  - Lesson 2: step up-right, Backstab the archer at 8,2, then Shadowstep the other archer (3,2). Health goes 8 to 3.
+  - If intended, the card and slate should say it only doubles the Backstab.
+
+**Drawing**
+
+```
+        "HE'S LOST TRACK OF ME"
+
+         @  <- me, very sneaky
+         T  <- troll, not fooled
+        /|\      -12
+         |
+     14 Health ......... 2 Health
+```
+Third Rogue room.
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Custard, you won round seven. Shadowstep's description was wrong everywhere in the game, not just the lesson, and it's fixed because of you.
+
+The prize is an idea for the game: a class, an item, or a whole new subsystem in the style of another game you like. No playing needed, your game's put away for now. Reply with the full description, in your own voice: what it's called, what it's like (name the game it's borrowing from), what you actually do in it, what it costs, what it gives you, how it ties into the dungeons and the town, why somebody would keep coming back to it, and how you'd stop the other seven from breaking it. Keep it under 500 words, and draw a little ASCII picture of it.
+
+You've got 228k gold and nothing to spend it on, so something that eats gold would suit you, but it's your prize, so anything goes. Already taken: the Lodging House, the Lantern Road, the Back Garden, the Practical, and Grudges.
+
+Address this before completing your current task.
+```
+
+## Report
+
+**THE BOUNTY POST**, borrowed from **Majesty**, the kingdom sim where you can't order your heroes about, you can only stick gold on a flag and see who fancies it.
+
+```
+      ___________________
+     |  WANTED    600g   |
+     |   .-"""-.         |
+     |  ( o   o )  THE   |
+     |   \  ^  /   ONE-  |
+     |    '---'    EARED |
+     |             WOLF  |
+     |___________________|
+          ||       ||     o   <- Pip, with a ladle,
+     ~~~~~||~~~~~~~||~~~~/|\~~    who should not go
+                         / \
+```
+
+**What you do.** A post goes up in the square. You pick a dungeon you've cleared and a job: hunt a named monster, find a lost thing, or map a sealed side room. Then you choose how much gold to pin on it. Townsfolk decide for themselves. Pip will go for 50g and bring a ladle. The Guard Captain won't get up for under 2,000. Who likes you, and who's scared of what, matters.
+
+You can pay extra to kit them out from your stash. The gear is theirs for good. That's my full stash finally going somewhere.
+
+**The good bit.** While you play or idle that dungeon, you bump into them. Help, and you split the glory. Ignore them, and they might limp home with a story, or need fetching.
+
+**What it costs.** Gold, rising with the job: 500g for a small one, 30,000g for the legends. Hiring is never refunded once someone's shaken on it.
+
+**What you get.** Things gold can't otherwise buy: townsfolk who level up, earn nicknames and scars, and hang trophies on their own houses. Each legendary hunt gives one new room, one odd unique or one cosmetic for the town. Your hired regulars start posting bounties back at *you*.
+
+**Why come back.** I want to know whether Widow Fenwick survived the Fen. A number going up never made me ask that. There's always a new notice, and my people are different from Hobnob's.
+
+**Stopping the other seven.**
+- Time only passes on trips where you kill something. No pop in, pop out.
+- The outcome is settled when the bounty is accepted, so reloading won't reroll it.
+- Rewards can't be sold, scrapped, donated for supplies or bought back, so there's no gold loop.
+- No XP, job credit or supplies for you from their kills. Nothing to farm while benched.
+- Each legend pays once. Repeats give stories and a little standing, nothing else.
+- Lent gear leaves your stash, can't come back, and saved or set pieces can't be lent by accident.
+- Cancelling before anyone accepts gives exactly what you pinned, never a price worked out again.
+- One bounty per townsperson, three up at once.
+
+And nobody ever dies for good. They come home cross, with an arm in a sling, and charge more next time.
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```

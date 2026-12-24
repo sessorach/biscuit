@@ -9,3 +9,4 @@
 - Buy 80 Steel pet-house path: idle Ashen Bastion with Warrior, Mage, Paladin. New classes get nothing from +1 XP kills, so level them on big clears.
 - Sitting 6 (21.2 h, level 79): built Switchboard and Ridge horn. Sheep Lane 1-20 all held; horn holds level 20 for 8 Scrap 8 Timber per 10 floors. Next: levels 21-30, Stair irons (short of Bricks), then Galecrown.
 - Ridge: placement is by name (press Honey pot
+- Sitting 7 (21.2 h, level 79): Practical passed Angler 2, Paladin 1, Priest 1. Slots now Beastmaster 63, Apothecary 47, Paladin 70. Next: finish a set of three, Ridge 21-30, Stair irons then Galecrown.

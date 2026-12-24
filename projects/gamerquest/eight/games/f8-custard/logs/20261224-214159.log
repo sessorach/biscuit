@@ -1,0 +1,771 @@
+
+>>> notes; look
+Call 1 of 68, run 0 of 150, about 26.4 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Taming's easier than it was. Anything under half Health will listen, and so will anything one hit of mine would finish. Look for the paw print, then press Tame. My beast holds off for two turns so I can, but only when I'm playing by hand with Tame ready. Auto won't do it for me.
+- Backstab takes two turns to come back, unless it kills something. Give it company: a wolf, another class's attack. Execute on somebody under 40% Health is free if it kills, no mana and no turn.
+- An Esotericist needs somebody else making mana. The blue +2 on a button means it'll give me some back.
+- Auto keeps Guardian Spirit until I'm hurt, so it can stay on the list.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold. When it's full, Peg buys what's worth least, but not anything I took off myself.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+
+## From this game
+
+- Custard the miser (game 2026-12, sitting 1): 1.6 h, level 34, 7126 gold, Thornwick on Idle pays about 550 a run; Waymarkers and Potion belt bought, Forge and Sawmill up, 112 Heartwood.
+- Next: feed Sawmill for 10 Planks, buy Signal bell (30 Heartwood, 1800g), then farm gold
+- Before Sell all, check nothing I just took off is in the pile. New classes add nothing to a full ability bar.
+- Custard sitting 2: 12.7h, level 73, 170k gold. Signal bell plus Delve on Idle outruns everything; Guild Hall, Apothecary, museum built. Stopped donating at Relics 29 of 59 (30 is half).
+- Trader restock: enter Goblin Warren, key T, back. Buys any dungeon supply but never Planks or Tools. Next time pick a fresh strategy such as turtle or purist.
+- Custard sitting 3 end: 19.9h lvl 81, 150 of 160 runs. Galecrown cleared. Next is Frostfang: Sledge and furs needs Lenses, Glassblower is built, it needs Herbs from a crop plot plus Stormglass. Thorns (Crown of Thistles, Ring of Spite) with Paladin carried Galecrown. Bank finished jobs until a new class is slotted.
+- Sitting 4 end, 24.7h lvl 90, 57 runs: Frostfang cleared on Idle. Next is Vault lift: 450 Rime (have 224+), 45 Cold Stores (Icehouse needs 10 Bricks 10 Planks, fish from Crab Pots), 45 Fittings, 70k gold.
+- Left mid-run on Frostfang floor 5 with weapon, helm, chest, gloves, amulet and Spite ring unequipped: put them back first. Untested lead: equipping plus-Health gear adds current Health; does unequip then equip heal when damaged?
+- Custard sitting 5 end: 26.3h, level 91. Frostfang on Idle = 14k gold and 290 Rime per 10. Have 517 Rime; Vault lift still needs 45 Cold Stores (Icehouse) and 45 Fittings. Slots now Paladin, Pyromancer, Necromancer. Shipping Bin taken down.
+- Money corner held except Peg Fond potion flip (1 gold). Trader no longer restocks on 0-kill trips.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: Next: hand in your 11 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Training hall; press The Practical; press Engine; press Rogue 58; press Go in (1. start with the small one); step down; rest
+Call 2 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #.b...a@
+ 5  ........
+ 6  ...#....
+@ you at 8,4, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,4: 40 Health, hits for 6; goes to 4,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; rest
+Call 3 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #...b.a@
+ 5  ........
+ 6  ...#....
+@ you at 8,4, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 5,4: 40 Health, hits for 6; goes to 6,4 if you wait
+You: 14/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step down-left; step down; rest
+Call 4 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #....ab.
+ 5  ...b..@.
+ 6  ...#....
+@ you at 7,5, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 7,4: 40 Health, hits for 6
+b Goblin at 4,5: 40 Health, hits for 6
+You: 8/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> undo; step left
+Call 5 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #....ab.
+ 5  ...b.@..
+ 6  ...#....
+@ you at 6,5, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 7,4: 40 Health, hits for 6
+b Goblin at 4,5: 40 Health, hits for 6
+You: 8/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; use Backstab at 7,4
+Call 6 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 1 turn left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ......#.
+ 4  #.......
+ 5  ....a@..
+ 6  ...#....
+@ you at 6,5, + on your side, # wall.
+a Goblin at 5,5: 40 Health, hits for 6
+You: 8/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 5,5
+Call 7 of 68, run 0 of 150, about 26.4 hours played
+Passed | Next lesson | Back to the hall | Start with the small one, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Custard: Rogue lesson 1 solved. The kill-dazes-neighbours passive is the whole trick and I missed it until the slate. The card did say it, I just read past it; press Next lesson
+Call 8 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+Beat everyone | 7 turns left | Two archers at opposite ends, and they'll keep shooting. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a.....a
+ 3  ..#.#...
+ 4  ..#...@.
+ 5  ........
+ 6  ....#b..
+@ you at 7,4, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+a Siege Archer at 8,2: 20 Health, hits for 5, shoots 5
+b Goblin at 6,6: 20 Health, hits for 6; goes to 7,5 if you wait
+You: 18/40 Health, 9/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up
+Call 9 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a.....a
+ 3  ..#.#.@.
+ 4  ..#.....
+ 5  ......b.
+ 6  ....#...
+@ you at 7,3, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+a Siege Archer at 8,2: 20 Health, hits for 5, shoots 5
+b Goblin at 7,5: 20 Health, hits for 6
+You: 8/40 Health, 9/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 8,2
+Call 10 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a......
+ 3  ..#.#.@.
+ 4  ..#...b.
+ 5  ........
+ 6  ....#...
+@ you at 7,3, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+b Goblin at 7,4: 20 Health, hits for 6
+You: 3/40 Health, 11/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 7,4; use Shadowstep at 2,2
+Call 11 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 13 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 Shadowstep 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp [3] 2 Shadowstep 3 mp [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> look; more
+Call 12 of 68, run 0 of 150, about 26.4 hours played
+That was all of it.
+You fell | Take back a turn | Start again | Back to the hall | A Siege Archer got you. It's only chalk, so you're fine. | On the slate: "Shadowstep, then Backstab. Step behind one and it loses track of you, so the Backstab counts double."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Start again; step up; use Backstab at 8,2; use Shadowstep at 2,2
+Call 13 of 68, run 0 of 150, about 26.4 hours played
+You can't reach anything with Shadowstep from here: something solid's in the way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  .a......
+ 3  ..#.#.@.
+ 4  ..#...b.
+ 5  ........
+ 6  ....#...
+@ you at 7,3, + on your side, # wall.
+a Siege Archer at 2,2: 40 Health, hits for 5, shoots 5
+b Goblin at 7,4: 20 Health, hits for 6
+You: 3/40 Health, 11/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step up-right; use Backstab at 8,2
+Call 14 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ..a.....
+ 3  ..#.#..@
+ 4  ..#....b
+ 5  ........
+ 6  ....#...
+@ you at 8,3, + on your side, # wall.
+a Siege Archer at 3,2: 40 Health, hits for 5, shoots 5
+b Goblin at 8,4: 20 Health, hits for 6
+You: 8/40 Health, 11/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 8,4; use Shadowstep at 3,2
+Call 15 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 10 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 Shadowstep 3 mp 8 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp [3] 2 Shadowstep 3 mp 8 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> press Z Undo; press Z Undo
+Call 16 of 68, run 0 of 150, about 26.4 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> look
+Call 17 of 68, run 0 of 150, about 26.4 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Take back a turn
+Call 18 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ..a.....
+ 3  ..#.#..@
+ 4  ..#.....
+ 5  ........
+ 6  ....#...
+@ you at 8,3, + on your side, # wall.
+a Siege Archer at 3,2: 40 Health, hits for 5, shoots 5
+You: 3/40 Health, 13/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> undo; use Shadowstep at 3,2
+Call 19 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .@......
+ 2  ..a.....
+ 3  ..#.#.b.
+ 4  ..#.....
+ 5  ........
+ 6  ....#...
+@ you at 2,1, + on your side, # wall.
+a Siege Archer at 3,2: 40 Health, hits for 5, shoots 5
+b Goblin at 7,3: 20 Health, hits for 6
+You: 3/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready in 8, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 3,2; step right
+Call 20 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 2 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ..@.a...
+ 2  ........
+ 3  ..#.#...
+ 4  ..#.....
+ 5  ........
+ 6  ....#...
+@ you at 3,1, + on your side, # wall.
+a Goblin at 5,1: 20 Health, hits for 6; goes to 4,1 if you wait
+You: 3/40 Health, 10/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready in 6, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; use Backstab at 4,1
+Call 21 of 68, run 0 of 150, about 26.4 hours played
+Health 3 / 40 | Mana 12 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 Shadowstep 3 mp 5 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp [3] 2 Shadowstep 3 mp 5 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> look
+Call 22 of 68, run 0 of 150, about 26.4 hours played
+Passed | Next lesson | Back to the hall | Behind you, in 7 turns of 7. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Custard: lesson 2 passed with 3 Health, worked out not stumbled. I liked that walls block Shadowstep and range matters. For a moment after the last move the screen shows town places and people before the end card comes up; press Next lesson
+Call 23 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+Beat everyone | 6 turns left | That's a lot of troll. There's not enough of you to go round. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  b.....
+ 2  ....#a
+ 3  ......
+ 4  ....#@
+ 5  ..b...
+@ you at 6,4, + on your side, # wall.
+a Snow Troll at 6,2: 70 Health, hits for 12; goes to 6,3 if you wait
+b Sewer Rat at 1,1: 10 Health, hits for 3; goes to 2,2 if you wait
+b Sewer Rat at 3,5: 10 Health, hits for 3; goes to 4,4 if you wait
+You: 14/40 Health, 9/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Mark for Death (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Shadowstep at 6,2
+Call 24 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b..@.
+ 2  ....#a
+ 3  ......
+ 4  ...b#.
+ 5  ......
+@ you at 5,1, + on your side, # wall.
+a Snow Troll at 6,2: 70 Health, hits for 12
+b Sewer Rat at 2,1: 10 Health, hits for 3
+b Sewer Rat at 4,4: 10 Health, hits for 3
+You: 2/40 Health, 6/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready in 8, 3 mana), Mark for Death (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> say Custard BUG?: Shadowstep says the enemy loses track of me until my next hit, but the Snow Troll hit me for 12 on the very turn I stepped behind it (14 to 2 Health), and an archer did the same for 5; use Backstab at 6,2
+Call 25 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+Health 0 / 40 | Mana 4 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 2 Shadowstep 3 mp 7 3 Mark for Death 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp 2 [3] 2 Shadowstep 3 mp 7 [4] 3 Mark for Death 3 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+
+>>> go Market; go Peg
+Call 26 of 68, run 0 of 150, about 26.4 hours played
+You can only walk to places in town.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+You fell | Take back a turn | Start again | Back to the hall | A Snow Troll got you. It's only chalk, so you're fine. | On the slate: "Mark for Death makes everything after it worth more, so put it on early. A kill next to you pays for the next bit."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press Start again; use Mark for Death at 6,2; step up
+Call 27 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ....#.
+ 3  ..b.ba
+ 4  ....#@
+ 5  ......
+@ you at 6,4, + on your side, # wall.
+a Snow Troll at 6,3: 57 Health, hits for 12
+b Sewer Rat at 3,3: 10 Health, hits for 3
+b Sewer Rat at 5,3: 10 Health, hits for 3
+You: 2/40 Health, 6/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Mark for Death (ready in 9, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 5,3; use Backstab at 6,3
+Call 28 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: 1 Backstab 2 mp 2 2 Shadowstep 3 mp 3 Mark for Death 3 mp 7 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp 2 [3] 2 Shadowstep 3 mp [4] 3 Mark for Death 3 mp 7 [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+
+>>> press Take back a turn
+Call 29 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ....#.
+ 3  .....a
+ 4  ...b#@
+ 5  ......
+@ you at 6,4, + on your side, # wall.
+a Snow Troll at 6,3: 57 Health, hits for 12
+b Sewer Rat at 4,4: 10 Health, hits for 3
+You: 2/40 Health, 8/20 mana. Your bar: Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Mark for Death (ready in 8, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Backstab at 6,3
+Call 30 of 68, run 0 of 150, about 26.4 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O [2] 1 Backstab 2 mp 2 [3] 2 Shadowstep 3 mp [4] 3 Mark for Death 3 mp 7 [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+
+>>> press Back to the hall; say Custard: lesson 3 beat me. A kill dazes neighbours for only one turn, so the troll gets me right after the big Backstab. The slate did not help enough there; press Go in (1.; more
+Call 31 of 68, run 0 of 150, about 26.4 hours played
+Noted.
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 91 | 3 talent points to spend | 227595 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Necromancer 66 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 61LESSON | ☆☆☆ | Rogue 58LESSON | ★★☆ | Rogue ★★☆ | Pass all three to learn Execute, and there's a certificate in it. | 1. Start with the small one | Passed ★ | Do it again | Beat everyone. You get 6 turns. | 2. Behind you | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 3. Marked | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine* [14] Damage [15] Resilient [16] Utility [17] Warrior 61LESSON ☆☆☆ [18] Rogue 58LESSON ★★☆* [19] Do it again (1. Start with the small one) [20] Do it again (2. Behind you) [21] Go in (3. Marked)
+
+>>> look
+Call 32 of 68, run 0 of 150, about 26.4 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Engine* [14] Damage [15] Resilient [16] Utility [17] Warrior 61LESSON ☆☆☆ [18] Rogue 58LESSON ★★☆* [19] Do it again (1. Start with the small one) [20] Do it again (2. Behind you) [21] Go in (3. Marked)
+
+>>> press 17; press Go in (1.; look
+Call 33 of 68, run 0 of 150, about 26.4 hours played
+Beat everyone | 7 turns left | You've got no mana, and Payback costs 3. Getting hit pays 2. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #.....a
+ 2  .#.....
+ 3  ....#..
+ 4  ....#..
+ 5  .......
+ 6  #.#...@
+@ you at 7,6, + on your side, # wall.
+a Snow Troll at 7,1: 55 Health, hits for 5; goes to 7,2 if you wait
+You: 40/40 Health, 0/20 mana. Your bar: Payback (not enough mana, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; step up; step up; step up; step up
+Call 34 of 68, run 0 of 150, about 26.5 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 5 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #......
+ 2  .#.....
+ 3  ....#.a
+ 4  ....#.@
+ 5  .......
+ 6  #.#....
+@ you at 7,4, + on your side, # wall.
+a Snow Troll at 7,3: 25 Health, hits for 5
+You: 25/40 Health, 6/20 mana. Your bar: Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Payback at 7,3; step up
+Call 35 of 68, run 0 of 150, about 26.5 hours played
+Passed | Next lesson | Back to the hall | Thick skin, in 7 turns of 7. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> look
+Call 36 of 68, run 0 of 150, about 26.5 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> press Back to the hall; key Escape; go Trader; more
+Call 37 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+The Trader | 227595 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | 6,300 gold · here for 4 trips home | "I know a man who knows a man. The second man is a bit dead." | Saint Ursel's Rod unique · item level 87 | 3–5 damage, two-handed | Gain 14 Guard each time you kill something | +30% spell damage | +17 Health | +5 armor | +7 spell power | +2 mana each time you kill something | Saint Ursel believed in a good defence. Mostly other people's. | vs. equipped: damage 27–33 → 6–8 +17 Health -7 mana +5 armor -4% dodge +3 spell power +30% spell damage +5% less damage from level 87 foes | Buy · 6,300g | Hold it for me | Equipped in your main hand | Harvest Maul rare · item level 84 | 24–30 damage, two-handed | +7 mana | +4 spell power | +4% dodge | Holding it is free, and she'll keep it until you decide.
+BUTTONS: [1] Leave Esc [2] On the cart* [3] Crates [4] Buy · 6,300g [5] Hold it for me
+
+>>> press Crates; more
+Call 38 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+The Trader | 227595 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | Supplies from the dungeons you've cleared, for a lot more than they're worth. She has 20 of 20 left. | Scrap you have 393 · 40g each | Buy 1 | Buy 5 | Timber you have 92 · 48g each | Buy 1 | Buy 5 | Ore you have 118 · 56g each | Buy 1 | Buy 5 | Heartwood you have 91 · 64g each | Buy 1 | Buy 5 | Contraband you have 60 · 72g each | Buy 1 | Buy 5 | Cinderstone you have 343 · 80g each | Buy 1 | Buy 5 | Steel you have 111 · 88g each | Buy 1 | Buy 5 | Peat you have 2 · 96g each | Buy 1 | Buy 5 | Stormglass you have 450 · 104g each | Buy 1 | Buy 5 | Rime you have 517 · 112g each | Buy 1 | Buy 5
+BUTTONS: [1] Leave Esc [2] On the cart [3] Crates* [4] Buy 1 (Scrap) [5] Buy 5 (Scrap) [6] Buy 1 (Timber) [7] Buy 5 (Timber) [8] Buy 1 (Ore) [9] Buy 5 (Ore) [10] Buy 1 (Heartwood) [11] Buy 5 (Heartwood) [12] Buy 1 (Contraband) [13] Buy 5 (Contraband) [14] Buy 1 (Cinderstone) [15] Buy 5 (Cinderstone) [16] Buy 1 (Steel) [17] Buy 5 (Steel) [18] Buy 1 (Peat) [19] Buy 5 (Peat) [20] Buy 1 (Stormglass) [21] Buy 5 (Stormglass) [22] Buy 1 (Rime) [23] Buy 5 (Rime)
+
+>>> press On the cart; press Hold it for me; more
+Call 39 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+The Trader | 227595 gold | Leave Esc | Sabine, and everything that fits on one cart. | On the cart | Crates | 6,300 gold · held for you | "I know a man who knows a man. The second man is a bit dead." | Saint Ursel's Rod unique · item level 87 | 3–5 damage, two-handed | Gain 14 Guard each time you kill something | +30% spell damage | +17 Health | +5 armor | +7 spell power | +2 mana each time you kill something | Saint Ursel believed in a good defence. Mostly other people's. | vs. equipped: damage 27–33 → 6–8 +17 Health -7 mana +5 armor -4% dodge +3 spell power +30% spell damage +5% less damage from level 87 foes | Buy · 6,300g | Let it go | Equipped in your main hand | Harvest Maul rare · item level 84 | 24–30 damage, two-handed | +7 mana | +4 spell power | +4% dodge | Holding it is free, and she'll keep it until you decide. | "I'll keep it under the seat for you."
+BUTTONS: [1] Leave Esc [2] On the cart* [3] Crates [4] Buy · 6,300g [5] Let it go
+
+>>> press Let it go; key Escape; press Build B; more
+Call 40 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Done building B | Menu O | Save slots
+Message: Build mode. Buildings go on the open grass south of town.
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: 227595 gold Scrap 393 Timber 92 Ore 118 Heartwood 91 Contraband 60 Cinderstone 343 Steel 111 Peat 2 Stormglass 450 Rime 517 Fish 5 Herbs 3 Tools 12 Fittings 8 Bricks 5 Lenses 3 Planks 7 Ingots 6 Goblin Peppers 300 Briar Mushrooms 7 Thornberries 64 Pick something to build, then put it on the grass south of town. What's next to a building changes how well it works. Click one you've built to move it or take it down. The town works for every dungeon floor you clear. Done B Farm and food 10 Workshops 6 Moving and storage 7 Run bonuses 6 Helpers 1 One of a kind 4 Crop Plots and what helps them grow, plus gardens and coops that make potions and food for the tavern as you clear floors. Sprinkler 4 Ingots, 2 Planks Herb Garden 8 Timber Well 15 Scrap Herbalist built Vegetable Patch 6 Timber Chicken Coop 10 Timber, 4 Scrap Beehive 8 Timber, 4 Ore Crop Plot 6 Timber · 8 up Scarecrow 4 Timber, 2 Scra
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Done building B* [2] Menu O [3] Done B [4] Farm and food 10* [5] Workshops 6 [6] Moving and storage 7 [7] Run bonuses 6 [8] Helpers 1 [9] One of a kind 4 [10] Sprinkler 4 Ingots, 2 Planks [11] Herb Garden 8 Timber [12] Well 15 Scrap (greyed: Herbalist built) [13] Vegetable Patch 6 Timber [14] Chicken Coop 10 Timber, 4 Scrap [15] Beehive 8 Timber, 4 Ore [16] Crop Plot 6 Timber · 8 up [17] Scarecrow 4 Timber, 2 Scrap (greyed: Compost Heap 8 Peat, 4 Timber) [18] Greenhouse 10 Steel, 6 Stormglass [19] Crab Pot 6 Timber, 4 Scrap
+
+>>> press One of a kind 4; more
+Call 41 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Done building B | Menu O | Save slots
+Message: Build mode. Buildings go on the open grass south of town.
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: 227595 gold Scrap 393 Timber 92 Ore 118 Heartwood 91 Contraband 60 Cinderstone 343 Steel 111 Peat 2 Stormglass 450 Rime 517 Fish 5 Herbs 3 Tools 12 Fittings 8 Bricks 5 Lenses 3 Planks 7 Ingots 6 Goblin Peppers 300 Briar Mushrooms 7 Thornberries 64 Pick something to build, then put it on the grass south of town. What's next to a building changes how well it works. Click one you've built to move it or take it down. The town works for every dungeon floor you clear. Done B Farm and food 10 Workshops 6 Moving and storage 7 Run bonuses 6 Helpers 1 One of a kind 4 You can only have one of each. They change how the town works. Watchtower 35 Timber, 25 Scrap Training Yard 50 Ore, 25 Timber Salvager 50 Ore, 30 Scrap Counting House built Smokehouse 20 Timber, 10 Heartwood
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Done building B* [2] Menu O [3] Done B [4] Farm and food 10 [5] Workshops 6 [6] Moving and storage 7 [7] Run bonuses 6 [8] Helpers 1 [9] One of a kind 4* [10] Watchtower 35 Timber, 25 Scrap [11] Training Yard 50 Ore, 25 Timber [12] Salvager 50 Ore, 30 Scrap (greyed: Counting House built) [13] Smokehouse 20 Timber, 10 Heartwood
+
+>>> press Helpers 1; more
+Call 42 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Done building B | Menu O | Save slots
+Message: Build mode. Buildings go on the open grass south of town.
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: 227595 gold Scrap 393 Timber 92 Ore 118 Heartwood 91 Contraband 60 Cinderstone 343 Steel 111 Peat 2 Stormglass 450 Rime 517 Fish 5 Herbs 3 Tools 12 Fittings 8 Bricks 5 Lenses 3 Planks 7 Ingots 6 Goblin Peppers 300 Briar Mushrooms 7 Thornberries 64 Pick something to build, then put it on the grass south of town. What's next to a building changes how well it works. Click one you've built to move it or take it down. The town works for every dungeon floor you clear. Done B Farm and food 10 Workshops 6 Moving and storage 7 Run bonuses 6 Helpers 1 One of a kind 4 They make whatever is next to them work better. Lantern 8 Scrap
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Done building B* [2] Menu O [3] Done B [4] Farm and food 10 [5] Workshops 6 [6] Moving and storage 7 [7] Run bonuses 6 [8] Helpers 1* [9] One of a kind 4 [10] Lantern 8 Scrap
+
+>>> press One of a kind 4; more
+Call 43 of 68, run 0 of 150, about 26.5 hours played
+That was all of it.
+Millbrook | 227595 gold | Character level 91 | 3 talent points to spend at the Training hall | Done building B | Menu O | Save slots
+Message: Build mode. Buildings go on the open grass south of town.
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower (?), Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: 227595 gold Scrap 393 Timber 92 Ore 118 Heartwood 91 Contraband 60 Cinderstone 343 Steel 111 Peat 2 Stormglass 450 Rime 517 Fish 5 Herbs 3 Tools 12 Fittings 8 Bricks 5 Lenses 3 Planks 7 Ingots 6 Goblin Peppers 300 Briar Mushrooms 7 Thornberries 64 Pick something to build, then put it on the grass south of town. What's next to a building changes how well it works. Click one you've built to move it or take it down. The town works for every dungeon floor you clear. Done B Farm and food 10 Workshops 6 Moving and storage 7 Run bonuses 6 Helpers 1 One of a kind 4 You can only have one of each. They change how the town works. Watchtower 35 Timber, 25 Scrap Training Yard 50 Ore, 25 Timber Salvager 50 Ore, 30 Scrap Counting House built Smokehouse 20 Timber, 10 Heartwood
+Supplies: 393 Scrap, 92 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 450 Stormglass, 3 Herbs, 3 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 7 Briar Mushrooms
+BUTTONS: [1] Done building B* [2] Menu O [3] Done B [4] Farm and food 10 [5] Workshops 6 [6] Moving and storage 7 [7] Run bonuses 6 [8] Helpers 1 [9] One of a kind 4* [10] Watchtower 35 Timber, 25 Scrap [11] Training Yard 50 Ore, 25 Timber [12] Salvager 50 Ore, 30 Scrap (greyed: Counting House built) [13] Smokehouse 20 Timber, 10 Heartwood
+
+>>> press Done building B; say Custard: gold corner. Nothing in the Build menu costs gold, and what I am short of (Fittings, Cold Stores, Planks) the Trader will not sell. So 227k just sits there; go Training hall; press Classes; press 8; press Engine; press Rogue 58; press Put Rogue in slot 3; press Ability bar
+Call 44 of 68, run 0 of 150, about 26.5 hours played
+Noted.
+Training hall | Character level 91 | 3 talent points to spend | 227595 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Rogue 58 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 7 | Ability bar · 5 / 5 | 1 | Holy Strike | 2 mp | ✕ | 2 | Backstab | 2 mp | ✕ | 3 | Shadowstep | 3 mp | ✕ | 4 | Catch Breath | 0 mp | ✕ | 5 | Fireball | 6 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 4 Catch Breath 0 mp | + Power Strike 3 mp | Paladin | 1 Holy Strike 2 mp | + Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Pyromancer | + Firebolt 3 mp | 5 Fireball 6 mp | + Wildfire 6 mp | + Flashfire 6 mp | Rogue | 2 Backstab 2 mp | 3 Shadowstep 3 mp | + Mark for Death 3 mp | + Killing Spree 6 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Catch Breath Adventurer | ↑ | ↓ | On | Shadowstep Rogue | ↑ | ↓ | On | Fireball Pyromancer | ↑ | ↓ | On | Holy Strike Paladin | ↑ | ↓ | On | Backstab Rogue | ↑ | ↓ | On
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Rogue 58 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 3 [12] The Practical 7 [13] ✕ [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] + Throw Rock 2 mp [19] + Bandage 3 mp [20] 4 Catch Breath 0 mp [21] + Power Strike 3 mp [22] 1 Holy Strike 2 mp [23] + Lay on Hands 6 mp [24] + Shield Slam 4 mp [25] + Holy Wrath 6 mp [26] + Firebolt 3 mp [27] 5 Fireball 6 mp [28] + Wildfire 6 mp [29] + Flashfire 6 mp [30] 2 Backstab 2 mp [31] 3 Shadowstep 3 mp [32] + Mark for Death 3 mp [33] + Killing Spree 6 mp (greyed: Sorted already) [34] ↓ (Catch Breath) [35] On (Catch Breath)* [36] ↑ (Shadowstep) [37] ↓ (Shadowstep) [38] On (Shadowstep)* [39] ↑ (Fireball) [40] ↓ (Fireball) [41] On (Fireball)* [42] ↑ (Holy Strike) [43] ↓ (Holy Strike) [44] On (Holy Strike)* [45] ↑ (Backstab) [46] On (Backstab)*
+
+>>> key Escape; enter The Briarwood; walk on; map
+Call 45 of 68, run 1 of 150, about 26.5 hours played
+The Briarwood, floor 1
+     10   15   20   25   30
+18  ......#......#
+19  ......#......#  #
+20  ......#......# # .
+21  ......##.....## ...
+22  ...........#.##..
+23  ...............#....
+24  ........#...........
+25  .......##..@........
+26  ........##.....##.
+27  ...............##
+28  ################
+29
+@ you at 20,25. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Log: The Bandit Thug dies. (+1 XP) / You hit the Wolf for 31. / The Wolf dies. (+1 XP) / You hit the Wolf for 29. / The Wolf dies. (+1 XP) / You hit the Wolf for 34. / The Wolf dies. (+1 XP) / You find Short Sword of the Mind (magic). / You pick up a Mana Potion. / You pick up a Mana Potion. / The Bandit Thug dies. (+1 XP) / You hit the Bandit Thug for 33. / The Bandit Thug dies. (+1 XP) / You pick up 5 gold.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> walk on; use Shadowstep; map
+Call 46 of 68, run 1 of 150, about 26.5 hours played
+Somebody comes into view.
+The Briarwood, floor 1
+     10   15   20   25   30
+ 5          ....
+ 6         ##...
+ 7      #####...
+ 8   .# #.......####
+ 9   ...#.......#..#### #
+10  ............##...##.#
+11  ............##.......
+12  .#.........@##.##....
+13  ...#..................
+14  .#...............#####.
+15  .#...........#.....##..
+16  .#..#....##..#.........
+17  ....###......#.........
+18  ......#......#.........
+19  ......#......####......
+@ you at 20,12. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 18,4 (100%)
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Log: You pick up 7 gold.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> walk on; use Shadowstep
+Call 47 of 68, run 1 of 150, about 26.5 hours played
+Somebody comes into view.
+The Briarwood, floor 1
+     10   15   20   25   30
+ 3         A....##
+ 4          .....#
+ 5          .....
+ 6         ##..A.
+ 7      #####....#
+ 8   .# #.......####
+ 9   ...#.......#..#### #
+10  ...........@##...##.#
+11  ............##.......
+12  .#..........##.##....
+13  ...#..................
+14  .#...............#####.
+15  .#...........#.....##..
+16  .#..#....##..#.........
+17  ....###......#.........
+@ you at 20,10. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 20,6 (100%), Bandit Thug at 16,3 (100%)
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> use Shadowstep at 20,6; map
+Call 48 of 68, run 1 of 150, about 26.5 hours played
+1 more after you.
+The Briarwood, floor 1
+    10   15   20   25   30
+ 0
+ 1      #######
+ 2     ##..*..##
+ 3     #.......##
+ 4     ##..A....##
+ 5     #.......@.#
+ 6     #  ##..*..#
+ 7     #####....##
+ 8  .# #.......####
+ 9  ...#.......#..#### #
+10  ...........##...##.#
+11  ...........##.......
+12  #..........##.##....
+@ you at 21,5. a Bandit Thug. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Bandit Thug at 17,4 (100%)
+You: 203/203 Health, 25/25 mana, 20 Guard. Your bar: Holy Strike (ready, 2 mana), Backstab (ready, 2 mana), Shadowstep (ready in 8, 3 mana), Catch Breath (ready, 0 mana), Fireball (ready, 6 mana).
+Log: You step out of the shadows behind the Bandit Thug. / The Bandit Thug dies. (+1 XP)
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> say Custard: Rogue by hand in the Briarwood. Everything dies to one hit at level 58, plus 1 XP a kill, so it gets nowhere there; fight; key Enter; fight
+Call 49 of 68, run 1 of 150, about 26.5 hours played
+Noted.
+Floor explored, 3 kills. You stand on the stairs (key Enter uses it). Gear found: Gloves.
+Floor explored, 11 kills. You stand on the stairs (key Enter uses it). Gear found: Hand Axe of Embers, Gloves.
+Guard 112 | Health 203 / 203 | Mana 14 / 25 | The Briarwood · floor 2 / 4 | Menu O
+No enemies in sight.
+Log: The Bandit Archer dies. (+1 XP) / You pick up a Dried Bundle: 3 of 4. / You find Hand Axe of Embers (magic). / You pick up the Dried Bundle. / Fireball explodes! / You hit the Bandit Thug for 15. / The Bandit Thug dies. (+1 XP) / You hit the Bandit Thug for 17. / The Bandit Thug dies. (+1 XP) / You hand over the Dried Bundle. Fretful Herbalist: "All four! You're a saint. Take this, and maybe keep a sprig for yourself." / Helped the Fretful Herbalist done. Hand it in at the job board. / You find Gloves (normal). / You pick up a Mana Potion. / Stairs down. Press Enter to take them.
+Objectives: Objectives ▾ J | Helped the Fretful Herbalist Ready for turn-in
+BUTTONS: [1] Menu O [2] F Idle [3] On [4] Careful [5] Idle* [6] Off [7] On* [8] Off [9] On* [10] Choose… [11] 1 Holy Strike 2 mp [12] 2 Backstab 2 mp [13] 3 Shadowstep 3 mp [14] 4 Catch Breath 0 mp [15] 5 Fireball 6 mp [16] H 4 [17] M 7 [18] T 1 [19] B Bag 4 [20] Spc Wait [21] Enter Descend
+
+>>> key Enter; fight; key Enter; fight; key Enter
+Call 50 of 68, run 1 of 150, about 26.5 hours played
+Floor explored, 18 kills. You stand on the stairs (key Enter uses it). Gear found: Ring of Vigor, Raven Bow, Bright Mace.
+Floor explored, 9 kills. You stand on the way home (key Enter uses it). Gear found: Maul of the Fox, Sturdy Tome, Quiet Tome.
+Dungeon cleared | Back to town | Reached floor 4 · 48 kills · 48 XP earned (kept) | Banked 112 gold, 8 Timber, 8 Briar Mushrooms and brought home 10 items (see your cottage). | Never got hit | The Counting House paid 200 gold. | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your handcart loaded 3 Herbs, 2 Stormglass into the workshops. | Your farm made 2 Lenses. | The storehouse sent 2 Lenses to your supplies. | There's room for 500 pieces in your stash, so Peg bought the 10 worth least for 115 gold. | Helped the Fretful Herbalist done. Hand it in at the job board. | Played by hand: monsters dropped supplies 15% more often this run. | Short Sword of the Mind | Gloves | Hand Axe of Embers | Gloves | Ring of Vigor | Raven Bow | Bright Mace | Maul of the Fox | Sturdy Tome | Quiet Tome | What did the work | Damage Fireball 52%, Retribution 26%, Holy Strike 9%, Your weapon 8%, Backstab 6% | Healing Stairs 68%, Holy Strike 32% | Mana Kills 53%, Critical hits 36%, Stairs 11% | Also used Shadowstep 10 times | Never used Catch Breath (it's not on your Auto list)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; go Training hall; press Classes; press 8; press Damage; press Necromancer; press Put Necromancer in slot 3; press Ability bar
+Call 51 of 68, run 1 of 150, about 26.5 hours played
+Training hall | Character level 91 | 3 talent points to spend | 228022 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 91 | Slot 1 | Paladin 84 | ✕ | Slot 2 | Pyromancer 84 | ✕ | Slot 3 | Necromancer 66 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | Last run | Ability bar · 5 / 5 | 1 | Holy Strike | 2 mp | ✕ | 2 | Raise Dead | 3 mp | ✕ | 3 | Bone Spear | 3 mp | ✕ | 4 | Catch Breath | 0 mp | ✕ | 5 | Fireball | 6 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | 4 Catch Breath 0 mp | + Power Strike 3 mp | Paladin | 1 Holy Strike 2 mp | + Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Pyromancer | + Firebolt 3 mp | 5 Fireball 6 mp | + Wildfire 6 mp | + Flashfire 6 mp | Necromancer | 2 Raise Dead 3 mp | 3 Bone Spear 3 mp | + Corpse Explosion 4 mp | + Army of the Dead 10 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Raise Dead Necromancer | ↑ | ↓ | On | Catch Breath Adventurer | ↑ | ↓ | On | Fireball Pyromancer | ↑ | ↓ | On | Holy Strike Paladin | ↑ | ↓ | On | Bone Spear Necroman ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 3 [12] The Practical 9 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] ✕ [19] + Throw Rock 2 mp [20] + Bandage 3 mp [21] 4 Catch Breath 0 mp [22] + Power Strike 3 mp [23] 1 Holy Strike 2 mp [24] + Lay on Hands 6 mp [25] + Shield Slam 4 mp [26] + Holy Wrath 6 mp [27] + Firebolt 3 mp [28] 5 Fireball 6 mp [29] + Wildfire 6 mp [30] + Flashfire 6 mp [31] 2 Raise Dead 3 mp [32] 3 Bone Spear 3 mp [33] + Corpse Explosion 4 mp [34] + Army of the Dead 10 mp (greyed: Sorted already) [35] ↓ (Raise Dead) [36] On (Raise Dead)* [37] ↑ (Catch Breath) [38] ↓ (Catch Breath) [39] On (Catch Breath)* [40] ↑ (Fireball) [41] ↓ (Fireball) [42] On (Fireball)* [43] ↑ (Holy Strike) [44] ↓ (Holy Strike) [45] On (Holy Strike)* [46] ↑ (Bone Spear) [47] On (Bone Spear)*
+
+>>> press Back to town; remember Custard sitting 7: Rogue Practical 1 and 2 passed, 3 (troll) not yet, Warrior 1 passed. Bar back to Paladin Pyromancer Necromancer. Reported Shadowstep not stopping the target from hitting. Gold 227k has no big sink; wants are Cold Stores and Fittings for the Vault lift.; journal Seventh sitting, Custard: the Practical was the best part, especially working out that a kill dazes the neighbours. The troll in the third Rogue room beat me fair and square. My 227k still has nowhere it wants to go.
+Call 52 of 68, run 1 of 150, about 26.5 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 91 [3] Slot 1 Paladin 84 [4] ✕ [5] Slot 2 Pyromancer 84 [6] ✕ [7] Slot 3 Necromancer 66 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 3 [12] The Practical 9 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] ✕ [19] + Throw Rock 2 mp [20] + Bandage 3 mp [21] 4 Catch Breath 0 mp [22] + Power Strike 3 mp [23] 1 Holy Strike 2 mp [24] + Lay on Hands 6 mp [25] + Shield Slam 4 mp [26] + Holy Wrath 6 mp [27] + Firebolt 3 mp [28] 5 Fireball 6 mp [29] + Wildfire 6 mp [30] + Flashfire 6 mp [31] 2 Raise Dead 3 mp [32] 3 Bone Spear 3 mp [33] + Corpse Explosion 4 mp [34] + Army of the Dead 10 mp (greyed: Sorted already) [35] ↓ (Raise Dead) [36] On (Raise Dead)* [37] ↑ (Catch Breath) [38] ↓ (Catch Breath) [39] On (Catch Breath)* [40] ↑ (Fireball) [41] ↓ (Fireball) [42] On (Fireball)* [43] ↑ (Holy Strike) [44] ↓ (Holy Strike) [45] On (Holy Strike)* [46] ↑ (Bone Spear) [47] On (Bone Spear)*
+
+>>> remember Custard sitting 7: Rogue Practical 1 and 2 passed, 3 (troll) not yet, Warrior 1 passed. Bar back to Paladin Pyromancer Necromancer. Reported Shadowstep not stopping the target from hitting. Gold 227k has no big sink; wants are Cold Stores and Fittings for the Vault lift.; journal Seventh sitting, Custard: the Practical was the best part, especially working out that a kill dazes the neighbours. The troll in the third Rogue room beat me fair and square. My 227k still has nowhere it wants to go.; key Escape; look
+Call 53 of 68, run 1 of 150, about 26.5 hours played
+Written in your notebook.
+Written in your journal.
+Millbrook | 228022 gold | Character level 91 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Chapel, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Rosalind Vane, Bram Oakes, Odo Pell
+Your buildings: Herbalist, Handcart, 3 Storehouse, Kiln (?), Glassblower, Crop Plot (+), 7 Crop Plot (!), Thresher (!), Counting House
+Bottom of the screen: Next: hand in your 12 finished jobs at the job board. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. You need a Icehouse to make Cold Stores, and that takes 10 Bricks and 10 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 393 Scrap, 100 Timber, 118 Ore, 91 Heartwood, 7 Planks, 60 Contraband, 343 Cinderstone, 6 Ingots, 12 Tools, 111 Steel, 8 Fittings, 2 Peat, 5 Bricks, 448 Stormglass, 5 Lenses, 517 Rime, 64 Thornberries, 300 Goblin Peppers, 5 Fish, 15 Briar Mushrooms
+BUTTONS: [1] Build B [2] Menu O

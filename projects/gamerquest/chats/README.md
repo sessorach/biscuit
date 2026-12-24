@@ -106,11 +106,11 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-24 09:53 | [Garibaldi's fifth sitting](2026-12-24-0953-garibaldis-fifth-sitting.md) | 92 |
 | 2026-12-24 09:53 | [Jammie's fifth sitting](2026-12-24-0953-jammies-fifth-sitting.md) | 104 |
 | 2026-12-24 09:53 | [Digestive's fifth sitting](2026-12-24-0953-digestives-fifth-sitting.md) | 103 |
-| 2026-12-24 17:09 | [Hobnob's sixth sitting](2026-12-24-1709-hobnobs-sixth-sitting.md) | 96 |
-| 2026-12-24 17:09 | [Ginger's sixth sitting](2026-12-24-1709-gingers-sixth-sitting.md) | 62 |
-| 2026-12-24 17:09 | [Shortbread's sixth sitting](2026-12-24-1709-shortbreads-sixth-sitting.md) | 90 |
-| 2026-12-24 17:09 | [Bourbon's sixth sitting](2026-12-24-1709-bourbons-sixth-sitting.md) | 71 |
-| 2026-12-24 17:09 | [Custard's sixth sitting](2026-12-24-1709-custards-sixth-sitting.md) | 49 |
-| 2026-12-24 17:09 | [Garibaldi's sixth sitting](2026-12-24-1709-garibaldis-sixth-sitting.md) | 82 |
-| 2026-12-24 17:09 | [Jammie's sixth sitting](2026-12-24-1709-jammies-sixth-sitting.md) | 78 |
-| 2026-12-24 17:09 | [Digestive's sixth sitting](2026-12-24-1709-digestives-sixth-sitting.md) | 66 |
+| 2026-12-24 17:09 | [Hobnob's sixth sitting](2026-12-24-1709-hobnobs-sixth-sitting.md) | 161 |
+| 2026-12-24 17:09 | [Ginger's sixth sitting](2026-12-24-1709-gingers-sixth-sitting.md) | 139 |
+| 2026-12-24 17:09 | [Shortbread's sixth sitting](2026-12-24-1709-shortbreads-sixth-sitting-part-1.md) [2](2026-12-24-1709-shortbreads-sixth-sitting-part-2.md) | 151 |
+| 2026-12-24 17:09 | [Bourbon's sixth sitting](2026-12-24-1709-bourbons-sixth-sitting.md) | 154 |
+| 2026-12-24 17:09 | [Custard's sixth sitting](2026-12-24-1709-custards-sixth-sitting.md) | 119 |
+| 2026-12-24 17:09 | [Garibaldi's sixth sitting](2026-12-24-1709-garibaldis-sixth-sitting.md) | 165 |
+| 2026-12-24 17:09 | [Jammie's sixth sitting](2026-12-24-1709-jammies-sixth-sitting.md) | 145 |
+| 2026-12-24 17:09 | [Digestive's sixth sitting](2026-12-24-1709-digestives-sixth-sitting.md) | 143 |

@@ -26,7 +26,7 @@ if (a0 !== 'serve') {
     // Every banner is kept until the next look: they fade in a few seconds, and a player at the screen would've read them.
     window.PTban = []; addEventListener('DOMContentLoaded', () => { const b = document.getElementById('banner'); let last = ''; new MutationObserver(() => { const t = b.hidden ? '' : b.innerText.trim(); if (t && t !== last) window.PTban.push(t); last = t; }).observe(b, { attributes: true, childList: true, subtree: true }); }); }, stored);
   await p.goto(`http://127.0.0.1:${web.address().port}/`); await p.waitForTimeout(900);
-  await p.evaluate(async () => { window.PT = {
+  await p.evaluate(async () => { window.PT = { pr: await import('./js/practical.js'),
     // Which screen this is: the first line of whatever's open.
     where: () => { const m = document.getElementById('modal'); return !m.hidden && m.innerText.trim() ? m.innerText.trim().split('\n')[0] : GQ.G.run ? 'dungeon' : 'town'; },
     // Who you've summoned, and what each of them is up to. The page only draws this, over their heads.
@@ -107,11 +107,11 @@ if (a0 !== 'serve') {
     // The Showground's ring (ring.cjs): a turn at a time, and he stops to look when the floor lights up under him.
     // In a dungeon too, once he asks for the map: the same moves, till he fights or idles.
     if (verb === 'map') return p.evaluate(() => { const r = GQ.G.run; if (!r || r.over || r.arena) return "!You aren't in a dungeon."; PT.hand = r; return ''; });
-    if (verb === 'undo' || verb === 'restart') { if (!await inRing() || !await p.evaluate(() => !!GQ.G.run.arena.lesson)) return "!That's for the Practical."; if (verb === 'undo' && await p.evaluate(() => document.querySelector('#bar [data-undo]').disabled)) return '!There are no turns to take back.'; await p.click(`#bar [data-${verb}]`); await p.waitForTimeout(300); return ''; }
+    if (verb === 'undo' || verb === 'restart') { if (!await inRing() || !await p.evaluate(() => !!GQ.G.run.arena.lesson)) return "!That's for the Practical."; if (verb === 'undo' && await p.evaluate(() => !PT.pr.canUndo())) return '!There are no turns to take back.'; await settle(); await p.keyboard.press(verb === 'undo' ? 'KeyZ' : 'KeyR'); await p.waitForTimeout(250); return ''; }
     if (['walk', 'step', 'use', 'shoot', 'rest', 'leave'].includes(verb)) {
       await p.evaluate(() => { const r = GQ.G.run; if (r && !r.arena) PT.hand = r; });
       if (verb === 'leave') { if (!await inRing()) return "!You aren't in the ring."; await settle(); await p.click('[data-leave]'); await p.waitForFunction(() => !GQ.G.run?.arena || !document.getElementById('modal').hidden, null, { timeout: 4000 }).catch(() => {}); await p.waitForTimeout(300); return 'You walk out.'; }
-      const o = await p.evaluate(ring.ringAct, [verb, arg, ring.DIRS]); if (await p.evaluate(() => !!GQ.G.run?.over)) await p.waitForFunction(() => /Leave the ring|Back to the hall/.test(document.getElementById('modal').innerText), null, { timeout: 5000 }).catch(() => {}); return o; }
+      await p.evaluate(() => { PT.turn = PT.pr.inLesson() && PT.pr.keepTurn(); }); const o = await p.evaluate(ring.ringAct, [verb, arg, ring.DIRS]); await p.evaluate(() => { if (!PT.turn) return; PT.turn(); PT.turn = null; if (!GQ.G.run?.over) dispatchEvent(new Event('resize')); }); if (await p.evaluate(() => !!GQ.G.run?.over)) await p.waitForFunction(() => /Leave the ring|Back to the hall/.test(document.getElementById('modal').innerText), null, { timeout: 5000 }).catch(() => {}); return o; }
     if (verb === 'press') {
       await quiet();
       if (/^\d+$/.test(arg)) { arg = await same(arg); if (arg[0] === '!') return arg; }
@@ -179,12 +179,13 @@ if (a0 !== 'serve') {
       const f = await facts(), at = await p.evaluate(() => { const r = GQ.G.run; return r?.arena?.lesson ? `the Practical, ${r.arena.cls} ${r.arena.n + 1}` : r?.arena ? (PT.D.arena.acts[r.arena.id] || PT.D.arena.shorts[r.arena.id]).name : r && !r.over ? `${r.dungeon.name}, floor ${(r.delve?.from ?? 1) + r.floor}` : document.querySelector('#modal .place h2')?.innerText || (GQ.G.town?.room ? `inside: ${GQ.G.town.room}` : 'in town'); });
       if (arg) { said++; fs.appendFileSync(remarks, `- (call ${n}, run ${f.trips - trips0 + (f.in ? 1 : 0)}, level ${f.lv || lastLv}, ${at.replace(/\s+/g, ' ')}) ${arg}\n`); } return 'Noted.'; }
     // Several of him playing at once can talk to each other (HUDDLE is the file they share, WHO is what the others call this one).
-    // 'huddle' reads the lot, 'huddle wait' gives the others a minute to say something, and 'broken' enters the competition.
+    // Everything's kept in the file, but he only skims what's new, since he pays for every line again on each call after it.
+    // 'huddle' shows what's new since he last looked, 'huddle wait' gives the others a minute to say something, and 'broken' enters the competition.
     if (verb === 'huddle' || verb === 'broken') { if (!talk) return '!There\'s nobody else playing.';
       if (verb === 'broken' && !arg) return '!broken <what it is, how to do it, and what you got out of it>';
       if (arg && arg !== 'wait') { const f = await facts(); fs.appendFileSync(talk, JSON.stringify({ who, h: Math.round(clock.minutes / 6) / 10, lv: +(f?.lv || lastLv) || 1, ...(verb === 'broken' ? { broken: 1 } : {}), msg: arg.slice(0, 700) }) + '\n'); if (verb === 'broken') { said++; fs.appendFileSync(remarks, `- BROKEN (call ${n}, level ${f?.lv || lastLv}) ${arg}\n`); } return verb === 'broken' ? 'Entered. The others have seen it too.' : 'Said.'; }
       if (arg === 'wait') { for (let i = 0; i < 40 && !fresher().length; i++) await new Promise(ok => setTimeout(ok, 1500)); return fresher().length ? '' : 'Nobody\'s said anything new.'; }
-      const all = chat(); heard = all.length; hear(); return all.length ? 'THE HUDDLE SO FAR\n' + all.slice(-60).map(line).join('\n') : 'Nobody\'s said anything yet.'; }
+      return skim(8, 300) || 'Nobody\'s said anything new.'; }
     // Fishing runs on a real clock, so this sits through it: cast, wait for the catch, cast again.
     if (verb === 'fish') {
       const at = await p.evaluate(() => { const t = GQ.G.town, f = t?.fishing; return !GQ.G.run && f ? [f.x - t.p.x, f.y - t.p.y] : null; });
@@ -294,7 +295,7 @@ if (a0 !== 'serve') {
   await p.evaluate(() => (document.querySelector('#title [data-play]') || document.querySelector('#title [data-new]'))?.click()); await p.waitForTimeout(500);
   await look(); await p.evaluate(() => { PT.lastText = PT.lastBar = null; PT.lots = 0; });
   // Dungeon runs this session, counted from the save, and the diary line for each.
-  const facts = () => p.evaluate(() => { const s = GQ.G.save, r = GQ.G.run; return s && { trips: s.trips || 0, in: !!r && !r.over, dungeon: r?.dungeon?.name, gold: s.gold, lv: PT.t && document.getElementById('hud').innerText.match(/Character level (\d+)/)?.[1], clears: s.clears, ups: s.upgrades, blds: (s.buildings || []).length, kinds: [...new Set((s.buildings || []).map(b => b.type || b.id))], sup: s.supplies, stash: (s.stash || []).length, cls: s.unlocked }; });
+  const facts = () => p.evaluate(() => { const s = PT.pr.ownSave(), r = GQ.G.run; return s && { trips: s.trips || 0, in: !!r && !r.over && !r.arena?.lesson, dungeon: r?.dungeon?.name, gold: s.gold, lv: PT.t && document.getElementById('hud').innerText.match(/Character level (\d+)/)?.[1], clears: s.clears, ups: s.upgrades, blds: (s.buildings || []).length, kinds: [...new Set((s.buildings || []).map(b => b.type || b.id))], sup: s.supplies, stash: (s.stash || []).length, cls: s.unlocked }; });
   const remarks = path.join(path.dirname(saveFile), 'remarks', path.basename(file, '.log') + '.md'); fs.mkdirSync(path.dirname(remarks), { recursive: true });
   const HOME = path.dirname(saveFile), notebook = path.join(HOME, 'NOTEBOOK.md'), book = path.join(__dirname, 'BISCUIT.md'), fresh = fs.existsSync(path.join(HOME, 'FRESH')),
     // Which game and session this is, for his journal: finished games are filed by number, and every session has its prompt.
@@ -309,6 +310,9 @@ if (a0 !== 'serve') {
     const dir = path.join(path.dirname(saveFile), 'saves'); fs.mkdirSync(dir, { recursive: true }); fs.copyFileSync(saveFile, path.join(dir, `${String(fs.readdirSync(dir).length + 1).padStart(2, '0')}-${what.replace(/ /g, '-')}.json`)); };
   const talk = process.env.HUDDLE, who = process.env.WHO || 'Biscuit', earFile = path.join(HOME, '.heard'), chat = () => talk && fs.existsSync(talk) ? fs.readFileSync(talk, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
   let heard = fs.existsSync(earFile) ? +fs.readFileSync(earFile, 'utf8') : 0; const hear = () => fs.writeFileSync(earFile, String(heard)), fresher = () => chat().slice(heard).filter(m => m.who !== who), line = m => `${m.broken ? 'BROKEN? ' : ''}${m.who} (${m.h} h, level ${m.lv}): ${m.msg}`;
+  // The latest few new messages, cut short. Competition entries go first, so nobody chases the same thing twice.
+  let skimmed = 0; const skim = (most, long) => { const l = fresher(); heard = chat().length; hear(); skimmed = n; if (!l.length) return ''; const last = l.slice(-most), big = l.filter(m => m.broken && !last.includes(m)).slice(-2), show = [...big, ...last.slice(big.length)], cut = s => s.length > long ? s.slice(0, long).trimEnd() + '...' : s;
+    return `THE HUDDLE, what's new${l.length > show.length ? ` (${l.length - show.length} more not shown)` : ''}: ${show.map(m => cut(line(m))).join('\n')}`; };
   let wrote = false, said = 0, lastLv = '?', n = 0, acts = 0, trips0 = (await facts())?.trips || 0; const save = t => fs.appendFileSync(file, t + '\n');
   const keep = async () => { const o = await p.evaluate(() => Object.fromEntries(Object.entries(localStorage).filter(([k]) => k !== 'petgamer'))); fs.writeFileSync(saveFile + '.tmp', JSON.stringify(o, null, 1) + '\n'); fs.renameSync(saveFile + '.tmp', saveFile); };
   for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => process.exit(0));
@@ -317,7 +321,7 @@ if (a0 !== 'serve') {
     if (n >= cap) { res.end(`THE SESSION IS OVER (${cap} calls). Stop playing now and write your report. (You filed ${said} remarks.)\n`); return; }
     n++; let halted = false, did = 0; const notes = []; let t;
     try {
-      for (const a of c.split(/;(?=\s*(?:look|go|enter|press|type|choose|key|more|items|wear|build|move|face|takedown|wait|say|remember|journal|notes|fight|idle|map|walk|step|use|shoot|rest|leave|huddle|broken|fish)\b)/).map(x => x.trim().replace(/;$/, '')).filter(Boolean)) {
+      for (const a of c.split(/;(?=\s*(?:look|go|enter|press|type|choose|key|more|items|wear|build|move|face|takedown|wait|say|remember|journal|notes|fight|idle|map|walk|step|use|shoot|rest|leave|undo|restart|huddle|broken|fish)\b)/).map(x => x.trim().replace(/;$/, '')).filter(Boolean)) {
         if (++did > 16) { notes.push('(Only the first 16 actions in a call are played. The rest were skipped, so send them again.)'); break; }
         if (halted && !/^(say|broken|huddle (?!wait$)\S)/.test(a)) continue; // a remark is kept even when the actions around it are skipped
         const f = await facts(); acts++;
@@ -348,7 +352,7 @@ if (a0 !== 'serve') {
     clock.minutes += secs / 60 + (tripsSeen === null ? 0 : (trips - tripsSeen) * (ranIdle ? 0.1 : 1)); if (trips !== tripsSeen) { tripsSeen = trips; ranIdle = false; } fs.writeFileSync(clockFile, JSON.stringify({ minutes: Math.round(clock.minutes * 10) / 10, falls: clock.falls || 0 }) + '\n'); mark(f, clock.falls || 0);
     // Where things stood after every call, for seeing what piles up and how long the waits are (paths.py reads it).
     if (f) fs.appendFileSync(path.join(HOME, 'timeline.jsonl'), JSON.stringify({ h: Math.round(clock.minutes / 0.6) / 100, runs: f.trips, falls: clock.falls || 0, lv: +f.lv || +lastLv || 1, gold: f.gold, stash: f.stash, at: f.in ? f.dungeon : 'town', sup: f.sup }) + '\n');
-    if (talk) { const l = fresher(); heard = chat().length; hear(); if (l.length) t += `\nTHE HUDDLE: ${l.slice(-5).map(line).join('\n')}`; }
+    if (talk && n - skimmed >= 10) { const l = skim(3, 220); if (l) t += '\n' + l; }
     t = `Call ${n} of ${cap}${f ? `, run ${Math.min(runCap, f.trips - trips0 + (f.in ? 1 : 0))} of ${runCap}, about ${(clock.minutes / 60).toFixed(1)} hours played` : ''}\n${t}`;
     save(`\n>>> ${c}\n${t}${errs.length ? '\nPAGE ERRORS ' + errs.splice(0).join(' ; ') : ''}`); res.end(t + '\n');
   }); }); }).listen(port, '127.0.0.1', () => console.log('ready'));

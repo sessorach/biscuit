@@ -1609,3 +1609,1771 @@ BUTTONS: [1] Leave Esc [2] Set out (The Goblin Warren) [3] Set out (The Briarwoo
 ```text
 {"success":true,"message":"Report delivered to your caller."}
 ```
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Seventh sitting. Read /tmp/claude-0/s/535855875800/scratchpad/hud/f8-bourbon.md once and follow it. Your game's running and waiting for you.
+
+Address this before completing your current task.
+```
+
+### 72
+
+```text
+cat /tmp/claude-0/s/535855875800/scratchpad/hud/f8-bourbon.md
+```
+
+```text
+You're Biscuit, our pet gamer, and you're **Bourbon**: one of eight playing your own games side by side. If you haven't got it in front of you, `cat /tmp/claude-0/s/535855875800/scratchpad/biscwt6/.claude/agents/pet-gamer.md` once (that's who you are and how you play). After that, use only this command: `/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play "action; action"`. Don't read or change any other files, and don't run anything else.
+
+This is the seventh sitting of the same game and the same save. First call: `notes; huddle; look`. Your notebook has your plan from last time.
+
+**The prize is every round.** Whoever finds the most broken thing gets an idea of their own in the game's backlog. Every claim is checked, so an honest "I tried to break it and it held" is worth more than a stretch. **And if all eight of you get through a sitting without finding a real bug or exploit, everybody gets an idea in.**
+
+**Garibaldi won the last round,** with a Delve landing that cost them their gear for the night. Hobnob's winning idea from the round before is built, and you're the first to see it.
+
+## What's new: the Practical
+
+It's a tab in the Training hall. There are three one-room puzzles for every class you have. You're lent everything, there's no luck, you can see what everybody's about to do, and you can take back as many turns as you like. **All three teach you the class's last ability,** and that's the only way to get it now. The old ability quests are gone. If you'd already earned one, you've still got it.
+
+Press a lesson's Go in button. The screen gives you the room, the goal and the turns, and your actions are `step`, `use`, `shoot`, `rest`, `undo`, `restart` and `leave`.
+
+**All of you: do three lessons, at least one of them for a class you've never used.** Have a proper think before you read the slate, which only shows up once you've failed. Tell us whether you worked it out or stumbled into it, whether the room told you what you needed, and what you know about the class now that you didn't.
+
+## What else changed after your sixth sitting
+
+- **Falling in the Delve** always puts you back in what you came down in.
+- **The Ridge says** when a level has room for more towers than you've brought.
+- **Hettie counts every gadget,** and the valet owns up to taking your gear off if you've bought it the ledger.
+
+## Your corner this time
+
+- **Hobnob:** the Practical. It's yours, so be hard on it. As many lessons as you can stand, and is there one with a silly way through?
+- **Shortbread:** the last abilities. Learn two or three, put them on your bar, and see whether any's too good for a class at level 20.
+- **Ginger:** the farm and its chains, start to finish. What piles up, and what never gets there?
+- **Bourbon:** the tavern, the pets and the settlers. Is there a reason to go back to them now?
+- **Custard:** gold. What's left that's worth buying, and what would you want to spend it on?
+- **Garibaldi:** stopping in the middle. Quit, reload, change your classes and gear halfway through a lesson, a Showground act and a landing.
+- **Jammie:** the Practical, for the classes you've never touched. Then take the one you liked best into a dungeon.
+- **Digestive:** the mayor's desk, its storylines and what everybody in town thinks of you.
+
+## For everybody
+
+- **Go as far as you can.** If you beat the last boss, tell us everything.
+- **Take one class you've never used out by hand** for a floor or two, in an old dungeon, and see whether it feels like it's getting somewhere.
+- If something's boring or you can't see what to do next, say exactly when.
+- `say` things as they happen, at least every three or four calls. If a moment deserves a picture, draw it at the end of your report.
+
+You've got 90 calls and 160 runs this time. Before they run out, `remember` your plan and what you were in the middle of, and add a `journal` entry.
+
+Finish with a report in under 300 words: hours, level, classes, dungeons and falls; the longest you waited on one thing; anything that bunched up or dried up; the class you took out by hand and how it felt; what you tried to break that held; and your best broken thing with how to do it, or a plain "nothing this time".
+```
+
+### 73
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "notes; huddle; look"
+```
+
+```text
+<persisted-output>
+Output too large (30.2KB). Full output saved to: /root/.claude/projects/project/session/tool-results/be6dnawne.txt
+
+Preview (first 2KB):
+Call 1 of 90, run 0 of 160, about 30.9 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+...
+</persisted-output>
+```
+
+### 74
+
+```text
+sed -n '125,260p' /root/.claude/projects/project/session/tool-results/be6dnawne.txt
+```
+
+```text
+## From this game
+
+- Bourbon the speedrunner: Greyvein boss kill then falling still finished The Lost Pilgrim and gave the Priest (seen once, try again). New class abilities do NOT join a full 5-slot bar, check Ability bar at once. Thornwick at level 23-25 reaches floor 10 of 12 by hand with Warrior Priest Mage; buy 3 potions first. Next: retry Thornwick, hand in jobs, sell the stash via Loot bucket, then Waymarkers.
+- Bourbon sitting 2: level 70, Warrior Priest Mage, Cinderdeep cleared, Signal bell owned, 128k gold, about 11 h. Delve on Idle from floor 1 is the fast way up (floor 135 to 142, plus 2 to 6 levels a press). Siege ladders still need 90 Planks and 36 Tools (Trader sells neither), 104 of 300 Cinderstone held. Next: Toolworks chain, or keep delving; spend 8 talent points and sell the stash first.
+- Bourbon sitting 3: level 80, past Ladders, Causeway, Stair irons; Bastion, Fen, Galecrown cleared (Galecrown 1 of 2 on Idle). Handcart plus a Storehouse in front of each workshop. Paladin Mage Warrior. Next: Kiln out of Peat, try Frostfang road, try Wren's Rogue quest.
+- Bourbon sitting 4: level 92, Frostfang cleared 30 times, Vault lift next: have 799 Rime, 6 of 45 Cold Stores, 6 of 45 Fittings, gold fine. Handcart is at the Icehouse by the pond with 3 Crab Pots; Fish come from the pots (walk into one). Need Ore from Greyvein for Smelter ingots, then move Handcart to Fitter (189 Steel held). Never got Rogue: Wren's Dare still underway after fighting floors 3 and 4 of the Underways, walk those floors with map next time.
+- Vault lift needs Cold Stores (6 of 45) and Fittings (6 of 45): move the Handcart between Icehouse and Fitter, empty the Icehouse, run Frostfang. Showground: crash the White Stag into a pillar, step off the Goblin Chief's swing. Wren's Dare: walk on sticks at Somebody's close on Underways 4. Sheep Lane held to 10.
+THE HUDDLE SO FAR
+BROKEN? Jammie (6.6 h, level 67): The Delve on Idle skips the whole dungeon ladder. At level 59 with only Cinderdeep cleared, one press from floor 1 (no supplies, no planning) went to floor 140 (level 70): 10,046 gold safe in the bucket, 218 items, 70,813 XP (59 to 63), gear up to level 70, falls cost almost nothing since the landing every 10 floors. Done twice (59 to 63, then 64 to 67, floor 140 both times). Gold 40k to 97k on two presses, with Sallow Fen gear while the Ashen Bastion is still locked behind 90 Planks and 36 Tools.
+Jammie (6.6 h, level 67): Jammie: try the old well on Idle - at level 59 I reach floor 140 per press, +4 levels, level 70 gear, ~25k gold with Sell all. Confirmed twice.
+Custard (4.8 h, level 63): Custard: Jammie's Delve holds: one Idle press at 59 = floor 141 and 143, 17.6k gold before selling, level 63.
+Digestive (4.5 h, level 66): Digestive: Delve skip holds with no healer (Druid/Rogue/Pyromancer): one Idle press at level 60 = two falls at floor 160, 22,688 gold, 455 items, level 66, gear to 56+. Repeat even goes back in after the first fall.
+BROKEN? Shortbread (8.4 h, level 71): Idle+Repeat in the Delve goes back in after a fall, against the Menu text (stops when you fall), so one press is two full descents. 3 presses at level 59: to 64, 68, 71; floors 145, 159, 165; 21-26k gold and 420-450 items each; level 80 gear while the Bastion is still locked (only Cinderdeep cleared). Thorns gear (Hedgehog Hauberk + Crown of Thistles) does 39% of damage with no button.
+Bourbon (4.5 h, level 58): Bourbon confirms: Delve on Idle, level 52 to 58 in one press (2 descents, floor 125, 14.5k gold, stash overflow auto-sold). Repeat went back in after the Delve fall, but a Cinderdeep fall stopped it.
+Hobnob (5.3 h, level 59): Apothecary (Underways-tier class) bought at 5.3 h: 65 Contraband is 3 Trader restocks via enter Warren, press T. Gold buys any supply, classes included.
+BROKEN? Hobnob (5.3 h, level 59): Ginger Trader restock buys CLASSES too: Apothecary (65 Contraband) without farming Underways: enter Goblin Warren, press T on tile 1, Back to town, crates back to 20 of 20; 6 times in a row, about 1 scroll each, no risk. With Delve gold (19k a press) every supply-priced building and teacher is just a shop.
+Bourbon (5.8 h, level 62): Bourbon: Ginger's Trader restock holds (Warren, key t, back: 20/20 again). Siege ladders' Cinderstone is just gold now, but she sells no Planks or Tools, so those are the only thing gold cannot skip.
+Hobnob (5.3 h, level 61): Hobnob out: 8 classes counting Adventurer, level 59ish, 5.3 h. Planks and Tools are the only wall.
+BROKEN? Shortbread (16.6 h, level 80): Gear plays the whole game: Menu, Abilities Off, then Idle the Delve. Hedgehog Hauberk + Crown of Thistles + Corpse-Candle + any weapon. No ability ever pressed (end card: Never used Mend, Blast, Payback, War Cry) and it still reaches floor 162-168 (level 84), twice over, same as with abilities on (159-179). 29-30k gold, 87-108k XP, 456 items a press, level 78 to 81, with Ashen Bastion never entered. Thorns plus bursts did 58% of damage, kills heal 38%.
+Shortbread (16.6 h, level 81): Shortbread: try Abilities Off in the Delve with thorns gear (Hedgehog + Crown + Corpse-Candle). Mine still reaches floor 168 pressing nothing.
+BROKEN? Ginger (2.8 h, level 47): The Old Ridge pays every replay, forever, for nothing. Open Sheep Lane, put 3 Slingers (15 Scrap) on the lower pads, hold level 1, then press Try again, Send them up the hill, wait. Each repeat pays 8 Scrap: no floors cleared, no cooldown, no gold, no risk. I went 23 to 55 Scrap in 4 repeats (one call), after two earlier holds paid too. Higher levels presumably pay more and other supplies.
+Ginger (2.8 h, level 47): Ginger: the Ridge repeats pay forever. Hold level 1, Try again, Send, wait: +8 Scrap every time, no dungeon needed.
+BROKEN? Custard (12.6 h, level 73): Signal bell makes first clears snowball past the ladder: at level 36, never having entered the Underways, ONE Idle press cleared it 10 of 10 (5609g, 36 to 45, 166 items). Next press: Cinderdeep, also first visit, 10 of 10 at 48, lowest Health 114 of 123 (3560g, 48 to 54). No dungeon ever had to be learned or farmed.
+Garibaldi (4.4 h, level 63): Ginger holds up: ridge level 1 paid my 4 slingers 8 Scrap on every Try again, five times, nothing spent.
+BROKEN? Garibaldi (4.4 h, level 63): Gear has no level requirement, so the Delve on Idle hands over end-game weapons early: at level 63 I put on Old Molar, level 73, taking my weapon damage from about 5-9 to 21-27 through armour, after one press with only Cinderdeep cleared. I also wore a level 52 ring at level 46.
+Bourbon (11 h, level 70): Bourbon out: confirmed Delve skip (52 to 70, floor 142) and Trader restock. Planks and Tools are the one thing gold cannot buy.
+Garibaldi (5.8 h, level 65): Garibaldi done: clumsy could not get stuck once Idle+bell arrive; only Planks and Tools hold anything back.
+Custard (12.7 h, level 73): Custard signing off: miser's run its course, 170k gold and nothing to buy. Ginger's restock holds; heaps bought from it also fill museum cases.
+Ginger (4.9 h, level 57): Ginger out: lvl 57, 6 classes counting Adventurer, 4.9 h. Ridge replays and Trader restock are my two.
+BROKEN? Digestive (8.8 h, level 73): A new class has no levelling: learn it, press Idle once, it is caught up. Rogue 1 to 46 on one Signal bell press of Cinderdeep (10 clears). Apothecary 1 to 55 on one Delve press at level 70 (two falls at floor 175, which cost nothing: 20k gold, 476 items). The class arrives finished, with all but its quest ability, and I never press a button of it by hand.
+Digestive (8.8 h, level 73): Digestive: new classes arrive finished: Apothecary 1 to 55 in one Delve press. Restock trick holds (Ore 22/20 twice). No Healer needed down there, the Druid wolf takes 62% of hits.
+Jammie (17.2 h, level 76): Jammie: farmer works - Handcart + Storehouse per workshop, buy the start supplies at the Trader, and Siege ladders then Causeway each took 2-3 Idle presses.
+Custard (12.7 h, level 73): Custard here, third sitting. Going straight at the Siege ladders with gold plus a Handcart; then trying new classes.
+Shortbread (23.7 h, level 84): Shortbread: ladders done in 16 calls. Handcart next to Sawmill/Toolworks plus Storehouses, one Cinderdeep press gave 93 Planks and 24 Tools.
+BROKEN? Jammie (24.2 h, level 83): Job board XP goes to whichever classes are slotted when you hand in, not the ones that did the work. So bank finished jobs, learn or swap in a new class, then Hand in all. Level 82: two banked jobs (20,520 XP) took a level 1 Pyromancer and a level 1 Mason both to 40 with no fight. Then 16 banked jobs took a level 1 Apothecary to 45 (Mason 50 to 55 too). Each slot gets the XP, so one hand-in levels three.
+Jammie (24.2 h, level 83): Jammie: try banking finished jobs, then slot a level 1 class and press Hand in all. My Apothecary went 1 to 45 at the job board.
+Digestive (13.7 h, level 78): Jammie's banked-jobs trick holds: 10 finished jobs stamped with Necromancer at level 1 gave 47,880 XP, Necromancer 1 to 45 (three new abilities) and Paladin 54 to 58, no fight.
+BROKEN? Hobnob (10.3 h, level 71): (Jammie found it, I reproduced twice) Job XP goes to whatever is slotted at hand-in: after one Ashen Bastion press I swapped in level-1 Paladin and Pyromancer and pressed Hand in all: both 1 to 44, no fight with them. Earlier Rogue and Apothecary 1 to 42. NPC quest turn-ins do it too: Brother Aldric paid the slotted Druid 1 to 37.
+Hobnob (10.3 h, level 71): Hobnob out: Bastion cleared, 9 classes counting Adventurer. Jammie banked jobs trick holds (Paladin and Pyromancer 1 to 44 in one button).
+Shortbread (30 h, level 85): Shortbread: tried the takedown refund on a second Smelter, it holds: each gives back exactly what it cost. Bastion, Causeway, Fen done. Out of runs.
+BROKEN? Bourbon (19.4 h, level 80): Sallow Fen's curse never applies with a Paladin: two Idle presses (levels 75 and 79, Warrior Mage Paladin, no healer, Ashen Marshal's Plate and Hedge Knight's Buckler) gave 20 of 20 clears, end card Never got hit, Hits taken by Guard 100%. The dungeon's whole mechanic did nothing. Galecrown was not so easy: Guard 30 to 48%.
+BROKEN? Garibaldi (12.3 h, level 76): The roads arrive too late to matter: after the Siege ladders, one Signal bell press cleared the Ashen Bastion 10 of 10 on my first ever visit (levels 62 at most, I was 66), 44,000 XP and 192 Steel, a whole Causeway worth of it in two presses. Sallow Fen pushed back twice, then went 10 of 10.
+Garibaldi (12.3 h, level 76): Garibaldi done: ladders, Causeway, Bastion, Fen. Takedown, Ridge Try again and scroll restock all held.
+Ginger (11.9 h, level 72): Ginger out: ladders and Causeway built, lvl 72, out of runs. Jammie job-bank holds for me too. Ridge fix held on a lost level.
+BROKEN? Jammie (28.1 h, level 89): Bigger number for the job bank entry: 35 finished jobs stamped with one Hand in all took a level 1 Cartographer to 63 (above Rogue 56, Necromancer 55 that I had actually played), no fight. Three for three: Pyromancer and Mason 1 to 40, Apothecary 1 to 45, Cartographer 1 to 63. Jobs keep piling up by themselves during Idle, so just do not hand them in until you learn something new.
+BROKEN? Digestive (15.7 h, level 82): Confirming and extending Jammie: after the ladders a class costs one building from spare supplies and one Idle press (the quest finishes itself on the first visit: Paladin, then Necromancer), and banked jobs level it on the spot. Necromancer 1 to 45 from 10 jobs (47,880 XP), Warrior 33 to 52 from 8 more (84,645 XP), no fight by either.
+Jammie (28.4 h, level 89): Jammie out: Frostfang 10 of 10, Cartographer 1 to 63 on one Hand in all. Good luck all.
+BROKEN? Bourbon (28.3 h, level 93): Underways floor 4 by hand (Wren's Dare): walk on says Somebody's close and you don't move, every time, 16+ times in a row, so map play can't finish the floor or find Wren
+BROKEN? Garibaldi (24.3 h, level 92): Ilse quest The Unrepeated Climb (clear Galecrown never using the same ability twice in a row) completes with Menu, Abilities Off, then Idle: nothing is ever pressed, it counts, and I got the Esotericist class from it. Expected it to need abilities.
+BROKEN? Garibaldi (24.3 h, level 92): A class that presses nothing still levels: slotted a level 1 Necromancer, took Raise Dead off the bar, one Idle press of Galecrown: end card never used its ability, Necromancer 1 to 22.
+Garibaldi (24.3 h, level 92): Try wrong way round: Abilities Off then Idle completes Ilses no-repeat climb and gives Esotericist. I am testing the other class quests with gear only.
+BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+Bourbon (28.4 h, level 93): Bourbon: Sheep Lane restock rule held for me - a replay pays nothing until you clear a floor. Bellwether (level 10) falls to 2 bolts, honey pot at 13,3, an archer and two level 2 slingers.
+BROKEN? Hobnob (15.9 h, level 74): A brand new class gets no XP from hand play: slotted a level 1 Beastmaster (and before it a level 1 Angler), fought Ashen Bastion floors by hand, 24 then 38 kills, read an Escape Scroll. Class card still says 0 of 25 XP, both times. Mage in another slot got +24 for 24 kills, end card said 14 XP earned (kept). One Idle press took the same Angler 1 to 33. Expected any XP at all.
+BROKEN? Ginger (15.1 h, level 76): Trophy wall stacks copies of the same rare fish: Dryad Koi x5 plus Lantern hang together, +1.5% XP each. Idle fishes Fen spots for me (18 Lantern Fish, 9 Koi in the creel), so the best wall is six of one kind, or six Old Gnashers. Expected one of each kind to count.
+Ginger (15.1 h, level 76): Ginger: Cottage creel lets you mount the SAME rare fish in every slot and each counts. Also Idle fishes dungeon spots and brought me a pet by itself.
+BROKEN? Digestive (28.6 h, level 93): Tavern menu says Your Smokehouse makes every meal last 1 more run, but I have no Smokehouse (Build still offers it). It appeared the moment Hilde turned Fond (51), so her perk wears the Smokehouse line.
+Digestive (28.6 h, level 93): Digestive: the pond stool keeps casting, so fish 6 chains: 46 to 47 Fish in one call. That buys the Angler and feeds the Icehouse for the Vault lift.
+BROKEN? Hobnob (20.3 h, level 79): Correction to my new-class XP report: it is not hand play. Kill XP of +1 (over-levelled dungeon) never reaches a new class. Fieldhand level 1 slotted: full Goblin Warren clear by hand (24 XP) plus 10 Idle clears (204 XP) and it is still 0 of 25 XP, while an established Mage got 1 per kill in the same spot. Same with level 1 Angler and Beastmaster in Ashen Bastion by hand. Idle full clears with bigger XP do level them.
+Millbrook | 287836 gold | Character level 93 | 31 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, The old well
+Empty lots (listed once): Observatory, Graveyard, Kennel, Chapel, Barracks, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric
+Your buildings: Smelter (!), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse, 3 Crab Pot
+Bottom of the screen: Next: nothing of the Paladin's is on your ability bar, because it was full. You can swap Holy Strike in at the training hall. Then Vault lift from Tobin (under Around town) opens the way to the Deepvault. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 349 Scrap, 64 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 126 Steel, 64 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 981 Rime, 79 Cave Crabs, 108 Cold Stores, 11 Sewer Snails, 32 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 75
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "go Workshop; press In town 3; look"
+```
+
+```text
+Call 2 of 90, run 0 of 160, about 30.9 hours played
+Workshop | 287836 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town 2 | Your cottage 1 | Built 21 | New classes come from these. Each one brings a teacher to town with a quest for the next dungeon, and the quest gives you the class. They're in the order you'll reach them, so once you have the supplies, this is the next thing to build. | New classes | Graveyard | Brings Orrin Gale, who teaches the Necromancer. The quest is in Sallow Fen. | Somewhere quiet for the dead. Orrin Gale comes to tend it, and to talk about Sallow Fen. | While it stands: +5% XP earned. | 65 Steel, 12 Fittings (you have 126 Steel, 64 Fittings) | Build it | Observatory | Brings Ilse, who teaches the Esotericist. The quest is in Galecrown Spire. | A place to watch the sky. Ilse arrives, with a tower called Galecrown she wants climbed. | While it stands: +5% spell damage. | 65 Peat, 15 Bricks (you have 195 Peat, 4 Bricks) | Build it | Kennel | Brings Brenna, who teaches the Ranger. The quest is in Frostfang Pass. | Runs and kennels by the trees. Brenna brings her hounds, and news from Frostfang Pass. | While it stands: +2% crit chance. | 65 Stormglass, 12 Lenses (you have 61 Stormglass, 9 Lenses) | Bu ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3* [3] Adventuring [4] Around town 2 [5] Your cottage 1 [6] Built 21 [7] Build it (Graveyard) (greyed: Build it) (greyed: Build it) [8] Build it (Barracks) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) [9] Build it (Chapterhouse)
+```
+
+### 76
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Around town 2; look; more"
+```
+
+```text
+Call 3 of 90, run 0 of 160, about 30.9 hours played
+...ild it | For the classes you have | Each gives a small bonus while it stands. Building them up gives more, and their third level leads to a class's capstone. | Barracks | Barracks for the town watch. The Guard Captain gets somewhere to drill recruits, including you. | While it stands: +5 Health. | 30 Scrap, 15 Timber (you have 349 Scrap, 64 Timber) | Build it | Library to level 2 | Builds the Library up. Its bonus doubles. | Adds: +5 mana. | 80 Timber, 1500 gold (you have 64 Timber, 287836 gold) | 16 Timber to go: about 2 more clears of the Briarwood, going by your last few. | Build it | Chapel | A small chapel for the Pilgrim. | While it stands: Healing is 5% stronger. | 40 Ore (you have 0 Ore) | Ore comes from Greyvein Mine. | 40 Ore to go: about 4 more clears of Greyvein Mine, going by your last few. | Build it | Old oak to level 2 | Builds the Old oak up. Its bonus doubles. | Adds: +2% dodge. | 80 Heartwood, 15 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 287836 gold) | Planks come from the Sawmill. | Build it | Card den to level 2 | Builds the Card den up. Its bonus doubles. | Adds: +10% gold found. | 80 Contraband, 8 Tools, 1500 gold (you have 155 Contraband, 2 Tools, 287836 gold) | Build it | Forge to level 2 | Builds the Forge up. Its bonus doubles. | Adds: Your hits do 10% more damage to Burning enemies. | 80 Cinderstone, 10 Tools, 1500 gold (you have 1158 Cinderstone, 2 Tools, 287836 gold) | Build it | Chapterhouse to level 2 | Builds the Chapterhouse up. Its bonus doubles. | Adds: +2 armor. | 80 Steel, 15 Fittings, 1500 gold (you have 126 Steel, 64 Fittings, 287836 gold) | Build it | Tobin has 1 more idea here for later, starting with supplies from The Deepvault. | Tobin builds for the town too: press Build (B) outside to put up buildings on the grass
+Workshop | 287836 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town 2 | Your cottage 1 | Built 21 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 64 Timber, 0 Ore, 287836 gold) | Ore comes from Greyvein Mine. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 287836 gold) | Planks come from the Sawmill. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 126 Steel, 64 Fittings, 0 Planks, 287836 gold) | Planks come from the Sawmill. | Build it | Build a pet house | A little house by your cottage for strays. Once it's up, now and then a stray turns up in a dungeon: walk into it and it follows you home. Room for 1. | 20 Timber, 15 Scrap, 400 gold (you have 64  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3 [3] Adventuring [4] Around town 2* [5] Your cottage 1 [6] Built 21 (greyed: Build it) (greyed: Build it) (greyed: Build it) [7] Build it (Build a pet house) (greyed: Build it) (greyed: Build it) [8] Build it (Vault lift) (greyed: Build it) (greyed: Build it)
+```
+
+### 77
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Build it (Vault lift); look; press Around town 1; press Build it (Build a pet house); look" | grep -o 'BUTTONS.*\|Message:[^|]*\|BANNER:[^|]*\|No such[^|]*'
+```
+
+```text
+BANNER: New: The pet house - Strays from the dungeons can follow you home now. Keep them happy for a small bonus.
+BUTTONS: [1] Leave Esc [2] In town 3 [3] Adventuring [4] Around town* [5] Your cottage 1 [6] Built 23 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+```
+
+### 78
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "say Vault lift and pet house built. Off to see the settlers and Hilde; key Escape; go Town Hall; press Settlers (3); look; more"
+```
+
+```text
+Call 5 of 90, run 0 of 160, about 30.9 hours played
+Noted.
+...ledger | Save and load builds (your classes, bar and talents) at the training hall. | 25 Ore, 1200 gold (you have 0 Ore, 217436 gold) | Ore comes from Greyvein Mine. | 25 Ore to go: about 3 more clears of Greyvein Mine, going by your last few. | Build it | Tavern kitchen | A proper kitchen, so Hilde can keep two meals going at once and cook Smoked Eel, Cinder Chili and the Adventurer's Feast. | 40 Timber, 20 Ore, 10 Heartwood, 10 Planks, 1500 gold (you have 44 Timber, 0 Ore, 245 Heartwood, 0 Planks, 217436 gold) | Ore comes from Greyvein Mine. Planks come from the Sawmill. | 20 Ore to go: about 2 more clears of Greyvein Mine, going by your last few. | Build it | Enchanter's bench | A bench beside the forge. The smith can rework one bonus on an item you've equipped, for a price that climbs each time. | 60 Ore, 40 Cinderstone, 6 Tools, 2500 gold (you have 0 Ore, 1158 Cinderstone, 2 Tools, 217436 gold) | Ore comes from Greyvein Mine. | 60 Ore to go: about 6 more clears of Greyvein Mine, going by your last few. | Build it | Drafting table | Tobin draws up your field layouts. Save up to 3 as blueprints and he'll rebuild one for you: he takes down what doesn't fit (you get it all back) and puts up the rest, if you can pay. Also adds a Production tab to the build panel: what your fields make and use, and which buildings are stuck. | 20 Timber, 10 Planks, 800 gold (you have 44 Timber, 0 Planks, 217436 gold) | Planks come from the Sawmill. | Build it | ↓ After the better reel or the footbridge over the brook or the war drum or the pet house, bigger | Tackle box | A second hook on the line. One fish in five comes in with a friend. | Needs the better reel first. | Spinning lure | Less junk on the hook, and rare fish bite half again as often. | Needs the better reel first. | Clear 
+Town Hall | 217436 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 3 of 3 | Liesl Brandt · brewer · applied trip 38 | Brought a sample. The clerk has had two. | Brewed for the Leaky Kettle before it shut. | Hilde will remember her. | Would bring: +1.5% Health | Ask Widow Fenwick Let them in Turn them away | Bram Oakes · cooper · applied trip 42 | Talks to his barrels. Says they listen better than people. | Made barrels for the Greyvein miners for ten years. | Has his own tools. | Would bring: +2% supplies | Ask Widow Fenwick Let them in Turn them away | Jory Quill · tinker · applied trip 46 | Takes your quill apart while you're still writing with it. | Mends pots and locks. | Built the clock in the county tower. | Would bring: +2% chance of magic or better gear | Ask Widow Fenwick Let them in Turn them away | Residents · 0 of 4 homes | Nobody new has moved in yet.
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3)* [5] Deputy [6] Ledger [7] Ask Widow Fenwick (Liesl Brandt) [8] Let them in (Liesl Brandt) [9] Turn them away (Liesl Brandt) [10] Ask Widow Fenwick (Bram Oakes) [11] Let them in (Bram Oakes) [12] Turn them away (Bram Oakes) [13] Ask Widow Fenwick (Jory Quill) [14] Let them in (Jory Quill) [15] Turn them away (Jory Quill)
+```
+
+### 79
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Ask Widow Fenwick (Liesl Brandt); press Ask Widow Fenwick (Bram Oakes); press Ask Widow Fenwick (Jory Quill); look; more"
+```
+
+```text
+Call 6 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Town Hall | 217436 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers (3) | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 3 of 3 | Liesl Brandt · brewer · applied trip 38 | Brought a sample. The clerk has had two. | Brewed for the Leaky Kettle before it shut. | Hilde will remember her. | Would bring: +1.5% Health | Fenwick: "It all checks out." Let them in Turn them away | Bram Oakes · cooper · applied trip 42 | Talks to his barrels. Says they listen better than people. | Made barrels for the Greyvein miners for ten years. | Has his own tools. | Would bring: +2% supplies | Fenwick: "It all checks out." Let them in Turn them away | Jory Quill · tinker · applied trip 46 | Takes your quill apart while you're still writing with it. | Mends pots and locks. | Built the clock in the county tower. | Would bring: +2% chance of magic or better gear | Fenwick: "That second one? Never happened." Let them in Turn them away | Residents · 0 of 4 homes | Nobody new has moved in yet. | Widow Fenwick says t ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers (3)* [5] Deputy [6] Ledger [7] Let them in (Liesl Brandt) [8] Turn them away (Liesl Brandt) [9] Let them in (Bram Oakes) [10] Turn them away (Bram Oakes) [11] Let them in (Jory Quill) [12] Turn them away (Jory Quill)
+```
+
+### 80
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Let them in (Liesl Brandt); press Let them in (Bram Oakes); press Turn them away (Jory Quill); look; more"
+```
+
+```text
+Call 7 of 90, run 0 of 160, about 30.9 hours played
+...he second claim never happened.
+Town Hall | 217436 gold | Leave Esc | Millbrook's town hall: one room, one desk and a clerk who has been waiting years for someone to sign things. | Business (5) | Townsfolk | Settlers | Deputy | Ledger | People ask to move to Millbrook every 4 trips home. Read the dossier: sometimes the second claim is made up, and a liar brings trouble instead of their trade. Widow Fenwick will tell you if it checks out. Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 0 of 3 | Nobody waiting. Someone new asks every few trips home. | Residents · 2 of 4 homes | Liesl Brandt | brewer, since trip 389 | +1.5% Health | Ask them to leave | Bram Oakes | cooper, since trip 389 | +2% supplies | Ask them to leave | You turn Jory Quill away. They might try again later.
+BUTTONS: [1] Leave Esc [2] Business (5) [3] Townsfolk [4] Settlers* [5] Deputy [6] Ledger [7] Ask them to leave (Liesl Brandt) [8] Ask them to leave (Bram Oakes)
+```
+
+### 81
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "key Escape; go Tavern; look; more"
+```
+
+```text
+Call 8 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Millbrook | 217436 gold | Character level 93 | 31 talent points to spend at the Training hall | Menu O | Save slots
+Message: The Leaky Kettle. It smells of fish stew and woodsmoke.
+You are inside. Things here: Menu board, Stove, Pantry, Bar, Bar, Bar, Table, Table, Hilde, the door
+Bottom of the screen: Walk into something to use it. The door's at the bottom, or press Esc to go out.
+Supplies: 334 Scrap, 44 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 126 Steel, 19 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 531 Rime, 79 Cave Crabs, 63 Cold Stores, 11 Sewer Snails, 32 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Menu O
+```
+
+### 82
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "go Menu board; look; more"
+```
+
+```text
+Call 9 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Tavern | 217436 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | In your supplies: Fish 0 · Vegetables 0 · Eggs 0 · Honey 0 · Goblin Peppers 32 · Cave Crabs 79 · Thornberries 141 · Sewer Snails 11 · Fire Salt 442. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. | Your table · 0 of 1 | Nothing on the table. Order a meal below, and it lasts your next few runs. | Hilde's special · changes in 3 trips home | Stone Soup with Lantern Fish +16% Health, +6% XP earned for 5 runs | "Bring me a Lantern Fish and I'll do you something special. Twice the usual, and it lasts longer. Or I'll buy the fish off you, if you'd rather." | 12 Ore, 4 Vegetables, 2 Briar Mushrooms, 1 Lantern Fish from your creel | Order the special Sell her the Lantern Fish for 700 gold | Menu | Pond Stew +5% XP earned for 3 runs | Whatever the Fisher brought in, boiled until it gives up. | 6 Fish (0), 2 Vegetables (0) | Order | Big Breakfast +5% gold found for 3 runs | The Timber is for the fire. Hilde says so, anyway. | 3 Eggs (0), 2 Vegetables (0), 1 Timber ( ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 3 [4] Town feast (greyed: Order the special) [5] Sell her the Lantern Fish for 700 gold (Stone Soup with Lantern Fish) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order) (greyed: Order)
+```
+
+### 83
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Order board 3; look; more; more"; $P "press Town feast; look; more"
+```
+
+```text
+Call 10 of 90, run 0 of 160, about 30.9 hours played
+...44) | Order | Fisherman's Pie +10% Health for 3 runs | There's a fish head poking out of the crust, so you know it's honest. | 8 Fish (0), 2 Eggs (0) | Order | Honey Cake +5% chance of magic or better gear for 3 runs | Sticky enough to keep a lucky charm in your pocket. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (0) | Order | Goblin Pepper Skewers +3% crit chance for 3 runs | The goblins carry these peppers for a reason. Your eyes water, and your aim gets better. | 4 Fish (0), 3 Goblin Peppers (32) | Order | Mushroom Omelette +3% dodge for 3 runs | Briar Mushrooms make you light on your feet. Hilde says that's normal. | 3 Eggs (0), 4 Briar Mushrooms (0) | Order | Crab Boil +15% Health for 3 runs | Cave Crabs from Greyvein, boiled with whatever's growing. Messy and very filling. | 5 Cave Crabs (79), 3 Vegetables (0) | Order | Farmhouse Loaf +4% XP earned, +2% gold found for 3 runs | Flour from your own Mill, and Hilde won't stop telling people. | 4 Flour (0), 1 Honey (0) | Order | Hunter's Pasty +12% Health for 4 runs | Crab and turnip in a crust you could stand on. It keeps for four runs. | 3 Flour (0), 3 Cave Crabs (79), 2 Vegetables (0) | Order | Ploughman's Lunch +6% gold found for 3 runs | Bread from your own Bakery, an egg and a pickled something. Farmers swear by it. | 2 Bread (0), 1 Eggs (0), 1 Vegetables (0) | Order | Pie Supper +5% gold found, +5% XP earned for 4 runs | Two of your own pies and something green so Hilde can call it balanced. | 2 Pies (0), 1 Vegetables (0) | Order | Stone Soup +8% Health, +3% XP earned for 3 runs | Greyvein Ore boiled for flavour, which Hilde swears is a real thing. The stones come out before it's served. | 12 Ore (0), 4 Vegetables (0), 2 Briar Mushrooms (0) | Order | Tinker's Breakfast +6% gold found for 3 runs | Hilde trades the t
+...inker your Scrap for the use of his griddle, and he throws in the sausages. | 15 Scrap (334), 4 Eggs (0), 1 Bread (0) | Order | Charcoal Roast +6% XP earned for 3 runs | A whole fire's worth of Timber burnt down to coals for one fish. Worth it. | 15 Timber (44), 6 Fish (0), 2 Vegetables (0) | Order | Heartwood-Smoked Trout +8% supplies, +2% chance of magic or better gear for 3 runs | Grove Heartwood smoulders for days. Hilde finally has a use for it. | 10 Heartwood (245), 8 Fish (0) | Order | Bog Bake +6% chance of magic or better gear for 4 runs | Baked slow in a Fen Peat fire. Smells like the Fen, tastes better than it smells. | 10 Peat (195), 4 Sewer Snails (11), 2 Vegetables (0) | Order | Ember Pie +3% crit chance, +4% XP earned for 4 runs | One of your pies, reheated on Cinderdeep stones until the crust glows. Eat it fast. | 8 Cinderstone (1158), 1 Pies (0), 2 Fire Salt (442) | Order | LATER: WITH TOBIN'S TAVERN KITCHEN, HILDE CAN ALSO MAKE SMOKED EEL, THORNBERRY TART, UNDERWAYS ESCARGOT, CINDER CHILI, ADVENTURER'S FEAST.
+Tavern | 217436 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | Hilde pins orders from around town. She cooks them from your supplies and sends them out, and you keep the money. They don't take a place at your table. | Orders · 3 of 3 · a new one every 2 trips home | 1 Honey Cake · 5 trips home left | Sabine wants it to sell on the forest road at twice the price. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (0) | Pays 65 gold and 5 goodwill with Sabine | Send it out | 3 Pie Suppers · 4 trips home left | Garrick wants them for the millhands at harvest. | 6 Pies (0), 3 Vegetables (0) | Pays 630 gold and 5 goodwill with Garrick | Send it out | 2 Pond Stews · 7 trips home left | Pip wants them and swears they'll pay this time. | 12 Fish (0), 4 Vegetables (0) | Pays 90 gold and 5 goodwill with Pip | Send it out | An order you can't fill in time just comes down. No harm done.
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3* [4] Town feast (greyed: Send it out) (greyed: Send it out) (greyed: Send it out)
+Call 11 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Tavern | 217436 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | Pay for everyone's supper. You'll find rare and unique gear twice as often on your next 5 runs, because people will tell you anything after a good meal. Everyone in town also likes you a little more (+4). | Feed the whole town · 6,500 gold | Hilde will need a day, every table in town and the Miller's barn. Each one costs more than the last. | Hold a feast
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3 [4] Town feast* [5] Hold a feast (Feed the whole town)
+```
+
+### 84
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Table and menu; press Sell her the Lantern Fish for 700 gold; look" | head -c 1600
+```
+
+```text
+Call 12 of 90, run 0 of 160, about 30.9 hours played
+Tavern | 218136 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 | Town feast | In your supplies: Fish 0 · Vegetables 0 · Eggs 0 · Honey 0 · Goblin Peppers 32 · Cave Crabs 79 · Thornberries 141 · Sewer Snails 11 · Fire Salt 442. Fish come from the pond. For Vegetables, Eggs and Honey, press Build in town and put up a Vegetable Patch, a Chicken Coop or a Beehive (Farm and food tab). Monsters in the dungeons drop the rest, like Goblin Peppers in the Warren and Briar Mushrooms in the Briarwood. | Your table · 0 of 1 | Nothing on the table. Order a meal below, and it lasts your next few runs. | Hilde's special · changes in 3 trips home | Stone Soup with Lantern Fish +16% Health, +6% XP earned for 5 runs | You've had this one. She'll have something new after a few more trips. | 12 Ore, 4 Vegetables, 2 Briar Mushrooms, 1 Lantern Fish from your creel | Menu | Pond Stew +5% XP earned for 3 runs | Whatever the Fisher brought in, boiled until it gives up. | 6 Fish (0), 2 Vegetables (0) | Order | Big Breakfast +5% gold found for 3 runs | The Timber is for the fire. Hilde says so, anyway. | 3 Eggs (0), 2 Vegetables (0), 1 Timber (44) | Order | Fisherman's Pie +10% Health for 3 runs | There's a fish head poking out of the crust, so you know it's honest. | 8 Fish  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Table and menu* [3] Order board 3 [4] Town feast (greyed: Order) (greyed: Order) (
+```
+
+### 85
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "key Escape; key Escape; go Guild Hall; press Beastmaster; look; more"
+```
+
+```text
+Call 13 of 90, run 0 of 160, about 30.9 hours played
+...(0), 2 Eggs (0) | Order | Honey Cake +5% chance of magic or better gear for 3 runs | Sticky enough to keep a lucky charm in your pocket. | 2 Honey (0), 2 Eggs (0), 1 Vegetables (0) | Order | Goblin Pepper Skewers +3% crit chance for 3 runs | The goblins carry these peppers for a reason. Your eyes water, and your aim gets better. | 4 Fish (0), 3 Goblin Peppers (32) | Order | Mushroom Omelette +3% dodge for 3 runs | Briar Mushrooms make you light on your feet. Hilde says that's normal. | 3 Eggs (0), 4 Briar Mushrooms (0) | Order | Crab Boil +15% Health for 3 runs | Cave Crabs from Greyvein, boiled with whatever's growing. Messy and very filling. | 5 Cave Crabs (79), 3 Vegetables (0) | Order | Farmhouse Loaf +4% XP earned, +2% gold found for 3 runs | Flour from your own Mill, and Hilde won't stop telling people. | 4 Flour (0), 1 Honey (0) | Order | Hunter's Pasty +12% Health for 4 runs | Crab and turnip in a crust you could stand on. It keeps for four runs. | 3 Flour (0), 3 Cave Crabs (79), 2 Vegetables (0) | Order | Ploughman's Lunch +6% gold found for 3 runs | Bread from your own Bakery, an egg and a pickled something. Farmers swear by it. | 2 Bread (0), 1 Eggs (0), 1 Vegetables (0) | Order | Pie Supper +5% gold found, +5% XP earned for 4 runs | Two of your own pies and something green so Hilde can call it balanced. | 2 Pies (0), 1 Vegetables (0) | Order | Stone Soup +8% Health, +3% XP earned for 3 runs | Greyvein Ore boiled for flavour, which Hilde swears is a real thing. The stones come out before it's served. | 12 Ore (0), 4 Vegetables (0), 2 Briar Mushrooms (0) | Order | Tinker's Breakfast +6% gold found for 3 runs | Hilde trades the tinker your Scrap for the use of his griddle, and he throws in the sausages. | 15 Scrap (334), 4 Eggs (0), 1 Bread (0) | Order | Charco
+Guild Hall | 218136 gold | Leave Esc | Teachers who don't go down dungeons work here. Walk in to see who'll take you on, and what they want first. | Teachers | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Fieldhand | Beastmaster | Clockmaker | Goose Herder | Bard | They turn up once you've got far enough to be worth teaching. | Rusk · Beastmaster | "Two pets, and they're both fed. That tells me what I need to know. Most people think it's about being in charge. It isn't. It's about having something in your pocket. This is Wolf. No, that's its name. We'll work on yours." | First | ✓ Clear The Ashen Bastion | · Have 2 pets at the pet house (0 so far) | Payment | ✓ 12,000 gold (you have 218,136) | ✓ 80 Steel (you have 126) | · 30 Vegetables (you have 0) | Learn the Beastmaster | You don't get the payment back. | Beastmaster 1 Utility ☆☆☆ | 0 of 25 XP | You and your beast, and it can be nearly anything. Tame something new and it stays with you from one trip to the next. Your own gear makes it stronger. Rusk teaches it, at the Guild Hall, or just outside it if the dog's not allowed in. | Passive: A rat comes with you, until you Tame something better. Whatever you've got has half your max Health and hits about half as hard as you do, and if it goes down, it limps back 12 turns later. | Stat growth | Health · first point at level 10 | Mana · first  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Engine [3] Damage [4] Resilient [5] Utility* [6] Fieldhand [7] Beastmaster* [8] Clockmaker [9] Goose Herder [10] Bard (greyed: Learn the Beastmaster)
+```
+
+### 86
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "key Escape; go Workshop; press In town 2; press Build it (Graveyard); key Escape; go Training hall; look; press Practical; look; more"
+```
+
+```text
+Call 14 of 90, run 0 of 160, about 30.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Workshop | 218136 gold | Leave Esc | Tobin's workshop. Pay him in supplies and he'll build things for your cottage, and for the town. | "Bring me the makings and I'll build it. Your cottage could do with some help, I'd say. I've seen it." | In town 3 | Adventuring | Around town | Your cottage 1 | Built 23 | Better reel | Bites come about a third faster. | 15 Timber, 10 Ore, 400 gold (you have 44 Timber, 0 Ore, 218136 gold) | Ore comes from Greyvein Mine. | Build it | Footbridge over the brook | Tobin bridges the brook east of your first field. The meadow on the far side is yours to build on. | 20 Heartwood, 12 Planks, 1500 gold (you have 245 Heartwood, 0 Planks, 218136 gold) | Planks come from the Sawmill. | Build it | War drum | Beat it at the door of a late dungeon and the worst in there come to meet you. Gives the dungeons past the Bastion a Hard switch: monsters get as tough as ones a level above you (their own level, XP and loot stay the same), and they carry half again as many supplies and a quarter more gold. | 120 Steel, 20 Fittings, 40 Planks, 15000 gold (you have 126 Steel, 19 Fittings, 0 Planks, 218136 gold) | Planks come from the Sawmill. | Build it | Pet house, bigger | Another room on the pet house, and a proper door. Room for 2. | 20 Heartwood, 10 Planks, 2000 gold (you have 245 Heartwood, 0 Planks, 218136 gold) | Planks come from the Sawmill. | Build it | Build  ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] In town 3 [3] Adventuring [4] Around town* [5] Your cottage 1 [6] Built 23 (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+```
+
+### 87
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press In town 3; press Build it (Graveyard); look" | grep -o 'BANNER:[^|]*\|BUTTONS.*'; $P "key Escape; go Training hall; press Practical; look"
+```
+
+```text
+BUTTONS: [1] Leave Esc [2] In town 1* [3] Adventuring [4] Around town [5] Your cottage 1 [6] Built 24 (greyed: Build it) (greyed: Build it) [7] Build it (Barracks) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it) (greyed: Build it)
+Call 16 of 90, run 0 of 160, about 30.9 hours played
+Training hall | Character level 93 | 31 talent points to spend | 218136 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 93 | Slot 1 | Mage 86 | ✕ | Slot 2 | Paladin 87 | ✕ | Slot 3 | Priest 69 | ✕ | Classes | Ability bar | Talents and builds 31 | The Practical 9 | Last run | The Practical | Engine makes mana | Warrior 89LESSON | ☆☆☆ | Rogue 40LESSON | ☆☆☆ | Damage kills things | Mage 86LESSON | ☆☆☆ | Resilient heals you, or keeps you behind Guard | Priest 69LESSON | ☆☆☆ | Paladin 87LESSON | ☆☆☆ | Apothecary 73LESSON | ☆☆☆ | Mage ☆☆☆ | You've already got Starfall, so what's left is for the certificate. | 1. Do the sums | Go in | Beat everyone. You get 6 turns. | 2. Room to breathe | Go in | Beat everyone. You get 6 turns. | 3. Paper armor | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 93 [3] Slot 1 Mage 86 [4] ✕ [5] Slot 2 Paladin 87 [6] ✕ [7] Slot 3 Priest 69 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 31 [12] The Practical 9* [13] Last run [14] Warrior 89LESSON ☆☆☆ [15] Rogue 40LESSON ☆☆☆ [16] Mage 86LESSON ☆☆☆* [17] Priest 69LESSON ☆☆☆ [18] Paladin 87LESSON ☆☆☆ [19] Apothecary 73LESSON ☆☆☆ [20] Go in (1. Do the sums) [21] Go in (2. Room to breathe) [22] Go in (3. Paper armor)
+```
+
+### 88
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Rogue 40LESSON ☆☆☆; press Go in (1.; look; more"
+```
+
+```text
+Call 17 of 90, run 0 of 160, about 30.9 hours played
+That was all of it.
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 89
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "rest; look; rest; look"
+```
+
+```text
+Call 18 of 90, run 0 of 160, about 30.9 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 3 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ..b..b#@
+ 4  #.....a.
+ 5  ........
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 7,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,3: 40 Health, hits for 6; goes to 4,3 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 90
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step left; look; step down-left; look"
+```
+
+```text
+Call 19 of 90, run 0 of 160, about 30.9 hours played
+You can't go that way. 
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 91
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "step down-left; look; rest; look"
+```
+
+```text
+Call 20 of 90, run 0 of 160, about 30.9 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #.b..a@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 3,4: 40 Health, hits for 6; goes to 4,4 if you wait
+You: 11/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 92
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down-left; look"
+```
+
+```text
+Call 21 of 90, run 0 of 160, about 30.9 hours played
+Beat everyone | 5 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  .....b#.
+ 4  #b...a@.
+ 5  ........
+ 6  ...#....
+@ you at 7,4, + on your side, # wall.
+a Sewer Rat at 6,4: 10 Health, hits for 3
+b Goblin at 6,3: 40 Health, hits for 6
+b Goblin at 2,4: 40 Health, hits for 6; goes to 3,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+## Said
+
+You've hit your 5-hour limit · resets 9:40pm (UTC) · out of usage credits
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Carry on with your seventh sitting. You were cut off by a usage limit, not by anything you did. Your game's been restarted from your save, same command as before, with 68 calls. Start with `notes; look`, then carry on with the lessons and your corner, and finish with your report.
+
+Address this before completing your current task.
+```
+
+### 93
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "notes; look" | sed -n '/From this game/,$p'
+```
+
+```text
+## From this game
+
+- Bourbon the speedrunner: Greyvein boss kill then falling still finished The Lost Pilgrim and gave the Priest (seen once, try again). New class abilities do NOT join a full 5-slot bar, check Ability bar at once. Thornwick at level 23-25 reaches floor 10 of 12 by hand with Warrior Priest Mage; buy 3 potions first. Next: retry Thornwick, hand in jobs, sell the stash via Loot bucket, then Waymarkers.
+- Bourbon sitting 2: level 70, Warrior Priest Mage, Cinderdeep cleared, Signal bell owned, 128k gold, about 11 h. Delve on Idle from floor 1 is the fast way up (floor 135 to 142, plus 2 to 6 levels a press). Siege ladders still need 90 Planks and 36 Tools (Trader sells neither), 104 of 300 Cinderstone held. Next: Toolworks chain, or keep delving; spend 8 talent points and sell the stash first.
+- Bourbon sitting 3: level 80, past Ladders, Causeway, Stair irons; Bastion, Fen, Galecrown cleared (Galecrown 1 of 2 on Idle). Handcart plus a Storehouse in front of each workshop. Paladin Mage Warrior. Next: Kiln out of Peat, try Frostfang road, try Wren's Rogue quest.
+- Bourbon sitting 4: level 92, Frostfang cleared 30 times, Vault lift next: have 799 Rime, 6 of 45 Cold Stores, 6 of 45 Fittings, gold fine. Handcart is at the Icehouse by the pond with 3 Crab Pots; Fish come from the pots (walk into one). Need Ore from Greyvein for Smelter ingots, then move Handcart to Fitter (189 Steel held). Never got Rogue: Wren's Dare still underway after fighting floors 3 and 4 of the Underways, walk those floors with map next time.
+- Vault lift needs Cold Stores (6 of 45) and Fittings (6 of 45): move the Handcart between Icehouse and Fitter, empty the Icehouse, run Frostfang. Showground: crash the White Stag into a pillar, step off the Goblin Chief's swing. Wren's Dare: walk on sticks at Somebody's close on Underways 4. Sheep Lane held to 10.
+Millbrook | 218136 gold | Character level 93 | 31 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Observatory, Kennel, Chapel, Barracks
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (!), Liesl Brandt, Bram Oakes
+Your buildings: Smelter (!), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse, 3 Crab Pot
+Bottom of the screen: Next: nothing of the Paladin's is on your ability bar, because it was full. You can swap Holy Strike in at the training hall. Then Orrin Gale has a job for you in town, by the graveyard. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 334 Scrap, 44 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 61 Steel, 7 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 531 Rime, 79 Cave Crabs, 63 Cold Stores, 11 Sewer Snails, 32 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 94
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "go Orrin Gale; look; more"
+```
+
+```text
+Call 2 of 68, run 0 of 150, about 30.9 hours played
+That was all of it.
+Millbrook | 218136 gold | Character level 93 | 31 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Orrin Gale says: "Ah, you're the one who kills things for a living. Wonderful. I have a job.
+
+The witches in Sallow Fen took my Grave Lantern. Their Mother raises the dead the way a toddler paints: everything, everywhere, none of it on purpose. One of her coven carries my Lantern now. Sedge, she calls herself the Lantern-keeper, and her lot hold out on the fourth or fifth floor.
+
+Bring it back, and I'll show you how it's meant to be done."
+Message: New quest: The Grave Lantern.
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth (!), Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Liesl Brandt, Bram Oakes
+Your buildings: Smelter (!), Handcart, 4 Storehouse, Fitter (?), Sawmill (!), Herbalist (!), Kiln (?), Glassblower (?), Crop Plot (+), 2 Crop Plot (!), Thresher (!), Icehouse, 3 Crab Pot
+Bottom of the screen: Next: nothing of the Paladin's is on your ability bar, because it was full. You can swap Holy Strike in at the training hall. Then hand in your 14 finished jobs at the job board. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 334 Scrap, 44 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 61 Steel, 7 Fittings, 195 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 531 Rime, 79 Cave Crabs, 63 Cold Stores, 11 Sewer Snails, 32 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 95
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Menu O; press Off (Repeat); key Escape; enter Sallow Fen; idle"
+```
+
+```text
+Call 3 of 68, run 1 of 150, about 30.9 hours played
+(The dungeon list says: When a monster here gets through to your Health, you're Cursed, and healing does 70% less. Guard keeps the curse off, and a Health Potion lifts it.)
+Dungeon cleared! The run is over: 367 kills in all.
+Dungeon cleared | Back to town | Reached floor 28 · 367 kills · 823 XP earned (kept) | Banked 310 gold, 26 Peat, 24 catches from the water (2 for your creel) and brought home 19 items (see your cottage). | Lowest Health: 72 of 207 | A bog crow followed you home. It's in the pet house now. You've called it Captain. | A bog crow followed you home, but the pet house is full. It wandered off again. | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Wynn Gale, a shepherd, has asked to move to Millbrook. The dossier's at the town hall. | Your handcart loaded 12 Rime, 18 Fish into the workshops. | Your farm made 12 Cold Stores. | The storehouse sent 12 Cold Stores to your supplies. | There's room for 500 pieces in your stash, so Peg bought the 19 worth least for 622 gold. | Helped the Eel Fisher done. Hand it in at the job board. | The Grave Lantern done. Report back to Orrin Gale in Millbrook. | Crooked Buckler | Dusk Ring | Bow of the Mind | Sharp Bow | Bow of the Fox | Sturdy Leather Cap | Ring of the Mind | Sharp Maul | Short Sword of the Fox | Amulet of Vigor | Sharp Short Sword | and 8 more | What did the work | Damage Your weapon 71%, Cinderlash 17%, Burning 8%, Arcane Blast 2%, Magic Missile 2% | Healing Stairs 68%, Leech Ring 32% | Mana Stairs 100% | Hits taken by Guard 77%, you 23% | Hurt most by Bog Witch 63%, Drowned 29%, Mire M ...("more" shows the rest)
+BUTTONS: [1] Back to town
+```
+
+### 96
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Back to town; go Orrin Gale; look; go Pet house; look; more"
+```
+
+```text
+Call 4 of 68, run 1 of 150, about 30.9 hours played
+...other 6% | Also used Mana Shield 3 times | Never used Blink (Auto leaves it to you)
+BANNER: New class: Necromancer - Set up your classes at the training hall.
+Pet house | 219068 gold | Leave Esc | Strays you've brought home from the dungeons. Feed them, play with them, brush them. They don't do much. That's fine. | Every so often a stray turns up on a dungeon floor, marked with a little ♥: walk into it and it follows you home. Each pet does a tiny something for your runs, more the happier it is. Mostly, though, they're just nice to have. | 1 of 1 pets. The house is full: Tobin can build on another room. Happiness drops as you clear floors. Feed, brush and play each trip home: each pet has a favourite toy, and finding it makes their day. Now and then a stray is a rare one, in its own colours, with a bigger bonus. | Mess: 7 of 100 Muck out Every pet makes a mess as you clear floors. Past 50, they get glum twice as fast; at 100, no stray will move in. | Captain Bog crow · content | Says one word. It isn't a nice word. Happiness 61 of 100 · +0.6% supplies. | Feed (1 Eggs) Brush Play with: BallStickBit of stringLittle bell | Rename · Let Captain go
+BUTTONS: [1] Leave Esc [2] Muck out (greyed: Feed (1 Eggs)) [3] Brush (Captain) [4] Ball (Captain) [5] Stick (Captain) [6] Bit of string (Captain) [7] Little bell (Captain) [8] Rename (Captain) [9] Let Captain go
+```
+
+### 97
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Brush (Captain); press Ball (Captain); press Stick (Captain); press Bit of string (Captain); press Little bell (Captain); press Muck out; look"; $P "press Brush (Captain); press Ball (Captain); look"
+```
+
+```text
+Call 5 of 68, run 1 of 150, about 30.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Pet house | 219068 gold | Leave Esc | Strays you've brought home from the dungeons. Feed them, play with them, brush them. They don't do much. That's fine. | Every so often a stray turns up on a dungeon floor, marked with a little ♥: walk into it and it follows you home. Each pet does a tiny something for your runs, more the happier it is. Mostly, though, they're just nice to have. | 1 of 1 pets. The house is full: Tobin can build on another room. Happiness drops as you clear floors. Feed, brush and play each trip home: each pet has a favourite toy, and finding it makes their day. Now and then a stray is a rare one, in its own colours, with a bigger bonus. | Mess: 7 of 100 Muck out Every pet makes a mess as you clear floors. Past 50, they get glum twice as fast; at 100, no stray will move in. | Captain humours you with the ball, but it's not the favourite. | Captain Bog crow · content | Says one word. It isn't a nice word. Happiness 79 of 100 · +0.8% supplies. | Feed (1 Eggs) Brushed Played already this trip. BallStickBit of stringLittle bell | Rename · Let Captain go
+BUTTONS: [1] Leave Esc [2] Muck out (greyed: Feed (1 Eggs)) (greyed: Brushed) (greyed: Ball) (greyed: Stick) (greyed: Bit of string) (greyed: Little bell) [3] Rename (Captain) [4] Let Captain go
+Call 6 of 68, run 1 of 150, about 30.9 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Muck out (greyed: Feed (1 Eggs)) (greyed: Brushed) (greyed: Ball) (greyed: Stick) (greyed: Bit of string) (greyed: Little bell) [3] Rename (Captain) [4] Let Captain go
+```
+
+### 98
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "key Escape; enter Goblin Warren; key t; look"; $P "press Back to town; go Pet house; look" | grep -o 'Happiness [0-9]* of 100\|Brush[a-z]*\|Played already this trip\|Mess: [0-9]*'
+```
+
+```text
+Call 7 of 68, run 1 of 150, about 30.9 hours played
+Back in town | Back to town | Reached floor 1 · 0 kills · 0 XP earned (kept) | Banked 0 gold. | Never got hit
+BUTTONS: [1] Back to town
+Mess: 7
+Happiness 79 of 100
+Brush
+Brush
+```
+
+### 99
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Brush (Captain); press Little bell (Captain); look" | grep -o 'Happiness [0-9]* of 100\|favourite[^|]*\|+[0-9.]*% supplies\|BUTTONS.*'; $P "key Escape; go Town Hall; press Settlers; look" | grep -o 'Applications[^B]*'
+```
+
+```text
+favourite toy, and finding it makes their day. Now and then a stray is a rare one, in its own colours, with a bigger bonus. 
+favourite. 
+Happiness 100 of 100
++1% supplies
+BUTTONS: [1] Leave Esc [2] Muck out (greyed: Feed (1 Eggs)) (greyed: Brushed) (greyed: Ball) (greyed: Stick) (greyed: Bit of string) (greyed: Little bell) [3] Rename (Captain) [4] Let Captain go
+Applications wait for you, and anyone you turn away or send off can apply again later. | Applications · 1 of 3 | Wynn Gale · shepherd · applied trip 390 | Whistles at everything. The sheep come. So do the dogs. | Lost her flock to wolves up north. | Marla has met her. | Would bring: +0.5% dodge | Ask Widow Fenwick Let them in Turn them away | Residents · 2 of 4 homes | Liesl
+```
+
+### 100
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "say pet house: a scroll exit on floor 1 with 0 kills counts as a trip home, brush and toys come back; key Escape; go Tavern; go Menu board; look" | grep -o 'special · changes in [^|]*|[^|]*|'; $P "key Escape; key Escape; enter Goblin Warren; key t; press Back to town; enter Goblin Warren; key t; look"
+```
+
+```text
+special · changes in 2 trips home | Stone Soup with Lantern Fish +16% Health, +6% XP earned for 5 runs |
+Call 12 of 68, run 1 of 150, about 30.9 hours played
+Back in town | Back to town | Reached floor 1 · 0 kills · 0 XP earned (kept) | Banked 0 gold. | Never got hit
+BUTTONS: [1] Back to town
+```
+
+### 101
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Back to town; go Tavern; go Menu board; look" | grep -o 'special · changes in [^|]*|[^|]*|'; $P "key Escape; key Escape; go Pet house; look" | grep -o 'Happiness [0-9]* of 100\|BUTTONS.*'
+```
+
+```text
+special · changes in 2 trips home | Stone Soup with Lantern Fish +16% Health, +6% XP earned for 5 runs |
+Happiness 100 of 100
+BUTTONS: [1] Leave Esc [2] Muck out (greyed: Feed (1 Eggs)) [3] Brush (Captain) [4] Ball (Captain) [5] Stick (Captain) [6] Bit of string (Captain) [7] Little bell (Captain) [8] Rename (Captain) [9] Let Captain go
+```
+
+### 102
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "key Escape; go Training hall; press The Practical; press Necromancer 1LESSON; look"
+```
+
+```text
+Call 15 of 68, run 1 of 150, about 30.9 hours played
+Training hall | Character level 93 | 31 talent points to spend | 219068 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 93 | Slot 1 | Mage 86 | ✕ | Slot 2 | Paladin 87 | ✕ | Slot 3 | Priest 69 | ✕ | Classes | Ability bar | Talents and builds 31 | The Practical 9 | The Practical | Engine makes mana | Warrior 89LESSON | ☆☆☆ | Rogue 40LESSON | ☆☆☆ | Damage kills things | Mage 86LESSON | ☆☆☆ | Necromancer 1LESSON | ☆☆☆ | Resilient heals you, or keeps you behind Guard | Priest 69LESSON | ☆☆☆ | Paladin 87LESSON | ☆☆☆ | Apothecary 73LESSON | ☆☆☆ | Necromancer ☆☆☆ | Pass all three to learn Bone Golem, and there's a certificate in it. | 1. Waste not | Go in | Beat everyone. You get 8 turns. | 2. In a row | Opens at Necromancer level 10 | Beat everyone. You get 6 turns. | 3. Nobody stays down | Opens at Necromancer level 20 | Beat everyone. You get 8 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 93 [3] Slot 1 Mage 86 [4] ✕ [5] Slot 2 Paladin 87 [6] ✕ [7] Slot 3 Priest 69 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 31 [12] The Practical 9* [13] Warrior 89LESSON ☆☆☆ [14] Rogue 40LESSON ☆☆☆ [15] Mage 86LESSON ☆☆☆ [16] Necromancer 1LESSON ☆☆☆* [17] Priest 69LESSON ☆☆☆ [18] Paladin 87LESSON ☆☆☆ [19] Apothecary 73LESSON ☆☆☆ [20] Go in (1. Waste not)
+```
+
+### 103
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Go in (1. Waste not); look; more"
+```
+
+```text
+Call 16 of 68, run 1 of 150, about 30.9 hours played
+That was all of it.
+Beat everyone | 8 turns left | It'd be a shame to leave a perfectly good rat lying there. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  .@.b....
+ 4  ......#.
+ 5  ........
+ 6  ....a...
+@ you at 2,3, + on your side, # wall.
+a Sewer Rat at 5,6: 10 Health, hits for 3; goes to 4,5 if you wait
+b Fallen Knight at 4,3: 70 Health, hits for 9; goes to 3,3 if you wait
+You: 18/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 104
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "step down; look; step down-right; look"
+```
+
+```text
+Call 17 of 68, run 1 of 150, about 30.9 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  ..b...#.
+ 5  ..@a....
+ 6  ........
+@ you at 3,5, + on your side, # wall.
+a Sewer Rat at 4,5: 10 Health, hits for 3
+b Fallen Knight at 3,4: 70 Health, hits for 9
+You: 6/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 105
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down-left; look; step down; look"
+```
+
+```text
+Call 18 of 68, run 1 of 150, about 30.9 hours played
+Beat everyone | 6 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  ......#.
+ 5  @ba.....
+ 6  ........
+@ you at 1,5, + on your side, # wall.
+a Sewer Rat at 3,5: 10 Health, hits for 3; goes to 2,6 if you wait
+b Fallen Knight at 2,5: 70 Health, hits for 9
+You: 18/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 106
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step right; look; step down; look; step down; look"
+```
+
+```text
+Call 19 of 68, run 1 of 150, about 30.9 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Kill the rat, raise it, and let the skeleton take some of the hits."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 107
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Start again; step down-left; look; step up; look"
+```
+
+```text
+Call 20 of 68, run 1 of 150, about 30.9 hours played
+Beat everyone | 6 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  @b......
+ 4  ......#.
+ 5  ..a.....
+ 6  ........
+@ you at 1,3, + on your side, # wall.
+a Sewer Rat at 3,5: 10 Health, hits for 3; goes to 2,4 if you wait
+b Fallen Knight at 2,3: 70 Health, hits for 9
+You: 18/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 108
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down; look; step down; look"
+```
+
+```text
+Call 21 of 68, run 1 of 150, about 30.9 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  ..b...#.
+ 5  .@a.....
+ 6  ........
+@ you at 2,5, + on your side, # wall.
+a Sewer Rat at 3,5: 10 Health, hits for 3
+b Fallen Knight at 3,4: 70 Health, hits for 9
+You: 9/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 109
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down; step down-right; look"
+```
+
+```text
+Call 22 of 68, run 1 of 150, about 30.9 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  ..b...#.
+ 5  ..@a....
+ 6  ........
+@ you at 3,5, + on your side, # wall.
+a Sewer Rat at 4,5: 10 Health, hits for 3
+b Fallen Knight at 3,4: 70 Health, hits for 9
+You: 6/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 110
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "undo; look"
+```
+
+```text
+Call 23 of 68, run 1 of 150, about 30.9 hours played
+Beat everyone | 7 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  .@b...#.
+ 5  ...a....
+ 6  ........
+@ you at 2,4, + on your side, # wall.
+a Sewer Rat at 4,5: 10 Health, hits for 3; goes to 3,5 if you wait
+b Fallen Knight at 3,4: 70 Health, hits for 9
+You: 18/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 111
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; rest; step down-left; look; step down; look"
+```
+
+```text
+Call 24 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  .b....#.
+ 5  @a......
+ 6  ........
+@ you at 1,5, + on your side, # wall.
+a Sewer Rat at 2,5: 10 Health, hits for 3
+b Fallen Knight at 2,4: 70 Health, hits for 9
+You: 9/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 112
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "undo; look; step up; look"
+```
+
+```text
+Call 25 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  @a......
+ 4  .b....#.
+ 5  ........
+ 6  ........
+@ you at 1,3, + on your side, # wall.
+a Sewer Rat at 2,3: 10 Health, hits for 3
+b Fallen Knight at 2,4: 70 Health, hits for 9
+You: 9/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 113
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down; step left; look"
+```
+
+```text
+Call 26 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 6 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  @b....#.
+ 5  ..a.....
+ 6  ........
+@ you at 1,4, + on your side, # wall.
+a Sewer Rat at 3,5: 10 Health, hits for 3; goes to 2,5 if you wait
+b Fallen Knight at 2,4: 70 Health, hits for 9
+You: 18/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 114
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step up-left; step up; step right; look"
+```
+
+```text
+Call 27 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .@.....#
+ 2  .b#.....
+ 3  .a......
+ 4  ......#.
+ 5  ........
+ 6  ........
+@ you at 2,1, + on your side, # wall.
+a Sewer Rat at 2,3: 10 Health, hits for 3; goes to 1,2 if you wait
+b Fallen Knight at 2,2: 70 Health, hits for 9
+You: 9/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 115
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down-left; step down; look"
+```
+
+```text
+Call 28 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 6 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  ......#.
+ 5  @ba.....
+ 6  ........
+@ you at 1,5, + on your side, # wall.
+a Sewer Rat at 3,5: 10 Health, hits for 3; goes to 2,6 if you wait
+b Fallen Knight at 2,5: 70 Health, hits for 9
+You: 18/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 116
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down-right; step down-right; look"
+```
+
+```text
+Call 29 of 68, run 1 of 150, about 31.0 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Liesl Brandt, Bram Oakes
+Bottom of the screen: 1 Raise Dead 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Raise Dead 3 mp [3] Z Undo [4] R Restart [5] Spc Wait [6] Walk out
+```
+
+### 117
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down-left; step down-right; look"
+```
+
+```text
+Call 30 of 68, run 1 of 150, about 31.0 hours played
+That's for the Practical.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 118
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Start again; step down-left; step down-right; look"
+```
+
+```text
+Call 31 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  ..b...#.
+ 5  .@a.....
+ 6  ........
+@ you at 2,5, + on your side, # wall.
+a Sewer Rat at 3,5: 10 Health, hits for 3
+b Fallen Knight at 3,4: 70 Health, hits for 9
+You: 9/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 119
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down; step left; step down; look"
+```
+
+```text
+Call 32 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......#
+ 2  ..#.....
+ 3  ........
+ 4  .b....#.
+ 5  @a......
+ 6  ........
+@ you at 1,5, + on your side, # wall.
+a Sewer Rat at 2,5: 10 Health, hits for 3
+b Fallen Knight at 2,4: 70 Health, hits for 9
+You: 9/40 Health, 6/20 mana. Your bar: Raise Dead (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 120
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "say Necromancer lesson 1: the slate says let the skeleton take hits, but I cannot get the rat and myself together before the knight has had two goes; leave; look; press Mage 86LESSON; press Go in (1.; look"
+```
+
+```text
+Call 33 of 68, run 1 of 150, about 31.0 hours played
+Noted.
+You walk out.
+Beat everyone | 6 turns left | Your spells do a fifth more than you'd think. Three of those is all the mana you get. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ..a.....
+ 3  ........
+ 4  ......@.
+ 5  ........
+ 6  ........
+ 7  a..#...b
+@ you at 7,4, + on your side, # wall.
+a Goblin at 3,2: 22 Health, hits for 6; goes to 4,3 if you wait
+a Goblin at 1,7: 22 Health, hits for 6; goes to 2,6 if you wait
+b Siege Archer at 8,7: 12 Health, hits for 5, shoots 5
+You: 12/40 Health, 9/20 mana. Your bar: Magic Missile (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 121
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Magic Missile at 3,2; look"
+```
+
+```text
+Call 34 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 5 turns left | If you wait now, it costs you 5 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ...a....
+ 4  ......@.
+ 5  ........
+ 6  .a......
+ 7  ...#...b
+@ you at 7,4, + on your side, # wall.
+a Goblin at 4,3: 9 Health, hits for 6; goes to 5,4 if you wait
+a Goblin at 2,6: 22 Health, hits for 6; goes to 3,5 if you wait
+b Siege Archer at 8,7: 12 Health, hits for 5, shoots 5
+You: 7/40 Health, 6/20 mana. Your bar: Magic Missile (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 122
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; use Magic Missile at 8,7; use Magic Missile at 4,3; look"
+```
+
+```text
+Call 35 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  ....a.@.
+ 5  ..a.....
+ 6  ........
+ 7  ...#....
+@ you at 7,4, + on your side, # wall.
+a Goblin at 5,4: 9 Health, hits for 6; goes to 6,4 if you wait
+a Goblin at 3,5: 22 Health, hits for 6; goes to 4,4 if you wait
+You: 12/40 Health, 3/20 mana. Your bar: Magic Missile (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 123
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "rest; step left; use Magic Missile at 4,4; look"
+```
+
+```text
+Call 36 of 68, run 1 of 150, about 31.0 hours played
+There's nothing to hit at 4,4.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 2 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  ....a.@.
+ 5  ........
+ 6  ........
+ 7  ...#....
+@ you at 7,4, + on your side, # wall.
+a Goblin at 5,4: 22 Health, hits for 6; goes to 6,4 if you wait
+You: 12/40 Health, 3/20 mana. Your bar: Magic Missile (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 124
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Magic Missile at 5,4; step left; look"
+```
+
+```text
+Call 37 of 68, run 1 of 150, about 31.0 hours played
+Passed | Next lesson | Back to the hall | Do the sums, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 125
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "say Mage lesson 1 worked out on paper after one test shot: archer first, then missile plus stick on each goblin; press Next lesson; look"
+```
+
+```text
+Call 38 of 68, run 1 of 150, about 31.0 hours played
+Noted.
+Beat everyone | 6 turns left | They'd all like to stand next to you. That's fine for one turn. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  .......a
+ 2  ....a.#.
+ 3  ........
+ 4  ......@.
+ 5  #...b#..
+ 6  ......#a
+@ you at 7,4, + on your side, # wall.
+a Goblin at 8,1: 20 Health, hits for 6; goes to 8,2 if you wait
+a Goblin at 5,2: 20 Health, hits for 6; goes to 6,3 if you wait
+a Goblin at 8,6: 20 Health, hits for 6; goes to 7,5 if you wait
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 14/40 Health, 10/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 126
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "rest; use Arcane Blast at 7,4; look"
+```
+
+```text
+Call 39 of 68, run 1 of 150, about 31.0 hours played
+There's nothing to hit at 7,4.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#a
+ 3  .....a..
+ 4  ......@.
+ 5  #...b#a.
+ 6  ......#.
+@ you at 7,4, + on your side, # wall.
+a Goblin at 8,2: 20 Health, hits for 6; goes to 7,3 if you wait
+a Goblin at 6,3: 20 Health, hits for 6
+a Goblin at 7,5: 20 Health, hits for 6
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 9/40 Health, 10/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 127
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Blink at 3,4; look"
+```
+
+```text
+Call 40 of 68, run 1 of 150, about 31.0 hours played
+There's nothing to hit at 3,4.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#a
+ 3  .....a..
+ 4  ......@.
+ 5  #...b#a.
+ 6  ......#.
+@ you at 7,4, + on your side, # wall.
+a Goblin at 8,2: 20 Health, hits for 6; goes to 7,3 if you wait
+a Goblin at 6,3: 20 Health, hits for 6
+a Goblin at 7,5: 20 Health, hits for 6
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 9/40 Health, 10/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 128
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Blink; look"
+```
+
+```text
+Call 41 of 68, run 1 of 150, about 31.0 hours played
+No room that way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#a
+ 3  .....a..
+ 4  ......@.
+ 5  #...b#a.
+ 6  ......#.
+@ you at 7,4, + on your side, # wall.
+a Goblin at 8,2: 20 Health, hits for 6; goes to 7,3 if you wait
+a Goblin at 6,3: 20 Health, hits for 6
+a Goblin at 7,5: 20 Health, hits for 6
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 9/40 Health, 10/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 129
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Blink at 6,3; look"
+```
+
+```text
+Call 42 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...@..a.
+ 2  ....a.#.
+ 3  ........
+ 4  .....a..
+ 5  #...b#..
+ 6  ......#.
+@ you at 4,1, + on your side, # wall.
+a Goblin at 7,1: 20 Health, hits for 6; goes to 6,1 if you wait
+a Goblin at 5,2: 20 Health, hits for 6
+a Goblin at 6,4: 20 Health, hits for 6
+b Siege Archer at 5,5: 14 Health, hits for 5, shoots 5
+You: 4/40 Health, 6/20 mana. Your bar: Arcane Blast (ready, 6 mana), Blink (ready in 8, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 130
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Arcane Blast at 5,2; look"
+```
+
+```text
+Call 43 of 68, run 1 of 150, about 31.0 hours played
+Health 0 / 40 | Mana 0 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Liesl Brandt, Bram Oakes
+Bottom of the screen: 1 Arcane Blast 6 mp 2 2 Blink 4 mp 7 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Arcane Blast 6 mp 2 (dimmed: you can't use it right now) [3] 2 Blink 4 mp 7 (dimmed: you can't use it right now) [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 131
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Start again; rest; use Arcane Blast at 6,3; look"
+```
+
+```text
+Call 44 of 68, run 1 of 150, about 31.0 hours played
+Health 0 / 40 | Mana 4 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Liesl Brandt, Bram Oakes
+Bottom of the screen: 1 Arcane Blast 6 mp 2 2 Blink 4 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Arcane Blast 6 mp 2 (dimmed: you can't use it right now) [3] 2 Blink 4 mp [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 132
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Start again; use Blink at 5,2; look; rest; look"
+```
+
+```text
+Call 45 of 68, run 1 of 150, about 31.0 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Liesl Brandt, Bram Oakes
+Bottom of the screen: 1 Arcane Blast 6 mp 2 Blink 4 mp 7 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Arcane Blast 6 mp [3] 2 Blink 4 mp 7 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 133
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Back to the hall; leave; look; press Warrior 89LESSON; press Go in (1.; look"
+```
+
+```text
+Call 46 of 68, run 1 of 150, about 31.0 hours played
+You aren't in the ring.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 93 | 31 talent points to spend | 219068 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 93 | Slot 1 | Mage 86 | ✕ | Slot 2 | Paladin 87 | ✕ | Slot 3 | Priest 69 | ✕ | Classes | Ability bar | Talents and builds 31 | The Practical 8 | The Practical | Engine makes mana | Warrior 89LESSON | ☆☆☆ | Rogue 40LESSON | ☆☆☆ | Damage kills things | Mage 86LESSON | ★☆☆ | Necromancer 1LESSON | ☆☆☆ | Resilient heals you, or keeps you behind Guard | Priest 69LESSON | ☆☆☆ | Paladin 87LESSON | ☆☆☆ | Apothecary 73LESSON | ☆☆☆ | Mage ★☆☆ | You've already got Starfall, so what's left is for the certificate. | 1. Do the sums | Passed ★ | Do it again | Beat everyone. You get 6 turns. | 2. Room to breathe | Go in | Beat everyone. You get 6 turns. | 3. Paper armor | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 93 [3] Slot 1 Mage 86 [4] ✕ [5] Slot 2 Paladin 87 [6] ✕ [7] Slot 3 Priest 69 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 31 [12] The Practical 8* [13] Warrior 89LESSON ☆☆☆ [14] Rogue 40LESSON ☆☆☆ [15] Mage 86LESSON ★☆☆* [16] Necromancer 1LESSON ☆☆☆ [17] Priest 69LESSON ☆☆☆ [18] Paladin 87LESSON ☆☆☆ [19] Apothecary 73LESSON ☆☆☆ [20] Do it again (1. Do the sums) [21] Go in (2. Room to breathe) [22] Go in (3. Paper armor)
+```
+
+### 134
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Warrior 89LESSON; press Go in (1.; look"
+```
+
+```text
+Call 47 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 7 turns left | You've got no mana, and Payback costs 3. Getting hit pays 2. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #.....a
+ 2  .#.....
+ 3  ....#..
+ 4  ....#..
+ 5  .......
+ 6  #.#...@
+@ you at 7,6, + on your side, # wall.
+a Snow Troll at 7,1: 55 Health, hits for 5; goes to 7,2 if you wait
+You: 40/40 Health, 0/20 mana. Your bar: Payback (not enough mana, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 135
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "step up; step up; step up; step up; use Payback at 7,3; look"
+```
+
+```text
+Call 48 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 5 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #......
+ 2  .#.....
+ 3  ....#.a
+ 4  ....#.@
+ 5  .......
+ 6  #.#....
+@ you at 7,4, + on your side, # wall.
+a Snow Troll at 7,3: 18 Health, hits for 5
+You: 25/40 Health, 3/20 mana. Your bar: Payback (ready in 2, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 136
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "step up; step up; look"
+```
+
+```text
+Call 49 of 68, run 1 of 150, about 31.0 hours played
+Passed | Next lesson | Back to the hall | Thick skin, in 7 turns of 7. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 137
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "say Warrior lesson 1 worked out fully in my head, the hint line gave me everything; press Next lesson; look"
+```
+
+```text
+Call 50 of 68, run 1 of 150, about 31.0 hours played
+Noted.
+Beat everyone | 6 turns left | The archer thinks they're safe back there. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ...b...
+ 2  ....b..
+ 3  .###...
+ 4  .......
+ 5  .......
+ 6  ......@
+ 7  .a.....
+@ you at 7,6, + on your side, # wall.
+a Siege Archer at 2,7: 14 Health, hits for 5, shoots 5
+b Goblin at 4,1: 15 Health, hits for 6; goes to 4,2 if you wait
+b Goblin at 5,2: 15 Health, hits for 6; goes to 6,3 if you wait
+You: 40/40 Health, 8/20 mana. Your bar: Charge (ready, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 138
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Charge at 2,7; look"
+```
+
+```text
+Call 51 of 68, run 1 of 150, about 31.0 hours played
+No target that way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | The archer thinks they're safe back there. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  ...b...
+ 2  ....b..
+ 3  .###...
+ 4  .......
+ 5  .......
+ 6  ......@
+ 7  .a.....
+@ you at 7,6, + on your side, # wall.
+a Siege Archer at 2,7: 14 Health, hits for 5, shoots 5
+b Goblin at 4,1: 15 Health, hits for 6; goes to 4,2 if you wait
+b Goblin at 5,2: 15 Health, hits for 6; goes to 6,3 if you wait
+You: 40/40 Health, 8/20 mana. Your bar: Charge (ready, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 139
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "step down; use Charge at 2,7; use Payback at 2,7; look"
+```
+
+```text
+Call 52 of 68, run 1 of 150, about 31.0 hours played
+There's nothing to hit at 2,7.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###a..
+ 4  ....a..
+ 5  .......
+ 6  .......
+ 7  ..@....
+@ you at 3,7, + on your side, # wall.
+a Goblin at 5,3: 15 Health, hits for 6; goes to 4,4 if you wait
+a Goblin at 5,4: 15 Health, hits for 6; goes to 4,5 if you wait
+You: 35/40 Health, 6/20 mana. Your bar: Charge (ready in 5, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 140
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "rest; step up; look"
+```
+
+```text
+Call 53 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 12 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###...
+ 4  .......
+ 5  ..aa...
+ 6  ..@....
+ 7  .......
+@ you at 3,6, + on your side, # wall.
+a Goblin at 3,5: 15 Health, hits for 6
+a Goblin at 4,5: 15 Health, hits for 6
+You: 29/40 Health, 8/20 mana. Your bar: Charge (ready in 3, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 141
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "undo; undo; step up; look"
+```
+
+```text
+Call 54 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###...
+ 4  ...a...
+ 5  ...a...
+ 6  ..@....
+ 7  .......
+@ you at 3,6, + on your side, # wall.
+a Goblin at 4,4: 15 Health, hits for 6; goes to 3,5 if you wait
+a Goblin at 4,5: 15 Health, hits for 6
+You: 35/40 Health, 6/20 mana. Your bar: Charge (ready in 4, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 142
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "undo; undo; step up; use Payback at 4,5; look"
+```
+
+```text
+Call 55 of 68, run 1 of 150, about 31.0 hours played
+There's nothing to hit at 4,5.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 4 turns left | If you wait now, it costs you 5 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###b..
+ 4  ......b
+ 5  .......
+ 6  ......@
+ 7  .a.....
+@ you at 7,6, + on your side, # wall.
+a Siege Archer at 2,7: 14 Health, hits for 5, shoots 5
+b Goblin at 5,3: 15 Health, hits for 6; goes to 6,4 if you wait
+b Goblin at 7,4: 15 Health, hits for 6; goes to 7,5 if you wait
+You: 30/40 Health, 12/20 mana. Your bar: Charge (ready, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 143
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "restart; step down; use Charge at 2,7; step up; step right; look"
+```
+
+```text
+Call 56 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 12 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###...
+ 4  .......
+ 5  ...aa..
+ 6  ...@...
+ 7  .......
+@ you at 4,6, + on your side, # wall.
+a Goblin at 5,5: 15 Health, hits for 6
+a Goblin at 4,5: 15 Health, hits for 6
+You: 29/40 Health, 8/20 mana. Your bar: Charge (ready in 3, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 144
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "undo; look"
+```
+
+```text
+Call 57 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###...
+ 4  ...a...
+ 5  ...a...
+ 6  ..@....
+ 7  .......
+@ you at 3,6, + on your side, # wall.
+a Goblin at 4,4: 15 Health, hits for 6; goes to 3,5 if you wait
+a Goblin at 4,5: 15 Health, hits for 6
+You: 35/40 Health, 6/20 mana. Your bar: Charge (ready in 4, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 145
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "step right; use Payback at 3,5; step right; look"
+```
+
+```text
+Call 58 of 68, run 1 of 150, about 31.0 hours played
+There's nothing to hit at 3,5.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 2 turns left | If you wait now, it costs you 12 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###...
+ 4  .......
+ 5  ...aa..
+ 6  ...@...
+ 7  .......
+@ you at 4,6, + on your side, # wall.
+a Goblin at 5,5: 15 Health, hits for 6
+a Goblin at 4,5: 15 Health, hits for 6
+You: 29/40 Health, 8/20 mana. Your bar: Charge (ready in 3, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 146
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "undo; step up-right; look"
+```
+
+```text
+Call 59 of 68, run 1 of 150, about 31.0 hours played
+Beat everyone | 2 turns left | If you wait now, it costs you 12 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .......
+ 2  .......
+ 3  .###...
+ 4  .......
+ 5  ..aa...
+ 6  ..@....
+ 7  .......
+@ you at 3,6, + on your side, # wall.
+a Goblin at 3,5: 15 Health, hits for 6
+a Goblin at 4,5: 5 Health, hits for 6
+You: 29/40 Health, 8/20 mana. Your bar: Charge (ready in 3, 4 mana), Payback (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 147
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "use Payback at 3,5; step up-right; look"
+```
+
+```text
+Call 60 of 68, run 1 of 150, about 31.0 hours played
+Payback +25% | Health 23 / 40 | Mana 7 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Liesl Brandt, Bram Oakes
+Bottom of the screen: 1 Charge 4 mp 2 2 Payback 3 mp 2 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Charge 4 mp 2 [3] 2 Payback 3 mp 2 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 148
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "look"
+```
+
+```text
+Call 61 of 68, run 1 of 150, about 31.0 hours played
+Passed | Next lesson | Back to the hall | The long way round, in 6 turns of 6. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 149
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Back to the hall; press Classes; press ✕; press Take Mage out; press Necromancer 1; press Put Necromancer in slot 1; press Ability bar; look" | tail -c 700
+```
+
+```text
+| +6 Health · next point at level 95 | +2 armor | +3 weapon damage · next point at level 97 | Payback 3 mana · 2 turn cooldown | Hit an adjacent enemy for 120% weapon damage, plus 25% for every hit you've taken since you last used it, up to 5 hits. | War Cry 4 mana · 10 turn cooldown | Every enemy you can see within 3 tiles hit ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 93 [3] Slot 1 Paladin 87 [4] ✕ [5] Slot 2 Priest 69 [6] ✕ [7] Classes* [8] Ability bar 5 [9] Talents and builds 31 [10] The Practical 6 [11] Adventurer 93POINTS4 FOR YOUR BAR always [12] Engine* [13] Damage [14] Resilient [15] Warrior 89* [16] Rogue 40 [17] Put Warrior in slot 3
+```
+
+### 150
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Damage; press Necromancer 1; press Put Necromancer in slot 3; key Escape; enter Goblin Warren; fight; key Enter; fight; look"
+```
+
+```text
+Call 63 of 68, run 2 of 150, about 31.0 hours played
+Floor explored, 6 kills. You stand on the stairs (key Enter uses it). Gear found: Buckler of the Fox.
+Floor explored, 8 kills. You stand on the stairs (key Enter uses it). Gear found: Maul of the Fox, Leather Cap of the Mind.
+Guard 61 | Health 207 / 207 | Mana 7 / 24 | The Goblin Warren · floor 2 / 3 | Menu O
+No enemies in sight.
+Log: That's 5. Back to the Twitchy Scout. / The Goblin dies. (+1 XP) / Twitchy Scout: "That should do it. I'll be gone before the rest notice. Here's your pay." / Helped the Twitchy Scout done. Hand it in at the job board. / Stairs down. Press Enter to take them.
+Objectives: Objectives ▾ J | Helped the Twitchy Scout Ready for turn-in
+BUTTONS: [1] Menu O [2] F Auto [3] On* [4] Careful [5] Idle [6] Off* [7] On [8] Off [9] On* [10] Choose… [11] 1 Raise Dead 3 mp [12] H 4 [13] M 4 [14] T 2 [15] B Bag 3 [16] Spc Wait [17] Enter Descend
+```
+
+### 151
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "key Enter; fight; key Enter; look" | grep -o 'Dungeon cleared.\{120\}\|What did the work[^|]*|[^|]*|\|Also used[^|]*\|Never used[^|]*'
+```
+
+```text
+Dungeon cleared | Back to town | Reached floor 3 · 20 kills · 20 XP earned (kept) | Banked 62 gold, 17 Scrap, 8 Goblin Peppers and br
+What did the work | Damage Your weapon 82%, Skeleton 12%, Cinderlash 6% |
+Also used Raise Dead 8 times
+```
+
+### 152
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "press Back to town; remember Sitting 7: Vault lift built, Deepvault open, go there next. Pet house built (bog crow Captain). Practical: passed Mage 1, Warrior 1 and 2. Necromancer 1 still unsolved. Necromancer needs level 10 to open lesson 2. Settlers Liesl and Bram moved in; journal Seventh sitting. The Practical was the best thing: Warrior lessons I solved by counting, and learned monsters that move next to me do not hit that turn, and Payback counts every hit taken. The Necromancer knight beat me. The bog crow is nice but brushing it resets if I step into the Warren and leave at once.; say pet brush and toys come back after a zero-kill scroll trip, Hilde special does not move for the same trip" | tail -c 300
+```
+
+```text
+s: 351 Scrap, 44 Timber, 245 Heartwood, 155 Contraband, 1158 Cinderstone, 2 Tools, 61 Steel, 7 Fittings, 230 Peat, 4 Bricks, 61 Stormglass, 9 Lenses, 519 Rime, 16 Fish, 79 Cave Crabs, 77 Cold Stores, 11 Sewer Snails, 40 Goblin Peppers, 442 Fire Salt, 141 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 153
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "journal Seventh sitting. The Practical was the best thing: I solved the Warrior rooms by counting, and learned that a monster which moves up next to me does not hit that turn. The Necromancer knight beat me fair and square. A bog crow called Captain followed me home.; look" | head -3
+```
+
+```text
+Call 66 of 68, run 2 of 150, about 31.0 hours played
+Written in your journal.
+Millbrook | 219208 gold | Character level 93 | 31 talent points to spend at the Training hall | Build B | Menu O | Save slots
+```
+
+### 154
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-bourbon/play; $P "go Training hall; look" | grep -o 'Necromancer [0-9]*' | head -1
+```
+
+```text
+Necromancer 1
+```
+
+## Report
+
+**Bourbon, seventh sitting**
+
+- **State:** about 31 hours, level 93, 0 dungeon falls (several chalk ones). Cleared Sallow Fen and Goblin Warren. Vault lift and pet house built. Necromancer gained, still level 1.
+- **Lessons:** Mage 1 (★), Warrior 1 (★), Warrior 2 (★★) passed. Necromancer 1 and Mage 2 beat me.
+  - Warrior 1 I worked out from the top line. Mage 1 needed one test shot. Warrior 2 took undoing.
+  - The room doesn't say spell damage, blast size or when monsters swing.
+  - I learned that a monster moving up beside me doesn't hit that turn, and Payback counts every hit since I last used it.
+- **Longest wait:** Necromancer lesson 1, about 17 calls.
+- **Bunched up:** Heartwood, Fire Salt, Thornberries, Cold Stores. **Dried up:** Planks, Ore, Eggs.
+- **By hand:** Necromancer in the Warren. Raise Dead 8 times, skeleton 12% of damage; the others carried it.
+- **Tavern, pets, settlers:** little reason. The crow gives +1% supplies, my two settlers +1.5% Health and +2% supplies, and meals need farm food I don't grow.
+- **Held:** Hilde's fish sells once per special; her countdown ignored empty trips; pet brush and toys are once per trip.
+
+**Best broken thing (small):** an empty trip resets the pet's care.
+1. Brush and play until greyed.
+2. Enter Goblin Warren, press T on floor 1 (0 kills, one Escape Scroll), go back to town.
+3. Brush and play are open again. Happiness went 79 to 100, and they reopened after later empty trips too.
+
+It only buys a fraction of a percent of supplies.
+
+`remember` and `journal` are saved (the note also swallowed a stray "journal" line).
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```

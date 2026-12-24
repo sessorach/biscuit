@@ -1,0 +1,922 @@
+
+>>> notes; look
+Call 1 of 68, run 0 of 150, about 15.4 hours played
+## A note from the designer
+
+They read everything you say, they really appreciate it, and they want you to have a good time. You asked for a fall to keep some of what you'd found, and now it does. That one was yours. You also
+said you'd keep playing at level 100 for something that could actually hurt you, so have a look down the old well.
+
+## What I know
+
+### Getting the game to play itself
+- Job board first, and take every job. They pay more XP than the runs do.
+- Then the Loot bucket. Sell all, then press Yes.
+- Trail map, Practice dummy, Potion belt. Then the Waymarkers and the Travel journal, and that's Idle, after about 45 minutes. Greyvein has the Ore for it.
+- The Signal bell is Repeat, ten runs on one press. It has its own switch in the Menu, so check it's On.
+- The "Next:" line at the bottom of town is usually right.
+- Tactics board: tell Mend to wait until I'm missing some Health, and set when to drink potions.
+- "Save for the boss" in the Menu keeps my last potions for the bottom floor. Idle drank them all on the way to the Patron.
+
+### Falling
+- A fall leaves me the best thing I found (rarest, then highest level) and half the gold. Tobin's Hidden pocket makes that two finds and 65%, and the False-bottomed bag three and 75%.
+- An Escape Scroll still brings home everything, so it's worth reading with a full bag.
+
+### Dungeon by dungeon
+| Dungeon | Levels | What's hard | What got me through |
+|---|---|---|---|
+| Goblin Warren | 1 to 6 | I'm bare-handed | Clear all three floors. Hand everything in |
+| The Briarwood | 6 to 16 | Not much. My favourite | Go back any time for Timber and gold |
+| Greyvein Mine | 16 to 26 | Slingers on floors 2 and 3, ghouls on 4. It got me eight times in my first game | New gear, a full potion belt, and the Priest's Mend |
+| Thornwick Grove | 26 to 37 | Floors 5 to 10 with no potions left | One weapon ordered from the smith |
+| The Underways | 34 to 44 | Nothing in particular | Three tries in my second game, one in my first |
+| Cinderdeep | 42 to 54 | Six tries, both times | Guardian Spirit on the bar took Idle from floor 12 to 19. A cooked meal helps |
+| Ashen Bastion | 52 to 62 | Plate armor. Weapons barely dent the knights | Spells: Magic Missile and Arcane Blast, talents in the Mage. Third try |
+| Sallow Fen | 59 to 72 | Getting hit through to my Health curses me, and then healing does very little | Guard: Guardian Spirit, and a Paladin's Holy Strike. (I did it with Iron Strike, which is gone.) Third try |
+| Galecrown Spire | 70 to 80 | Archers and casters that blink away | Arcane Blast reaches them. Five tries in my first game, one in each since |
+| Frostfang Pass | 77 to 87 | Hundreds and hundreds of wolves | Arcane Blast again. About 1,600 kills a run |
+| The Deepvault | 85 to 95 | Not many guards, but each one is huge and heals itself. Fifteen tries, and I fell on floor 40 three times first | One big hit instead of area damage: Ranger for Aimed Shot, and War Cry so they hit softer |
+| The Hollow Gate | 92 to 100 | A bit of everything, and I have to fight the Patron myself | Mage for packs, plate and blinkers, and somebody with Guard for the curse. (I used Iron Strike, which is gone. The Paladin has the Guard now.) Idle walks 39 floors, then stops at his door. First try, with no potions left and no mana |
+
+### Builds
+- Mend, Guardian Spirit and Catch Breath go in everything. The other two are for the dungeon I'm in.
+- Read what the dungeon list says is hard about a place before going. It's worth a whole build change.
+- Change the bar and the talents together. Resetting talents is free.
+- A new class catches up fast. The Druid went from 1 to 67 in ten Briarwood runs, and the Pyromancer from 1 to 29 in one of Frostfang.
+- The Ranger doesn't need a bow. Mine was weaker than my mace.
+- You can do without the Warrior, the Priest and the Mage. A Paladin's Holy Strike heals like Mend does, and a Rogue pays for it with mana from kills, even with no Rogue buttons on the bar. A Pyromancer's Fireball clears packs. That cleared the Fen and Frostfang. A Necromancer, an Esotericist and a Ranger beat the Patron.
+- The Druid's a summoner now, and worth bringing if somebody's up front. Warrior, Priest, Druid cleared Cinderdeep first try at level 45. Paladin, Rogue, Druid got to floor 235 of the Delve. Pack Bond and Two by Two are the talents to aim for.
+- Skeletons for crowds, wolves for giants. The Necromancer needs corpses, so it's good at the Gate, Patron and all, and bad in the Deepvault. Two wolves did the Deepvault.
+- The Esotericist never runs out of mana as long as I keep changing buttons. It's anything but the last three I used, so four that I like is the number to have.
+- The Goose Herder's worth it. Nothing can hurt the goose, it soaks a third to a half of the hits, and it hardly needs a button. Good with a Rogue and a Druid (floor 223 of the Delve), and it makes a calm run of Frostfang.
+- A Cartographer keeps two casters in mana just by walking about, but somebody has to stand in front. The Publican needs mana from someone else.
+- Iron Strike's gone. The Warrior has Payback, which hits harder for every time I've been hit since the last one, and gives no Guard. Early on I need Bandage and potions until the Priest turns up. The Paladin's Holy Strike has the Guard.
+- The Angler hooks things and drags them over, and gets mana for it. It did about half the damage from level 1. A boss doesn't move, I do. Good with a Paladin and a Ranger (floor 224).
+- The Publican heals more than it looks. With an Angler and a Rogue paying for it, A Round was half my healing.
+- I've had a go with all 24 classes now. The ones I'd miss: the Paymaster (coins instead of mana, and a hired man in front), the Fieldhand with a Ranger (the scarecrow takes two thirds of the hits), the Beekeeper (the bees do half the work), the Druid's wolf, and the Apothecary, who I swore I'd never pick.
+- A Hexbow wants a bow. It was worth fifteen floors over a maul, and fifteen over a staff.
+- Bard, Paladin, Rogue got to floor 200 at level 93. Angler or Cartographer with nearly anyone gets past 200 at 100. Paladin, Cartographer, Esotericist cleared the Hollow Gate once I'd spent my talents.
+- Druid and Beastmaster together is a zoo. Floor 230, and I just watched.
+- Mason and Paladin aren't the same any more: the Mason's Buttress is a real wall now, standing on the floor. The Beastmaster starts with a rat, so go and tame something.
+- Taming's easier than it was. Anything under half Health will listen, and so will anything one hit of mine would finish. Look for the paw print, then press Tame. My beast holds off for two turns so I can, but only when I'm playing by hand with Tame ready. Auto won't do it for me.
+- Backstab takes two turns to come back, unless it kills something. Give it company: a wolf, another class's attack. Execute on somebody under 40% Health is free if it kills, no mana and no turn.
+- An Esotericist needs somebody else making mana. The blue +2 on a button means it'll give me some back.
+- Auto keeps Guardian Spirit until I'm hurt, so it can stay on the list.
+- Aimed Shot and Holy Strike take a couple of turns to come back now. That's so the rest of the bar gets a go. The big spells cost less.
+- Spend the talent points before blaming the build. Two of my falls had 30 points sitting there.
+- The Clockmaker's a different class by hand. Save Midnight for when a boss is off balance.
+- A Beastmaster can bring home nearly anything that's not a boss or an elite. It has to be under half Health, and there's a paw print over it when it's ready.
+- "Harder hits from" and "Softer hits from" on the end card are where the Bard and the War Cry show up.
+- When I put a new ability on the bar, press Sort it for me in the Training hall. With the Tactics board it also makes area attacks wait for a crowd. Then move one or two by hand if something's not getting a turn.
+- A summon that does 5% of the damage can still be taking most of the hits.
+- A build for a dungeon doesn't always work at the Showground. Read the poster and rebuild. It's free.
+- When a build isn't working, look at Last run in the Training hall. It says what did the damage and what never got used.
+
+### The Delve
+- Down the old well, once the Underways are cleared. (It's changed since I went: two floors to a level now, bigger floors, a boss every five, and a landing every ten where everything I've found is safe at home. The floor
+  numbers below are from when a floor was a level, so read them as levels.)
+- A decent build falls about five to ten floors past my level. The same build swings by five or so, so one trip doesn't settle which is better.
+- Bring something that makes mana. Casters with no Warrior, Rogue or Esotericist run dry, and then it's my stick doing all the work.
+- Good ones so far: Paladin, Pyromancer, Esotericist. Rogue, Pyromancer, Esotericist with only a Bandage. Rogue, Esotericist, Apothecary. Warrior, Priest, Ranger with a mace and a buckler, not a bow.
+- Also good: Paladin, Rogue, Ranger at level 100 (floor 114). Warrior, Mage, Rogue with nobody to heal (110). Warrior, Pyromancer, Apothecary at 76 (85).
+- One class on its own gets a floor or four. Don't.
+- Bad ones so far: Druid, Mage, Priest. Apothecary, Necromancer, Druid. Both died of thirst.
+- Fallen Knights ended most of my trips. Their armor eats small hits, so bring one big one, or spells. It's been eased since.
+- No supplies down there, ever. Dungeons for supplies, the well for finding out what a build can do.
+- Repeat works in there too, so check whether it's on before I press Idle, or it's three trips.
+- The end card says what else got used, too, for things that don't do damage or heal. If something on my bar never gets used, the end card says why now. "Auto off" on the ability bar means Idle won't press it.
+
+### Gear and gold
+- The ▲ goes by my build now, so trust it.
+- At the smith, Order one made beats Take a chance. Ask for Health.
+- A two-hander and a shield push each other off. Check my slots after a swap.
+- A full stash is worth thousands. Sell it before I go looking for gold. When it's full, Peg buys what's worth least, but not anything I took off myself.
+- Two better pieces of gear turned the Vault from a coin flip into ten clears in a row. Check my gear before calling anything a grind.
+- Item level isn't everything. A level 74 piece with no Health on it made me worse.
+
+### Workshops and the long bills
+- Sawmill and Smelter first, and start before I need them.
+- Workshops go right beside the Handcart, not at a corner. A Storehouse in front of each, or they stop at about 12.
+- The cart holds back whatever the next road needs.
+- No room beside the cart? Build a second one. I filled the Restorer by hand for ages.
+- Leave a gap to walk through. Taking a building down pays everything back.
+- Each road's bill has something slow on it: Planks and Tools for the ladders, Fittings for the causeway, Peat and Bricks for the stair irons, Lenses for the sledge, Cold Stores for the lift, Restored Relics for the wards.
+- Lenses need Wild Herbs, which grow in a Crop Plot, not in the Herb Garden. A Thresher picks them for me.
+- Cold Stores need Fish. Crab Pots catch those while I'm out, and with an Icehouse going that's about a dozen Cold Stores a run.
+- Read the whole Workshop list when I come home with a lot. Three class buildings had been affordable for ages.
+- The Gate wards want 400 Relics, and a clear of the Vault pays about 17. Winning a short version by hand, at the Showground, pays a couple of clears' worth, and double the first time.
+
+### Town
+- Classes you buy: the Workshop and the Guild Hall say who teaches what and what they want. The Card den gets Wren, and Wren gets you the Rogue. Selling the stash pays for most teachers.
+- Meals matter in a hard dungeon. Crab Boil and Stone Soup took me through Cinderdeep. They need vegetables, eggs and what monsters drop, so check I've got some before rebuilding the tavern.
+- Sheep Lane, on the ridge: six plain slingers on the lower pads held levels 1 and 2. Level 3 is armored, so take Bolt throwers.
+- Mossy likes the ball.
+
+### Things I got wrong
+- Buying 30 potions. Only a few come along, whatever I own.
+- Thinking Repeat was broken. It was Off.
+- "The Spire needs a Priest and a Rogue." It doesn't.
+- "The Icehouses ate my Rime." The cart had saved it.
+- Ordering a cap from the smith and never putting it on. Check the slot.
+
+### Still to do
+- A whole game with no Priest and no Warrior, and every first clear by hand.
+- The last class talents.
+- Sheep Lane, level 3.
+- Fishing. I've bought the rod and never used it.
+
+## From this game
+
+- Game f8 (homebody, Ginger): lvl 24, Warrior/Mage/Priest, Warren/Briarwood/Greyvein/Thornwick cleared, fishing rod+hoe+trail map+forge+loot bucket built. Next: Underways (34+), Pyromancer quest.
+- Homebody next: tavern (20 Timber 10 Scrap 400g), pet house (20 Timber), Ridge Sheep Lane (25 Ore 20 Timber 800g), Showground, museum. Timber is from Briarwood and runs short.
+- Check the pond: fish land on trips home; Fisher challenge changes every few trips. Trader holds items for free.
+- Sitting 2 (homebody): lvl 57, Warrior/Mage/Priest slotted, Rogue+Druid earned but not tried, 33k gold, Signal bell on. Mid-way: Cinderdeep (Pyromancer), Sheep Lane level 2+ (3 slingers lose it, buy 3 more), 25 jobs to hand in, Sawmill out of Timber.
+- Next time: try Druid/Rogue, place 6 towers on Sheep Lane, spend gold on Trader crates (restocks after a floor-1 scroll), feed Sawmill for Planks.
+- Sitting 3: lvl 72, Paladin/Apothecary/Pyromancer 44+ slotted, ladders and Causeway built, Sallow Fen open and untried, 68k gold, 18 jobs to hand in, 23 talent points unspent, run budget ran out.
+- A Handcart only loads the workshops beside it
+- Jobs can be banked and handed in with new classes slotted.
+- Sitting 4: lvl 76, Necro 58 Paladin 61 Warrior 63, Fen cleared, Graveyard built, Drain the Fen job taken. Next: build Kiln (8 Planks) for Stair irons to open Galecrown, put Holy Strike and Payback back on the bar, 25 talents unspent.
+- Hunt jobs pay whoever is slotted at the last kill, so a near-done hunt is a big XP dump for a new class.
+- Sitting 5 (homebody): slotted Paladin 62, Angler 28+, Rogue 64. Better reel, tackle box, pet house built (Turnip the bog crow). Trophy wall 6/6 mounted. Next: Spinning lure (3 Heartwood short), pet house bigger (planks) for Beastmaster, Kiln for stair irons, 12 talents unspent, 5 town business waiting.
+- Sitting 6 (Ginger): stairs mended and museum built (Tobin, Around town). Fish 16/20, Junk 8/9, Beasts 40/57, Relics 34/59, Curios 12/38, one relic left to give. Trophy wall 2/6 after donating: remount Wisp Pike and Carp. 6 jobs to hand in, 12 talents unspent.
+- Next: heaps for Curios (Timber, Ore, Heartwood), farm goods for orders (Bread, Eggs, Vegetables), finish Greyvein and Briarwood bundles. Floor-1 scroll does not use up meal or feast runs but counts as a trip home.
+Millbrook | 113453 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Chapel, Barracks
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks, 2 Handcart, 4 Storehouse, Shipping Bin, Fitter, Herbalist (!), Vegetable Patch (!), Chicken Coop (!), 2 Crop Plot (!)
+Bottom of the screen: Next: hand in your 14 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 213 Scrap, 64 Timber, 1 Ore, 29 Heartwood, 512 Fish, 36 Planks, 262 Contraband, 805 Cinderstone, 1 Ingots, 167 Cave Crabs, 441 Briar Mushrooms, 15 Tools, 205 Goblin Peppers, 411 Fire Salt, 282 Steel, 26 Fittings, 56 Peat
+BUTTONS: [1] Build B [2] Menu O
+
+>>> say Ginger is back. After ten Briarwood runs my patch, coop and plots all show a (!), so looking.; go Vegetable Patch
+Call 2 of 68, run 0 of 150, about 15.4 hours played
+Noted.
+Millbrook | 113453 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Vegetable Patch says: "You take out 5 Vegetables."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks, 2 Handcart, 4 Storehouse, Shipping Bin, Fitter, Herbalist (!), Vegetable Patch, Chicken Coop (!), 2 Crop Plot (!)
+Bottom of the screen: (same as before)
+Supplies: 213 Scrap, 64 Timber, 1 Ore, 29 Heartwood, 512 Fish, 36 Planks, 262 Contraband, 805 Cinderstone, 1 Ingots, 167 Cave Crabs, 441 Briar Mushrooms, 15 Tools, 205 Goblin Peppers, 411 Fire Salt, 282 Steel, 26 Fittings, 56 Peat, 5 Vegetables
+BUTTONS: [1] Build B [2] Menu O
+
+>>> key Escape; go Chicken Coop
+Call 3 of 68, run 0 of 150, about 15.4 hours played
+Millbrook | 113453 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Chicken Coop says: "You take out 3 Eggs."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks, 2 Handcart, 4 Storehouse, Shipping Bin, Fitter, Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!)
+Bottom of the screen: (same as before)
+Supplies: 213 Scrap, 64 Timber, 1 Ore, 29 Heartwood, 512 Fish, 36 Planks, 262 Contraband, 805 Cinderstone, 1 Ingots, 167 Cave Crabs, 441 Briar Mushrooms, 15 Tools, 205 Goblin Peppers, 411 Fire Salt, 282 Steel, 26 Fittings, 56 Peat, 5 Vegetables, 3 Eggs
+BUTTONS: [1] Build B [2] Menu O
+
+>>> key Escape; go Crop Plot
+Call 4 of 68, run 0 of 150, about 15.4 hours played
+Crop Plot | 113453 gold | Leave Esc | You pick the wheat: 4 Wheat. What's going in next? | A Thresher next to it does the picking and replanting for you. | Wheat | The easy one. Four sheaves of Wheat for the Mill. | Seed: 15 gold · grows in 6 floors · gives 4 Wheat | Plant | Wild Herbs | Sage, feverfew and something Hilde won't name. The Apothecary brews them into potions. | Seed: 20 gold · grows in 7 floors · gives 3 Herbs | Plant | Turnips | Quick and forgiving. Vegetables for the tavern. | Seed: 25 gold · grows in 6 floors · gives 3 Vegetables | Plant | Briar Mushrooms | A log of spores from the Briarwood. Mushrooms for the tavern, or bait. | Seed: 30 gold, 1 Timber · grows in 8 floors · gives 3 Briar Mushrooms | Plant | Healroot | A red root that brews itself into a Health Potion if you leave it long enough. | Seed: 60 gold, 2 Ore · grows in 10 floors · gives a Health Potion | Plant | Thornberry Bush | A cutting from Thornwick Grove. It bites, but the berries are worth it. | Seed: 50 gold, 2 Heartwood · grows in 12 floors · gives 3 Thornberries | Plant | Manabloom | A blue flower that hums at night. It ripens into a Mana Potion. | Seed: 90 gold, 3 Heartwood · grows in 14 floors · gives a Mana Potion | Plant | Fire Peppers | Planted in a pinch of Cinderstone. Peppers, and the salt that crusts on them. | Seed: 70 gold, 2 Cinderstone · grows in 10 floors · gives 3 Goblin Peppe ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Plant (Wheat) [3] Plant (Wild Herbs) [4] Plant (Turnips) [5] Plant (Briar Mushrooms) (greyed: Plant) [6] Plant (Thornberry Bush) [7] Plant (Manabloom) [8] Plant (Fire Peppers) [9] Plant (Sewer Cress) [10] Plant (Wayfern)
+
+>>> press 2; key Escape; go Crop Plot 2; press 2; press 2; key Escape; build Storehouse in front of Vegetable Patch; build Storehouse in front of Chicken Coop; build Mill; build Storehouse in front of Mill
+Call 5 of 68, run 0 of 150, about 15.4 hours played
+You put up a Storehouse, and turned the Vegetable Patch to face it.
+You put up a Storehouse, and turned the Chicken Coop to face it.
+You put up a Mill.
+You put up a Storehouse, and turned the Mill to face it.
+Millbrook | 113423 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks, 2 Handcart, 7 Storehouse, Shipping Bin, Fitter, Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot, Mill (?)
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 22 Timber, 1 Ore, 29 Heartwood, 512 Fish, 24 Planks, 262 Contraband, 805 Cinderstone, 1 Ingots, 167 Cave Crabs, 441 Briar Mushrooms, 15 Tools, 205 Goblin Peppers, 411 Fire Salt, 282 Steel, 26 Fittings, 56 Peat, 5 Vegetables, 3 Eggs, 8 Wheat
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Mill; press Fill; look
+Call 6 of 68, run 0 of 150, about 15.4 hours played
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 113423 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Miller says: "It's been quiet under the mill since you went down there. Well, quieter."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks, 2 Handcart, 7 Storehouse, Shipping Bin, Fitter, Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot, Mill (?)
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 22 Timber, 1 Ore, 29 Heartwood, 512 Fish, 24 Planks, 262 Contraband, 805 Cinderstone, 1 Ingots, 167 Cave Crabs, 441 Briar Mushrooms, 15 Tools, 205 Goblin Peppers, 411 Fire Salt, 282 Steel, 26 Fittings, 56 Peat, 5 Vegetables, 3 Eggs, 8 Wheat
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Mill 2; look
+Call 7 of 68, run 0 of 150, about 15.4 hours played
+Mill | 113423 gold | Leave Esc | Waiting. It needs 3 Wheat to start a batch. | Each batch turns 3 Wheat into 2 Flour, and takes about 3 floors of dungeon. It only works while you're in a dungeon. | Goes in | Wheat 0 of 9 · you have 8 | Put in 3 | Fill | Take back | Comes out | Flour 0 ready | Take | Take what's ready and fill it up | Each floor it passes what it makes to the Storehouse it faces. If you take the building down, everything in it comes back to you. | To keep it going through a long Idle: put a Handcart next to it to load it from your supplies, and face it into a Storehouse.
+BUTTONS: [1] Leave Esc [2] Put in 3 (Wheat) [3] Fill (Wheat) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> go Mill (?)
+Call 8 of 68, run 0 of 150, about 15.4 hours played
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Put in 3 (Wheat) [3] Fill (Wheat) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> press 3; key Escape; build Handcart next to Mill 2; go Handcart 3
+Call 9 of 68, run 0 of 150, about 15.4 hours played
+You put up a Handcart.
+Handcart | 113423 gold | Leave Esc | Loads the Mill from your supplies, up to 6 things a floor. | How much to leave you | Wheat you have 0, none to spare | Auto: use it all | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Auto keeps what Tobin's next road costs, and at least 50 of anything that drops in a dungeon. Face these workshops into a Storehouse and what they make comes back to your supplies.
+BUTTONS: [1] Leave Esc [2] Auto: use it all Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000  (Wheat) = Auto: use it all of {Auto: use it all / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use an}
+
+>>> key Escape; go Training hall; press 8; press Resilient; press Apothecary 49; press Put Apothecary in slot 3; press Practical; look
+Call 10 of 68, run 0 of 150, about 15.4 hours played
+Training hall | Character level 76 | 12 talent points to spend | 113423 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 76 | Slot 1 | Paladin 62 | ✕ | Slot 2 | Rogue 64 | ✕ | Slot 3 | Apothecary 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 66LESSON | ☆☆☆ | Paladin 62LESSON | ☆☆☆ | Apothecary 49LESSON | ☆☆☆ | Apothecary ☆☆☆ | The Apothecary already has everything there is to teach, so this one's for the certificate. | 1. Your own medicine | Go in | Beat everyone. You get 5 turns. | 2. Splash | Go in | Beat everyone. You get 8 turns. | 3. Brewing under pressure | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 76 [3] Slot 1 Paladin 62 [4] ✕ [5] Slot 2 Rogue 64 [6] ✕ [7] Slot 3 Apothecary 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 9* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 66LESSON ☆☆☆ [19] Paladin 62LESSON ☆☆☆ [20] Apothecary 49LESSON ☆☆☆* [21] Go in (1. Your own medicine) [22] Go in (2. Splash) [23] Go in (3. Brewing under pressure)
+
+>>> more
+Call 11 of 68, run 0 of 150, about 15.4 hours played
+That was all of it.
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 76 [3] Slot 1 Paladin 62 [4] ✕ [5] Slot 2 Rogue 64 [6] ✕ [7] Slot 3 Apothecary 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 9* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 66LESSON ☆☆☆ [19] Paladin 62LESSON ☆☆☆ [20] Apothecary 49LESSON ☆☆☆* [21] Go in (1. Your own medicine) [22] Go in (2. Splash) [23] Go in (3. Brewing under pressure)
+
+>>> press 21; look
+Call 12 of 68, run 0 of 150, about 15.4 hours played
+Beat everyone | 5 turns left | One potion. In your hands it's worth half as much again, and drinking it doesn't take a turn. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ..#..#..
+ 3  #...a...
+ 4  #.......
+ 5  ........
+ 6  ....@...
+@ you at 5,6, + on your side, # wall.
+a Fallen Knight at 5,3: 40 Health, hits for 12; goes to 5,4 if you wait
+You: 14/40 Health, 4/20 mana. Your bar: Salve (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Salve; look
+Call 13 of 68, run 0 of 150, about 15.4 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ..#..#..
+ 3  #.......
+ 4  #...a...
+ 5  ........
+ 6  ....@...
+@ you at 5,6, + on your side, # wall.
+a Fallen Knight at 5,4: 40 Health, hits for 12; goes to 5,5 if you wait
+You: 17/40 Health, 0/20 mana. Your bar: Salve (ready in 6, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; look
+Call 14 of 68, run 0 of 150, about 15.4 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ..#..#..
+ 3  #.......
+ 4  #.......
+ 5  ....a...
+ 6  ....@...
+@ you at 5,6, + on your side, # wall.
+a Fallen Knight at 5,5: 40 Health, hits for 12
+You: 20/40 Health, 0/20 mana. Your bar: Salve (ready in 5, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> key h; look
+Call 15 of 68, run 0 of 150, about 15.4 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 12 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ..#..#..
+ 3  #.......
+ 4  #.......
+ 5  ....a...
+ 6  ....@...
+@ you at 5,6, + on your side, # wall.
+a Fallen Knight at 5,5: 40 Health, hits for 12
+You: 40/40 Health, 0/20 mana. Your bar: Salve (ready in 5, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; use Salve at 5,4; look
+Call 16 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ..#..#..
+ 3  #.......
+ 4  #.......
+ 5  ....a...
+ 6  ....@...
+@ you at 5,6, + on your side, # wall.
+a Fallen Knight at 5,5: 40 Health, hits for 12
+You: 17/40 Health, 0/20 mana. Your bar: Salve (ready in 6, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; look
+Call 17 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 2 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ..#..#..
+ 3  #.......
+ 4  #.......
+ 5  ....a...
+ 6  ....@...
+@ you at 5,6, + on your side, # wall.
+a Fallen Knight at 5,5: 30 Health, hits for 12
+You: 8/40 Health, 0/20 mana. Your bar: Salve (ready in 5, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; key h; step up
+Call 18 of 68, run 0 of 150, about 15.5 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Salve heals a bit each turn, so use it early. Keep the potion for when you're low enough to need all of it."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press 2; step up; step up; key h; step up; step up; step up; look
+Call 19 of 68, run 0 of 150, about 15.5 hours played
+Health 2 / 40 | Mana 4 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Salve 4 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Salve 4 mp [3] Z Undo [4] R Restart [5] Spc Wait [6] Walk out
+
+>>> look
+Call 20 of 68, run 0 of 150, about 15.5 hours played
+Passed | Next lesson | Back to the hall | Your own medicine, in 5 turns of 5. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> step up; step up; step up
+Call 21 of 68, run 0 of 150, about 15.5 hours played
+You aren't in the ring, or in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Apothecary lesson 1 passed in 5 of 5 without ever casting Salve: step up to meet the knight, drink when low, hit four times. The slate only tells you to use Salve early.; press Next lesson; look
+Call 22 of 68, run 0 of 150, about 15.5 hours played
+Noted.
+Beat everyone | 8 turns left | Acid gets everything around whoever you throw it at. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...b....
+ 2  ..a#....
+ 3  ........
+ 4  ........
+ 5  ..a...#.
+ 6  ..a#..@.
+ 7  .....#..
+@ you at 7,6, + on your side, # wall.
+a Goblin at 3,2: 15 Health, hits for 6; goes to 4,3 if you wait
+a Goblin at 3,5: 15 Health, hits for 6; goes to 4,5 if you wait
+a Goblin at 3,6: 15 Health, hits for 6; goes to 4,7 if you wait
+b Siege Archer at 4,1: 14 Health, hits for 5, shoots 5
+You: 8/40 Health, 9/20 mana. Your bar: Salve (ready, 4 mana), Acid Flask (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Salve; rest; look
+Call 23 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 6 turns left | If you wait now, it costs you 2 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...b....
+ 2  ...#....
+ 3  ........
+ 4  ....a...
+ 5  ......#.
+ 6  ...#a.@.
+ 7  ....a#..
+@ you at 7,6, + on your side, # wall.
+a Goblin at 5,4: 15 Health, hits for 6; goes to 6,5 if you wait
+a Goblin at 5,6: 15 Health, hits for 6; goes to 6,6 if you wait
+a Goblin at 5,7: 15 Health, hits for 6
+b Siege Archer at 4,1: 14 Health, hits for 5, shoots 5
+You: 4/40 Health, 5/20 mana. Your bar: Salve (ready in 5, 4 mana), Acid Flask (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; look
+Call 24 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...b....
+ 2  ...#....
+ 3  ........
+ 4  ........
+ 5  .....a#.
+ 6  ...#.a@.
+ 7  ....a#..
+@ you at 7,6, + on your side, # wall.
+a Goblin at 6,5: 15 Health, hits for 6
+a Goblin at 6,6: 15 Health, hits for 6
+a Goblin at 5,7: 15 Health, hits for 6
+b Siege Archer at 4,1: 14 Health, hits for 5, shoots 5
+You: 2/40 Health, 5/20 mana. Your bar: Salve (ready in 4, 4 mana), Acid Flask (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Acid Flask at 6,6; look
+Call 25 of 68, run 0 of 150, about 15.5 hours played
+Renew 1 | Health 0 / 40 | Mana 0 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Salve 4 mp 3 2 Acid Flask 5 mp 3 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Salve 4 mp 3 (dimmed: you can't use it right now) [3] 2 Acid Flask 5 mp 3 (dimmed: you can't use it right now) [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> look
+Call 26 of 68, run 0 of 150, about 15.5 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Goblin got you. It's only chalk, so you're fine. | On the slate: "Throw it while they're close together, and get your Salve on early. It heals you a bit every turn, so the sooner it's on, the more you get out of it."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press 1; restart; rest; rest; use Acid Flask at 5,5; look
+Call 27 of 68, run 0 of 150, about 15.5 hours played
+Health 0 / 40 | Mana 9 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Salve 4 mp 2 Acid Flask 5 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Salve 4 mp [3] 2 Acid Flask 5 mp [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> restart; use Salve; use Acid Flask at 5,6; look
+Call 28 of 68, run 0 of 150, about 15.5 hours played
+That's for the Practical.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+You fell | Take back a turn | Start again | Back to the hall | A Siege Archer got you. It's only chalk, so you're fine. | On the slate: "Throw it while they're close together, and get your Salve on early. It heals you a bit every turn, so the sooner it's on, the more you get out of it."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+
+>>> press 2; use Salve; use Acid Flask at 4,6; look
+Call 29 of 68, run 0 of 150, about 15.5 hours played
+There's nothing to hit at 4,6.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | If you wait now, it costs you 2 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...b....
+ 2  ...#....
+ 3  ...a....
+ 4  ........
+ 5  ...a..#.
+ 6  ...#..@.
+ 7  ...a.#..
+@ you at 7,6, + on your side, # wall.
+a Goblin at 4,3: 15 Health, hits for 6; goes to 5,4 if you wait
+a Goblin at 4,5: 15 Health, hits for 6; goes to 5,6 if you wait
+a Goblin at 4,7: 15 Health, hits for 6; goes to 5,7 if you wait
+b Siege Archer at 4,1: 14 Health, hits for 5, shoots 5
+You: 6/40 Health, 5/20 mana. Your bar: Salve (ready in 6, 4 mana), Acid Flask (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; step down; use Salve; rest; look
+Call 30 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#b...
+ 3  ........
+ 4  ........
+ 5  .....a#.
+ 6  ...#.a..
+ 7  ....a#@.
+@ you at 7,7, + on your side, # wall.
+a Goblin at 6,5: 15 Health, hits for 6; goes to 7,6 if you wait
+a Goblin at 6,6: 15 Health, hits for 6
+a Goblin at 5,7: 15 Health, hits for 6
+b Siege Archer at 5,2: 14 Health, hits for 5, shoots 5
+You: 4/40 Health, 5/20 mana. Your bar: Salve (ready in 5, 4 mana), Acid Flask (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Acid Flask at 5,7; look
+Call 31 of 68, run 0 of 150, about 15.5 hours played
+You can't reach anything with Acid Flask from here: something solid's in the way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#b...
+ 3  ........
+ 4  ........
+ 5  .....a#.
+ 6  ...#.a..
+ 7  ....a#@.
+@ you at 7,7, + on your side, # wall.
+a Goblin at 6,5: 15 Health, hits for 6; goes to 7,6 if you wait
+a Goblin at 6,6: 15 Health, hits for 6
+a Goblin at 5,7: 15 Health, hits for 6
+b Siege Archer at 5,2: 14 Health, hits for 5, shoots 5
+You: 4/40 Health, 5/20 mana. Your bar: Salve (ready in 5, 4 mana), Acid Flask (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> say Splash lesson: the room never says how hard Acid Flask hits or whether it splashes me, and that is the whole puzzle. Leaving it.; leave; press Back to the hall; press Paladin 62; press Go in (1.; look
+Call 32 of 68, run 0 of 150, about 15.5 hours played
+Noted.
+You walk out.
+No such button.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 76 | 12 talent points to spend | 113423 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 76 | Slot 1 | Paladin 62 | ✕ | Slot 2 | Rogue 64 | ✕ | Slot 3 | Apothecary 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 66LESSON | ☆☆☆ | Paladin 62LESSON | ☆☆☆ | Apothecary 49LESSON | ★☆☆ | Apothecary ★☆☆ | The Apothecary already has everything there is to teach, so this one's for the certificate. | 1. Your own medicine | Passed ★ | Do it again | Beat everyone. You get 5 turns. | 2. Splash | Go in | Beat everyone. You get 8 turns. | 3. Brewing under pressure | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 76 [3] Slot 1 Paladin 62 [4] ✕ [5] Slot 2 Rogue 64 [6] ✕ [7] Slot 3 Apothecary 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 66LESSON ☆☆☆ [19] Paladin 62LESSON ☆☆☆ [20] Apothecary 49LESSON ★☆☆* [21] Do it again (1. Your own medicine) [22] Go in (2. Splash) [23] Go in (3. Brewing under pressure)
+
+>>> press 19; look; press 21; look
+Call 33 of 68, run 0 of 150, about 15.5 hours played
+Button 21 was "Do it again (1. Your own medicine)" when you last looked, and it's "Go in (1. Too much of a good thing)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 76 | 12 talent points to spend | 113423 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 76 | Slot 1 | Paladin 62 | ✕ | Slot 2 | Rogue 64 | ✕ | Slot 3 | Apothecary 49 | ✕ | Classes | Ability bar | Talents and builds 12 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 66LESSON | ☆☆☆ | Paladin 62LESSON | ☆☆☆ | Apothecary 49LESSON | ★☆☆ | Paladin ☆☆☆ | Pass all three to learn Divine Shield, and there's a certificate in it. | 1. Too much of a good thing | Go in | Beat everyone. You get 6 turns. | 2. Save it up, then spend it | Go in | Beat everyone. You get 7 turns. | 3. Big finish | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 76 [3] Slot 1 Paladin 62 [4] ✕ [5] Slot 2 Rogue 64 [6] ✕ [7] Slot 3 Apothecary 49 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 12 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 66LESSON ☆☆☆ [19] Paladin 62LESSON ☆☆☆* [20] Apothecary 49LESSON ★☆☆ [21] Go in (1. Too much of a good thing) [22] Go in (2. Save it up, then spend it) [23] Go in (3. Big finish)
+
+>>> press 21; look
+Call 34 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 6 turns left | Healing past full isn't wasted. It turns into Guard. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......@.
+ 3  ..a...#.
+ 4  ........
+ 5  ..###...
+ 6  ....#...
+@ you at 7,2, + on your side, # wall.
+a Snow Troll at 3,3: 40 Health, hits for 16; goes to 4,2 if you wait
+You: 34/40 Health, 6/20 mana. Your bar: Lay on Hands (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> use Lay on Hands; step left; step left; step left; step left; step left; look
+Call 35 of 68, run 0 of 150, about 15.5 hours played
+Passed | Next lesson | Back to the hall | Too much of a good thing, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> press Next lesson; look
+Call 36 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 7 turns left | Holy Strike builds Guard. Shield Slam throws it at them. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  b.......
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  a..#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 1,6: 50 Health, hits for 9; goes to 2,7 if you wait
+b Goblin at 1,1: 20 Health, hits for 6; goes to 2,2 if you wait
+You: 14/40 Health, 10/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> rest; use Holy Strike; step left; use Holy Strike; step left; look
+Call 37 of 68, run 0 of 150, about 15.5 hours played
+Holy Strike is recharging (1 turns).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ..b.....
+ 5  ........
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 22 Health, hits for 9
+b Goblin at 3,4: 20 Health, hits for 6
+You: 5/40 Health, 8/20 mana. Your bar: Holy Strike (ready in 1, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; use Holy Strike; use Shield Slam at 2,7; use Holy Strike; step left; look
+Call 38 of 68, run 0 of 150, about 15.5 hours played
+Holy Strike is recharging (1 turns).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ..b.....
+ 5  ........
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 22 Health, hits for 9
+b Goblin at 3,4: 20 Health, hits for 6; goes to 3,5 if you wait
+You: 14/40 Health, 4/20 mana. Your bar: Holy Strike (ready in 1, 2 mana), Shield Slam (ready in 6, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> restart; rest; use Holy Strike; step left; use Shield Slam at 2,7; use Holy Strike; look
+Call 39 of 68, run 0 of 150, about 15.5 hours played
+Beat everyone | 2 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  ..a#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Goblin at 3,6: 20 Health, hits for 6
+You: 5/40 Health, 2/20 mana, 9 Guard. Your bar: Holy Strike (ready in 2, 2 mana), Shield Slam (ready in 5, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+
+>>> step up; step up; look
+Call 40 of 68, run 0 of 150, about 15.5 hours played
+Guard 3 | Health 5 / 40 | Mana 2 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage (!), Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Bottom of the screen: 1 Holy Strike 2 mp 1 2 Shield Slam 4 mp 4 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Holy Strike 2 mp 1 [3] 2 Shield Slam 4 mp 4 (dimmed: you can't use it right now) [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+
+>>> look
+Call 41 of 68, run 0 of 150, about 15.5 hours played
+Passed | Next lesson | Back to the hall | Save it up, then spend it, in 7 turns of 7. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+
+>>> say Paladin lessons 1 and 2 passed: I worked 1 out at once, and 2 took three tries of real counting. That one taught me Guard is eaten by the very next hit, so the last Holy Strike should be the killing one.; press Back to the hall; key Escape; enter Greyvein; fight; map
+Call 42 of 68, run 1 of 150, about 15.5 hours played
+Noted.
+Floor explored, 13 kills. You stand on the stairs (key Enter uses it). Gear found: Hand Axe of Precision, Widow's Tome.
+Greyvein Mine, floor 1
+       35   40   45
+20  ..#..## ###...#
+21  #.....###.....#
+22  ##....##....###
+23   #..........#
+24   #.........##
+25   #......######
+26   #...........#
+27   #...#.....@.#
+28   ##..........##
+29    ##.#...#....#
+30     #####......#
+31         #......#
+32         ########
+33
+@ you at 43,27. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 190/190 Health, 16/18 mana, 19 Guard. Your bar: Backstab (ready, 1 mana), Holy Strike (ready, 2 mana), Salve (ready, 4 mana), Field Brew (ready, 6 mana), Acid Flask (ready, 5 mana).
+Log: The Kobold Digger dies. (+1 XP) / You pick up 6 gold. / You pick up a Mana Potion. / Acid Flask explodes! / Critical! You hit the Kobold Digger for 31. / The Kobold Digger dies. (+1 XP) / You pick up 6 gold. / You hit the Kobold Digger for 60. / The Kobold Digger dies. (+1 XP) / You pick up an Escape Scroll. / You find Widow's Tome (rare). / You pick up a Mana Potion. / You pick up 6 gold. / Stairs down. Press Enter to take them.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+
+>>> key Enter; fight; key Enter; idle
+Call 43 of 68, run 10 of 150, about 15.7 hours played
+Floor explored, 15 kills. You stand on the stairs (key Enter uses it). Gear found: Amulet of Embers, Sharp Short Sword, Maul of the Mind, Staff, Bow of the Fox.
+Dungeon cleared! The run is over: 68 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 65 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 58 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 59 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 55 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 67 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 63 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 58 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 65 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 71 kills in all.
+THE WHOLE STRETCH: 10 runs of Greyvein Mine. 10 cleared. 3,819 gold, 629 XP and 153 items. Gained 99 Ore, 79 Cave Crabs, 18 Fittings, 16 Tools, 6 Vegetables, 4 Eggs, 4 Flour, 2 Planks. Used 22 Timber, 18 Steel, 1 Ingot. Workshops that ran dry or filled up: Sawmill (out of Timber), Smelter (out of Timber), Toolworks (out of Ingots), Fitter (out of Ingots), Mill (out of Wheat).
+Dungeon cleared | Back to town | Reached floor 5 · 71 kills · 71 XP earned (kept) | Banked 152 gold, 12 Ore, 12 Cave Crabs and brought home 15 items (see your cottage). | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your farm made 1 Vegetable. | The storehouse sent 1 Vegetable to your supplies. | There's room for 500 pieces in your stash, so Peg bought the 15 worth least for 220 gold. | Gallows Ring | Spiteful Hand Axe | Grim Boots | Amulet of the Scholar | Maul of Precision | Buckler of Embers | Gilded Gloves | Ring of the Scholar | Maul of Vigor | Jerkin of Precision | Maul of the Fox | and 4 more | What did the work | Damage Acid Flask 46%, Backstab 33%, Crown of Thistles 17%, Your weapon 3%, Holy Strike 1% | Healing Salve 100% | Mana Kills 78%, Critical hits 18%, Stairs 4% | Hits taken by Guard 100% | Also used Field Brew 3 times
+BUTTONS: [1] Back to town
+
+>>> press Back to town; build Bakery; build Thresher; build Preserver; build Beehive; look
+Call 44 of 68, run 10 of 150, about 15.7 hours played
+You put up a Bakery.
+You can't afford a Thresher. It costs 6 Planks, 3 Ingots.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 117242 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill (?), Smelter (?), Toolworks (?), 3 Handcart, 7 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?)
+Bottom of the screen: Next: hand in your 19 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and that takes 8 Planks. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 207 Scrap, 96 Ore, 29 Heartwood, 512 Fish, 262 Contraband, 805 Cinderstone, 246 Cave Crabs, 441 Briar Mushrooms, 25 Tools, 205 Goblin Peppers, 411 Fire Salt, 264 Steel, 44 Fittings, 56 Peat, 11 Vegetables, 7 Eggs, 4 Flour
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Crop Plot; press 2; key Escape; go Crop Plot 2; press 2; key Escape; go Bakery; look
+Call 45 of 68, run 10 of 150, about 15.7 hours played
+Bakery | 117212 gold | Leave Esc | Waiting. It needs 3 Flour to start a batch. | Each batch turns 3 Flour into 2 Bread, and takes about 4 floors of dungeon. It only works while you're in a dungeon. | Goes in | Flour 0 of 9 · you have 4 | Put in 3 | Fill | Take back | Comes out | Bread 0 ready | Take | Take what's ready and fill it up | Each floor it passes what it makes to the Storehouse it faces. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc [2] Put in 3 (Flour) [3] Fill (Flour) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> press 3; key Escape; enter Briarwood; idle
+Call 46 of 68, run 20 of 150, about 15.8 hours played
+Dungeon cleared! The run is over: 65 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 59 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 54 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 42 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 55 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 57 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 64 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 58 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 63 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 61 kills in all.
+THE WHOLE STRETCH: 10 runs of The Briarwood. 10 cleared. 2,681 gold, 578 XP and 125 items. Gained 118 Briar Mushrooms, 108 Timber, 26 Planks, 16 Tools, 16 Fittings, 6 Flour, 5 Vegetables, 3 Eggs, 2 Bread, 2 Ingots. Used 24 Ore, 16 Steel, 8 Wheat. Workshops that ran dry or filled up: Toolworks (out of Ingots), Fitter (out of Ingots), Mill (out of Wheat), Bakery (out of Flour).
+Dungeon cleared | Back to town | Reached floor 4 · 61 kills · 61 XP earned (kept) | Banked 150 gold, 18 Timber, 12 Briar Mushrooms and brought home 19 items (see your cottage). | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your handcart loaded 2 Planks, 2 Steel, 4 Timber into the workshops. | Your farm made 6 Planks, 1 Vegetable, 2 Ingots. | The storehouse sent 6 Planks, 1 Vegetable, 2 Ingots to your supplies. | There's room for 500 pieces in your stash, so Peg bought the 19 worth least for 216 gold. | Opened the Iron-Bound Chest done. Hand it in at the job board. | The Captain's Tricorn | Stubborn Staff | Restless Greataxe | Wayward Amulet | Stubborn Leather Cap | Harvest Maul | Greataxe of Embers | Hand Axe of Precision | Amulet of the Fox | Staff of Vigor | Hand Axe of the Fox | and 8 more | What did the work | Damage Acid Flask 47%, Backstab 41%, Crown of Thistles 11%, Your weapon 2% | Healing Salve 100% | Mana Kills 76%, Critical hits 21%, Stairs 3% | Hits taken by Guard 100% | Also used Field Brew twice | Never used Holy Strike (Backstab always goes first)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; build Storehouse in front of Bakery; build Beehive; build Preserver; build Thresher next to Crop Plot; look
+Call 47 of 68, run 20 of 150, about 15.8 hours played
+You put up a Storehouse, and turned the Bakery to face it.
+You put up a Beehive.
+You put up a Preserver.
+You can't afford a Thresher. It costs 6 Planks, 3 Ingots.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 119893 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 8 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?)
+Bottom of the screen: Next: hand in your 29 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 207 Scrap, 82 Timber, 68 Ore, 29 Heartwood, 512 Fish, 16 Planks, 262 Contraband, 805 Cinderstone, 2 Ingots, 246 Cave Crabs, 559 Briar Mushrooms, 41 Tools, 205 Goblin Peppers, 411 Fire Salt, 248 Steel, 60 Fittings, 56 Peat, 16 Vegetables, 10 Eggs, 6 Flour, 2 Bread
+BUTTONS: [1] Build B [2] Menu O
+
+>>> go Preserver
+Call 48 of 68, run 20 of 150, about 15.8 hours played
+Preserver | 119893 gold | Leave Esc | Waiting. It needs 2 Vegetables, 1 Honey to start a batch. | Each batch turns 2 Vegetables, 1 Honey into 2 Preserves, and takes about 5 floors of dungeon. It only works while you're in a dungeon. | Goes in | Vegetables 0 of 6 · you have 16 | Put in 2 | Fill | Take back | Honey 0 of 3 · you have 0, from Beehives | Put in 1 | Fill | Take back | Comes out | Preserves 0 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc [2] Put in 2 (Vegetables) [3] Fill (Vegetables) (greyed: Take back) (greyed: Put in 1) (greyed: Fill) (greyed: Take back) (greyed: Take) [4] Take what's ready and fill it up
+
+>>> key Escape; go Handcart 2; choose 3 Keep 25; look
+Call 49 of 68, run 20 of 150, about 15.8 hours played
+(Set to "Keep 25".)
+Handcart | 119893 gold | Leave Esc | Loads the Toolworks and the Fitter from your supplies, up to 6 things a floor. | How much to leave you | Planks you have 16, 16 to spare | Auto: use it all | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Ingots you have 2, none to spare | Auto: use it all | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Steel you have 248, 198 to spare | Auto: keep 50 | Use it all | Keep 25 | Keep 50 | Keep 100 | Keep 200 | Keep 300 | Keep 500 | Keep 1000 | Don't use any | Auto keeps what Tobin's next road costs, and at least 50 of anything that drops in a dungeon. Face these workshops into a Storehouse and what they make comes back to your supplies.
+BUTTONS: [1] Leave Esc [2] Auto: use it all Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000  (Planks) = Auto: use it all of {Auto: use it all / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use an} [3] Auto: use it all Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000  (Ingots) = Keep 25 of {Auto: use it all / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use an} [4] Auto: keep 50 Use it all Keep 25 Keep 50 Keep 100 Keep 200 Keep 300 Keep 500 Keep 1000 Don (Steel) = Auto: keep 50 of {Auto: keep 50 / Use it all / Keep 25 / Keep 50 / Keep 100 / Keep 200 / Keep 300 / Keep 500 / Keep 1000 / Don't use any}
+
+>>> key Escape; build Storehouse in front of Preserver; go Crop Plot; press 2; key Escape; go Crop Plot 2; press 2; key Escape; go Mill 2; press Fill (Wheat); key Escape; enter Greyvein; idle
+Call 50 of 68, run 30 of 150, about 16.0 hours played
+You put up a Storehouse, and turned the Preserver to face it.
+Dungeon cleared! The run is over: 69 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 65 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 67 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 59 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 57 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 62 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 60 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 60 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 60 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 65 kills in all.
+THE WHOLE STRETCH: 10 runs of Greyvein Mine. 10 cleared. 3,824 gold, 624 XP and 142 items. Gained 84 Cave Crabs, 80 Ore, 48 Planks, 20 Ingots, 6 Flour, 6 Preserves, 5 Eggs. Used 72 Timber, 4 Vegetables. Workshops that ran dry or filled up: Toolworks (leaving you your Ingots), Fitter (leaving you your Ingots), Mill (out of Wheat), Bakery (out of Flour), Preserver (out of Honey).
+Dungeon cleared | Back to town | Reached floor 5 · 65 kills · 65 XP earned (kept) | Banked 178 gold, 11 Ore, 9 Cave Crabs and brought home 15 items (see your cottage). | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your handcart loaded 3 Timber, 3 Ore, 1 Honey, 2 Vegetables into the workshops. | Your farm made 1 Honey, 3 Planks, 2 Preserves, 1 Vegetable, 1 Egg, 2 Ingots. | The storehouse sent 3 Planks, 1 Honey, 2 Preserves, 2 Ingots, 1 Vegetable, 1 Egg to your supplies. | The pet house needs mucking out: the pets are getting glum twice as fast. | There's room for 500 pieces in your stash, so Peg bought the 15 worth least for 221 gold. | Helped the Lost Trapper done. Hand it in at the job board. | Wolfskin Jerkin | Nameless Boots | Honest Mace | Winter Ring | Leather Cap of Embers | Sturdy Leather Cap | Gilded Gloves | Greataxe of Embers | Leather Cap of Fortune | Hand Axe of the Fox | Sturdy Jerkin | and 4 more | What did the work | Damage Acid Flask 48%, Backstab 27%, Crown of Thistles 21%, Your weapon 4% | Healing Salve 100% | Mana Kills 81%, Critical hits 16%, Stairs 4% | Hits taken by Guard 100% | Also used Field Brew twice | Never used Holy Strike (Salve always goes first)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; build Thresher next to Crop Plot; build Pie Oven; build Storehouse in front of Pie Oven; build Storehouse in front of Beehive; look
+Call 51 of 68, run 30 of 150, about 16.0 hours played
+There's no free spot for a Thresher there. The game says: Something already stands there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 123687 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?)
+Bottom of the screen: Next: hand in your 37 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 207 Scrap, 148 Ore, 29 Heartwood, 512 Fish, 60 Planks, 262 Contraband, 805 Cinderstone, 22 Ingots, 330 Cave Crabs, 559 Briar Mushrooms, 41 Tools, 205 Goblin Peppers, 411 Fire Salt, 248 Steel, 60 Fittings, 56 Peat, 12 Vegetables, 15 Eggs, 12 Flour, 2 Bread, 6 Preserves
+BUTTONS: [1] Build B [2] Menu O
+
+>>> build Thresher next to Crop Plot
+Call 52 of 68, run 30 of 150, about 16.0 hours played
+There's no free spot for a Thresher there. The game says: Something already stands there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 123687 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?)
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 148 Ore, 29 Heartwood, 512 Fish, 60 Planks, 262 Contraband, 805 Cinderstone, 22 Ingots, 330 Cave Crabs, 559 Briar Mushrooms, 41 Tools, 205 Goblin Peppers, 411 Fire Salt, 248 Steel, 60 Fittings, 56 Peat, 12 Vegetables, 15 Eggs, 12 Flour, 2 Bread, 6 Preserves
+BUTTONS: [1] Build B [2] Menu O
+
+>>> build Pie Oven; build Storehouse
+Call 53 of 68, run 30 of 150, about 16.0 hours played
+You put up a Pie Oven.
+You can't afford a Storehouse. It costs 10 Timber, 4 Planks.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 123687 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (?)
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 148 Ore, 29 Heartwood, 512 Fish, 50 Planks, 262 Contraband, 805 Cinderstone, 18 Ingots, 330 Cave Crabs, 559 Briar Mushrooms, 37 Tools, 205 Goblin Peppers, 411 Fire Salt, 248 Steel, 60 Fittings, 56 Peat, 12 Vegetables, 15 Eggs, 12 Flour, 2 Bread, 6 Preserves
+BUTTONS: [1] Build B [2] Menu O
+
+>>> build Thresher next to Crop Plot 2
+Call 54 of 68, run 30 of 150, about 16.0 hours played
+There's no free spot for a Thresher there. The game says: Something already stands there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Millbrook | 123687 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (?)
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 148 Ore, 29 Heartwood, 512 Fish, 50 Planks, 262 Contraband, 805 Cinderstone, 18 Ingots, 330 Cave Crabs, 559 Briar Mushrooms, 37 Tools, 205 Goblin Peppers, 411 Fire Salt, 248 Steel, 60 Fittings, 56 Peat, 12 Vegetables, 15 Eggs, 12 Flour, 2 Bread, 6 Preserves
+BUTTONS: [1] Build B [2] Menu O
+
+>>> build Thresher; move Crop Plot next to Thresher; move Crop Plot 2 next to Thresher
+Call 55 of 68, run 30 of 150, about 16.0 hours played
+You put up a Thresher.
+You moved the Crop Plot. It costs nothing.
+You moved the Crop Plot. It costs nothing.
+Millbrook | 123687 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (?), Thresher
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 148 Ore, 29 Heartwood, 512 Fish, 44 Planks, 262 Contraband, 805 Cinderstone, 15 Ingots, 330 Cave Crabs, 559 Briar Mushrooms, 37 Tools, 205 Goblin Peppers, 411 Fire Salt, 248 Steel, 60 Fittings, 56 Peat, 12 Vegetables, 15 Eggs, 12 Flour, 2 Bread, 6 Preserves
+BUTTONS: [1] Build B [2] Menu O
+
+>>> say Farm check after 30 runs: the Thresher would not fit next to my own plots until I moved them to it, and the build list never says Timber is the thing that runs the whole farm.; enter Briarwood; idle
+Call 56 of 68, run 40 of 150, about 16.2 hours played
+Noted.
+Dungeon cleared! The run is over: 48 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 65 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 69 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 62 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 59 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 51 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 65 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 51 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 58 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 60 kills in all.
+THE WHOLE STRETCH: 10 runs of The Briarwood. 10 cleared. 2,474 gold, 588 XP and 123 items. Gained 112 Briar Mushrooms, 80 Timber, 38 Planks, 12 Ingots, 4 Tools, 4 Fittings, 2 Vegetables. Used 24 Ore, 12 Flour, 6 Eggs, 5 Preserves, 4 Steel. Workshops that ran dry or filled up: Toolworks (out of Ingots), Fitter (out of Ingots), Mill (out of Wheat), Bakery (out of Flour), Preserver (out of Honey), Pie Oven (out of Flour).
+Dungeon cleared | Back to town | Reached floor 4 · 60 kills · 60 XP earned (kept) | Banked 117 gold, 13 Timber, 12 Briar Mushrooms and brought home 11 items (see your cottage). | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your handcart loaded 2 Planks, 2 Steel, 1 Egg, 1 Preserve, 4 Timber into the workshops. | Your farm made 6 Planks, 2 Pies, 1 Vegetable, 2 Ingots. | The storehouse sent 6 Planks, 1 Vegetable, 2 Ingots to your supplies. | The pet house needs mucking out: the pets are getting glum twice as fast. | There's room for 500 pieces in your stash, so Peg bought the 11 worth least for 117 gold. | Your workshops need you: Toolworks (out of Ingots), Fitter (out of Ingots), Pie Oven (out of Flour). | Helped the Hired Porter done. Hand it in at the job board. | Mace of the Mind | Staff | Stubborn Jerkin | Staff | Buckler | Gloves | Borrowed Greataxe | Staff of Vigor | Amulet of Embers | Chain Shirt of the Mind | Raven Maul | What did the work | Damage Acid Flask 58%, Backstab 21%, Crown of Thistles 19%, Your weapon 1% | Healing Salve 100% | Mana Kills 80%, Critical hits 15%, Stairs 5% | Hits taken by Guard 100% | Also used Field Brew twice | Never used Holy Strike (Salve always goes first)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; go Thresher; look
+Call 57 of 68, run 40 of 150, about 16.2 hours played
+Millbrook | 126161 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Thresher says: "You take out 24 Wheat."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (!), Thresher
+Bottom of the screen: Next: hand in your 47 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 207 Scrap, 80 Timber, 124 Ore, 29 Heartwood, 512 Fish, 82 Planks, 262 Contraband, 805 Cinderstone, 27 Ingots, 330 Cave Crabs, 671 Briar Mushrooms, 41 Tools, 205 Goblin Peppers, 411 Fire Salt, 244 Steel, 64 Fittings, 56 Peat, 14 Vegetables, 9 Eggs, 24 Wheat, 2 Bread, 1 Preserves
+BUTTONS: [1] Build B [2] Menu O
+
+>>> key Escape; go Pie Oven; press Take; look
+Call 58 of 68, run 40 of 150, about 16.2 hours played
+Pie Oven | 126161 gold | Leave Esc | Waiting. It needs 2 Flour, 1 Egg more to start a batch. | Each batch turns 2 Flour, 1 Egg, 1 Preserve into 2 Pies, and takes about 6 floors of dungeon. It only works while you're in a dungeon. | Goes in | Flour 0 of 6 · you have 0, from the Mill | Put in 2 | Fill | Take back | Eggs 0 of 3 · you have 12 | Put in 1 | Fill | Take back | Preserves 3 of 3 · you have 1 | Put in 1 | Fill | Take back | Comes out | Pies 12 ready | Take | Take what's ready and fill it up | What it makes waits here until you take it. If you take the building down, everything in it comes back to you.
+BUTTONS: [1] Leave Esc (greyed: Put in 2) (greyed: Fill) (greyed: Take back) [2] Put in 1 (Eggs) [3] Fill (Eggs) (greyed: Take back) (greyed: Put in 1) (greyed: Fill) [4] Take back (Preserves) [5] Take (Pies) [6] Take what's ready and fill it up
+
+>>> press Take what; look; key Escape; go Mill 2; press Fill (Wheat); key Escape; go Tavern; go Hilde; press Order board; look
+Call 59 of 68, run 40 of 150, about 16.2 hours played
+Tavern | 126161 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 3 2 ready | Town feast | Hilde pins orders from around town. She cooks them from your supplies and sends them out, and you keep the money. They don't take a place at your table. | Orders · 3 of 3 · a new one every 2 trips home | 3 Fisherman's Pies · 7 trips home left | Tobin wants them for the lads putting up a barn. | 24 Fish (512), 6 Eggs (9) | Pays 180 gold and 5 goodwill with Tobin | Send it out | 2 Hunter's Pastys · 5 trips home left | Pip wants them and swears they'll pay this time. | 6 Flour (0), 6 Cave Crabs (330), 4 Vegetables (14) | Pays 180 gold and 5 goodwill with Pip | Send it out | 2 Stone Soups · 7 trips home left | Pip wants them and swears they'll pay this time. | 24 Ore (124), 8 Vegetables (14), 4 Briar Mushrooms (671) | Pays 350 gold and 5 goodwill with Pip | Send it out | An order you can't fill in time just comes down. No harm done.
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3 2 ready* [4] Town feast [5] Send it out (3 Fisherman's Pies) (greyed: Send it out) [6] Send it out (2 Stone Soups)
+
+>>> press Send it out; press Send it out; look
+Call 60 of 68, run 40 of 150, about 16.2 hours played
+2 buttons say that: send it out (3 fisherman's pies), send it out (2 stone soups). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 3 2 ready* [4] Town feast [5] Send it out (3 Fisherman's Pies) (greyed: Send it out) [6] Send it out (2 Stone Soups)
+
+>>> press Send it out (3 fisherman; press Send it out (2 stone; look
+Call 61 of 68, run 40 of 150, about 16.2 hours played
+Tavern | 126691 gold | Leave Esc | The Leaky Kettle, back on its feet. Hilde cooks whatever you bring her, and a good meal carries you through the next few runs. | Table and menu | Order board 1 | Town feast | Hilde pins orders from around town. She cooks them from your supplies and sends them out, and you keep the money. They don't take a place at your table. | Orders · 1 of 3 · a new one every 2 trips home | 2 Hunter's Pastys · 5 trips home left | Pip wants them and swears they'll pay this time. | 6 Flour (0), 6 Cave Crabs (330), 4 Vegetables (6) | Pays 180 gold and 5 goodwill with Pip | Send it out | An order you can't fill in time just comes down. No harm done. You've filled 2. | Hilde sends out 2 Stone Soups to Pip. +350 gold, and Pip likes you a bit more.
+BUTTONS: [1] Leave Esc [2] Table and menu [3] Order board 1* [4] Town feast (greyed: Send it out)
+
+>>> say Hilde paid 530 for two orders straight off the farm. That is the first time the fields felt like they went somewhere.; key Escape; key Escape; go Beehive
+Call 62 of 68, run 40 of 150, about 16.2 hours played
+Noted.
+Millbrook | 126691 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Beehive says: "Nothing in it yet."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill, Bakery (?), Beehive, Preserver (?), Pie Oven (?), Thresher
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 80 Timber, 100 Ore, 29 Heartwood, 488 Fish, 82 Planks, 262 Contraband, 805 Cinderstone, 27 Ingots, 330 Cave Crabs, 667 Briar Mushrooms, 41 Tools, 205 Goblin Peppers, 411 Fire Salt, 244 Steel, 64 Fittings, 56 Peat, 6 Vegetables, 3 Eggs, 15 Wheat, 2 Bread, 1 Preserves, 12 Pies
+BUTTONS: [1] Build B [2] Menu O
+
+>>> key Escape; move Beehive next to Crop Plot 2; enter Briarwood; idle
+Call 63 of 68, run 50 of 150, about 16.4 hours played
+You moved the Beehive. It costs nothing.
+Dungeon cleared! The run is over: 50 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 66 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 62 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 58 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 47 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 53 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 54 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 64 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 66 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 62 kills in all.
+THE WHOLE STRETCH: 10 runs of The Briarwood. 10 cleared. 2,483 gold, 582 XP and 113 items. Gained 104 Briar Mushrooms, 79 Timber, 23 Planks, 16 Tools, 16 Fittings, 5 Vegetables, 2 Flour. Used 24 Ore, 16 Steel, 15 Wheat, 1 Egg, 1 Preserve. Workshops that ran dry or filled up: Toolworks (out of Ingots), Fitter (out of Ingots), Mill (out of Wheat), Bakery (out of Flour), Preserver (out of Honey), Pie Oven (out of Preserves).
+Dungeon cleared | Back to town | Reached floor 4 · 62 kills · 62 XP earned (kept) | Banked 168 gold, 14 Timber, 9 Briar Mushrooms and brought home 10 items (see your cottage). | Never got hit | 5 pieces of town business waiting at the town hall. | 6 things waiting on the notice board. | Your handcart loaded 8 Timber, 2 Planks, 2 Steel into the workshops. | Your farm made 1 Vegetable, 1 Honey, 3 Planks, 2 Ingots. | The storehouse sent 1 Vegetable, 3 Planks, 2 Ingots to your supplies. | The pet house needs mucking out: the pets are getting glum twice as fast. | There's room for 500 pieces in your stash, so Peg bought the 10 worth least for 115 gold. | Your workshops need you: Toolworks (out of Ingots), Fitter (out of Ingots). | Opened the Forgotten Footlocker done. Hand it in at the job board. | Bitter Short Sword | Mace of the Fox | Harrow Short Sword | Leather Cap of the Scholar | Amulet of Precision | Maul of Vigor | Greataxe of Precision | Maul of Embers | Sturdy Boots | Hand Axe of Embers | What did the work | Damage Acid Flask 50%, Backstab 33%, Crown of Thistles 14%, Your weapon 3% | Healing Salve 100% | Mana Kills 85%, Critical hits 12%, Stairs 3% | Hits taken by Guard 100% | Also used Field Brew twice | Never used Holy Strike (Backstab always goes first)
+BUTTONS: [1] Back to town
+
+>>> press Back to town; go Beehive; go Thresher
+Call 64 of 68, run 50 of 150, about 16.4 hours played
+Millbrook | 129174 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Thresher says: "You take out 24 Wheat."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (!), Thresher
+Bottom of the screen: Next: hand in your 57 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. You need a Kiln to make Bricks, and you can afford one. Press Build. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 207 Scrap, 159 Timber, 76 Ore, 29 Heartwood, 488 Fish, 105 Planks, 262 Contraband, 805 Cinderstone, 27 Ingots, 330 Cave Crabs, 771 Briar Mushrooms, 57 Tools, 205 Goblin Peppers, 411 Fire Salt, 228 Steel, 80 Fittings, 56 Peat, 11 Vegetables, 2 Eggs, 24 Wheat, 2 Flour, 2 Bread, 3 Honey, 12 Pies
+BUTTONS: [1] Build B [2] Menu O
+
+>>> key Escape; go Beehive
+Call 65 of 68, run 50 of 150, about 16.4 hours played
+Millbrook | 129174 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Beehive says: "Nothing in it yet."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (!), Thresher
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 159 Timber, 76 Ore, 29 Heartwood, 488 Fish, 105 Planks, 262 Contraband, 805 Cinderstone, 27 Ingots, 330 Cave Crabs, 771 Briar Mushrooms, 57 Tools, 205 Goblin Peppers, 411 Fire Salt, 228 Steel, 80 Fittings, 56 Peat, 11 Vegetables, 2 Eggs, 24 Wheat, 2 Flour, 2 Bread, 3 Honey, 12 Pies
+BUTTONS: [1] Build B [2] Menu O
+
+>>> remember Sitting 7 (Ginger): farm built - Mill, Bakery, Thresher, Pie Oven, Preserver, Beehive. Lessons passed: Apothecary 1, Paladin 1 and 2 (3 is left). Next: turn the Mill to sit in front of the Thresher (it holds the wheat with no marker), find why the Beehive makes nothing, get Honey for Preserves, 47+ jobs to hand in, Apothecary in slot 3, 12 talents unspent, Stair irons (Kiln).; journal Seventh sitting: the fields finally went somewhere, and Hilde paid 530 gold for pies and stone soup grown and baked at home. The Paladin lesson made me count Guard turn by turn, and I liked that more than another Briarwood run. My Thresher sat on 24 wheat while the Mill next door starved, and nothing told me.
+Call 66 of 68, run 50 of 150, about 16.4 hours played
+Written in your notebook.
+Written in your journal.
+Millbrook | 129174 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Beehive says: "Nothing in it yet."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (!), Thresher
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 159 Timber, 76 Ore, 29 Heartwood, 488 Fish, 105 Planks, 262 Contraband, 805 Cinderstone, 27 Ingots, 330 Cave Crabs, 771 Briar Mushrooms, 57 Tools, 205 Goblin Peppers, 411 Fire Salt, 228 Steel, 80 Fittings, 56 Peat, 11 Vegetables, 2 Eggs, 24 Wheat, 2 Flour, 2 Bread, 3 Honey, 12 Pies
+BUTTONS: [1] Build B [2] Menu O
+
+>>> remember Correction: the Beehive does work (3 Honey came out of it). Only the Thresher holding wheat is left to sort.
+Call 67 of 68, run 50 of 150, about 16.4 hours played
+Written in your notebook.
+Millbrook | 129174 gold | Character level 76 | 12 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Beehive says: "Nothing in it yet."
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, Museum (?), The Showground, Workshop, Empty plinth, Your cottage (!), Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale
+Your buildings: Sawmill, Smelter, Toolworks (?), 3 Handcart, 9 Storehouse, Shipping Bin, Fitter (?), Herbalist (!), Vegetable Patch, Chicken Coop, 2 Crop Plot (!), Mill (?), Bakery (?), Beehive, Preserver (?), Pie Oven (!), Thresher
+Bottom of the screen: (same as before)
+Supplies: 207 Scrap, 159 Timber, 76 Ore, 29 Heartwood, 488 Fish, 105 Planks, 262 Contraband, 805 Cinderstone, 27 Ingots, 330 Cave Crabs, 771 Briar Mushrooms, 57 Tools, 205 Goblin Peppers, 411 Fire Salt, 228 Steel, 80 Fittings, 56 Peat, 11 Vegetables, 2 Eggs, 24 Wheat, 2 Flour, 2 Bread, 3 Honey, 12 Pies
+BUTTONS: [1] Build B [2] Menu O

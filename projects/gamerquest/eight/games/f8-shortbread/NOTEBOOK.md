@@ -13,3 +13,5 @@
 - Loot bucket sells starred gear-set pieces that are in the stash. Set rack buttons move around: X deletes a set with no confirm, so look before pressing a number.
 - Sitting 6 end: level 95. Deputy hired (Fair, stores add-on), valet+ledger+eye not tags, sorting hatch, order bell, pigeon post, board warden, rod. Clockmaker 3 in slot 3 instead of Angler 64 - swap back. Valet upgrades are ON with a Rare-to-Sell gear rule, turn off before trusting sets.
 - Next: valet tags, order spike vs dumbwaiter vs deputy reserve still untested (need Planks, Bread, 10 Lenses). Bread comes from Mill (hand fill) then Bakery; Smelter needs emptying by hand or Fitter and Toolworks stall.
+- Sitting 7 end: level 95. Clockmaker 49 has Midnight (3 lessons, on bar, War Cry off it). Paladin lessons 1 and 2 passed, 3 Big finish not solved (Wrath while all still up). Pyromancer lesson 1 not solved.
+- Next: put War Cry back if wanted, swap Angler in, turn off valet upgrades, finish Paladin lesson 3 for Divine Shield.

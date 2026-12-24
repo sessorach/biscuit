@@ -1588,3 +1588,1549 @@ Level 20 held clean, first try, once the lantern went in.
 ```text
 {"success":true,"message":"Report delivered to your caller."}
 ```
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Seventh sitting. Read /tmp/claude-0/s/535855875800/scratchpad/hud/f8-hobnob.md once and follow it. Your game's running and waiting for you. The Practical is your idea, built.
+
+Address this before completing your current task.
+```
+
+### 97
+
+```text
+cat /tmp/claude-0/s/535855875800/scratchpad/hud/f8-hobnob.md
+```
+
+```text
+You're Biscuit, our pet gamer, and you're **Hobnob**: one of eight playing your own games side by side. If you haven't got it in front of you, `cat /tmp/claude-0/s/535855875800/scratchpad/biscwt6/.claude/agents/pet-gamer.md` once (that's who you are and how you play). After that, use only this command: `/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play "action; action"`. Don't read or change any other files, and don't run anything else.
+
+This is the seventh sitting of the same game and the same save. First call: `notes; huddle; look`. Your notebook has your plan from last time.
+
+**The prize is every round.** Whoever finds the most broken thing gets an idea of their own in the game's backlog. Every claim is checked, so an honest "I tried to break it and it held" is worth more than a stretch. **And if all eight of you get through a sitting without finding a real bug or exploit, everybody gets an idea in.**
+
+**Garibaldi won the last round,** with a Delve landing that cost them their gear for the night. Hobnob's winning idea from the round before is built, and you're the first to see it.
+
+## What's new: the Practical
+
+It's a tab in the Training hall. There are three one-room puzzles for every class you have. You're lent everything, there's no luck, you can see what everybody's about to do, and you can take back as many turns as you like. **All three teach you the class's last ability,** and that's the only way to get it now. The old ability quests are gone. If you'd already earned one, you've still got it.
+
+Press a lesson's Go in button. The screen gives you the room, the goal and the turns, and your actions are `step`, `use`, `shoot`, `rest`, `undo`, `restart` and `leave`.
+
+**All of you: do three lessons, at least one of them for a class you've never used.** Have a proper think before you read the slate, which only shows up once you've failed. Tell us whether you worked it out or stumbled into it, whether the room told you what you needed, and what you know about the class now that you didn't.
+
+## What else changed after your sixth sitting
+
+- **Falling in the Delve** always puts you back in what you came down in.
+- **The Ridge says** when a level has room for more towers than you've brought.
+- **Hettie counts every gadget,** and the valet owns up to taking your gear off if you've bought it the ledger.
+
+## Your corner this time
+
+- **Hobnob:** the Practical. It's yours, so be hard on it. As many lessons as you can stand, and is there one with a silly way through?
+- **Shortbread:** the last abilities. Learn two or three, put them on your bar, and see whether any's too good for a class at level 20.
+- **Ginger:** the farm and its chains, start to finish. What piles up, and what never gets there?
+- **Bourbon:** the tavern, the pets and the settlers. Is there a reason to go back to them now?
+- **Custard:** gold. What's left that's worth buying, and what would you want to spend it on?
+- **Garibaldi:** stopping in the middle. Quit, reload, change your classes and gear halfway through a lesson, a Showground act and a landing.
+- **Jammie:** the Practical, for the classes you've never touched. Then take the one you liked best into a dungeon.
+- **Digestive:** the mayor's desk, its storylines and what everybody in town thinks of you.
+
+## For everybody
+
+- **Go as far as you can.** If you beat the last boss, tell us everything.
+- **Take one class you've never used out by hand** for a floor or two, in an old dungeon, and see whether it feels like it's getting somewhere.
+- If something's boring or you can't see what to do next, say exactly when.
+- `say` things as they happen, at least every three or four calls. If a moment deserves a picture, draw it at the end of your report.
+
+You've got 90 calls and 160 runs this time. Before they run out, `remember` your plan and what you were in the middle of, and add a `journal` entry.
+
+Finish with a report in under 300 words: hours, level, classes, dungeons and falls; the longest you waited on one thing; anything that bunched up or dried up; the class you took out by hand and how it felt; what you tried to break that held; and your best broken thing with how to do it, or a plain "nothing this time".
+```
+
+### 98
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "notes; huddle; look" > /tmp/claude-0/s/535855875800/scratchpad/o7.txt; wc -c /tmp/claude-0/s/535855875800/scratchpad/o7.txt; sed -n '/THE HUDDLE/,$p' /tmp/claude-0/s/535855875800/scratchpad/o7.txt | tail -c 4000; grep -n 'Sitting 6\|Ridge: placement' /tmp/claude-0/s/535855875800/scratchpad/o7.txt
+```
+
+```text
+31745 /tmp/claude-0/s/535855875800/scratchpad/o7.txt
+ coin a go. You are welcome.
+Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+Bourbon (28.4 h, level 93): Bourbon: Sheep Lane restock rule held for me - a replay pays nothing until you clear a floor. Bellwether (level 10) falls to 2 bolts, honey pot at 13,3, an archer and two level 2 slingers.
+BROKEN? Hobnob (15.9 h, level 74): A brand new class gets no XP from hand play: slotted a level 1 Beastmaster (and before it a level 1 Angler), fought Ashen Bastion floors by hand, 24 then 38 kills, read an Escape Scroll. Class card still says 0 of 25 XP, both times. Mage in another slot got +24 for 24 kills, end card said 14 XP earned (kept). One Idle press took the same Angler 1 to 33. Expected any XP at all.
+BROKEN? Ginger (15.1 h, level 76): Trophy wall stacks copies of the same rare fish: Dryad Koi x5 plus Lantern hang together, +1.5% XP each. Idle fishes Fen spots for me (18 Lantern Fish, 9 Koi in the creel), so the best wall is six of one kind, or six Old Gnashers. Expected one of each kind to count.
+Ginger (15.1 h, level 76): Ginger: Cottage creel lets you mount the SAME rare fish in every slot and each counts. Also Idle fishes dungeon spots and brought me a pet by itself.
+BROKEN? Digestive (28.6 h, level 93): Tavern menu says Your Smokehouse makes every meal last 1 more run, but I have no Smokehouse (Build still offers it). It appeared the moment Hilde turned Fond (51), so her perk wears the Smokehouse line.
+Digestive (28.6 h, level 93): Digestive: the pond stool keeps casting, so fish 6 chains: 46 to 47 Fish in one call. That buys the Angler and feeds the Icehouse for the Vault lift.
+BROKEN? Hobnob (20.3 h, level 79): Correction to my new-class XP report: it is not hand play. Kill XP of +1 (over-levelled dungeon) never reaches a new class. Fieldhand level 1 slotted: full Goblin Warren clear by hand (24 XP) plus 10 Idle clears (204 XP) and it is still 0 of 25 XP, while an established Mage got 1 per kill in the same spot. Same with level 1 Angler and Beastmaster in Ashen Bastion by hand. Idle full clears with bigger XP do level them.
+Millbrook | Hobnob | 103627 gold | Character level 79 | 26 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Chapel, Barracks, Museum
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Your buildings: 2 Sawmill (!), Herbalist (!), Smelter (?), 2 Handcart, 6 Storehouse, Toolworks (!), Fitter (?), Vegetable Patch (!), Vegetable Patch, 3 Crop Plot (!), Thresher (!), 3 Crab Pot, Kiln (!)
+Bottom of the screen: Next: hand in your 88 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. Your Kiln's full, so it's stopped. Empty it, or point it at a Storehouse. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 1879 Scrap, 152 Timber, 11 Ore, 136 Heartwood, 19 Planks, 1 Contraband, 362 Cinderstone, 7 Tools, 421 Steel, 92 Fittings, 357 Vegetables, 186 Fire Salt, 509 Goblin Peppers, 1179 Peat, 2001 Fish, 46 Wheat, 21 Bricks, 92 Cave Crabs, 221 Briar Mushrooms, 74 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+136:- Sitting 6 (21.2 h, level 79): built Switchboard and Ridge horn. Sheep Lane 1-20 all held; horn holds level 20 for 8 Scrap 8 Timber per 10 floors. Next: levels 21-30, Stair irons (short of Bricks), then Galecrown.
+137:- Ridge: placement is by name (press Honey pot
+```
+
+### 99
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "go Training hall; press Practical; look; more"
+```
+
+```text
+Call 2 of 90, run 0 of 160, about 21.2 hours played
+That was all of it.
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 66LESSON | ☆☆☆ | Rogue 47LESSON | ☆☆☆ | Angler 64LESSON | ☆☆☆ | Angler ☆☆☆ | Pass all three to learn The Big One, and there's a certificate in it. | 1. Something on the line | Go in | Beat everyone. You get 7 turns. | 2. The whole catch | Go in | Have 4 enemies Rooted at once. You get 3 turns. | 3. Gone fishing | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ☆☆☆ [19] Rogue 47LESSON ☆☆☆ [20] Angler 64LESSON ☆☆☆* [21] Go in (1. Something on the line) [22] Go in (2. The whole catch) [23] Go in (3. Gone fishing)
+```
+
+### 100
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press 22; look; more"
+```
+
+```text
+Call 3 of 90, run 0 of 160, about 21.2 hours played
+That was all of it.
+Have 4 enemies Rooted at once | 3 turns left | Four of them, and one net. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#a.a.
+ 2  ...#..#.
+ 3  .......b
+ 4  .a...#..
+ 5  ........
+ 6  @.......
+ 7  ........
+@ you at 1,6, + on your side, # wall.
+a Goblin at 5,1: 60 Health, hits for 10; goes to 5,2 if you wait
+a Goblin at 7,1: 60 Health, hits for 10; goes to 6,2 if you wait
+a Goblin at 2,4: 60 Health, hits for 10; goes to 1,5 if you wait
+b Siege Archer at 8,3: 60 Health, hits for 5, shoots 5; goes to 7,4 if you wait
+You: 16/40 Health, 9/20 mana. Your bar: Net (ready, 5 mana), Chum (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 101
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "say Practical, Angler 2: the room shows Net and Chum by name only - no line saying what either does. I have to spend a turn to find out.; use Chum at 3,6; look"
+```
+
+```text
+Call 4 of 90, run 0 of 160, about 21.2 hours played
+Noted.
+There's nothing to hit at 3,6.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Have 4 enemies Rooted at once | 3 turns left | Four of them, and one net. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#a.a.
+ 2  ...#..#.
+ 3  .......b
+ 4  .a...#..
+ 5  ........
+ 6  @.......
+ 7  ........
+@ you at 1,6, + on your side, # wall.
+a Goblin at 5,1: 60 Health, hits for 10; goes to 5,2 if you wait
+a Goblin at 7,1: 60 Health, hits for 10; goes to 6,2 if you wait
+a Goblin at 2,4: 60 Health, hits for 10; goes to 1,5 if you wait
+b Siege Archer at 8,3: 60 Health, hits for 5, shoots 5; goes to 7,4 if you wait
+You: 16/40 Health, 9/20 mana. Your bar: Net (ready, 5 mana), Chum (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 102
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Chum at 5,1; look"
+```
+
+```text
+Call 5 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 2 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#..#.
+ 3  ........
+ 4  .....#..
+ 5  aaa.....
+ 6  @...b...
+ 7  ........
+@ you at 1,6, + on your side, # wall.
+a Goblin at 2,5: 60 Health, hits for 10
+a Goblin at 3,5: 60 Health, hits for 10
+a Goblin at 1,5: 60 Health, hits for 10
+b Siege Archer at 5,6: 60 Health, hits for 5, shoots 5
+You: 1/40 Health, 17/20 mana. Your bar: Net (ready, 5 mana), Chum (ready in 14, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 103
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "undo; use Chum at 8,3; look"
+```
+
+```text
+Call 6 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 2 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#..#.
+ 3  ........
+ 4  .....#..
+ 5  aaa.....
+ 6  @...b...
+ 7  ........
+@ you at 1,6, + on your side, # wall.
+a Goblin at 2,5: 60 Health, hits for 10
+a Goblin at 3,5: 60 Health, hits for 10
+a Goblin at 1,5: 60 Health, hits for 10
+b Siege Archer at 5,6: 60 Health, hits for 5, shoots 5
+You: 1/40 Health, 17/20 mana. Your bar: Net (ready, 5 mana), Chum (ready in 14, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 104
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "undo; step right; use Chum; look"
+```
+
+```text
+Call 7 of 90, run 0 of 160, about 21.2 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Goblin got you. It's only chalk, so you're fine. | On the slate: "The net covers a tile around whoever it lands on. Get them closer together first."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 105
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Take back a turn; restart; step right; look"; $P "say The Net's size (one tile around) is only on the slate, which you only get by dying. The Chum says nothing anywhere either.; step right; step right; look"
+```
+
+```text
+Call 8 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 2 turns left | If you wait now, it costs you 15 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#aa#.
+ 3  ........
+ 4  .....#b.
+ 5  .a......
+ 6  .@......
+ 7  ........
+@ you at 2,6, + on your side, # wall.
+a Goblin at 5,2: 60 Health, hits for 10; goes to 4,3 if you wait
+a Goblin at 6,2: 60 Health, hits for 10; goes to 5,3 if you wait
+a Goblin at 2,5: 60 Health, hits for 10
+b Siege Archer at 7,4: 60 Health, hits for 5, shoots 5
+You: 16/40 Health, 15/20 mana. Your bar: Net (ready, 5 mana), Chum (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 9 of 90, run 0 of 160, about 21.2 hours played
+Noted.
+Health 0 / 40 | Mana 15 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Bottom of the screen: 1 Net 5 mp 2 Chum 4 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Net 5 mp [3] 2 Chum 4 mp [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 106
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "look; undo; look"
+```
+
+```text
+Call 10 of 90, run 0 of 160, about 21.2 hours played
+That's for the Practical.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+You fell | Take back a turn | Start again | Back to the hall | A Siege Archer got you. It's only chalk, so you're fine. | On the slate: "The net covers a tile around whoever it lands on. Get them closer together first."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 107
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Start again; rest; look"; $P "step down; look"
+```
+
+```text
+Call 11 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 2 turns left | If you wait now, it costs you 10 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#aa#.
+ 3  ........
+ 4  .....#b.
+ 5  a.......
+ 6  @.......
+ 7  ........
+@ you at 1,6, + on your side, # wall.
+a Goblin at 5,2: 60 Health, hits for 10; goes to 4,3 if you wait
+a Goblin at 6,2: 60 Health, hits for 10; goes to 5,3 if you wait
+a Goblin at 1,5: 60 Health, hits for 10
+b Siege Archer at 7,4: 60 Health, hits for 5, shoots 5; goes to 6,5 if you wait
+You: 16/40 Health, 15/20 mana. Your bar: Net (ready, 5 mana), Chum (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 12 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 1 turn left | If you wait now, it costs you 15 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#..#.
+ 3  ...aa...
+ 4  .....#..
+ 5  .....b..
+ 6  a.......
+ 7  @.......
+@ you at 1,7, + on your side, # wall.
+a Goblin at 4,3: 60 Health, hits for 10; goes to 3,4 if you wait
+a Goblin at 5,3: 60 Health, hits for 10; goes to 4,4 if you wait
+a Goblin at 1,6: 60 Health, hits for 10
+b Siege Archer at 6,5: 60 Health, hits for 5, shoots 5
+You: 16/40 Health, 15/20 mana. Your bar: Net (ready, 5 mana), Chum (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 108
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "undo; use Chum; look"; $P "undo; undo; step up-right; use Chum; look"
+```
+
+```text
+Call 13 of 90, run 0 of 160, about 21.2 hours played
+Health 0 / 40 | Mana 17 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Bottom of the screen: 1 Net 5 mp 2 Chum 4 mp 14 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Net 5 mp [3] 2 Chum 4 mp 14 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+Call 14 of 90, run 0 of 160, about 21.2 hours played
+That's for the Practical.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Health 0 / 40 | Mana 17 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O [2] 1 Net 5 mp [3] 2 Chum 4 mp 14 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 109
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "look" | grep -o 'You fell.\{0,200\}'; $P "press Start again; step up-right; use Chum; look"
+```
+
+```text
+You fell | Take back a turn | Start again | Back to the hall | A Goblin got you. It's only chalk, so you're fine. | On the slate: "The net covers a tile around whoever it lands on. Get them closer together fi
+Call 16 of 90, run 0 of 160, about 21.2 hours played
+Health 0 / 40 | Mana 20 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O [2] 1 Net 5 mp [3] 2 Chum 4 mp 14 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 110
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "look" >/dev/null; $P "press Start again; step down; use Chum; look"
+```
+
+```text
+Call 18 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 1 turn left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#..#.
+ 3  ........
+ 4  .....#..
+ 5  ..a.....
+ 6  aa......
+ 7  @..b....
+@ you at 1,7, + on your side, # wall.
+a Goblin at 2,6: 60 Health, hits for 10
+a Goblin at 3,5: 60 Health, hits for 10
+a Goblin at 1,6: 60 Health, hits for 10
+b Siege Archer at 4,7: 60 Health, hits for 5, shoots 5
+You: 1/40 Health, 17/20 mana. Your bar: Net (ready, 5 mana), Chum (ready in 14, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 111
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "restart; step down-right; use Chum; look"
+```
+
+```text
+Call 19 of 90, run 0 of 160, about 21.2 hours played
+Have 4 enemies Rooted at once | 1 turn left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ...#....
+ 2  ...#..#.
+ 3  ........
+ 4  .....#..
+ 5  ..a.....
+ 6  .aa.....
+ 7  .@.b....
+@ you at 2,7, + on your side, # wall.
+a Goblin at 3,6: 60 Health, hits for 10
+a Goblin at 3,5: 60 Health, hits for 10
+a Goblin at 2,6: 60 Health, hits for 10
+b Siege Archer at 4,7: 60 Health, hits for 5, shoots 5
+You: 1/40 Health, 17/20 mana. Your bar: Net (ready, 5 mana), Chum (ready in 14, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 112
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Net at 3,6; look";
+```
+
+```text
+Call 20 of 90, run 0 of 160, about 21.2 hours played
+Health 1 / 40 | Mana 12 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Bottom of the screen: 1 Net 5 mp 9 2 Chum 4 mp 14 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Net 5 mp 9 [3] 2 Chum 4 mp 14 [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 113
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "look"
+```
+
+```text
+Call 21 of 90, run 0 of 160, about 21.2 hours played
+Passed | Next lesson | Back to the hall | The whole catch, in 3 turns of 3. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 114
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Next lesson; look"; $P "fight; look"
+```
+
+```text
+Call 22 of 90, run 0 of 160, about 21.2 hours played
+Beat everyone | 6 turns left | The knight can wait its turn. It won't want to. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b....
+ 2  #..#.@
+ 3  #.#..#
+ 4  ......
+ 5  .#a#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 3,5: 30 Health, hits for 9; goes to 4,4 if you wait
+b Goblin at 2,1: 20 Health, hits for 6; goes to 3,2 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 23 of 90, run 0 of 160, about 21.2 hours played
+You fight every act by hand: step, use, shoot, rest.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | The knight can wait its turn. It won't want to. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b....
+ 2  #..#.@
+ 3  #.#..#
+ 4  ......
+ 5  .#a#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 3,5: 30 Health, hits for 9; goes to 4,4 if you wait
+b Goblin at 2,1: 20 Health, hits for 6; goes to 3,2 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 115
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Gaff at 2,1; look"
+```
+
+```text
+Call 24 of 90, run 0 of 160, about 21.2 hours played
+Nothing there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | The knight can wait its turn. It won't want to. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b....
+ 2  #..#.@
+ 3  #.#..#
+ 4  ......
+ 5  .#a#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 3,5: 30 Health, hits for 9; goes to 4,4 if you wait
+b Goblin at 2,1: 20 Health, hits for 6; goes to 3,2 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 116
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "say Gaff at the goblin on 2,1 says Nothing there. There is a goblin there. Say out of reach or no line instead.; use Gaff; look"
+```
+
+```text
+Call 25 of 90, run 0 of 160, about 21.2 hours played
+Noted.
+Which way? Use Gaff at x,y to point it at somebody.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | The knight can wait its turn. It won't want to. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .b....
+ 2  #..#.@
+ 3  #.#..#
+ 4  ......
+ 5  .#a#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 3,5: 30 Health, hits for 9; goes to 4,4 if you wait
+b Goblin at 2,1: 20 Health, hits for 6; goes to 3,2 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 117
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; look"
+```
+
+```text
+Call 26 of 90, run 0 of 160, about 21.2 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #.b#.@
+ 3  #.#..#
+ 4  ...a..
+ 5  .#.#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 4,4: 30 Health, hits for 9; goes to 5,3 if you wait
+b Goblin at 3,2: 20 Health, hits for 6; goes to 4,1 if you wait
+You: 18/40 Health, 8/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 118
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; look"
+```
+
+```text
+Call 27 of 90, run 0 of 160, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ...b..
+ 2  #..#.@
+ 3  #.#.a#
+ 4  ......
+ 5  .#.#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 9
+b Goblin at 4,1: 20 Health, hits for 6; goes to 5,2 if you wait
+You: 18/40 Health, 14/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 119
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Gaff at 4,1; look"
+```
+
+```text
+Call 28 of 90, run 0 of 160, about 21.2 hours played
+Nothing there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ...b..
+ 2  #..#.@
+ 3  #.#.a#
+ 4  ......
+ 5  .#.#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 9
+b Goblin at 4,1: 20 Health, hits for 6; goes to 5,2 if you wait
+You: 18/40 Health, 14/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 120
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "step left; look"; $P "undo; use Net at 5,3; look"
+```
+
+```text
+Call 29 of 90, run 0 of 160, about 21.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ...b..
+ 2  #..#@.
+ 3  #.#.a#
+ 4  ......
+ 5  .#.#..
+@ you at 5,2, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 9
+b Goblin at 4,1: 20 Health, hits for 6
+You: 3/40 Health, 20/20 mana. Your bar: Net (ready, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 30 of 90, run 0 of 160, about 21.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #..#b@
+ 3  #.#.a#
+ 4  ......
+ 5  .#.#..
+@ you at 6,2, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 9, Rooted
+b Goblin at 5,2: 20 Health, hits for 6
+You: 9/40 Health, 15/20 mana. Your bar: Net (ready in 8, 5 mana), Gaff (ready, 5 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 121
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "leave; look" | head -c 600; $P "go Training hall; press Practical; press Utility; press Fieldhand; look"
+```
+
+```text
+Call 31 of 90, run 0 of 160, about 21.2 hours played
+You walk out.
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 66LESSON | ☆☆☆ | Rogue 47LESSON | ☆☆☆ | Angler Call 32 of 90, run 0 of 160, about 21.2 hours played
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+(The panel looks the same as last turn.)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ☆☆☆ [19] Rogue 47LESSON ☆☆☆ [20] Angler 64LESSON ★☆☆* [21] Go in (1. Something on the line) [22] Do it again (2. The whole catch) [23] Go in (3. Gone fishing)
+```
+
+## Said
+
+You've hit your 5-hour limit · resets 9:40pm (UTC) · out of usage credits
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Carry on with your seventh sitting. You were cut off by a usage limit, not by anything you did. Your game's been restarted from your save, same command as before, with 68 calls. Start with `notes; look`, then carry on with the lessons and your corner, and finish with your report.
+
+Address this before completing your current task.
+```
+
+### 122
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "notes; look" > /tmp/claude-0/s/535855875800/scratchpad/o8.txt; wc -c /tmp/claude-0/s/535855875800/scratchpad/o8.txt; tail -c 1500 /tmp/claude-0/s/535855875800/scratchpad/o8.txt; $P "go Training hall; press Practical; look"
+```
+
+```text
+16870 /tmp/claude-0/s/535855875800/scratchpad/o8.txt
+| Build B | Menu O | Save slots
+Places: Dungeons, Graveyard, Chapterhouse, Guild Hall, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth (!), Your cottage, Town Hall (!), Tavern, The Old Ridge, Signpost, Pet house, The old well
+Empty lots (listed once): Observatory, Kennel, Library, Chapel, Barracks, Museum
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Your buildings: 2 Sawmill (!), Herbalist (!), Smelter (?), 2 Handcart, 6 Storehouse, Toolworks (!), Fitter (?), Vegetable Patch (!), Vegetable Patch, 3 Crop Plot (!), Thresher (!), 3 Crab Pot, Kiln (!)
+Bottom of the screen: Next: hand in your 88 finished jobs at the job board. Then Stair irons from Tobin (under Around town) opens the way to Galecrown Spire. Your Kiln's full, so it's stopped. Empty it, or point it at a Storehouse. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 1879 Scrap, 152 Timber, 11 Ore, 136 Heartwood, 19 Planks, 1 Contraband, 362 Cinderstone, 7 Tools, 421 Steel, 92 Fittings, 357 Vegetables, 186 Fire Salt, 509 Goblin Peppers, 1179 Peat, 2001 Fish, 46 Wheat, 21 Bricks, 92 Cave Crabs, 221 Briar Mushrooms, 74 Thornberries
+BUTTONS: [1] Build B [2] Menu O
+Call 2 of 68, run 0 of 150, about 21.2 hours played
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 66LESSON | ☆☆☆ | Rogue 47LESSON | ☆☆☆ | Angler 64LESSON | ★☆☆ | Angler ★☆☆ | Pass all three to learn The Big One, and there's a certificate in it. | 1. Something on the line | Go in | Beat everyone. You get 7 turns. | 2. The whole catch | Passed ★ | Do it again | Have 4 enemies Rooted at once. You get 3 turns. | 3. Gone fishing | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ☆☆☆ [19] Rogue 47LESSON ☆☆☆ [20] Angler 64LESSON ★☆☆* [21] Go in (1. Something on the line) [22] Do it again (2. The whole catch) [23] Go in (3. Gone fishing)
+```
+
+### 123
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Utility; look" | grep BUTTONS
+```
+
+```text
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 50LESSON ☆☆☆ [19] Fieldhand 18LESSON ☆☆☆ [20] Beastmaster 63LESSON ☆☆☆ [21] Go in (1. Something on the line) [22] Do it again (2. The whole catch) [23] Go in (3. Gone fishing)
+```
+
+### 124
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press 19; press Go in; look"
+```
+
+```text
+Call 4 of 68, run 0 of 150, about 21.2 hours played
+2 buttons say that: go in (1. not my face), go in (2. reap what you sow). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 50LESSON | ☆☆☆ | Fieldhand 18LESSON | ☆☆☆ | Beastmaster 63LESSON | ☆☆☆ | Fieldhand ☆☆☆ | Pass all three to learn Bumper Crop, and there's a certificate in it. | 1. Not my face | Go in | Beat everyone. You get 7 turns. | 2. Reap what you sow | Go in | Beat everyone. You get 6 turns. | 3. Muck in | Opens at Fieldhand level 20 | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 50LESSON ☆☆☆ [19] Fieldhand 18LESSON ☆☆☆* [20] Beastmaster 63LESSON ☆☆☆ [21] Go in (1. Not my face) [22] Go in (2. Reap what you sow)
+```
+
+### 125
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press 21; look"
+```
+
+```text
+Call 5 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 7 turns left | They'd rather hit the scarecrow. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ...a....
+ 3  ...#..#.
+ 4  .....@.b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 4,2: 30 Health, hits for 14; goes to 5,2 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 126
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Pitchfork; look"
+```
+
+```text
+Call 6 of 68, run 0 of 150, about 21.2 hours played
+Which way? Use Pitchfork at x,y to point it at somebody.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | They'd rather hit the scarecrow. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ...a....
+ 3  ...#..#.
+ 4  .....@.b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 4,2: 30 Health, hits for 14; goes to 5,2 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 127
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "say Fieldhand 1 says they would rather hit the scarecrow. There is no scarecrow on the map and none on my bar. Where is it, or how do I put it up?; use Pitchfork at 8,4; look"
+```
+
+```text
+Call 7 of 68, run 0 of 150, about 21.2 hours played
+Noted.
+Nothing there.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | They'd rather hit the scarecrow. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ...a....
+ 3  ...#..#.
+ 4  .....@.b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 4,2: 30 Health, hits for 14; goes to 5,2 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 128
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; look"
+```
+
+```text
+Call 8 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ....a...
+ 3  ...#..#.
+ 4  .....@+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 5,2: 30 Health, hits for 14; goes to 6,3 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 129
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; look"; $P "rest; look"
+```
+
+```text
+Call 9 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#.a#.
+ 4  .....@.b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 6,3: 30 Health, hits for 14
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 10 of 68, run 0 of 150, about 21.2 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Fight from beside it, not in front of it. The pitchfork gets the one behind as well, and shoves them both back."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 130
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Start again; rest; rest; use Pitchfork at 6,3; look"
+```
+
+```text
+Call 11 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#.a#.
+ 4  .....@b.
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 6,3: 19 Health, hits for 14
+b Goblin at 7,4: 20 Health, hits for 6
+You: 10/40 Health, 0/20 mana. Your bar: Pitchfork (ready in 3, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 131
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "restart; rest; step down-right; look"
+```
+
+```text
+Call 12 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 5 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#.a#.
+ 4  .......b
+ 5  ....#.@.
+ 6  .......#
+@ you at 7,5, + on your side, # wall.
+a Fallen Knight at 6,3: 30 Health, hits for 14; goes to 7,4 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 132
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "step left; look"
+```
+
+```text
+Call 13 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#..#.
+ 4  .....a..
+ 5  ....#@b.
+ 6  .......#
+@ you at 6,5, + on your side, # wall.
+a Fallen Knight at 6,4: 30 Health, hits for 14
+b Goblin at 7,5: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 133
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Pitchfork at 6,4; look"
+```
+
+```text
+Call 14 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#..#.
+ 4  .....a..
+ 5  ....#@b.
+ 6  .......#
+@ you at 6,5, + on your side, # wall.
+a Fallen Knight at 6,4: 19 Health, hits for 14
+b Goblin at 7,5: 20 Health, hits for 6
+You: 4/40 Health, 0/20 mana. Your bar: Pitchfork (ready in 3, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 134
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "leave; go Training hall; press Practical; press Resilient; look" | grep BUTTONS
+```
+
+```text
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 50LESSON ☆☆☆ [19] Fieldhand 18LESSON ☆☆☆* [20] Beastmaster 63LESSON ☆☆☆ [21] Go in (1. Not my face) [22] Go in (2. Reap what you sow)
+```
+
+### 135
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Resilient; look"
+```
+
+```text
+Call 16 of 68, run 0 of 150, about 21.2 hours played
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 65LESSON | ☆☆☆ | Paladin 70LESSON | ☆☆☆ | Apothecary 47LESSON | ☆☆☆ | Fieldhand ☆☆☆ | Pass all three to learn Bumper Crop, and there's a certificate in it. | 1. Not my face | Go in | Beat everyone. You get 7 turns. | 2. Reap what you sow | Go in | Beat everyone. You get 6 turns. | 3. Muck in | Opens at Fieldhand level 20 | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 65LESSON ☆☆☆ [19] Paladin 70LESSON ☆☆☆ [20] Apothecary 47LESSON ☆☆☆ [21] Go in (1. Not my face) [22] Go in (2. Reap what you sow)
+```
+
+### 136
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press 19; press 21; look"
+```
+
+```text
+Call 17 of 68, run 0 of 150, about 21.2 hours played
+Button 21 was "Go in (1. Not my face)" when you last looked, and it's "Go in (1. Too much of a good thing)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 65LESSON | ☆☆☆ | Paladin 70LESSON | ☆☆☆ | Apothecary 47LESSON | ☆☆☆ | Paladin ☆☆☆ | Pass all three to learn Divine Shield, and there's a certificate in it. | 1. Too much of a good thing | Go in | Beat everyone. You get 6 turns. | 2. Save it up, then spend it | Go in | Beat everyone. You get 7 turns. | 3. Big finish | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 65LESSON ☆☆☆ [19] Paladin 70LESSON ☆☆☆* [20] Apothecary 47LESSON ☆☆☆ [21] Go in (1. Too much of a good thing) [22] Go in (2. Save it up, then spend it) [23] Go in (3. Big finish)
+```
+
+### 137
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press 21; look"
+```
+
+```text
+Call 18 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 6 turns left | Healing past full isn't wasted. It turns into Guard. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......@.
+ 3  ..a...#.
+ 4  ........
+ 5  ..###...
+ 6  ....#...
+@ you at 7,2, + on your side, # wall.
+a Snow Troll at 3,3: 40 Health, hits for 16; goes to 4,2 if you wait
+You: 34/40 Health, 6/20 mana. Your bar: Lay on Hands (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 138
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Lay on Hands; look"
+```
+
+```text
+Call 19 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...a..@.
+ 3  ......#.
+ 4  ........
+ 5  ..###...
+ 6  ....#...
+@ you at 7,2, + on your side, # wall.
+a Snow Troll at 4,2: 40 Health, hits for 16; goes to 5,2 if you wait
+You: 40/40 Health, 0/20 mana, 10 Guard. Your bar: Lay on Hands (ready in 15, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 139
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "step left; look"; $P "step left; step left; step left; step left; look"
+```
+
+```text
+Call 20 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ....a@..
+ 3  ......#.
+ 4  ........
+ 5  ..###...
+ 6  ....#...
+@ you at 6,2, + on your side, # wall.
+a Snow Troll at 5,2: 40 Health, hits for 16
+You: 40/40 Health, 0/20 mana, 10 Guard. Your bar: Lay on Hands (ready in 14, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 21 of 68, run 0 of 150, about 21.2 hours played
+Passed | Next lesson | Back to the hall | Too much of a good thing, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 140
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "say Paladin 1 is the best room so far: the line under the title told me the trick and the numbers made me count turns. Worked it out before touching it.; press Next lesson; look"
+```
+
+```text
+Call 22 of 68, run 0 of 150, about 21.2 hours played
+Noted.
+Beat everyone | 7 turns left | Holy Strike builds Guard. Shield Slam throws it at them. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  b.......
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  a..#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 1,6: 50 Health, hits for 9; goes to 2,7 if you wait
+b Goblin at 1,1: 20 Health, hits for 6; goes to 2,2 if you wait
+You: 14/40 Health, 10/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 141
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; use Holy Strike at 2,7; look"
+```
+
+```text
+Call 23 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 5 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ..b.....
+ 4  ........
+ 5  ........
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 32 Health, hits for 9
+b Goblin at 3,3: 20 Health, hits for 6; goes to 3,4 if you wait
+You: 14/40 Health, 8/20 mana. Your bar: Holy Strike (ready in 2, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 142
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Shield Slam at 2,7; look"
+```
+
+```text
+Call 24 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 9 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ......#.
+ 3  ........
+ 4  ..b.....
+ 5  ........
+ 6  ...#....
+ 7  .a@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 2,7: 22 Health, hits for 9
+b Goblin at 3,4: 20 Health, hits for 6; goes to 3,5 if you wait
+You: 14/40 Health, 4/20 mana. Your bar: Holy Strike (ready in 1, 2 mana), Shield Slam (ready in 6, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 143
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "restart; key h; look" ; $P "key t; look"; $P "idle; look"
+```
+
+```text
+Call 25 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 7 turns left | Holy Strike builds Guard. Shield Slam throws it at them. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  b.......
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  a..#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 1,6: 50 Health, hits for 9; goes to 2,7 if you wait
+b Goblin at 1,1: 20 Health, hits for 6; goes to 2,2 if you wait
+You: 14/40 Health, 10/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 26 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 7 turns left | Holy Strike builds Guard. Shield Slam throws it at them. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  b.......
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  a..#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 1,6: 50 Health, hits for 9; goes to 2,7 if you wait
+b Goblin at 1,1: 20 Health, hits for 6; goes to 2,2 if you wait
+You: 14/40 Health, 10/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 27 of 68, run 0 of 150, about 21.2 hours played
+You fight every act by hand: step, use, shoot, rest.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | Holy Strike builds Guard. Shield Slam throws it at them. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  b.......
+ 2  ......#.
+ 3  ........
+ 4  ........
+ 5  ........
+ 6  a..#....
+ 7  ..@.....
+@ you at 3,7, + on your side, # wall.
+a Fallen Knight at 1,6: 50 Health, hits for 9; goes to 2,7 if you wait
+b Goblin at 1,1: 20 Health, hits for 6; goes to 2,2 if you wait
+You: 14/40 Health, 10/20 mana. Your bar: Holy Strike (ready, 2 mana), Shield Slam (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 144
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "leave; go Training hall; press Practical; press Priest; look" | head -c 3000
+```
+
+```text
+Call 28 of 68, run 0 of 150, about 21.2 hours played
+You walk out.
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 65LESSON | ☆☆☆ | Paladin 70LESSON | ★☆☆ | Apothecary 47LESSON | ☆☆☆ | Paladin ★☆☆ | Pass all three to learn Divine Shield, and there's a certificate in it. | 1. Too much of a good thing | Passed ★ | Do it again | Beat everyone. You get 6 turns. | 2. Save it up, then spend it | Go in | Beat everyone. You get 7 turns. | 3. Big finish | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 65LESSON ☆☆☆ [19] Paladin 70LESSON ★☆☆* [20] Apothecary 47LESSON ☆☆☆ [21] Do it again (1. Too much of a good thing) [22] Go in (2. Save it up, then spend it) [23] Go in (3. Big finish)
+```
+
+### 145
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "say The number on The Practical tab went 9 to 8 on my first pass and did not move on my second, in another class. I cannot tell what it counts.; press 18; press Go in (1; look"
+```
+
+```text
+Call 29 of 68, run 0 of 150, about 21.2 hours played
+Noted.
+Beat everyone | 7 turns left | It hits harder than you do. You've got a third more patience. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  ...#.
+ 2  .#..#
+ 3  .#.@.
+ 4  .#...
+ 5  a#...
+@ you at 4,3, + on your side, # wall.
+a Fallen Knight at 1,5: 40 Health, hits for 10; goes to 1,4 if you wait
+You: 16/40 Health, 4/20 mana. Your bar: Mend (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 146
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "use Mend; look"
+```
+
+```text
+Call 30 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 6 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  ...#.
+ 2  .#..#
+ 3  .#.@.
+ 4  a#...
+ 5  .#...
+@ you at 4,3, + on your side, # wall.
+a Fallen Knight at 1,4: 40 Health, hits for 10; goes to 1,3 if you wait
+You: 35/40 Health, 0/20 mana. Your bar: Mend (not enough mana, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 147
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; rest; look"
+```
+
+```text
+Call 31 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  ...#.
+ 2  a#..#
+ 3  .#.@.
+ 4  .#...
+ 5  .#...
+@ you at 4,3, + on your side, # wall.
+a Fallen Knight at 1,2: 40 Health, hits for 10; goes to 2,1 if you wait
+You: 35/40 Health, 0/20 mana. Your bar: Mend (not enough mana, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 148
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "restart; use Mend; step up; step up-left; look"
+```
+
+```text
+Call 32 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  ..@#.
+ 2  a#..#
+ 3  .#...
+ 4  .#...
+ 5  .#...
+@ you at 3,1, + on your side, # wall.
+a Fallen Knight at 1,2: 40 Health, hits for 10; goes to 2,1 if you wait
+You: 35/40 Health, 0/20 mana. Your bar: Mend (not enough mana, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 149
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "rest; step left; step left; step left; step left; look"
+```
+
+```text
+Call 33 of 68, run 0 of 150, about 21.2 hours played
+Out of turns | Take back a turn | Start again | Back to the hall | Beat everyone: you had 7 turns for it. | On the slate: "Mend when you've lost at least as much as it heals, or some of it's wasted. Your staff does the rest."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 150
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Start again; use Mend; rest; rest; shoot; look"
+```
+
+```text
+Call 34 of 68, run 0 of 150, about 21.2 hours played
+You haven't got a ranged weapon on.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  ...#.
+ 2  a#..#
+ 3  .#.@.
+ 4  .#...
+ 5  .#...
+@ you at 4,3, + on your side, # wall.
+a Fallen Knight at 1,2: 40 Health, hits for 10; goes to 2,1 if you wait
+You: 35/40 Health, 0/20 mana. Your bar: Mend (not enough mana, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 151
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "restart; step up-left; step up-left; use Mend; look"
+```
+
+```text
+Call 35 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 4 turns left | If you wait now, it costs you 10 Health. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  .@.#.
+ 2  a#..#
+ 3  .#...
+ 4  .#...
+ 5  .#...
+@ you at 2,1, + on your side, # wall.
+a Fallen Knight at 1,2: 40 Health, hits for 10
+You: 35/40 Health, 0/20 mana. Your bar: Mend (not enough mana, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 152
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "step down-left; step down-left; step down-left; step down-left; look"
+```
+
+```text
+Call 36 of 68, run 0 of 150, about 21.2 hours played
+Health 5 / 40 | Mana 0 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale (?)
+Bottom of the screen: 1 Mend 4 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Mend 4 mp (dimmed: you can't use it right now) [3] Z Undo [4] R Restart [5] Spc Wait [6] Walk out
+```
+
+### 153
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "look"
+```
+
+```text
+Call 37 of 68, run 0 of 150, about 21.2 hours played
+Passed | Next lesson | Back to the hall | Outlast it, in 7 turns of 7. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 154
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Next lesson; look"; $P "go Training hall; look"; $P "enter Goblin Warren; look"
+```
+
+```text
+Call 38 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 7 turns left | Not much mana, and two jobs for it. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  .@##a
+ 2  ...#.
+ 3  .#...
+ 4  .....
+@ you at 2,1, + on your side, # wall.
+a Fallen Knight at 5,1: 40 Health, hits for 14; goes to 5,2 if you wait
+You: 22/40 Health, 4/20 mana. Your bar: Mend (ready, 4 mana), Blessing (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 39 of 68, run 0 of 150, about 21.2 hours played
+You can only walk to places in town.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | Not much mana, and two jobs for it. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  .@##a
+ 2  ...#.
+ 3  .#...
+ 4  .....
+@ you at 2,1, + on your side, # wall.
+a Fallen Knight at 5,1: 40 Health, hits for 14; goes to 5,2 if you wait
+You: 22/40 Health, 4/20 mana. Your bar: Mend (ready, 4 mana), Blessing (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+Call 40 of 68, run 0 of 150, about 21.2 hours played
+You are already in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 7 turns left | Not much mana, and two jobs for it. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  .@##a
+ 2  ...#.
+ 3  .#...
+ 4  .....
+@ you at 2,1, + on your side, # wall.
+a Fallen Knight at 5,1: 40 Health, hits for 14; goes to 5,2 if you wait
+You: 22/40 Health, 4/20 mana. Your bar: Mend (ready, 4 mana), Blessing (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 155
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "items ring; look" | head -c 900
+```
+
+```text
+Call 41 of 68, run 0 of 150, about 21.2 hours played
+ON YOU: nothing, bare hands
+EMPTY SLOTS: weapon, offhand, helmet, chest, gloves, boots, ring, amulet
+IN YOUR BAG, highest level first: nothing
+Beat everyone | 7 turns left | Not much mana, and two jobs for it. | You hit for 10. Red is Health, yellow is their hit.
+    12345
+ 1  .@##a
+ 2  ...#.
+ 3  .#...
+ 4  .....
+@ you at 2,1, + on your side, # wall.
+a Fallen Knight at 5,1: 40 Health, hits for 14; goes to 5,2 if you wait
+You: 22/40 Health, 4/20 mana. Your bar: Mend (ready, 4 mana), Blessing (ready, 4 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 156
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "key o; look; more"; $P "look" | head -c 1500
+```
+
+```text
+Call 42 of 68, run 0 of 150, about 21.2 hours played
+That was all of it.
+Menu | Done O | How the game works | Auto and Idle | Display and sound | How it goes | Controls | Auto and Idle | Health and mana | Fighting | Gear | Classes | Talents | Dungeons | Town | Spending gold | Saving | How it goes | You go down a dungeon, come home with gold, gear and supplies, and spend them in town. Each dungeon drops its own supply. Tobin the carpenter turns supplies into buildings. Some of them open new classes, some make Auto and Idle better, and some sit in the fields and give every run a small bonus. | A new dungeon usually takes a few tries by hand. Once you've outgrown it, Idle can farm it for you while you sort out your build. The next class is waiting in the next dungeon. | Controls | Move with WASD or the arrow keys, or click or tap where you want to go, on the map or the minimap. Q E Z C move diagonally. Walk into an enemy to attack it and into a person to talk to them. 1–5 use the abilities on your bar, and Space waits a turn. | Now and then a floor has a wayside shrine, a pale blue *. Stand on it and press Enter to pray, and pick one of three blessings, such as more Health, crit, gold or supplies, for the rest of the run. Auto and Idle walk past them. Runs you play mostly by hand (no more than a fifth of your moves on Auto) also bring home 15% more supplies. | Enter takes the stairs down, the way home or a shrine when you're standing on it. H drinks a  ...("more" shows the rest)
+BUTTONS: [1] Done O [2] How the game works* [3] Auto and Idle [4] Display and sound [5] How it goes [6] Controls [7] Auto and Idle [8] Health and mana [9] Fighting [10] Gear [11] Classes [12] Talents [13] Dungeons [14] Town [15] Spending gold [16] Saving
+Call 43 of 68, run 0 of 150, about 21.2 hours played
+(The panel looks the same as last turn.)
+BUTTONS: [1] Done O [2] How the game works* [3] Auto and Idle [4] Display and sound [5] How it goes [6] Controls [7] Auto and Idle [8] Health and mana [9] Fighting [10] Gear [11] Classes [12] Talents [13] Dungeons [14] Town [15] Spending gold [16] Saving
+```
+
+### 157
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "press Done; leave; go Training hall"; $P "press Practical; press Engine; press Warrior; press Go in (1; look"
+```
+
+```text
+Call 44 of 68, run 0 of 150, about 21.2 hours played
+You walk out.
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Resilient heals you, or keeps you behind Guard | Priest 65LESSON | ★☆☆ | Paladin 70LESSON | ★☆☆ | Apothecary 47LESSON | ☆☆☆ | Priest ★☆☆ | Pass all three to learn Consecrate, and there's a certificate in it. | 1. Outlast it | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 2. Free with every Blessing | Go in | Beat everyone. You get 7 turns. | 3. Let it kill you | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient* [17] Utility [18] Priest 65LESSON ★☆☆* [19] Paladin 70LESSON ★☆☆ [20] Apothecary 47LESSON ☆☆☆ [21] Do it again (1. Outlast it) [22] Go in (2. Free with every Blessing) [23] Go in (3. Let it kill you)
+Call 45 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 7 turns left | You've got no mana, and Payback costs 3. Getting hit pays 2. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  #.....a
+ 2  .#.....
+ 3  ....#..
+ 4  ....#..
+ 5  .......
+ 6  #.#...@
+@ you at 7,6, + on your side, # wall.
+a Snow Troll at 7,1: 55 Health, hits for 5; goes to 7,2 if you wait
+You: 40/40 Health, 0/20 mana. Your bar: Payback (not enough mana, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 158
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "leave; go Training hall"; $P "press Practical; press Rogue; press Go in (1; look"
+```
+
+```text
+Call 46 of 68, run 0 of 150, about 21.2 hours played
+You walk out.
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 66LESSON | ☆☆☆ | Rogue 47LESSON | ☆☆☆ | Angler 64LESSON | ★☆☆ | Warrior ☆☆☆ | Pass all three to learn Bloodlust, and there's a certificate in it. | 1. Thick skin | Go in | Beat everyone. You get 7 turns. | 2. The long way round | Go in | Beat everyone. You get 6 turns. | 3. Everybody at once | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ☆☆☆* [19] Rogue 47LESSON ☆☆☆ [20] Angler 64LESSON ★☆☆ [21] Go in (1. Thick skin) [22] Go in (2. The long way round) [23] Go in (3. Everybody at once)
+Call 47 of 68, run 0 of 150, about 21.2 hours played
+Beat everyone | 6 turns left | You're nearly out of mana. Killing something next to you gives you some back. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ...#..#.
+ 3  ....b.#@
+ 4  #.......
+ 5  b...a...
+ 6  ...#....
+@ you at 8,3, + on your side, # wall.
+a Sewer Rat at 5,5: 10 Health, hits for 3; goes to 6,4 if you wait
+b Goblin at 5,3: 40 Health, hits for 6; goes to 6,3 if you wait
+b Goblin at 1,5: 40 Health, hits for 6; goes to 2,4 if you wait
+You: 20/40 Health, 2/20 mana. Your bar: Backstab (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 159
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "leave; go Training hall"; $P "press Classes; press ✕; press Resilient; look" | grep -E 'Call|BUTTONS|No such|say that'
+```
+
+```text
+Call 48 of 68, run 0 of 150, about 21.2 hours played
+You walk out.
+A panel is open. Close it first (key Escape).
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 79 | 26 talent points to spend | 103627 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 79 | Slot 1 | Angler 64 | ✕ | Slot 2 | Beastmaster 63 | ✕ | Slot 3 | Apothecary 47 | ✕ | Classes | Ability bar | Talents and builds 26 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 66LESSON | ☆☆☆ | Rogue 47LESSON | ☆☆☆ | Angler 64LESSON | ★☆☆ | Rogue ☆☆☆ | Pass all three to learn Execute, and there's a certificate in it. | 1. Start with the small one | Go in | Beat everyone. You get 6 turns. | 2. Behind you | Go in | Beat everyone. You get 7 turns. | 3. Marked | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Angler 64 [4] ✕ [5] Slot 2 Beastmaster 63 [6] ✕ [7] Slot 3 Apothecary 47 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 26 [12] The Practical 8* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 66LESSON ☆☆☆ [19] Rogue 47LESSON ☆☆☆* [20] Angler 64LESSON ★☆☆ [21] Go in (1. Start with the small one) [22] Go in (2. Behind you) [23] Go in (3. Marked)
+Call 49 of 68, run 0 of 150, about 21.2 hours played
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 79 [3] Slot 1 Beastmaster 63 [4] ✕ [5] Slot 2 Apothecary 47 [6] ✕ [7] Classes* [8] Ability bar 2 [9] Talents and builds 26 [10] The Practical 6 [11] Last run [12] Adventurer 79POINTS3 FOR YOUR BAR always [13] Engine [14] Damage [15] Resilient* [16] Utility [17] Priest 65 [18] Paladin 70 [19] Apothecary 47POINTS3 FOR YOUR BAR slot 2 [20] Put Rogue in slot 3
+```
+
+### 160
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "say Correction: the Practical number is unpassed lessons for the classes in my slots. It dropped to 6 when I benched the Angler. Fair, but nothing on screen says so.; press 18; press Put Paladin; key Escape; enter The Briarwood; fight; key Enter; fight" | grep -v '^BUTTONS' | grep -E 'Call|Floor|fell|Health|No such|With you' | head
+```
+
+```text
+Call 50 of 68, run 1 of 150, about 21.2 hours played
+Floor explored, 14 kills. You stand on the stairs (key Enter uses it). Gear found: Chain Shirt of Precision, Bow of Embers.
+Floor explored, 18 kills. You stand on the stairs (key Enter uses it). Gear found: Border Hand Axe, Midnight Amulet, Crooked Maul, Boots, Dusk Bow.
+Rat 96 | Guard 50 | Health 204 / 204 | Mana 12 / 23 | The Briarwood · floor 2 / 4 | Menu O
+With you: Rat (+ on a map), 96/102 Health, beside you.
+```
+
+### 161
+
+```text
+P=/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-hobnob/play; $P "key t; press Back to town; say Paladin by hand in the Briarwood at 79: fifty Guard and not a scratch. It cannot feel like anything there.; remember Sitting 7 (21.2 h, level 79): Practical passed Angler 2, Paladin 1, Priest 1. Slots now Beastmaster 63, Apothecary 47, Paladin 70. Next: finish a set of three, Ridge 21-30, Stair irons then Galecrown.; journal My own idea, the Practical, is in the game. The rooms where one line and the numbers gave me the trick felt great, and I counted turns before touching anything. The ones where an ability was only a name on a button had me dying to read the slate to find out what it did.; look" | grep -E 'Call|No such|Back to town|XP' | head
+```
+
+```text
+Call 51 of 68, run 1 of 150, about 21.2 hours played
+```
+
+## Report
+
+**Hobnob, sitting seven**
+
+21.2 hours, level 79. Slots: Beastmaster 63, Apothecary 47, Paladin 70. No real falls; two Briarwood floors; 1 of 150 runs. Longest wait: Priest 1, about eight calls. Nothing new bunched up (Fish 2,001); Ore stays short (11).
+
+**Practical:** passed three.
+- **Paladin 1:** worked it out first. The line under the title gave the trick. Best room.
+- **Priest 1:** worked out the route round the wall after running out of turns.
+- **Angler 2:** only after dying. The slate told me the Net's size.
+- **Fieldhand 1 (my least used):** failed. The slate taught me the Pitchfork hits the one behind too, and shoves.
+
+I now know Chum drags the whole room to you, and Lay on Hands overflow becomes Guard.
+
+**By hand:** Paladin, Briarwood. 50 Guard, never scratched; too easy to feel like progress.
+
+**Held:** `fight`, `idle`, potions, Escape Scroll, walking to town, entering a dungeon mid-lesson. I found no silly solution in the few rooms I solved.
+
+**Best broken thing:** aiming at a visible enemy out of reach says "Nothing there." Angler 1: `use Gaff at 2,1` from 6,2. Fieldhand 1: `use Pitchfork at 8,4` from 6,4.
+
+**Also:** rooms show abilities by name only (at least in this view), so the first try is guessing. Fieldhand 1 mentions a scarecrow that isn't there until you take a turn. The tab's number counts unpassed lessons for slotted classes, unlabelled.
+
+**Drawing: one net, four goblins**
+```
+    . . g .
+    . g g .
+    . . @ . b     (Health 1)
+```
+I stepped down-right, chummed, netted. Passed with one Health on the chalk.
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```

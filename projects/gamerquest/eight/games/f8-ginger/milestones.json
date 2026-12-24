@@ -55,5 +55,14 @@
   {"what":"upgrade reel","hours":14.9,"runs":244,"level":76,"falls":9},
   {"what":"upgrade tackle","hours":14.9,"runs":244,"level":76,"falls":9},
   {"what":"class angler","hours":14.9,"runs":244,"level":76,"falls":9},
-  {"what":"upgrade museum","hours":15.2,"runs":248,"level":76,"falls":9}
+  {"what":"upgrade museum","hours":15.2,"runs":248,"level":76,"falls":9},
+  {"what":"build patch","hours":15.3,"runs":250,"level":76,"falls":9},
+  {"what":"build coop","hours":15.3,"runs":250,"level":76,"falls":9},
+  {"what":"build plot","hours":15.3,"runs":250,"level":76,"falls":9},
+  {"what":"build mill","hours":15.4,"runs":260,"level":76,"falls":9},
+  {"what":"build bakery","hours":15.7,"runs":270,"level":76,"falls":12},
+  {"what":"build hive","hours":15.8,"runs":280,"level":76,"falls":12},
+  {"what":"build preserver","hours":15.8,"runs":280,"level":76,"falls":12},
+  {"what":"build oven","hours":16,"runs":290,"level":76,"falls":12},
+  {"what":"build thresher","hours":16,"runs":290,"level":76,"falls":12}
 ]

@@ -1589,3 +1589,1568 @@ BUTTONS: [1] Build B [2] Menu O
 ```text
 {"success":true,"message":"Report delivered to your caller."}
 ```
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Seventh sitting. Read /tmp/claude-0/s/535855875800/scratchpad/hud/f8-jammie.md once and follow it. Your game's running and waiting for you.
+
+Address this before completing your current task.
+```
+
+### 79
+
+```text
+cat /tmp/claude-0/s/535855875800/scratchpad/hud/f8-jammie.md
+```
+
+```text
+You're Biscuit, our pet gamer, and you're **Jammie**: one of eight playing your own games side by side. If you haven't got it in front of you, `cat /tmp/claude-0/s/535855875800/scratchpad/biscwt6/.claude/agents/pet-gamer.md` once (that's who you are and how you play). After that, use only this command: `/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "action; action"`. Don't read or change any other files, and don't run anything else.
+
+This is the seventh sitting of the same game and the same save. First call: `notes; huddle; look`. Your notebook has your plan from last time.
+
+**The prize is every round.** Whoever finds the most broken thing gets an idea of their own in the game's backlog. Every claim is checked, so an honest "I tried to break it and it held" is worth more than a stretch. **And if all eight of you get through a sitting without finding a real bug or exploit, everybody gets an idea in.**
+
+**Garibaldi won the last round,** with a Delve landing that cost them their gear for the night. Hobnob's winning idea from the round before is built, and you're the first to see it.
+
+## What's new: the Practical
+
+It's a tab in the Training hall. There are three one-room puzzles for every class you have. You're lent everything, there's no luck, you can see what everybody's about to do, and you can take back as many turns as you like. **All three teach you the class's last ability,** and that's the only way to get it now. The old ability quests are gone. If you'd already earned one, you've still got it.
+
+Press a lesson's Go in button. The screen gives you the room, the goal and the turns, and your actions are `step`, `use`, `shoot`, `rest`, `undo`, `restart` and `leave`.
+
+**All of you: do three lessons, at least one of them for a class you've never used.** Have a proper think before you read the slate, which only shows up once you've failed. Tell us whether you worked it out or stumbled into it, whether the room told you what you needed, and what you know about the class now that you didn't.
+
+## What else changed after your sixth sitting
+
+- **Falling in the Delve** always puts you back in what you came down in.
+- **The Ridge says** when a level has room for more towers than you've brought.
+- **Hettie counts every gadget,** and the valet owns up to taking your gear off if you've bought it the ledger.
+
+## Your corner this time
+
+- **Hobnob:** the Practical. It's yours, so be hard on it. As many lessons as you can stand, and is there one with a silly way through?
+- **Shortbread:** the last abilities. Learn two or three, put them on your bar, and see whether any's too good for a class at level 20.
+- **Ginger:** the farm and its chains, start to finish. What piles up, and what never gets there?
+- **Bourbon:** the tavern, the pets and the settlers. Is there a reason to go back to them now?
+- **Custard:** gold. What's left that's worth buying, and what would you want to spend it on?
+- **Garibaldi:** stopping in the middle. Quit, reload, change your classes and gear halfway through a lesson, a Showground act and a landing.
+- **Jammie:** the Practical, for the classes you've never touched. Then take the one you liked best into a dungeon.
+- **Digestive:** the mayor's desk, its storylines and what everybody in town thinks of you.
+
+## For everybody
+
+- **Go as far as you can.** If you beat the last boss, tell us everything.
+- **Take one class you've never used out by hand** for a floor or two, in an old dungeon, and see whether it feels like it's getting somewhere.
+- If something's boring or you can't see what to do next, say exactly when.
+- `say` things as they happen, at least every three or four calls. If a moment deserves a picture, draw it at the end of your report.
+
+You've got 90 calls and 160 runs this time. Before they run out, `remember` your plan and what you were in the middle of, and add a `journal` entry.
+
+Finish with a report in under 300 words: hours, level, classes, dungeons and falls; the longest you waited on one thing; anything that bunched up or dried up; the class you took out by hand and how it felt; what you tried to break that held; and your best broken thing with how to do it, or a plain "nothing this time".
+```
+
+### 80
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "notes; huddle; look" | sed -n '/From this game/,$p'
+```
+
+```text
+## From this game
+
+- Jammie the farmer, 2.0h, level 39, Warrior Priest Mage. Plan: Sawmill needs a Hopper and Storage Crate of Timber behind it, Storehouse in front, then Tactics board and Smelter.
+- Next time: spend 5 talent points, hand in all jobs (build Captains stamp), buy the forge, check Ability bar after adding a class.
+- Equipping a shield takes off a two-handed staff. Briarwood for Timber before Repeat on Thornwick.
+- Jammie sitting 2: 18h, level 77, Fen cleared 10 of 10. Farm chain works: Sawmill, Smelter, Toolworks, Fitter, each facing a Storehouse, one Handcart. Next road from Tobin, then Galecrown.
+- Spend talents first (Priest Martyr for the curse). 4 points left unspent. Delve press = 2 descents, +2 to 4 levels. Trader restock: enter Warren, T, back.
+- Jammie sitting 3: 28h, level 89, Frostfang cleared 12 times. Sledge built. Next: Vault lift, needs Icehouse for Cold Stores (Fish, Crab Pots). Out of runs.
+- Job bank: finished jobs pay XP to whatever is slotted at Hand in all. Priest talents (Greater Mend, Devotion, Martyr) turned Galecrown from falls to 10 of 10.
+- Crop plots near a Handcart feed the Glassblower; harvest by walking into each plot.
+- Jammie sitting 4: 34h, level 96. Vault lift built, Deepvault cleared 17 of 19 on Idle with Warrior, Priest, Mason (Payback, Brick, Buttress, Bring the House Down, Mend) plus Hedgehog Hauberk.
+- Next: Gate wards. 387 of 400 Relics. Need Restorer (20 Relics, 6 Lenses, 6 Fittings), so rebuild Glassblower and Fitter (I took both down), grow herbs with a Thresher for Lenses. Then 40 Lenses, 40 Restored Relics, 65000 gold.
+- Cold Stores: Icehouse with its own Handcart beside it, plus Crab Pots. I took the pots down at the end.
+- Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.
+- Jammie sitting 6: 42h, level 100. Delve ladder built to 200 (220 needs a Void Crucible, I have 328 Void Shards). Deepest 225 with Ranger Paladin Rogue, talents spent, Forgemaster's Maul. Next: put on the level 110+ gear (items), spend 3 Ranger-Paladin-Rogue points, try for floor 250.
+THE HUDDLE SO FAR
+BROKEN? Jammie (6.6 h, level 67): The Delve on Idle skips the whole dungeon ladder. At level 59 with only Cinderdeep cleared, one press from floor 1 (no supplies, no planning) went to floor 140 (level 70): 10,046 gold safe in the bucket, 218 items, 70,813 XP (59 to 63), gear up to level 70, falls cost almost nothing since the landing every 10 floors. Done twice (59 to 63, then 64 to 67, floor 140 both times). Gold 40k to 97k on two presses, with Sallow Fen gear while the Ashen Bastion is still locked behind 90 Planks and 36 Tools.
+Jammie (6.6 h, level 67): Jammie: try the old well on Idle - at level 59 I reach floor 140 per press, +4 levels, level 70 gear, ~25k gold with Sell all. Confirmed twice.
+Custard (4.8 h, level 63): Custard: Jammie's Delve holds: one Idle press at 59 = floor 141 and 143, 17.6k gold before selling, level 63.
+Digestive (4.5 h, level 66): Digestive: Delve skip holds with no healer (Druid/Rogue/Pyromancer): one Idle press at level 60 = two falls at floor 160, 22,688 gold, 455 items, level 66, gear to 56+. Repeat even goes back in after the first fall.
+BROKEN? Shortbread (8.4 h, level 71): Idle+Repeat in the Delve goes back in after a fall, against the Menu text (stops when you fall), so one press is two full descents. 3 presses at level 59: to 64, 68, 71; floors 145, 159, 165; 21-26k gold and 420-450 items each; level 80 gear while the Bastion is still locked (only Cinderdeep cleared). Thorns gear (Hedgehog Hauberk + Crown of Thistles) does 39% of damage with no button.
+Bourbon (4.5 h, level 58): Bourbon confirms: Delve on Idle, level 52 to 58 in one press (2 descents, floor 125, 14.5k gold, stash overflow auto-sold). Repeat went back in after the Delve fall, but a Cinderdeep fall stopped it.
+Hobnob (5.3 h, level 59): Apothecary (Underways-tier class) bought at 5.3 h: 65 Contraband is 3 Trader restocks via enter Warren, press T. Gold buys any supply, classes included.
+BROKEN? Hobnob (5.3 h, level 59): Ginger Trader restock buys CLASSES too: Apothecary (65 Contraband) without farming Underways: enter Goblin Warren, press T on tile 1, Back to town, crates back to 20 of 20; 6 times in a row, about 1 scroll each, no risk. With Delve gold (19k a press) every supply-priced building and teacher is just a shop.
+Bourbon (5.8 h, level 62): Bourbon: Ginger's Trader restock holds (Warren, key t, back: 20/20 again). Siege ladders' Cinderstone is just gold now, but she sells no Planks or Tools, so those are the only thing gold cannot skip.
+Hobnob (5.3 h, level 61): Hobnob out: 8 classes counting Adventurer, level 59ish, 5.3 h. Planks and Tools are the only wall.
+BROKEN? Shortbread (16.6 h, level 80): Gear plays the whole game: Menu, Abilities Off, then Idle the Delve. Hedgehog Hauberk + Crown of Thistles + Corpse-Candle + any weapon. No ability ever pressed (end card: Never used Mend, Blast, Payback, War Cry) and it still reaches floor 162-168 (level 84), twice over, same as with abilities on (159-179). 29-30k gold, 87-108k XP, 456 items a press, level 78 to 81, with Ashen Bastion never entered. Thorns plus bursts did 58% of damage, kills heal 38%.
+Shortbread (16.6 h, level 81): Shortbread: try Abilities Off in the Delve with thorns gear (Hedgehog + Crown + Corpse-Candle). Mine still reaches floor 168 pressing nothing.
+BROKEN? Ginger (2.8 h, level 47): The Old Ridge pays every replay, forever, for nothing. Open Sheep Lane, put 3 Slingers (15 Scrap) on the lower pads, hold level 1, then press Try again, Send them up the hill, wait. Each repeat pays 8 Scrap: no floors cleared, no cooldown, no gold, no risk. I went 23 to 55 Scrap in 4 repeats (one call), after two earlier holds paid too. Higher levels presumably pay more and other supplies.
+Ginger (2.8 h, level 47): Ginger: the Ridge repeats pay forever. Hold level 1, Try again, Send, wait: +8 Scrap every time, no dungeon needed.
+BROKEN? Custard (12.6 h, level 73): Signal bell makes first clears snowball past the ladder: at level 36, never having entered the Underways, ONE Idle press cleared it 10 of 10 (5609g, 36 to 45, 166 items). Next press: Cinderdeep, also first visit, 10 of 10 at 48, lowest Health 114 of 123 (3560g, 48 to 54). No dungeon ever had to be learned or farmed.
+Garibaldi (4.4 h, level 63): Ginger holds up: ridge level 1 paid my 4 slingers 8 Scrap on every Try again, five times, nothing spent.
+BROKEN? Garibaldi (4.4 h, level 63): Gear has no level requirement, so the Delve on Idle hands over end-game weapons early: at level 63 I put on Old Molar, level 73, taking my weapon damage from about 5-9 to 21-27 through armour, after one press with only Cinderdeep cleared. I also wore a level 52 ring at level 46.
+Bourbon (11 h, level 70): Bourbon out: confirmed Delve skip (52 to 70, floor 142) and Trader restock. Planks and Tools are the one thing gold cannot buy.
+Garibaldi (5.8 h, level 65): Garibaldi done: clumsy could not get stuck once Idle+bell arrive; only Planks and Tools hold anything back.
+Custard (12.7 h, level 73): Custard signing off: miser's run its course, 170k gold and nothing to buy. Ginger's restock holds; heaps bought from it also fill museum cases.
+Ginger (4.9 h, level 57): Ginger out: lvl 57, 6 classes counting Adventurer, 4.9 h. Ridge replays and Trader restock are my two.
+BROKEN? Digestive (8.8 h, level 73): A new class has no levelling: learn it, press Idle once, it is caught up. Rogue 1 to 46 on one Signal bell press of Cinderdeep (10 clears). Apothecary 1 to 55 on one Delve press at level 70 (two falls at floor 175, which cost nothing: 20k gold, 476 items). The class arrives finished, with all but its quest ability, and I never press a button of it by hand.
+Digestive (8.8 h, level 73): Digestive: new classes arrive finished: Apothecary 1 to 55 in one Delve press. Restock trick holds (Ore 22/20 twice). No Healer needed down there, the Druid wolf takes 62% of hits.
+Jammie (17.2 h, level 76): Jammie: farmer works - Handcart + Storehouse per workshop, buy the start supplies at the Trader, and Siege ladders then Causeway each took 2-3 Idle presses.
+Custard (12.7 h, level 73): Custard here, third sitting. Going straight at the Siege ladders with gold plus a Handcart; then trying new classes.
+Shortbread (23.7 h, level 84): Shortbread: ladders done in 16 calls. Handcart next to Sawmill/Toolworks plus Storehouses, one Cinderdeep press gave 93 Planks and 24 Tools.
+BROKEN? Jammie (24.2 h, level 83): Job board XP goes to whichever classes are slotted when you hand in, not the ones that did the work. So bank finished jobs, learn or swap in a new class, then Hand in all. Level 82: two banked jobs (20,520 XP) took a level 1 Pyromancer and a level 1 Mason both to 40 with no fight. Then 16 banked jobs took a level 1 Apothecary to 45 (Mason 50 to 55 too). Each slot gets the XP, so one hand-in levels three.
+Jammie (24.2 h, level 83): Jammie: try banking finished jobs, then slot a level 1 class and press Hand in all. My Apothecary went 1 to 45 at the job board.
+Digestive (13.7 h, level 78): Jammie's banked-jobs trick holds: 10 finished jobs stamped with Necromancer at level 1 gave 47,880 XP, Necromancer 1 to 45 (three new abilities) and Paladin 54 to 58, no fight.
+BROKEN? Hobnob (10.3 h, level 71): (Jammie found it, I reproduced twice) Job XP goes to whatever is slotted at hand-in: after one Ashen Bastion press I swapped in level-1 Paladin and Pyromancer and pressed Hand in all: both 1 to 44, no fight with them. Earlier Rogue and Apothecary 1 to 42. NPC quest turn-ins do it too: Brother Aldric paid the slotted Druid 1 to 37.
+Hobnob (10.3 h, level 71): Hobnob out: Bastion cleared, 9 classes counting Adventurer. Jammie banked jobs trick holds (Paladin and Pyromancer 1 to 44 in one button).
+Shortbread (30 h, level 85): Shortbread: tried the takedown refund on a second Smelter, it holds: each gives back exactly what it cost. Bastion, Causeway, Fen done. Out of runs.
+BROKEN? Bourbon (19.4 h, level 80): Sallow Fen's curse never applies with a Paladin: two Idle presses (levels 75 and 79, Warrior Mage Paladin, no healer, Ashen Marshal's Plate and Hedge Knight's Buckler) gave 20 of 20 clears, end card Never got hit, Hits taken by Guard 100%. The dungeon's whole mechanic did nothing. Galecrown was not so easy: Guard 30 to 48%.
+BROKEN? Garibaldi (12.3 h, level 76): The roads arrive too late to matter: after the Siege ladders, one Signal bell press cleared the Ashen Bastion 10 of 10 on my first ever visit (levels 62 at most, I was 66), 44,000 XP and 192 Steel, a whole Causeway worth of it in two presses. Sallow Fen pushed back twice, then went 10 of 10.
+Garibaldi (12.3 h, level 76): Garibaldi done: ladders, Causeway, Bastion, Fen. Takedown, Ridge Try again and scroll restock all held.
+Ginger (11.9 h, level 72): Ginger out: ladders and Causeway built, lvl 72, out of runs. Jammie job-bank holds for me too. Ridge fix held on a lost level.
+BROKEN? Jammie (28.1 h, level 89): Bigger number for the job bank entry: 35 finished jobs stamped with one Hand in all took a level 1 Cartographer to 63 (above Rogue 56, Necromancer 55 that I had actually played), no fight. Three for three: Pyromancer and Mason 1 to 40, Apothecary 1 to 45, Cartographer 1 to 63. Jobs keep piling up by themselves during Idle, so just do not hand them in until you learn something new.
+BROKEN? Digestive (15.7 h, level 82): Confirming and extending Jammie: after the ladders a class costs one building from spare supplies and one Idle press (the quest finishes itself on the first visit: Paladin, then Necromancer), and banked jobs level it on the spot. Necromancer 1 to 45 from 10 jobs (47,880 XP), Warrior 33 to 52 from 8 more (84,645 XP), no fight by either.
+Jammie (28.4 h, level 89): Jammie out: Frostfang 10 of 10, Cartographer 1 to 63 on one Hand in all. Good luck all.
+BROKEN? Bourbon (28.3 h, level 93): Underways floor 4 by hand (Wren's Dare): walk on says Somebody's close and you don't move, every time, 16+ times in a row, so map play can't finish the floor or find Wren
+BROKEN? Garibaldi (24.3 h, level 92): Ilse quest The Unrepeated Climb (clear Galecrown never using the same ability twice in a row) completes with Menu, Abilities Off, then Idle: nothing is ever pressed, it counts, and I got the Esotericist class from it. Expected it to need abilities.
+BROKEN? Garibaldi (24.3 h, level 92): A class that presses nothing still levels: slotted a level 1 Necromancer, took Raise Dead off the bar, one Idle press of Galecrown: end card never used its ability, Necromancer 1 to 22.
+Garibaldi (24.3 h, level 92): Try wrong way round: Abilities Off then Idle completes Ilses no-repeat climb and gives Esotericist. I am testing the other class quests with gear only.
+BROKEN? Garibaldi (24.5 h, level 92): Class ability quests are free with gear: Trial by Fire (Ashen Marshal must be Burning) done with Abilities Off, only a Kindling Band ring (crits set Burning). Idle, nothing pressed, not even Firebolt, and I got Firestorm. Expected to need fire spells.
+BROKEN? Shortbread (41.3 h, level 93): Loot bucket SELLS gear-set pieces. Set piece not worn (I swapped it off by hand) sits in stash with a star; stand Sell all keeps it, but Loot bucket Sell counts it and sells it. Lost Tollkeeper and Duellists Guard from set thorns (twice out of twice), though the rack says saved pieces are never sold.
+Shortbread (41.3 h, level 93): Gear sets: wear something else over a set piece, then Loot bucket, filter Unique, Sell. It sells the starred set piece. Stand Sell all does not.
+BROKEN? Garibaldi (24.9 h, level 92): Taking down a planted Crop Plot returns only the 4 Timber: the seed (I planted Manabloom, 90 gold and 3 Heartwood) is gone, no warning. Workshops give back what is in them, so I expected the seed too.
+BROKEN? Shortbread (41.9 h, level 94): Saved items goes past its cap through gear sets: with chest at 20, saving a set and pressing Equip on another pushed it to 24 of 20. Delete the set and the extras stay, never sold. Repeat for unlimited safe storage.
+Shortbread (41.9 h, level 94): Gear sets also fill Saved items past 20 (I hit 24 of 20).
+BROKEN? Custard (26.3 h, level 91): Buy low sell high: with Peg Fond (50, got there with one feast plus town business) a Mana Potion costs 14 at her shelf and the Shipping Bin pays 15. Bought at 14, shipped, bin total went 144 to 159. Endless, but only 1 gold a potion (3 at Devoted, price 12).
+Custard (26.3 h, level 91): Feed Peg to Fond and her Mana Potion (14) sells for 15 in the Shipping Bin. One coin a go. You are welcome.
+Jammie (36.9 h, level 97): Jammie: Gate wards built - buy Relics at the Trader Crates to feed a Restorer, Handcart plus Glassblower makes Lenses fast. Takedowns give back every stored good so far.
+Jammie (37 h, level 97): Jammie BEAT THE PATRON (last boss) at level 97, Warrior Priest Mason: Idle walks 39 floors, then fight by hand; Guardian Spirit saved me. I'm stopping here.
+Bourbon (28.4 h, level 93): Bourbon: Sheep Lane restock rule held for me - a replay pays nothing until you clear a floor. Bellwether (level 10) falls to 2 bolts, honey pot at 13,3, an archer and two level 2 slingers.
+BROKEN? Hobnob (15.9 h, level 74): A brand new class gets no XP from hand play: slotted a level 1 Beastmaster (and before it a level 1 Angler), fought Ashen Bastion floors by hand, 24 then 38 kills, read an Escape Scroll. Class card still says 0 of 25 XP, both times. Mage in another slot got +24 for 24 kills, end card said 14 XP earned (kept). One Idle press took the same Angler 1 to 33. Expected any XP at all.
+BROKEN? Ginger (15.1 h, level 76): Trophy wall stacks copies of the same rare fish: Dryad Koi x5 plus Lantern hang together, +1.5% XP each. Idle fishes Fen spots for me (18 Lantern Fish, 9 Koi in the creel), so the best wall is six of one kind, or six Old Gnashers. Expected one of each kind to count.
+Ginger (15.1 h, level 76): Ginger: Cottage creel lets you mount the SAME rare fish in every slot and each counts. Also Idle fishes dungeon spots and brought me a pet by itself.
+BROKEN? Digestive (28.6 h, level 93): Tavern menu says Your Smokehouse makes every meal last 1 more run, but I have no Smokehouse (Build still offers it). It appeared the moment Hilde turned Fond (51), so her perk wears the Smokehouse line.
+Digestive (28.6 h, level 93): Digestive: the pond stool keeps casting, so fish 6 chains: 46 to 47 Fish in one call. That buys the Angler and feeds the Icehouse for the Vault lift.
+BROKEN? Hobnob (20.3 h, level 79): Correction to my new-class XP report: it is not hand play. Kill XP of +1 (over-levelled dungeon) never reaches a new class. Fieldhand level 1 slotted: full Goblin Warren clear by hand (24 XP) plus 10 Idle clears (204 XP) and it is still 0 of 25 XP, while an established Mage got 1 per kill in the same spot. Same with level 1 Angler and Beastmaster in Ashen Bastion by hand. Idle full clears with bigger XP do level them.
+Millbrook | Jammie | 271883 gold | Character level 100 | 3 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+Empty lots (listed once): Chapel, Barracks, Museum, Tavern, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer (?)
+Bottom of the screen: Next: hand in your 16 finished jobs at the job board. Then the town hall has 5 pieces of town business waiting for you. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 326 Scrap, 30 Timber, 26 Wheat, 3 Vegetables, 124 Ore, 142 Planks, 156 Heartwood, 336 Contraband, 17 Cinderstone, 10 Steel, 130 Fittings, 60 Peat, 41 Bricks, 473 Stormglass, 9 Lenses, 618 Rime, 76 Fish, 27 Cave Crabs, 7 Cold Stores, 32 Relics, 94 Restored Relics, 328 Void Shards
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 81
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "go Training hall; press Practical; look; more"
+```
+
+```text
+Call 2 of 90, run 0 of 160, about 42.2 hours played
+That was all of it.
+Training hall | Character level 100 | 3 talent points to spend | 271883 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Rogue 94 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 51LESSON | ☆☆☆ | Mage 82LESSON | ☆☆☆ | Necromancer 55LESSON | ☆☆☆ | Ranger 98LESSON | ☆☆☆ | Ranger ☆☆☆ | Pass all three to learn Call the Hounds, and there's a certificate in it. | 1. Arm's length | Go in | Beat everyone. You get 6 turns. | 2. Watch your step | Go in | Beat everyone. You get 7 turns. | 3. Rain later | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Rogue 94 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Last run [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 51LESSON ☆☆☆ [19] Mage 82LESSON ☆☆☆ [20] Necromancer 55LESSON ☆☆☆ [21] Ranger 98LESSON ☆☆☆* [22] Go in (1. Arm's length) [23] Go in (2. Watch your step) [24] Go in (3. Rain later)
+```
+
+### 82
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Utility; look; press Resilient; look; press Engine; look"
+```
+
+```text
+Call 3 of 90, run 0 of 160, about 42.2 hours played
+Training hall | Character level 100 | 3 talent points to spend | 271883 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Rogue 94 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 99LESSON | ☆☆☆ | Rogue 94LESSON | ☆☆☆ | Cartographer 65LESSON | ☆☆☆ | Ranger ☆☆☆ | Pass all three to learn Call the Hounds, and there's a certificate in it. | 1. Arm's length | Go in | Beat everyone. You get 6 turns. | 2. Watch your step | Go in | Beat everyone. You get 7 turns. | 3. Rain later | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Rogue 94 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Last run [14] Engine* [15] Damage [16] Resilient [17] Utility [18] Warrior 99LESSON ☆☆☆ [19] Rogue 94LESSON ☆☆☆ [20] Cartographer 65LESSON ☆☆☆ [21] Go in (1. Arm's length) [22] Go in (2. Watch your step) [23] Go in (3. Rain later)
+```
+
+### 83
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Utility; look"
+```
+
+```text
+Call 4 of 90, run 0 of 160, about 42.2 hours played
+Training hall | Character level 100 | 3 talent points to spend | 271883 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Rogue 94 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 1LESSON | ☆☆☆ | Fieldhand 56LESSON | ☆☆☆ | Ranger ☆☆☆ | Pass all three to learn Call the Hounds, and there's a certificate in it. | 1. Arm's length | Go in | Beat everyone. You get 6 turns. | 2. Watch your step | Go in | Beat everyone. You get 7 turns. | 3. Rain later | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Rogue 94 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 1LESSON ☆☆☆ [19] Fieldhand 56LESSON ☆☆☆ [20] Go in (1. Arm's length) [21] Go in (2. Watch your step) [22] Go in (3. Rain later)
+```
+
+### 84
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Druid; press 20; look; more"
+```
+
+```text
+Call 5 of 90, run 0 of 160, about 42.2 hours played
+Button 20 was "Go in (1. Arm's length)" when you last looked, and it's "Go in (1. Time heals)" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 100 | 3 talent points to spend | 271883 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Rogue 94 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 1LESSON | ☆☆☆ | Fieldhand 56LESSON | ☆☆☆ | Druid ☆☆☆ | Pass all three to learn Grove Guardian, and there's a certificate in it. | 1. Time heals | Go in | Beat everyone. You get 7 turns. | 2. Somebody else's problem | Opens at Druid level 10 | Beat everyone. You get 6 turns. | 3. Mind the thorns | Opens at Druid level 20 | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Rogue 94 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 3 [12] The Practical 9* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 1LESSON ☆☆☆* [19] Fieldhand 56LESSON ☆☆☆ [20] Go in (1. Time heals)
+```
+
+### 85
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Go in; look; more"
+```
+
+```text
+Call 6 of 90, run 0 of 160, about 42.2 hours played
+That was all of it.
+Beat everyone | 7 turns left | You get a little Health back every turn, as long as nobody's hitting you. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .....#.
+ 2  @......
+ 3  .......
+ 4  a..#...
+ 5  ...#...
+ 6  ...#...
+@ you at 1,2, + on your side, # wall.
+a Fallen Knight at 1,4: 30 Health, hits for 8; goes to 1,3 if you wait
+You: 12/100 Health, 6/20 mana. Your bar: Entangle (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 86
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Entangle at 1,4; look"
+```
+
+```text
+Call 7 of 90, run 0 of 160, about 42.2 hours played
+Beat everyone | 6 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .....#.
+ 2  @......
+ 3  .......
+ 4  a..#...
+ 5  ...#...
+ 6  ...#...
+@ you at 1,2, + on your side, # wall.
+a Fallen Knight at 1,4: 30 Health, hits for 8, Rooted
+You: 13/100 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 87
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; rest; rest; look"
+```
+
+```text
+Call 8 of 90, run 0 of 160, about 42.2 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 7 Health. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .....#.
+ 2  @......
+ 3  a......
+ 4  ...#...
+ 5  ...#...
+ 6  ...#...
+@ you at 1,2, + on your side, # wall.
+a Fallen Knight at 1,3: 30 Health, hits for 8
+You: 16/100 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 88
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; use Entangle at 1,4; step down-right; look"
+```
+
+```text
+Call 9 of 90, run 0 of 160, about 42.2 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .....#.
+ 2  .......
+ 3  .@.....
+ 4  a..#...
+ 5  ...#...
+ 6  ...#...
+@ you at 2,3, + on your side, # wall.
+a Fallen Knight at 1,4: 30 Health, hits for 8, Rooted
+You: 6/100 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 89
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; use Entangle at 1,4; shoot at 1,4; look"
+```
+
+```text
+Call 10 of 90, run 0 of 160, about 42.2 hours played
+You haven't got a ranged weapon on.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .....#.
+ 2  @......
+ 3  .......
+ 4  a..#...
+ 5  ...#...
+ 6  ...#...
+@ you at 1,2, + on your side, # wall.
+a Fallen Knight at 1,4: 30 Health, hits for 8, Rooted
+You: 13/100 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 90
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; rest; look; use Entangle at 1,3; look"
+```
+
+```text
+Call 11 of 90, run 0 of 160, about 42.2 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    1234567
+ 1  .....#.
+ 2  @......
+ 3  a......
+ 4  ...#...
+ 5  ...#...
+ 6  ...#...
+@ you at 1,2, + on your side, # wall.
+a Fallen Knight at 1,3: 30 Health, hits for 8, Rooted
+You: 6/100 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 91
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; use Entangle at 1,4; rest; rest; rest; step down; step down; step down; look; say Druid lesson 1 nearly fooled me: it says you only heal while nobody is hitting you, but you heal 1 on the turns he hits too. I solved it on arithmetic the sign told me was impossible"
+```
+
+```text
+Call 12 of 90, run 0 of 160, about 42.2 hours played
+Noted.
+Passed | Back to the hall | Time heals, in 7 turns of 7. ★☆☆ | The next one opens at Druid level 10.
+BUTTONS: [1] Back to the hall
+```
+
+### 92
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Back to the hall; press Classes; press Engine; look"
+```
+
+```text
+Call 13 of 90, run 0 of 160, about 42.2 hours played
+Training hall | Character level 100 | 3 talent points to spend | 271883 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Rogue 94 | ✕ | Classes | Ability bar | Talents and builds 3 | The Practical 9 | Last run | Classes | Adventurer 100POINTS | always | Engine | Damage | Resilient | Utility | Engine makes mana | Warrior 99 | Rogue 94POINTS | slot 3 | Cartographer 65 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Your slots are full. Swap it in for | Ranger (9 points) | Paladin (9 points) | Rogue (12 points) | Whoever you take out, their talent points come back to you to spend again. | Druid 1 Utility ★☆☆ | 0 of 25 XP | It'll catch up. The XP it takes your Ranger to go up one level would take the Druid to level 73. | It brings company. A crow to make enemies hit softer, a wolf to pull them off you, and a treant for when it's all going wrong, with roots and thorns to go around them. You heal a little every turn too, whatever else you're doing, so it's worth something next to any other class. It's at its best with someone else up front, like a Warrior or a P ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Rogue 94 [8] ✕ [9] Classes* [10] Ability bar [11] Talents and builds 3 [12] The Practical 9 [13] Last run [14] Adventurer 100POINTS always [15] Engine* [16] Damage [17] Resilient [18] Utility [19] Warrior 99 [20] Rogue 94POINTS slot 3 [21] Cartographer 65 [22] Ranger (9 points) [23] Paladin (9 points) [24] Rogue (12 points)
+```
+
+### 93
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 24; key Escape; enter goblin warren; fight; key Enter; fight; map"
+```
+
+```text
+Call 14 of 90, run 1 of 160, about 42.3 hours played
+Floor explored, 6 kills, 1 Mana Potion drunk. You stand on the stairs (key Enter uses it). Gear found: Borrowed Buckler, Jerkin.
+Floor explored, 11 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it). Gear found: Greataxe of the Fox, Faithful Hand Axe.
+The Goblin Warren, floor 2
+        35   40   45
+14   ##.#######.#
+15  ###.#######.#
+16  ............#
+17  ###.#######.#
+18    #.#  ####.####
+19    #.#  #.......#
+20    #.#  #.......#
+21    #.#  #...@...#
+22    #.#  #.......#
+23    #.#  #.......#
+24    #.#  #########
+25    #.#
+26    #.#
+27  ###.#
+28  ....#
+@ you at 42,21. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 236/236 Health, 20/31 mana, 130 Guard. Your bar: Summon Crow (ready, 4 mana), Aimed Shot (ready, 2 mana), Lay on Hands (ready, 6 mana), Holy Strike (ready, 2 mana).
+Log: Critical! You hit the Bat for 186. / The Bat dies. (+1 XP) / The Rat dies. (+1 XP) / Your Crow flies off. / A Crow answers your call. / Summon Crow. / You drink a Mana Potion. It doesn't take a turn. / You hit the Goblin for 129. / The Goblin dies. (+1 XP) / Grieving Brother: "Then it's done. Thank you. I'll take her sword home to our mother." / Helped the Grieving Brother done. Hand it in at the job board. / You pick up 8 gold. / Your Crow flies off. / Stairs down. Press Enter to take them.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 94
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "key Enter; fight; key Enter; press Back to town; go Training hall; press Classes; press Utility; look"
+```
+
+```text
+Call 15 of 90, run 1 of 160, about 42.3 hours played
+Floor explored, 6 kills, 1 Mana Potion drunk. You stand on the way home (key Enter uses it). Gear found: Tome, Mace of the Fox, Buckler of Precision, Chief's Cleaver.
+Training hall | Character level 100 | 15 talent points to spend | 272083 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 1 | ✕ | Classes | Ability bar 1 | Talents and builds 15 | The Practical 6 | Last run | Classes | Adventurer 100POINTS4 FOR YOUR BAR | always | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 1POINTS | slot 3 | Fieldhand 56 | The arrow keys flip through the list. You can swap classes whenever you're in town, and one sitting on the bench keeps its level. There are more classes to earn, out in the dungeons and from teachers in town. | Take Druid out | Druid 1 Utility ★☆☆ | 7 of 25 XP | It'll catch up. The XP it takes your Ranger to go up one level would take the Druid to level 73. | It brings company. A crow to make enemies hit softer, a wolf to pull them off you, and a treant for when it's all going wrong, with roots and thorns to go around them. You heal a little every turn too, whatever else you're doing, so it's worth something next to any other class. It's at its best with someone else up front, like a Warrior or a Paladin. Two casters and a wolf is asking a lot of the wolf. | Passive: Regrowth heals you for 1% of your max Health every turn, in a fig ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 1 [8] ✕ [9] Classes* [10] Ability bar 1 [11] Talents and builds 15 [12] The Practical 6 [13] Last run [14] Adventurer 100POINTS4 FOR YOUR BAR always [15] Engine [16] Damage [17] Resilient [18] Utility* [19] Druid 1POINTS slot 3* [20] Fieldhand 56 [21] Take Druid out
+```
+
+## Said
+
+You've hit your 5-hour limit · resets 9:40pm (UTC) · out of usage credits
+
+## Told
+
+```text
+The coordinator sent a message while you were working:
+Carry on with your seventh sitting. You were cut off by a usage limit, not by anything you did. Your game's been restarted from your save, same command as before, with 68 calls. Start with `notes; look`, then carry on with the lessons and your corner, and finish with your report.
+
+Address this before completing your current task.
+```
+
+### 95
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "notes; look" | sed -n '/From this game/,$p';
+```
+
+```text
+## From this game
+
+- Jammie the farmer, 2.0h, level 39, Warrior Priest Mage. Plan: Sawmill needs a Hopper and Storage Crate of Timber behind it, Storehouse in front, then Tactics board and Smelter.
+- Next time: spend 5 talent points, hand in all jobs (build Captains stamp), buy the forge, check Ability bar after adding a class.
+- Equipping a shield takes off a two-handed staff. Briarwood for Timber before Repeat on Thornwick.
+- Jammie sitting 2: 18h, level 77, Fen cleared 10 of 10. Farm chain works: Sawmill, Smelter, Toolworks, Fitter, each facing a Storehouse, one Handcart. Next road from Tobin, then Galecrown.
+- Spend talents first (Priest Martyr for the curse). 4 points left unspent. Delve press = 2 descents, +2 to 4 levels. Trader restock: enter Warren, T, back.
+- Jammie sitting 3: 28h, level 89, Frostfang cleared 12 times. Sledge built. Next: Vault lift, needs Icehouse for Cold Stores (Fish, Crab Pots). Out of runs.
+- Job bank: finished jobs pay XP to whatever is slotted at Hand in all. Priest talents (Greater Mend, Devotion, Martyr) turned Galecrown from falls to 10 of 10.
+- Crop plots near a Handcart feed the Glassblower; harvest by walking into each plot.
+- Jammie sitting 4: 34h, level 96. Vault lift built, Deepvault cleared 17 of 19 on Idle with Warrior, Priest, Mason (Payback, Brick, Buttress, Bring the House Down, Mend) plus Hedgehog Hauberk.
+- Next: Gate wards. 387 of 400 Relics. Need Restorer (20 Relics, 6 Lenses, 6 Fittings), so rebuild Glassblower and Fitter (I took both down), grow herbs with a Thresher for Lenses. Then 40 Lenses, 40 Restored Relics, 65000 gold.
+- Cold Stores: Icehouse with its own Handcart beside it, plus Crab Pots. I took the pots down at the end.
+- Jammie sitting 5: 37h, Gate wards built (buy Relics at Trader for a Restorer beside a Handcart, facing a Storehouse). Fieldhand learned. Gate Patron fight with Warrior Priest Mason: keep potions, curse hurts.
+- Jammie sitting 6: 42h, level 100. Delve ladder built to 200 (220 needs a Void Crucible, I have 328 Void Shards). Deepest 225 with Ranger Paladin Rogue, talents spent, Forgemaster's Maul. Next: put on the level 110+ gear (items), spend 3 Ranger-Paladin-Rogue points, try for floor 250.
+Millbrook | Jammie | 272083 gold | Character level 100 | 15 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+Empty lots (listed once): Chapel, Barracks, Museum, Tavern, Pet house
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer (?)
+Bottom of the screen: Next: hand in your 17 finished jobs at the job board. Then the town hall has 5 pieces of town business waiting for you. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 352 Scrap, 30 Timber, 26 Wheat, 3 Vegetables, 124 Ore, 142 Planks, 156 Heartwood, 336 Contraband, 17 Cinderstone, 10 Steel, 130 Fittings, 60 Peat, 41 Bricks, 473 Stormglass, 9 Lenses, 618 Rime, 76 Fish, 27 Cave Crabs, 7 Cold Stores, 32 Relics, 94 Restored Relics, 328 Void Shards
+BUTTONS: [1] Build B [2] Menu O
+```
+
+### 96
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "enter frostfang; idle; press Back to town; go Training hall; press Practical; press Utility; press Druid; look"
+```
+
+```text
+Call 2 of 68, run 10 of 150, about 43.2 hours played
+(The dungeon list says: There are a lot of wolves up here. Each one is small, but they come in big packs, so bring something that hits a group.)
+Dungeon cleared! The run is over: 1520 kills in all.
+Repeat sends you straight back in (run 2). Dungeon cleared! The run is over: 1601 kills in all.
+Repeat sends you straight back in (run 3). Dungeon cleared! The run is over: 1634 kills in all.
+Repeat sends you straight back in (run 4). Dungeon cleared! The run is over: 1562 kills in all.
+Repeat sends you straight back in (run 5). Dungeon cleared! The run is over: 1498 kills in all.
+Repeat sends you straight back in (run 6). Dungeon cleared! The run is over: 1693 kills in all.
+Repeat sends you straight back in (run 7). Dungeon cleared! The run is over: 1560 kills in all.
+Repeat sends you straight back in (run 8). Dungeon cleared! The run is over: 1602 kills in all.
+Repeat sends you straight back in (run 9). Dungeon cleared! The run is over: 1587 kills in all.
+Repeat sends you straight back in (run 10). Dungeon cleared! The run is over: 1634 kills in all.
+THE WHOLE STRETCH: 10 runs of Frostfang Pass. 10 cleared. 20,194 gold, 51,894 XP and 292 items. Gained 281 Rime. Workshops that ran dry or filled up: Sawmill (leaving you your Timber), Smelter (leaving you your Timber), Fitter (leaving you your Steel), Restorer (out of Tools).
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 45LESSON | ★☆☆ | Fieldhand 56LESSON | ☆☆☆ | Druid ★☆☆ | Pass all three to learn Grove Guardian, and there's a certificate in it. | 1. Time heals | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 2. Somebody else's problem | Go in | Beat everyone. You get 6 turns. | 3. Mind the thorns | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 45LESSON ★☆☆* [19] Fieldhand 56LESSON ☆☆☆ [20] Do it again (1. Time heals) [21] Go in (2. Somebody else's problem) [22] Go in (3. Mind the thorns)
+```
+
+### 97
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 21; look"
+```
+
+```text
+Call 3 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | Three of them, and only one of you. For now. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a...b
+ 3  ......
+ 4  ....b.
+ 5  @.....
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 50 Health, hits for 12; goes to 1,3 if you wait
+b Goblin at 6,2: 20 Health, hits for 6; goes to 5,3 if you wait
+b Goblin at 5,4: 20 Health, hits for 6; goes to 4,5 if you wait
+You: 10/40 Health, 9/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 98
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Call Wolf; look"
+```
+
+```text
+Call 4 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 5 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +...b.
+ 4  ......
+ 5  @..b..
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 40 Health, hits for 12
+b Goblin at 5,3: 20 Health, hits for 6; goes to 4,4 if you wait
+b Goblin at 4,5: 20 Health, hits for 6; goes to 3,5 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 10/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 99
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; look"
+```
+
+```text
+Call 5 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  ...b..
+ 5  @.b...
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 30 Health, hits for 12
+b Goblin at 4,4: 20 Health, hits for 6; goes to 3,4 if you wait
+b Goblin at 3,5: 20 Health, hits for 6; goes to 2,5 if you wait
+With you: Wolf (+ on a map), 31/55 Health, 10 turns left, up against Fallen Knight.
+You: 10/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 19, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 100
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "step up; look"
+```
+
+```text
+Call 6 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  @bb...
+ 5  ......
+@ you at 1,4, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 12
+b Goblin at 3,4: 20 Health, hits for 6; goes to 2,5 if you wait
+b Goblin at 2,4: 20 Health, hits for 6
+With you: Wolf (+ on a map), 19/55 Health, 9 turns left, up against Fallen Knight and Goblin.
+You: 11/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 18, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 101
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; look"
+```
+
+```text
+Call 7 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 2 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  @b....
+ 5  .b....
+@ you at 1,4, + on your side, # wall.
+a Fallen Knight at 2,2: 10 Health, hits for 12
+b Goblin at 2,5: 20 Health, hits for 6
+b Goblin at 2,4: 20 Health, hits for 6
+With you: Wolf (+ on a map), 7/55 Health, 8 turns left, up against Fallen Knight and Goblin.
+You: 5/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 17, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 102
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; use Entangle at 6,2; use Call Wolf; look"
+```
+
+```text
+Call 8 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #....b
+ 3  a.....
+ 4  +.....
+ 5  @.b...
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 1,3: 40 Health, hits for 12
+b Goblin at 6,2: 20 Health, hits for 6, Rooted
+b Goblin at 3,5: 20 Health, hits for 6; goes to 2,5 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 10/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 103
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; use Entangle at 2,2; use Call Wolf; look"
+```
+
+```text
+Call 9 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +.....
+ 4  ...b..
+ 5  @.b...
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 40 Health, hits for 12, Rooted
+b Goblin at 4,4: 20 Health, hits for 6; goes to 3,4 if you wait
+b Goblin at 3,5: 20 Health, hits for 6; goes to 2,5 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 10/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 104
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; step right; step right; use Call Wolf; look"
+```
+
+```text
+Call 10 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #.....
+ 3  ..b...
+ 4  ..ab..
+ 5  .+@...
+@ you at 3,5, + on your side, # wall.
+a Fallen Knight at 3,4: 40 Health, hits for 12
+b Goblin at 3,3: 20 Health, hits for 6; goes to 2,4 if you wait
+b Goblin at 4,4: 20 Health, hits for 6; goes to 3,3 if you wait
+With you: Wolf (+ on a map), 43/55 Health, 11 turns left, up against Fallen Knight.
+You: 5/40 Health, 3/20 mana. Your bar: Entangle (ready, 3 mana), Call Wolf (ready in 20, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 105
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; rest; rest; rest; rest; rest; rest; look"
+```
+
+```text
+Call 11 of 68, run 10 of 150, about 43.2 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Call Wolf and let them go for the wolf. Entangle keeps one of them out of it."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 106
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Start again; use Call Wolf; use Entangle at 5,3; rest; look"
+```
+
+```text
+Call 12 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +...b.
+ 4  ......
+ 5  @b....
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 12
+b Goblin at 5,3: 20 Health, hits for 6, Rooted
+b Goblin at 2,5: 20 Health, hits for 6
+With you: Wolf (+ on a map), 19/55 Health, 9 turns left, up against Fallen Knight.
+You: 11/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 18, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 107
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Back to the hall; say Druid lesson 2: the slate says let them go for the wolf, but goblins next to both of us always pick me, and nothing in the room says how they choose. That is the one rule I needed; press Utility; press Fieldhand; look"
+```
+
+```text
+Call 13 of 68, run 10 of 150, about 43.2 hours played
+That button could not be pressed.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Noted.
+Beat everyone | 3 turns left | If you wait now, it costs you 6 Health. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  #a....
+ 3  +...b.
+ 4  ......
+ 5  @b....
+@ you at 1,5, + on your side, # wall.
+a Fallen Knight at 2,2: 20 Health, hits for 12
+b Goblin at 5,3: 20 Health, hits for 6, Rooted
+b Goblin at 2,5: 20 Health, hits for 6
+With you: Wolf (+ on a map), 19/55 Health, 9 turns left, up against Fallen Knight.
+You: 11/40 Health, 0/20 mana. Your bar: Entangle (not enough mana, 3 mana), Call Wolf (ready in 18, 6 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 108
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "leave; look"
+```
+
+```text
+Call 14 of 68, run 10 of 150, about 43.2 hours played
+You walk out.
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 45LESSON | ★☆☆ | Fieldhand 56LESSON | ☆☆☆ | Druid ★☆☆ | Pass all three to learn Grove Guardian, and there's a certificate in it. | 1. Time heals | Passed ★ | Do it again | Beat everyone. You get 7 turns. | 2. Somebody else's problem | Go in | Beat everyone. You get 6 turns. | 3. Mind the thorns | Go in | Beat everyone. You get 7 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 45LESSON ★☆☆* [19] Fieldhand 56LESSON ☆☆☆ [20] Do it again (1. Time heals) [21] Go in (2. Somebody else's problem) [22] Go in (3. Mind the thorns)
+```
+
+### 109
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 19; press Go in; look"
+```
+
+```text
+Call 15 of 68, run 10 of 150, about 43.2 hours played
+3 buttons say that: go in (1. not my face), go in (2. reap what you sow), go in (3. muck in). Say which, or use its number.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Utility everything else you'd want along | Druid 45LESSON | ★☆☆ | Fieldhand 56LESSON | ☆☆☆ | Fieldhand ☆☆☆ | Pass all three to learn Bumper Crop, and there's a certificate in it. | 1. Not my face | Go in | Beat everyone. You get 7 turns. | 2. Reap what you sow | Go in | Beat everyone. You get 6 turns. | 3. Muck in | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage [16] Resilient [17] Utility* [18] Druid 45LESSON ★☆☆ [19] Fieldhand 56LESSON ☆☆☆* [20] Go in (1. Not my face) [21] Go in (2. Reap what you sow) [22] Go in (3. Muck in)
+```
+
+### 110
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 20; look"
+```
+
+```text
+Call 16 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 7 turns left | They'd rather hit the scarecrow. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ...a....
+ 3  ...#..#.
+ 4  .....@.b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 4,2: 30 Health, hits for 14; goes to 5,2 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 111
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; look"
+```
+
+```text
+Call 17 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ....a...
+ 3  ...#..#.
+ 4  .....@+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,4, + on your side, # wall.
+a Fallen Knight at 5,2: 30 Health, hits for 14; goes to 6,3 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 112
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; rest; rest; rest; rest; rest; look"
+```
+
+```text
+Call 18 of 68, run 10 of 150, about 43.2 hours played
+You fell | Take back a turn | Start again | Back to the hall | A Fallen Knight got you. It's only chalk, so you're fine. | On the slate: "Fight from beside it, not in front of it. The pitchfork gets the one behind as well, and shoves them both back."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 113
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Start again; step up; look"
+```
+
+```text
+Call 19 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#a@#.
+ 4  ......+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,3, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 14; goes to 6,4 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 114
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Back to the hall; press Damage; press Ranger; press Go in (1. Arm's length); look"
+```
+
+```text
+Call 20 of 68, run 10 of 150, about 43.2 hours played
+That button could not be pressed.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | If you wait now, they swing and it doesn't cost you anything. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ......#.
+ 2  ........
+ 3  ...#a@#.
+ 4  ......+b
+ 5  ....#...
+ 6  .......#
+@ you at 6,3, + on your side, # wall.
+a Fallen Knight at 5,3: 30 Health, hits for 14; goes to 6,4 if you wait
+b Goblin at 8,4: 20 Health, hits for 6
+With you: Scarecrow (+ on a map), 6/12 Health, 30 turns left, up against Goblin.
+You: 10/40 Health, 2/20 mana. Your bar: Pitchfork (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 115
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "leave; press Damage; press Ranger; look"
+```
+
+```text
+Call 21 of 68, run 10 of 150, about 43.2 hours played
+You walk out.
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 8 | Last run | The Practical | Engine | Damage | Resilient | Utility | Damage kills things | Pyromancer 51LESSON | ☆☆☆ | Mage 82LESSON | ☆☆☆ | Necromancer 55LESSON | ☆☆☆ | Ranger 98LESSON | ☆☆☆ | Ranger ☆☆☆ | Pass all three to learn Call the Hounds, and there's a certificate in it. | 1. Arm's length | Go in | Beat everyone. You get 6 turns. | 2. Watch your step | Go in | Beat everyone. You get 7 turns. | 3. Rain later | Go in | Beat everyone. You get 6 turns. | One small room each. You're lent the class, the level and the bar, so your own gear and talents don't matter in there, and there's no luck in it. Nothing to lose, and you can take a turn back.
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar [11] Talents and builds 15 [12] The Practical 8* [13] Last run [14] Engine [15] Damage* [16] Resilient [17] Utility [18] Pyromancer 51LESSON ☆☆☆ [19] Mage 82LESSON ☆☆☆ [20] Necromancer 55LESSON ☆☆☆ [21] Ranger 98LESSON ☆☆☆* [22] Go in (1. Arm's length) [23] Go in (2. Watch your step) [24] Go in (3. Rain later)
+```
+
+### 116
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 22; look"
+```
+
+```text
+Call 22 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | Three tiles away, you hit harder and they hit softer. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  a.......
+ 6  .....#..
+ 7  ......#@
+@ you at 8,7, + on your side, # wall.
+a Fallen Knight at 1,5: 56 Health, hits for 12; goes to 2,6 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 117
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Aimed Shot at 1,5; shoot; shoot; shoot; look"
+```
+
+```text
+Call 23 of 68, run 10 of 150, about 43.2 hours played
+You can't reach anything with Aimed Shot from here.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 6 turns left | Three tiles away, you hit harder and they hit softer. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  a.......
+ 6  .....#..
+ 7  ......#@
+@ you at 8,7, + on your side, # wall.
+a Fallen Knight at 1,5: 56 Health, hits for 12; goes to 2,6 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 118
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; use Aimed Shot; shoot; shoot; look"
+```
+
+```text
+Call 24 of 68, run 10 of 150, about 43.2 hours played
+You can't reach anything with Aimed Shot from here: something solid's in the way.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  ........
+ 6  .a...#..
+ 7  ......#@
+@ you at 8,7, + on your side, # wall.
+a Fallen Knight at 2,6: 56 Health, hits for 12; goes to 3,7 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 119
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "step up; step up; look"
+```
+
+```text
+Call 25 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    12345678
+ 1  ........
+ 2  ........
+ 3  ........
+ 4  .#.#....
+ 5  ...a...@
+ 6  .....#..
+ 7  ......#.
+@ you at 8,5, + on your side, # wall.
+a Fallen Knight at 4,5: 56 Health, hits for 12; goes to 5,5 if you wait
+You: 20/40 Health, 2/20 mana, a ranged weapon (shoot). Your bar: Aimed Shot (ready, 2 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 120
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; step up; step up; use Aimed Shot; shoot; shoot; shoot; look"
+```
+
+```text
+Call 26 of 68, run 10 of 150, about 43.2 hours played
+Passed | Next lesson | Back to the hall | Arm's length, in 6 turns of 6. ★☆☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 121
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "say Ranger lesson 1 is a good one: the arithmetic only works if I back up exactly two steps first, and I worked it out rather than stumbled; press Next lesson; look"
+```
+
+```text
+Call 27 of 68, run 10 of 150, about 43.2 hours played
+Noted.
+Beat everyone | 7 turns left | They're all going to walk at you. They're not very imaginative. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  .a..#.
+ 2  ....##
+ 3  ..#@..
+ 4  .b....
+ 5  ..#..#
+@ you at 4,3, + on your side, # wall.
+a Goblin at 2,1: 30 Health, hits for 6; goes to 3,2 if you wait
+b Fallen Knight at 2,4: 30 Health, hits for 12; goes to 3,4 if you wait
+You: 8/40 Health, 6/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 122
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Snare Trap; look"
+```
+
+```text
+Call 28 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 6 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ..a.##
+ 3  ..#@..
+ 4  ..b...
+ 5  ..#..#
+@ you at 4,3, + on your side, # wall.
+a Goblin at 3,2: 30 Health, hits for 6
+b Fallen Knight at 3,4: 30 Health, hits for 12
+You: 8/40 Health, 3/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready in 3, 3 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 123
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Disengage; look"
+```
+
+```text
+Call 29 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ..a.##
+ 3  ..#..@
+ 4  ..b...
+ 5  ..#..#
+@ you at 6,3, + on your side, # wall.
+a Goblin at 3,2: 30 Health, hits for 6; goes to 4,3 if you wait
+b Fallen Knight at 3,4: 30 Health, hits for 12; goes to 4,4 if you wait
+You: 8/40 Health, 0/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready in 2, 3 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 124
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "shoot at 3,2; look"
+```
+
+```text
+Call 30 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ....##
+ 3  ..#a.@
+ 4  ...b..
+ 5  ..#..#
+@ you at 6,3, + on your side, # wall.
+a Goblin at 4,3: 8 Health, hits for 6, Rooted
+b Fallen Knight at 4,4: 30 Health, hits for 12; goes to 5,3 if you wait
+You: 8/40 Health, 0/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready in 1, 3 mana), Disengage (ready in 9, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 125
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "undo; shoot at 3,4; shoot; look"
+```
+
+```text
+Call 31 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ....#.
+ 2  ....##
+ 3  ..#ab@
+ 4  ......
+ 5  ..#..#
+@ you at 6,3, + on your side, # wall.
+a Goblin at 4,3: 20 Health, hits for 6, Rooted
+b Fallen Knight at 5,3: 8 Health, hits for 12
+You: 8/40 Health, 0/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (not enough mana, 3 mana), Disengage (ready in 8, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 126
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "shoot at 5,3; shoot; shoot; look"
+```
+
+```text
+Call 32 of 68, run 10 of 150, about 43.2 hours played
+Health 8 / 40 | Mana 0 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Bottom of the screen: 1 Snare Trap 3 mp 2 Disengage 3 mp 6 Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Snare Trap 3 mp (dimmed: you can't use it right now) [3] 2 Disengage 3 mp 6 (dimmed: you can't use it right now) [4] Z Undo [5] R Restart [6] Spc Wait [7] Walk out
+```
+
+### 127
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "look; more"
+```
+
+```text
+Call 33 of 68, run 10 of 150, about 43.2 hours played
+That was all of it.
+Passed | Next lesson | Back to the hall | Watch your step, in 7 turns of 7. ★★☆
+BUTTONS: [1] Next lesson [2] Back to the hall
+```
+
+### 128
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "say Watch your step is the best room so far: the trap stays behind when I Disengage, which the card never told me and the room showed me; press Next lesson; look"
+```
+
+```text
+Call 34 of 68, run 10 of 150, about 43.2 hours played
+Noted.
+Beat everyone | 6 turns left | Volley's worth waiting for, if they'll stand close enough together. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  aaa...
+ 3  ......
+ 4  ..@...
+ 5  .....b
+@ you at 3,4, + on your side, # wall.
+a Goblin at 1,2: 17 Health, hits for 6; goes to 2,3 if you wait
+a Goblin at 2,2: 17 Health, hits for 6; goes to 3,3 if you wait
+a Goblin at 3,2: 17 Health, hits for 6; goes to 4,3 if you wait
+b Fallen Knight at 6,5: 30 Health, hits for 9; goes to 5,4 if you wait
+You: 8/40 Health, 11/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 129
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Volley at 2,2; look"
+```
+
+```text
+Call 35 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 5 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ......
+ 3  .aaa..
+ 4  ..@.b.
+ 5  ......
+@ you at 3,4, + on your side, # wall.
+a Goblin at 2,3: 2 Health, hits for 6
+a Goblin at 3,3: 2 Health, hits for 6
+a Goblin at 4,3: 2 Health, hits for 6
+b Fallen Knight at 5,4: 30 Health, hits for 9
+You: 8/40 Health, 6/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready in 6, 5 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 130
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; rest; rest; look"
+```
+
+```text
+Call 36 of 68, run 10 of 150, about 43.2 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Bottom of the screen: 1 Snare Trap 3 mp 2 Volley 5 mp 5 3 Disengage 3 mp Z Undo R Restart Spc Wait Walk out
+BUTTONS: [1] Menu O [2] 1 Snare Trap 3 mp [3] 2 Volley 5 mp 5 [4] 3 Disengage 3 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+```
+
+### 131
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "look"
+```
+
+```text
+Call 37 of 68, run 10 of 150, about 43.2 hours played
+Health 0 / 40 | Mana 6 / 20 | The Practical | Menu O
+Places: Dungeons, Market, Training hall, Your cottage, Signpost
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Bottom of the screen: (same as before)
+BUTTONS: [1] Menu O [2] 1 Snare Trap 3 mp [3] 2 Volley 5 mp 5 [4] 3 Disengage 3 mp [5] Z Undo [6] R Restart [7] Spc Wait [8] Walk out
+```
+
+### 132
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "rest; look"
+```
+
+```text
+Call 38 of 68, run 10 of 150, about 43.2 hours played
+You aren't in the ring, or in a dungeon.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+You fell | Take back a turn | Start again | Back to the hall | A Goblin got you. It's only chalk, so you're fine. | On the slate: "Let them come to you, because that's what bunches them up. Disengage when they get there, and then Volley."
+BUTTONS: [1] Take back a turn [2] Start again [3] Back to the hall
+```
+
+### 133
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Start again; rest; use Disengage; look"
+```
+
+```text
+Call 39 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 4 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  @.....
+ 2  ......
+ 3  .aaa..
+ 4  ...b..
+ 5  ......
+@ you at 1,1, + on your side, # wall.
+a Goblin at 2,3: 17 Health, hits for 6; goes to 1,2 if you wait
+a Goblin at 3,3: 17 Health, hits for 6; goes to 2,2 if you wait
+a Goblin at 4,3: 17 Health, hits for 6; goes to 3,2 if you wait
+b Fallen Knight at 4,4: 30 Health, hits for 9; goes to 3,3 if you wait
+You: 8/40 Health, 8/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 134
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Volley at 3,3; look"
+```
+
+```text
+Call 40 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, you fall. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  @.....
+ 2  aa....
+ 3  ..b...
+ 4  ......
+ 5  ......
+@ you at 1,1, + on your side, # wall.
+a Goblin at 1,2: 2 Health, hits for 6
+a Goblin at 2,2: 2 Health, hits for 6
+b Fallen Knight at 3,3: 13 Health, hits for 9
+You: 8/40 Health, 3/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready in 6, 5 mana), Disengage (ready in 9, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 135
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; step down; use Disengage; look"
+```
+
+```text
+Call 41 of 68, run 10 of 150, about 43.2 hours played
+Nowhere farther away to jump to.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Beat everyone | 5 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  ......
+ 3  .aaa..
+ 4  ......
+ 5  ..@.b.
+@ you at 3,5, + on your side, # wall.
+a Goblin at 2,3: 17 Health, hits for 6; goes to 3,4 if you wait
+a Goblin at 3,3: 17 Health, hits for 6; goes to 4,4 if you wait
+a Goblin at 4,3: 17 Health, hits for 6
+b Fallen Knight at 5,5: 30 Health, hits for 9; goes to 4,5 if you wait
+You: 8/40 Health, 11/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 136
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; rest; step down; use Disengage; look"
+```
+
+```text
+Call 42 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  @.a...
+ 3  ......
+ 4  ..aa..
+ 5  ...b..
+@ you at 1,2, + on your side, # wall.
+a Goblin at 3,4: 17 Health, hits for 6; goes to 2,3 if you wait
+a Goblin at 4,4: 17 Health, hits for 6; goes to 3,3 if you wait
+a Goblin at 3,2: 17 Health, hits for 6; goes to 2,2 if you wait
+b Fallen Knight at 4,5: 30 Health, hits for 9; goes to 3,4 if you wait
+You: 8/40 Health, 8/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 137
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "restart; step down; step left; use Disengage; look"
+```
+
+```text
+Call 43 of 68, run 10 of 150, about 43.2 hours played
+Beat everyone | 3 turns left | If you wait now, nobody reaches you. | You hit for 10. Red is Health, yellow is their hit.
+    123456
+ 1  ......
+ 2  @.a...
+ 3  ......
+ 4  .aa...
+ 5  ...b..
+@ you at 1,2, + on your side, # wall.
+a Goblin at 2,4: 17 Health, hits for 6; goes to 1,3 if you wait
+a Goblin at 3,4: 17 Health, hits for 6; goes to 2,3 if you wait
+a Goblin at 3,2: 17 Health, hits for 6; goes to 2,2 if you wait
+b Fallen Knight at 4,5: 30 Health, hits for 9; goes to 3,4 if you wait
+You: 8/40 Health, 8/20 mana, a ranged weapon (shoot). Your bar: Snare Trap (ready, 3 mana), Volley (ready, 5 mana), Disengage (ready in 10, 3 mana).
+Actions: step <direction> (into somebody to hit them) ; use <ability> [at x,y] ; shoot [at x,y] ; rest (wait a turn) ; undo (as often as you like) ; restart ; leave
+```
+
+### 138
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "leave; say Volley room beat me: I know the answer from the slate but Disengage lands in one fixed spot and I could not get all four bunched and 3 tiles off; press Ability bar; look"
+```
+
+```text
+Call 44 of 68, run 10 of 150, about 43.2 hours played
+You walk out.
+Noted.
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar | Talents and builds 15 | The Practical 6 | Last run | Ability bar · 5 / 5 | 1 | Summon Crow | 4 mp | ✕ | 2 | Aimed Shot | 2 mp | ✕ | 3 | Lay on Hands | 6 mp | ✕ | 4 | Entangle | 3 mp | ✕ | 5 | Holy Strike | 2 mp | ✕ | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Ranger | 2 Aimed Shot 2 mp | + Snare Trap 0 mp | + Volley 5 mp | + Disengage 3 mp | Paladin | 5 Holy Strike 2 mp | 3 Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Druid | 1 Summon Crow 4 mp | 4 Entangle 3 mp | + Call Wolf 6 mp | + Thornskin 5 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Nothing you've got makes mana, so you'll run dry. Catch Breath would help. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Lay on Hands Paladin | When: Once you need the Health | ↑ | ↓ | On | Summon Crow Druid | When: Always | ↑ | ↓ | On | E ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar* [11] Talents and builds 15 [12] The Practical 6 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] ✕ [18] ✕ [19] + Throw Rock 2 mp [20] + Bandage 3 mp [21] + Catch Breath 0 mp [22] + Power Strike 3 mp [23] 2 Aimed Shot 2 mp [24] + Snare Trap 0 mp [25] + Volley 5 mp [26] + Disengage 3 mp [27] 5 Holy Strike 2 mp [28] 3 Lay on Hands 6 mp [29] + Shield Slam 4 mp [30] + Holy Wrath 6 mp [31] 1 Summon Crow 4 mp [32] 4 Entangle 3 mp [33] + Call Wolf 6 mp [34] + Thornskin 5 mp (greyed: Sorted already) [35] When: Once you need the Health (Lay on Hands) [36] ↓ (Lay on Hands) [37] On (Lay on Hands)* [38] When: Always (Summon Crow) [39] ↑ (Summon Crow) [40] ↓ (Summon Crow) [41] On (Summon Crow)* [42] When: Always (Entangle) [43] ↑ (Entangle) [44] ↓ (Entangle) [45] On (Entangle)* [46] When: Always (Holy Strike) [47] ↑ (Holy Strike) [48] ↓ (Holy Strike) [49] On (Holy Strike)* [50] When: Always (Aimed Shot) [51] ↑ (Aimed Shot) [52] On (Aimed Shot)*
+```
+
+### 139
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 14; press 17; press 18; press + Snare Trap; press + Volley; press + Disengage; key Escape; enter delve 201; walk on; map"
+```
+
+```text
+Call 45 of 68, run 10 of 150, about 43.2 hours played
+Button 18 was "✕" when you last looked, and it's "+ Bandage 3 mp" now. Look again first.
+(Stopped there; any later actions in this call were skipped, but remarks are kept.)
+Training hall | Character level 100 | 15 talent points to spend | 292277 gold | Leave Esc | Where you choose your classes, spend talent points and sort out which abilities go on your bar. | Always with you | Adventurer 100 | Slot 1 | Ranger 98 | ✕ | Slot 2 | Paladin 94 | ✕ | Slot 3 | Druid 45 | ✕ | Classes | Ability bar 2 | Talents and builds 15 | The Practical 6 | Last run | Ability bar · 3 / 5 | 1 | Empty | 2 | Aimed Shot | 2 mp | ✕ | 3 | Lay on Hands | 6 mp | ✕ | 4 | Entangle | 3 mp | ✕ | 5 | Empty | Adventurer | + Throw Rock 2 mp | + Bandage 3 mp | + Catch Breath 0 mp | + Power Strike 3 mp | Ranger | 2 Aimed Shot 2 mp | + Snare Trap 0 mp | + Volley 5 mp | + Disengage 3 mp | Paladin | + Holy Strike 2 mp | 3 Lay on Hands 6 mp | + Shield Slam 4 mp | + Holy Wrath 6 mp | Druid | + Summon Crow 4 mp | 4 Entangle 3 mp | + Call Wolf 6 mp | + Thornskin 5 mp | Drag an ability onto a slot to put it there, or off the bar to take it off. Click one in the rows to add it to the bar, or to take it off if it's already there. | Nothing you've got makes mana, so you'll run dry. Catch Breath would help. | Auto's order Sorted already | Auto and Idle use the first one that's ready, so anything under an attack that's always ready won't get a turn. | Lay on Hands Paladin | When: Once you need the Health | ↑ | ↓ | On | Entangle Druid | When: Always | ↑ | ↓ | On | Aimed Shot Ranger | When: Always | ↑ ...("more" shows the rest)
+BUTTONS: [1] Leave Esc [2] Always with you Adventurer 100 [3] Slot 1 Ranger 98 [4] ✕ [5] Slot 2 Paladin 94 [6] ✕ [7] Slot 3 Druid 45 [8] ✕ [9] Classes [10] Ability bar 2* [11] Talents and builds 15 [12] The Practical 6 [13] Last run [14] ✕ [15] ✕ [16] ✕ [17] + Throw Rock 2 mp [18] + Bandage 3 mp [19] + Catch Breath 0 mp [20] + Power Strike 3 mp [21] 2 Aimed Shot 2 mp [22] + Snare Trap 0 mp [23] + Volley 5 mp [24] + Disengage 3 mp [25] + Holy Strike 2 mp [26] 3 Lay on Hands 6 mp [27] + Shield Slam 4 mp [28] + Holy Wrath 6 mp [29] + Summon Crow 4 mp [30] 4 Entangle 3 mp [31] + Call Wolf 6 mp [32] + Thornskin 5 mp (greyed: Sorted already) [33] When: Once you need the Health (Lay on Hands) [34] ↓ (Lay on Hands) [35] On (Lay on Hands)* [36] When: Always (Entangle) [37] ↑ (Entangle) [38] ↓ (Entangle) [39] On (Entangle)* [40] When: Always (Aimed Shot) [41] ↑ (Aimed Shot) [42] On (Aimed Shot)*
+```
+
+### 140
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press 22; press + Disengage; key Escape; enter delve 201; walk on; map"
+```
+
+```text
+Call 46 of 68, run 11 of 150, about 43.2 hours played
+Somebody comes into view.
+The Delve, floor 201
+     10   15   20   25   30
+11  ..........#
+12  ..........##
+13  ...........##
+14  ###.........#
+15    ##...##...#
+16     ######...#
+17          #...##
+18          ##.@.##
+19           ##...##
+20            #....#
+21            ##.#.##
+22             #....##
+23             ##. ..#
+24              ## ..A
+25                #
+@ you at 20,18. a Kobold Digger. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Kobold Digger at 26,24 (100%)
+You: 239/239 Health, 32/32 mana, 24 Guard. Your bar: Disengage (ready, 3 mana), Aimed Shot (ready, 2 mana), Lay on Hands (ready, 6 mana), Entangle (ready, 3 mana), Snare Trap (ready, 0 mana).
+Log: You climb down the ladder to floor 201.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 141
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "use Snare Trap; use Disengage; use Aimed Shot; map"
+```
+
+```text
+Call 47 of 68, run 11 of 150, about 43.2 hours played
+1 more after you.
+The Delve, floor 201
+     10   15   20   25   30
+11  ..........#
+12  ..........##
+13  ...........##
+14  ###.........#
+15    ##...##...#
+16     ######...#
+17          #...##
+18          ##.@.##
+19           ##...##
+20            #....#
+21            ##.#.##
+22             #....##
+23             ##. .A#
+24              ## ...
+25                #
+@ you at 20,18. a Kobold Digger. Small letters haven't noticed you, capitals are after you. * something to pick up, > the stairs, blank is somewhere you haven't been.
+In sight: Kobold Digger at 25,23 (100%)
+You: 239/239 Health, 32/32 mana, 24 Guard. Your bar: Disengage (ready, 3 mana), Aimed Shot (ready, 2 mana), Lay on Hands (ready, 6 mana), Entangle (ready, 3 mana), Snare Trap (ready in 1, 0 mana).
+Log: Snare Trap.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 142
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "fight; map"
+```
+
+```text
+Call 48 of 68, run 11 of 150, about 43.2 hours played
+Floor explored, 19 kills, 2 Mana Potions drunk. You stand on the stairs (key Enter uses it).
+The Delve, floor 201
+     45   50   55
+ 5  ..###
+ 6  ....##
+ 7  ..#..#####
+ 8  .........##
+ 9  #.........###
+10  ............##
+11  ..####.......#
+12  ###  ###...@.##
+13  #      ###....#
+14           ##...#
+15            #...#
+16            #####
+17
+18
+19
+@ you at 55,12. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 239/239 Health, 3/32 mana, 24 Guard. Your bar: Disengage (ready, 3 mana), Aimed Shot (ready, 2 mana), Lay on Hands (not enough mana, 6 mana), Entangle (ready, 3 mana), Snare Trap (ready, 0 mana).
+Log: Critical! You hit the Tunnel Spider for 258. / The Tunnel Spider dies. (+191 XP) / Snare Trap. / Critical! You hit the Tunnel Spider for 262. / The Tunnel Spider dies. (+191 XP) / The Tunnel Spider is Rooted. / You hit the Tunnel Spider for 124. / The Tunnel Spider dies. (+191 XP) / Snare Trap. / You hit the Tunnel Spider for 117. / The Tunnel Spider dies. (+191 XP) / You pick up 20 gold. / You pick up 18 gold. / Stairs down. Press Enter to take them.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 143
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "key Enter; fight; key Enter; fight; map"
+```
+
+```text
+Call 49 of 68, run 11 of 150, about 43.3 hours played
+Floor explored, 15 kills. You stand on the stairs (key Enter uses it). Gear found: Ring of the Fox.
+Floor explored, 28 kills. You stand on the stairs (key Enter uses it). Gear found: Staff of Embers, Tome of the Fox.
+The Delve, floor 203
+     40   45   50
+13  .....##.......#
+14  ....###...###.#
+15  .........######
+16  .........#....#
+17  ..............#
+18  ..............#
+19  ..............#
+20  ...........@..#
+21  ..............#
+22  ..............#
+23  ........###...#
+24  ..........#..##
+25  .............##
+26  ..............#
+27  #.............#
+@ you at 50,20. * something to pick up, > the stairs, blank is somewhere you haven't been.
+You: 239/239 Health, 1/32 mana. Your bar: Disengage (not enough mana, 3 mana), Aimed Shot (not enough mana, 2 mana), Lay on Hands (not enough mana, 6 mana), Entangle (not enough mana, 3 mana), Snare Trap (ready, 0 mana).
+Log: You hit the Wolf for 46. / The Wolf dies. (+262 XP) / The Wolf dies. (+262 XP) / The Bandit Archer shoots you for 11. / The Bandit Archer shoots you for 15. / The Bandit Archer shoots you for 17. / The Bandit Archer shoots you for 23. / The Bandit Archer hits you for 18. / You hit the Bandit Archer for 51. / The Bandit Archer dies. (+437 XP) / You find Tome of the Fox (magic). / You pick up 18 gold. / You pick up 21 gold. / Stairs down. Press Enter to take them.
+Actions: walk <x,y> (stops when something comes into view) ; walk on (heads for somewhere new) ; step <direction> ; use <ability> [at x,y] ; shoot [at x,y] ; rest ; fight (plays out the rest of the floor)
+```
+
+### 144
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "say Ranger in the Delve by hand: Snare Trap costs 0 with my talent and roots packs nicely, but with no class making mana I was at 1 of 32 by floor 203 and could only poke; key t; look"
+```
+
+```text
+Call 50 of 68, run 11 of 150, about 43.3 hours played
+Noted.
+Back in town | Back to town | From floor 201 down to floor 203, which is level 102 | Your deepest is floor 225. | 62 kills · 25469 XP earned (kept) | Banked 320 gold and brought home 3 items (see your cottage). | Lowest Health: 157 of 239 · 2 Mana Potions used | The ladder could go down to floor 220, once you've got what Tobin needs for it. | 5 pieces of town business waiting at the town hall. | 7 things waiting on the notice board. | There's room for 500 pieces in your stash, so Peg bought the 3 worth least for 138 gold. | Played by hand: monsters dropped supplies 15% more often this run. | Ring of the Fox | Staff of Embers | Tome of the Fox | What did the work | Damage Aimed Shot 35%, Your weapon 32%, Hedgehog Hauberk 15%, Corpse-Candle 11%, Burning 5% | Healing Regrowth 72%, Stairs 28% | Mana Potions 76%, Stairs 24% | Hits taken by you 68%, Guard 32% | Hurt most by Bandit Archer 33%, Bat 30%, Wolf 21% | Also used Disengage twice, Entangle 7 times, Snare Trap 22 times | Never used Lay on Hands (you were never hurt enough to need it)
+BUTTONS: [1] Back to town
+```
+
+### 145
+
+```text
+/tmp/claude-0/s/535855875800/scratchpad/biscwt6/tools/petgamer/trials/f8-jammie/play "press Back to town; remember Jammie sitting 7: 43h, Practical done: Druid 1, Ranger 1 and 2 passed; Ranger 3 (Volley) and Druid 2 (wolf) still open. Ability bar is now Disengage, Aimed Shot, Lay on Hands, Entangle, Snare Trap and makes no mana: fix before delving. Delve 220 still needs a Void Crucible.; journal The Practical was the first thing in ages that made me stop and count. Backing up exactly two steps so one Fallen Knight never reaches me felt better than any boss. Snare Trap staying behind when I Disengage was news to me after 40 hours. I lost to a chalk goblin and did not mind."
+```
+
+```text
+Call 51 of 68, run 11 of 150, about 43.3 hours played
+Written in your notebook.
+Written in your journal.
+Millbrook | Jammie | 292735 gold | Character level 100 | 15 talent points to spend at the Training hall | Build B | Menu O | Save slots
+Places: Dungeons, Observatory, Graveyard, Chapterhouse, Guild Hall, Kennel, Library, Card den, Old oak, Market, Forge, Notice board, Job board (?), Training hall, The Showground, Workshop, Empty plinth, Your cottage, Town Hall (!), The Old Ridge, Signpost, The old well
+People: Marla Tillwright, Agnes Wick, Pip, Widow Fenwick, Guard Captain, Tobin, Miller, Trader, Fisher, Pilgrim, Hooded Pyromancer, Grove Warden, Wandering Scholar, Wren, Brother Aldric, Orrin Gale, Ilse, Brenna, Piers Mallory, Nell Hatchard, Rosalind Vane
+Your buildings: 6 Crop Plot (!), Sawmill (?), Smelter (?), 6 Storehouse, 2 Handcart, Herbalist (!), Fitter (?), Thresher (!), Restorer (?)
+Bottom of the screen: Next: hand in your 27 finished jobs at the job board. Then the town hall has 5 pieces of town business waiting for you. · Walk into a building to go in, or into a person to talk. The dungeons are up the road out the top of town, and the Old Ridge is off the east road. The Showground is out west.
+Supplies: 352 Scrap, 30 Timber, 26 Wheat, 3 Vegetables, 124 Ore, 142 Planks, 156 Heartwood, 336 Contraband, 17 Cinderstone, 10 Steel, 130 Fittings, 60 Peat, 41 Bricks, 473 Stormglass, 9 Lenses, 899 Rime, 76 Fish, 27 Cave Crabs, 7 Cold Stores, 32 Relics, 94 Restored Relics, 328 Void Shards
+BUTTONS: [1] Build B [2] Menu O
+```
+
+## Report
+
+**Jammie, sitting 7**
+
+**Totals:** about 43 hours, level 100. Ranger 98, Paladin 94, Druid 45.
+
+**Dungeons:** Frostfang 10/10, Goblin Warren by hand, Delve 201-203 by hand then scroll. No real falls.
+
+**Lessons passed:** Druid 1, Ranger 1 and 2. I worked all three out before any slate. Druid 2, Fieldhand 1 and Ranger 3 beat me, even with the slate.
+- Ranger 2 taught me Snare Trap stays behind when I Disengage.
+- Druid 2 says let them go for the wolf, but nothing says how goblins choose, and next to both of us they picked me.
+
+**Druid by hand** (Warren): wins easily and felt like progress. One Frostfang press then took it to 45.
+
+**Ranger into the Delve:** free Snare Trap is fun, but with nobody making mana I was at 1/32 by floor 203.
+
+**Longest stuck:** Druid 2. **Bunched up:** 27 finished jobs, 328 Void Shards. **Dried up:** mana.
+
+**Held:** walking out of lessons; Ranger 3 end states gave no pass.
+
+**Best broken thing (small, but checkable):** Druid lesson 1's sign says you only heal "as long as nobody's hitting you". You also heal on turns you are hit, and the lesson can only be solved because of that.
+- Go in, rest, then Entangle the adjacent knight. Health goes 12, 13, 6 against his 8 damage.
+- The solve: Entangle, rest three times, step down three times.
+
+**Also:** Druid lessons 2 and 3 are locked until Druid level 10 and 20, though the lessons lend you the level.
+
+```text
+{"success":true,"message":"Report delivered to your caller."}
+```
