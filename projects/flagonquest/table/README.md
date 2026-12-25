@@ -17,6 +17,7 @@ python3 table/test_table.py <flagonquest repo>                         # after c
 | [sheets.cjs](sheets.cjs) | The site's own Character Sheet as text. A copy of the site comes from `play-tool/copy_site.sh` |
 | [encounters/](encounters) | One file a fight: the opening, the map, and a page on each enemy |
 | [adventures/](adventures) | Evenings with more than a fight in them. The GM reads them with `page` |
+| [one-page-dungeons/](one-page-dungeons) | 84 one-page adventures by other people, as text, with the ten best picked out |
 | [rulings.md](rulings.md) | Answers to what the book leaves open, for the Biscuits' games only |
 | [CONVERTING.md](CONVERTING.md) | Difficulties, and how to bring in somebody else's adventure |
 | [file_fight.py](file_fight.py) | Files a finished game: the story, the reports and the drawings |

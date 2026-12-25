@@ -15,7 +15,7 @@ Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checke
 
 ### Fights are short, and here's why
 
-Four ordinary fights by the monster manual took 3, 2, 3 and 4 rounds. The simulator's fights run 5 to 6 and a half. Every attack the party made in all four, 38 of them:
+Four ordinary fights by the monster manual took 3, 2, 3 and 4 rounds. Every attack the party made in all four, 38 of them:
 
 - **36 of 38 hit,** once they'd played their cards. 8 of those were misses saved by a card from somebody's hand.
 - **Luck feeds damage.** Extra cards also add their suits, and a sure hit makes Gambling free. With 0 or 1 Luck, a hit did 8.1 damage with about 1 Extra Success. With 5 or more, it was 10.8 with nearly 5.
@@ -23,7 +23,9 @@ Four ordinary fights by the monster manual took 3, 2, 3 and 4 rounds. The simula
 
 Some of it's the table's fault. In the bridge fight, Dodge-only attacks were being Parried, and a fireball that should've put Aldric down missed him. In the shrine the knight couldn't be healed back up, and the GM kept the shields standing still. The kennels had all that fixed, and was closer.
 
-**What to do with it:** it's four fights and one party, so it's a question for the simulator. Does it play Wren's combination, cards from hand and Gambling on a sure thing the way they do?
+**Checked in the simulator, the same day, and it agrees with them.** This page used to say its fights run 5 to 6 and a half rounds. That was the wrong comparison: those are lone fights with a smaller hand of cards. Given a full day's hand, this party against these enemies hits 92% of the time and is down to one enemy after round 3, 2, 3 and 3. Three of the real fights ended when the last enemy gave up, which the simulator never does.
+
+Harried turned out not to matter much. Without it, fights are the same length to within a fifth of a round. What makes them short is a full hand of cards, and Gambling. The Biscuits Gambled on only 11 of their 38 attacks, so there's more in there than they used.
 
 ### Also from the fights
 
