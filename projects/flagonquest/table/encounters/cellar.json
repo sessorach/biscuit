@@ -1,0 +1,34 @@
+{
+  "name": "Something in the cellar",
+  "level": 1,
+  "slots": 4,
+  "read_aloud": "Marda, who keeps the Leaky Flagon, has lost nine casks of her good plum brandy in a month. Behind the empty shelves you've found a loose wall, a tunnel, and a wider cellar lit by two lanterns. The brandy's here. So are the people who've been taking it. A big man with a cask on his shoulder puts it down slowly. \"Well,\" he says. \"That's awkward.\" Hands go to knives. Everybody's weapons are out and everybody's seen everybody.",
+  "map": {
+    "name": "The old cellar",
+    "key": "One square is 1 m. # wall, ~ stacked casks (nobody can stand there; Light Cover if they're between you and the attacker)",
+    "rows": [
+      "####################",
+      "#.....~......~.....#",
+      "#..................#",
+      "#.......~~.........#",
+      "#..................#",
+      "#.....~.......~....#",
+      "#..................#",
+      "#.......~..........#",
+      "####################"
+    ]
+  },
+  "party_at": {"Aldric": [4, 4], "Bramble": [2, 5], "Tansy": [3, 3], "Wren": [1, 2]},
+  "foes": {
+    "Hodge": {"mark": "H", "pos": [12, 4], "parry": 12, "dodge": 10, "vital": 13, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 9, "speed": 3,
+      "sheet": "The big man. Goes for whoever's nearest.\nAttack (2 AP): two-handed cudgel, +5 vs Parry or Dodge, Close. If it hits, it deals 8 Physical damage and the target is Crippled twice."},
+    "Quill": {"mark": "Q", "pos": [13, 2], "parry": 13, "dodge": 13, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 8, "speed": 5,
+      "sheet": "Quick, nasty, likes to hit and get out again. Goes for whoever looks softest.\nAttack (2 AP): short sword and buckler, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nParting Shot (2 AP, Interrupt: a creature moves out of Quill's reach): make the attack against them."},
+    "Fenn": {"mark": "F", "pos": [17, 4], "parry": 8, "dodge": 12, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 6, "speed": 4, "aimed": true, "defend": "dodge",
+      "sheet": "The lookout, with a bow. Stays at the back and picks on whoever looks softest. Can't Parry.\nAttack (2 AP): bow, +6 vs Parry or Dodge, range 10. Takes aim, so it always has Good Luck. If it hits, it deals 6 Physical damage, and the target is Crippled twice and Vulnerable twice."},
+    "Nettle": {"mark": "N", "pos": [11, 6], "parry": 13, "dodge": 12, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 4,
+      "sheet": "A goblin with a carving knife. Goes for whoever looks softest.\nAttack (2 AP): knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice."},
+    "Spit": {"mark": "S", "pos": [11, 2], "parry": 13, "dodge": 12, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 4,
+      "sheet": "Nettle's brother. The same, with a worse knife and more to say.\nAttack (2 AP): knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice."}
+  }
+}

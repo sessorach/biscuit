@@ -1,0 +1,407 @@
+#!/usr/bin/env python3
+"""A FlagonQuest table: decks, hands, a map, chips and a log that everybody shares.
+
+    table.py <table folder> <who> "action" ["action" ...]
+
+<who> is GM or a player. The folder comes from new_table.py. There's no server: everything's in
+state.json, so a table survives restarts, and any number of agents can sit at it.
+
+It does what the things on a real table do (shuffle, count, keep chips) and leaves the rules to
+the people. It never says "you forgot your Good Luck". It writes that in audit.jsonl for the host.
+"""
+import fcntl, json, os, random, re, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SUITS = {'S': 'spades', 'H': 'hearts', 'D': 'diamonds', 'C': 'clubs'}
+RANKS = {1: 'A', 11: 'J', 12: 'Q', 13: 'K'}
+EFFECTS = ['bleeding', 'crippled', 'frightened', 'harried', 'hasted', 'necrotic', 'protected', 'slowed', 'taunted', 'vulnerable'] \
+    + [f'{e} {w}' for e in ('fire', 'frost', 'brilliant', 'shadow') for w in ('ward', 'weakness')]
+HELP = """look (the whole table) | sheet <name> | rules <heading or words> | hand <name>
+talk <what you say out loud> | ask <GM or player> <question> | say <a remark for the people who made this, private> | wait
+move <name> <x,y>   one move action, 1 AP. "move <name> <x,y> free" if it costs nothing, "place <name> <x,y>" for a Push or Shift
+spend <name> <AP> <on what>   for anything that isn't a move. On a flip you can write "ap 2" instead
+flip <name> <bonus> vs <target> <defense> suit <suit> [ap N] [good N] [bad N] [gamble N]   or "vs <number>" for a plain check
+play <name> <card> [over <card>]   play a card from hand on the flip that just happened
+hit: <action> / miss: <action>   only happens if the last flip hit or missed
+damage <target> <amount> <type>   e.g. "damage Brute 6+es physical". es is your Extra Successes. Resist comes off by itself
+give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or all>   stacks can count suits: "3+clubs"
+heal <name> <amount> <shallow or deep>
+use <name> <Technique or item>   says you've used it up
+draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then keep <name> <cards to put back>
+defend <name> <parry or dodge>   what they'll use when attacked, till you change it
+order <name> <up or down> <N> | end <name>   end finishes their turn: effects tick down and AP refills to 4"""
+GM_HELP = """start   everybody flips Reflex and round 1 begins
+finish <how it ended>   the fight's over"""
+
+
+class Oops(Exception): pass
+
+
+def name_of(c): return f"{RANKS.get(c[0], c[0])}{c[1]}"
+def parse_card(t):
+    m = re.fullmatch(r'(10|[1-9]|[AJQK])([SHDC])', t.upper())
+    if not m: raise Oops(f'"{t}" isn\'t a card. Write them like 10S or QH.')
+    return [{'A': 1, 'J': 11, 'Q': 12, 'K': 13}.get(m[1]) or int(m[1]), m[2]]
+
+
+class Table:
+    def __init__(self, folder, who):
+        self.dir, self.who = folder, who
+        self.s = json.load(open(f'{folder}/state.json'))
+        self.c = self.s['creatures']; self.out = []
+        if who not in self.s['calls']: raise SystemExit(f"Nobody called {who} is at this table. There's {', '.join(self.s['calls'])}.")
+
+    # ---- small things
+    def save(self):
+        json.dump(self.s, open(f'{self.dir}/state.tmp', 'w')); os.replace(f'{self.dir}/state.tmp', f'{self.dir}/state.json')
+
+    def log(self, text, only=None, ping=None):
+        self.s['log'].append({'who': self.who, 'text': text, 'only': only, 'ping': ping, 'at': time.strftime('%H:%M:%S')})
+
+    def audit(self, **k): open(f'{self.dir}/audit.jsonl', 'a').write(json.dumps({'round': self.s['round'], 'who': self.who, **k}) + '\n')
+
+    def find(self, text, own=False):
+        """The creature a phrase starts with, and the rest of the phrase."""
+        for n in sorted(self.c, key=len, reverse=True):
+            if re.match(re.escape(n) + r'\b', text, re.I):
+                if own and self.who != 'GM' and self.c[n]['owner'] != self.who: raise Oops(f"{n} isn't yours.")
+                return n, text[len(n):].strip()
+        raise Oops(f'Who? "{text}" doesn\'t start with anybody here: {", ".join(self.c)}.')
+
+    def deck(self, n): return self.s['gm'] if self.c[n]['side'] == 'foe' else self.c[n]
+
+    def top(self, n):
+        d = self.deck(n)
+        if not d['deck']:
+            if not d['discard']: raise Oops('No cards left anywhere.')
+            d['deck'], d['discard'] = d['discard'], []; random.shuffle(d['deck'])
+        return d['deck'].pop()
+
+    def amount(self, text):
+        """'6+es', '3+clubs', '4': es and suits come from the last flip."""
+        f = self.s['flip'] or {}; total = 0
+        for part in text.lower().replace(' ', '').split('+'):
+            if part.isdigit(): total += int(part)
+            elif part == 'es': total += f.get('es', 0)
+            elif part in SUITS.values(): total += [SUITS[x] for x in f.get('pool', [])].count(part)
+            else: raise Oops(f'I can\'t count "{part}".')
+        return total
+
+    def dist(self, a, b): (x, y), (u, v) = self.c[a]['pos'], self.c[b]['pos']; return max(abs(x - u), abs(y - v))
+
+    def chips(self, n): return ', '.join(f"{k.title()} {v['n']}" + (f" (by {v['by']})" if k in ('taunted', 'frightened') else '') for k, v in self.c[n]['fx'].items())
+
+    # ---- what a chair can see
+    def state_of(self, n):
+        c = self.c[n]
+        if c['side'] == 'pc':
+            h = f"Shallow {c['shallow']}/{c['max'][0]}, Deep {c['deep']}/{c['max'][1]}" + (' DOWNED' if c['down'] else ' EXHAUSTED' if c['shallow'] <= 0 else '')
+            return f"{h}, {c['ap']} AP, {len(c['hand'])} cards in hand, defends with {c['defend']}" + (f"; {self.chips(n)}" if c['fx'] else '')
+        w = c['health'] / c['max']
+        h = 'DOWN' if c['down'] else f"Health {c['health']}/{c['max']}, {c['ap']} AP" if self.who == 'GM' else 'unhurt' if w == 1 else 'hurt' if w > .5 else 'badly hurt'
+        return h + (f"; {self.chips(n)}" if c['fx'] else '')
+
+    def board(self):
+        g = self.s['map']; rows = [list(r) for r in g['rows']]
+        for n, c in self.c.items():
+            if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
+        o = [f"== Round {self.s['round']} == {g['name']}. " + g['key'], '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
+        o += [f'{y:>3} ' + ''.join(r) for y, r in enumerate(rows)]
+        mine = [n for n, c in self.c.items() if (c['owner'] == self.who) and not c['down']]
+        for n in (self.s['order'] or self.c):
+            c = self.c[n]; far = ''
+            if not c['down'] and mine and self.who != 'GM' and c['side'] == 'foe': far = ' | ' + ', '.join(f"{self.dist(m, n)} m from {m}" for m in mine)
+            if self.who == 'GM' and c['side'] == 'foe' and not c['down']: far = ' | ' + ', '.join(f"{p} {self.dist(n, p)} m" for p, q in self.c.items() if q['side'] == 'pc' and not q['down'])
+            o.append(f"{'>>' if n == self.now() else '  '} [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}: {self.state_of(n)}{far}")
+        for n in mine:
+            if self.c[n]['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'empty'}" + (f". Used up: {', '.join(self.c[n]['used'])}" if self.c[n]['used'] else ''))
+        return '\n'.join(o)
+
+    def now(self): return self.s['order'][self.s['turn']] if self.s['order'] and not self.s['over'] else None
+
+    def needed(self):
+        n = self.now()
+        return self.s['over'] or (n and self.c[n]['owner'] == self.who) or any(self.who in (l['ping'] or []) for l in self.s['log'][self.s['heard'][self.who]:])
+
+    def news(self):
+        new = [l for l in self.s['log'][self.s['heard'][self.who]:] if l['who'] != self.who and (not l['only'] or self.who in l['only'])]
+        self.s['heard'][self.who] = len(self.s['log'])
+        return '\n'.join(f"{l['who']}: {l['text']}" for l in new)
+
+    # ---- actions
+    def do(self, line):
+        verb, _, arg = line.strip().partition(' '); verb = verb.lower(); arg = arg.strip()
+        if verb in ('hit:', 'miss:'):
+            f = self.s['flip']
+            if not f or f['hit'] is None: raise Oops('There\'s no flip for that to follow.')
+            return self.do(arg) if f['hit'] == (verb == 'hit:') else None
+        fn = getattr(self, 'do_' + verb, None)
+        if not fn: raise Oops(f'I don\'t know "{verb}".\n{HELP}' + ('\n' + GM_HELP if self.who == 'GM' else ''))
+        return fn(arg)
+
+    def tell(self, text, **k): self.log(text, **k); return text
+
+    def do_help(self, a): return HELP + ('\n' + GM_HELP if self.who == 'GM' else '')
+    def do_look(self, a): return self.board()
+    def do_talk(self, a): return self.tell(f'"{a}"', ping=[r for r in self.s['calls'] if re.search(rf'\b{r}\b', a, re.I) and r != self.who]) and '(said)'
+    def do_ask(self, a):
+        to, _, q = a.partition(' '); to = next((r for r in self.s['calls'] if r.lower() == to.lower().strip(',:')), None)
+        if not to: raise Oops(f"Ask who? {', '.join(self.s['calls'])}")
+        self.log(f'(to {to}) "{q}"', ping=[to]); return '(asked)'
+    def do_say(self, a): open(f'{self.dir}/remarks.md', 'a').write(f"- **{self.who}**, call {self.s['calls'][self.who]}, round {self.s['round']}: {a}\n"); return '(noted)'
+    def do_hand(self, a):
+        n, _ = self.find(a, own=True); return f"{n}: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'no cards'}"
+    def do_sheet(self, a):
+        n, _ = self.find(a)
+        if self.c[n]['side'] == 'foe' and self.who != 'GM': raise Oops("That's the GM's.")
+        return open(f"{self.dir}/sheets/{n}.md").read()
+
+    def do_rules(self, a):
+        """Sections of the rulebook and glossary: by heading first, then anything that mentions it."""
+        secs = []
+        for f in ('rulebook', 'glossary'):
+            cur = None
+            for l in open(f'{self.dir}/rules/{f}.md'):
+                m = re.match(r'(#+) (.*)', l)
+                if m: cur = [len(m[1]), re.sub(r'[\[\]]|\{.*\}', '', m[2]).strip(), '', f]; secs.append(cur)
+                elif cur: cur[2] += l
+        q = a.lower().strip('[]')
+        for i, x in enumerate(secs):
+            if x[1].lower() == q or (len(q) > 3 and x[1].lower().startswith(q)):
+                t = f'# {x[1]}\n{x[2].strip()}'
+                for y in secs[i + 1:]:
+                    if y[0] <= x[0] or y[3] != x[3]: break
+                    t += f'\n\n## {y[1]}\n{y[2].strip()}'
+                return t
+        hits = [(x[1], p) for x in secs for p in x[2].split('\n') if q in p.lower()]
+        return '\n'.join(f'[{h}] {p}' for h, p in hits[:6])[:3500] if hits else f'Nothing about "{a}" in the book.'
+
+    def do_move(self, a):
+        n, r = self.find(a, own=True); m = re.fullmatch(r'(\d+)\s*,\s*(\d+)(\s+free)?', r)
+        if not m: raise Oops('Say where, like "move Wren 4,6".')
+        if not m[3]: self.pay(n, 1)
+        d = self.put(n, int(m[1]), int(m[2])); speed = max(0, self.c[n]['speed'] - self.c[n]['fx'].get('slowed', {}).get('n', 0))
+        if d > speed: self.audit(kind='too far', name=n, moved=d, speed=speed)
+        return self.tell(f"{n} moves {d} m to {m[1]},{m[2]}" + ('' if m[3] else f" (1 AP, {self.c[n]['ap']} left)"))
+    def do_place(self, a):
+        n, r = self.find(a); m = re.match(r'(\d+)\s*,\s*(\d+)', r)
+        if not m: raise Oops('Say where, like "place Brute 4,6".')
+        return self.tell(f"{n} ends up at {m[1]},{m[2]}, {self.put(n, int(m[1]), int(m[2]))} m away")
+    def put(self, n, x, y):
+        rows = self.s['map']['rows']
+        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~': raise Oops(f'Nobody can stand at {x},{y}.')
+        who = next((m for m, c in self.c.items() if c['pos'] == [x, y] and m != n and not c['down']), None)
+        if who: raise Oops(f'{who} is standing there.')
+        p = self.c[n]['pos']; self.c[n]['pos'] = [x, y]; return max(abs(p[0] - x), abs(p[1] - y))
+
+    def pay(self, n, k):
+        if self.c[n]['ap'] < k: raise Oops(f"{n} only has {self.c[n]['ap']} AP.")
+        self.c[n]['ap'] -= k
+    def do_spend(self, a):
+        n, r = self.find(a, own=True); m = re.match(r'(\d+)\s*(?:AP)?\s*(?:on\s+)?(.*)', r, re.I)
+        if not m: raise Oops('Say how much, like "spend Wren 2 attack".')
+        self.pay(n, int(m[1])); return self.tell(f"{n} spends {m[1]} AP{f' on {m[2]}' if m[2] else ''} ({self.c[n]['ap']} left)")
+    def do_use(self, a):
+        n, r = self.find(a, own=True); self.c[n]['used'].append(r); return self.tell(f'{n} uses {r}')
+    def do_defend(self, a):
+        n, r = self.find(a, own=True)
+        if r.lower() not in ('parry', 'dodge'): raise Oops('parry or dodge')
+        self.c[n]['defend'] = r.lower(); return self.tell(f'{n} will {r.lower()}')
+
+    def do_flip(self, a):
+        n, r = self.find(a, own=True)
+        if self.c[n]['down']: raise Oops(f'{n} is down.')
+        m = re.match(r'\+?(-?\d+)\s+vs\.?\s+(.*)', r, re.I)
+        if not m: raise Oops('Like this: flip Wren 7 vs Brute dodge suit spades good 1 gamble 1. For a plain check: flip Wren 5 vs 11 suit diamonds')
+        rest = m[2]; opt = {k: int(v) for k, v in re.findall(r'\b(good|bad|gamble|ap)\s+(\d+)', rest, re.I)}
+        opt = {k.lower(): v for k, v in opt.items()}
+        suit = (re.search(r'\bsuit\s+(spade|heart|diamond|club)', rest, re.I) or [None, ''])[1].lower()
+        target = dfn = None; num = re.match(r'(\d+)\b', rest)
+        if num: need = int(num[1])
+        else:
+            target, tail = self.find(rest); dfn = (re.match(r'(parry|dodge|vital|mental|vigilant|none)', tail, re.I) or [None, None])[1]
+            if not dfn and self.c[target]['side'] == 'pc': dfn = self.c[target]['defend']
+            if not dfn: raise Oops('Against which Defense? parry, dodge, vital, mental, vigilant or none. For parry or dodge, the defender picks, so either word will do.')
+            dfn = dfn.lower()
+            if dfn in ('parry', 'dodge'): dfn = self.c[target]['defend']
+            need = 8 if dfn == 'none' else self.c[target][dfn]
+        if opt.get('ap'): self.pay(n, opt['ap'])
+        if target: self.check(n, target, dfn, opt)
+        good, bad = opt.get('good', 0), opt.get('bad', 0); net = good - bad
+        cards = [self.top(n) for _ in range(1 + abs(net))]; self.deck(n)['discard'] += cards
+        self.s['flip'] = {'by': n, 'bonus': int(m[1]) - 2 * opt.get('gamble', 0), 'gamble': opt.get('gamble', 0), 'net': net, 'need': need, 'suit': suit,
+                          'cards': cards, 'pool': [c[1] for c in cards] + self.c[n].pop('sifted', []), 'target': target, 'dfn': dfn}
+        t = self.settle()
+        if target and dfn in ('parry', 'dodge'): self.chip(target, 'harried', 1, n); t += f' {target} is Harried once for defending.'
+        return self.tell(f"{n} flips {' '.join(name_of(c) for c in cards)}{f' (Luck {net:+d})' if net else ''}" + (f" against {target}" if target else '') + f': {t}')
+
+    def settle(self):
+        f = self.s['flip']; v = [c[0] for c in f['cards']]; best = min(v) if f['net'] < 0 else max(v) if f['net'] > 0 else v[0]
+        f['total'] = best + f['bonus']; f['hit'] = f['total'] >= f['need']
+        f['es'] = (f['gamble'] + sum(SUITS[x].startswith(f['suit']) for x in f['pool'] if f['suit'])) if f['hit'] else 0
+        word = ('hits' if f['hit'] else 'misses') if f['target'] else ('succeeds' if f['hit'] else 'fails')
+        return f"{best}{f['bonus']:+d} = {f['total']}, {word}" + (f" with {f['es']} Extra Success{'es' if f['es'] > 1 else ''}" if f['es'] else '') + f". Suits: {' '.join(f['pool'])}."
+    def do_play(self, a):
+        n, r = self.find(a, own=True); f = self.s['flip']; w = r.split()
+        if not f: raise Oops('There\'s no flip to play it on.')
+        card = parse_card(w[0]); h = self.c[n]['hand']
+        if card not in h: raise Oops(f"{n} doesn't have {w[0]}.")
+        if len(w) > 2:
+            old = parse_card(w[-1])
+            if old not in f['cards']: raise Oops(f"{w[-1]} isn't one of the flipped cards.")
+            f['cards'][f['cards'].index(old)] = card
+        h.remove(card); self.c[n]['discard'].append(card); f['pool'].append(card[1])
+        return self.tell(f"{n} plays {name_of(card)}{f' over {w[-1].upper()}' if len(w) > 2 else ''} on {f['by']}'s flip: {self.settle()}")
+
+    def check(self, n, t, dfn, opt):
+        """What Luck the chips say this attack should've had, for the host to compare."""
+        a, b = self.c[n], self.c[t]; g, d = [], []
+        if dfn in ('parry', 'dodge') and 'harried' in b['fx']: g += ['harried'] * b['fx']['harried']['n']
+        if dfn in ('vital', 'mental', 'vigilant') and 'vulnerable' in b['fx']: g.append('vulnerable')
+        if b['side'] == 'pc' and b['shallow'] <= 0: g.append('target exhausted')
+        if a.get('aimed'): g.append('aimed shot')
+        if a['side'] == 'pc' and a['shallow'] <= 0: d.append('exhausted')
+        if 'crippled' in a['fx']: d.append('crippled')
+        if 'taunted' in a['fx'] and a['fx']['taunted']['by'] != t: d.append('taunted by somebody else')
+        if 'frightened' in a['fx'] and a['fx']['frightened']['by'] == t: d.append('frightened')
+        self.audit(kind='luck', by=n, target=t, defense=dfn, good_from_chips=g, bad_from_chips=d, claimed=[opt.get('good', 0), opt.get('bad', 0)],
+                   net_expected=len(g) - len(d), net_claimed=opt.get('good', 0) - opt.get('bad', 0), distance=self.dist(n, t))
+
+    def do_damage(self, a):
+        n, r = self.find(a); w = r.split(); kind = w[-1].lower()
+        if kind not in ('physical', 'fire', 'frost', 'brilliant', 'shadow'): raise Oops('What type? physical, fire, frost, brilliant or shadow')
+        raw = self.amount(''.join(w[:-1])); fx = self.c[n]['fx']
+        res = self.c[n]['resist'][kind] + (2 if f'{kind} ward' in fx else 0) - (2 if f'{kind} weakness' in fx else 0)
+        left = max(0, raw - res); note = []
+        for chip in (f'{kind} ward',):
+            if chip in fx and left: k = min(left, fx[chip]['n']); left -= k; self.unchip(n, chip, k); note.append(f'{k} stopped by {chip.title()}')
+        return self.tell(f"{n} takes {raw} {kind} damage, " + self.lose(n, left, note) + (f' (Resist {res})' if self.c[n]['side'] == 'pc' or self.who == 'GM' else ''))
+    def lose(self, n, k, note=()):
+        c = self.c[n]; note = list(note)
+        if k and 'protected' in c['fx']: p = min(k, c['fx']['protected']['n']); k -= p; self.unchip(n, 'protected', p); note.append(f'{p} stopped by Protected')
+        if c['side'] == 'pc':
+            s = min(k, c['shallow']); c['shallow'] -= s; d = min(k - s, c['deep']); c['deep'] -= d; gone = c['deep'] <= 0
+        else: c['health'] = max(0, c['health'] - k); gone = c['health'] <= 0
+        t = f'loses {k} Health' + (f" ({', '.join(note)})" if note else '')
+        if gone and not c['down']:
+            c['down'] = True; t += f". {n} IS DOWN"
+            for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e == 'taunted' and v['by'] == n)}
+        elif c['side'] == 'pc': t += f": Shallow {c['shallow']}, Deep {c['deep']}" + (', EXHAUSTED' if c['shallow'] <= 0 else '')
+        return t
+    def do_heal(self, a):
+        n, r = self.find(a); m = re.match(r'(\S+)\s*(shallow|deep)?', r, re.I); c = self.c[n]
+        if c['side'] == 'foe': k = self.amount(m[1]); c['health'] = min(c['max'], c['health'] + k); return self.tell(f'{n} heals {k}')
+        if not m or not m[2]: raise Oops('How much, and shallow or deep?')
+        k = self.amount(m[1]); i = m[2].lower(); c[i] = min(c['max'][i == 'deep'], c[i] + k); c['down'] = c['deep'] <= 0
+        return self.tell(f"{n} heals {k} {i.title()}: Shallow {c['shallow']}, Deep {c['deep']}")
+
+    def chip(self, n, e, k, by):
+        fx = self.c[n]['fx']
+        if e in fx: fx[e]['n'] += k; fx[e]['by'] = by
+        else: fx[e] = {'n': k, 'by': by, 'fresh': n == self.now()}
+        for x, y in (('taunted', 'frightened'), ('frightened', 'taunted')):
+            if e == x and y in fx and fx[y]['by'] == by: del fx[y]
+    def unchip(self, n, e, k):
+        fx = self.c[n]['fx']; fx[e]['n'] -= k
+        if fx[e]['n'] <= 0: del fx[e]
+    def effect(self, r):
+        e = next((e for e in EFFECTS if r.lower().startswith(e)), None)
+        if not e: raise Oops(f"Which effect? {', '.join(EFFECTS)}")
+        return e, r[len(e):].strip()
+    def do_give(self, a):
+        n, r = self.find(a); e, r = self.effect(r); m = re.match(r'(\S+)(?:\s+(?:from|by)\s+(.*))?', r)
+        if not m: raise Oops('How many stacks?')
+        k = self.amount(m[1]); by = self.find(m[2])[0] if m[2] else self.now()
+        if k: self.chip(n, e, k, by)
+        return self.tell(f"{n} gets {e.title()} {k}" + (f" (now {self.c[n]['fx'][e]['n']})" if e in self.c[n]['fx'] else ''))
+    def do_take(self, a):
+        n, r = self.find(a); e, r = self.effect(r)
+        if e not in self.c[n]['fx']: raise Oops(f"{n} hasn't got any {e}.")
+        self.unchip(n, e, 99 if r.lower() == 'all' or not r else self.amount(r)); return self.tell(f"{n} loses {e.title()} {r or 'all'}")
+
+    def do_draw(self, a):
+        n, r = self.find(a, own=True); got = [self.top(n) for _ in range(int(r or 1))]; self.c[n]['hand'] += got
+        self.log(f'{n} draws {len(got)}'); return f"{n} draws {' '.join(map(name_of, got))}"
+    def do_discard(self, a):
+        n, r = self.find(a, own=True); cards = [parse_card(x) for x in re.split(r'[\s,]+', r) if x]; c = self.c[n]
+        for x in cards:
+            if x not in c['hand']: raise Oops(f"{n} doesn't have {name_of(x)}.")
+        for x in cards: c['hand'].remove(x); c['discard'].append(x)
+        return self.tell(f"{n} discards {' '.join(map(name_of, cards))}")
+    def do_sift(self, a):
+        n, r = self.find(a, own=True); m = re.match(r'(\d+)(\s+pool)?', r); c = self.c[n]
+        got = [self.top(n) for _ in range(int(m[1]))]; c['discard'] += got; c['sift'] = got
+        if m[2]: c['sifted'] = [x[1] for x in got]
+        self.log(f"{n} Sifts {m[1]}"); return f"{n} looks at {' '.join(map(name_of, got))}. They're discarded unless you \"keep {n} <cards>\"." + (' Their suits go in the pool for your next flip.' if m[2] else '')
+    def do_keep(self, a):
+        n, r = self.find(a, own=True); c = self.c[n]
+        for x in [parse_card(x) for x in re.split(r'[\s,]+', r) if x]:
+            if x not in c.get('sift', []): raise Oops(f"{name_of(x)} isn't one you Sifted.")
+            c['discard'].remove(x); c['deck'].append(x)
+        c['sift'] = []; random.shuffle(c['deck']); return f'{n} shuffles those back in'
+
+    def do_start(self, a):
+        if self.who != 'GM': raise Oops('The GM starts it.')
+        r = {n: (c['reflex'] + (k := self.top(n))[0], random.random(), k) for n, c in self.c.items()}
+        for n, v in r.items(): self.deck(n)['discard'].append(v[2])
+        self.s['order'] = sorted(self.c, key=lambda n: r[n][:2], reverse=True); self.s['round'], self.s['turn'] = 1, 0
+        for c in self.c.values(): c['ap'] = 4
+        return self.tell('Reflex: ' + ', '.join(f'{n} {r[n][0]}' for n in self.s['order']) + f'. {self.now()} goes first.')
+    def do_order(self, a):
+        n, r = self.find(a); m = re.match(r'(up|down)\s+(\d+)', r, re.I); o = self.s['order']; cur = self.now(); i = o.index(n)
+        j = max(0, min(len(o) - 1, i + (-1 if m[1].lower() == 'up' else 1) * int(m[2]))); o.insert(j, o.pop(i)); self.s['turn'] = o.index(cur)
+        return self.tell(f"{n} is now {j + 1} of {len(o)} in turn order")
+    def do_end(self, a):
+        n, _ = self.find(a, own=True)
+        if n != self.now(): raise Oops(f"It's {self.now()}'s turn.")
+        c = self.c[n]; t = []
+        for e in list(c['fx']):
+            v = c['fx'][e]
+            if e == 'harried': del c['fx'][e]; t.append('Harried clears')
+            elif e == 'bleeding': k = -(-v['n'] // 2); self.unchip(n, e, k); t.append(f'bleeds, {self.lose(n, k)}')
+            elif v['fresh']: v['fresh'] = False
+            else: self.unchip(n, e, 1); t.append(f"{e.title()} {'ends' if e not in c['fx'] else 'down to ' + str(v['n'])}")
+            if e in c['fx']: c['fx'][e]['fresh'] = False
+        c['ap'] = 4; o = self.s['order']; skipped = []
+        for _ in o:
+            self.s['turn'] = (self.s['turn'] + 1) % len(o)
+            if self.s['turn'] == 0: self.s['round'] += 1
+            if not self.c[self.now()]['down']: break
+        return self.tell(f"{n}'s turn ends{': ' + ', '.join(t) if t else ''}. Now {self.now()} (round {self.s['round']}).")
+    def do_finish(self, a):
+        if self.who != 'GM': raise Oops('The GM ends it.')
+        self.s['over'] = True; return self.tell(f'THE FIGHT IS OVER. {a}')
+
+
+def main():
+    if len(sys.argv) < 4: print(__doc__, HELP); return
+    folder, who, actions = sys.argv[1], sys.argv[2], sys.argv[3:]
+    lock = open(f'{folder}/lock', 'w')
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    t = Table(folder, who); s = t.s
+    if s['calls'][who] >= s['limit'][who]: print(f"That was your last call ({s['limit'][who]}). Write your report now."); return
+    s['calls'][who] += 1; out = []; board = False
+    for a in actions:
+        if a.strip().lower() == 'wait':
+            t.save(); end = time.time() + 95
+            while True:
+                fcntl.flock(lock, fcntl.LOCK_UN); time.sleep(1); fcntl.flock(lock, fcntl.LOCK_EX)
+                t.__init__(folder, who); s = t.s
+                if t.needed() or time.time() > end: break
+            board = bool(t.now() and t.c[t.now()]['owner'] == who)
+            if not t.needed(): out.append('(nobody\'s needed you yet, so "wait" again)')
+            continue
+        try: o = t.do(a)
+        except Oops as e: out.append(f'> {a[:80]}\n!! {e}'); out.append('(the rest of that call was skipped)') if a != actions[-1] else None; break
+        except (ValueError, TypeError, AttributeError, IndexError) as e: out.append(f'> {a[:80]}\n!! I couldn\'t make sense of that.'); break
+        if o: out.append(o)
+    news = t.news()
+    if s['over'] and news: out.append('The fight is over. Say your last remarks, then write your report.')
+    head = f"[{who}, call {s['calls'][who]} of {s['limit'][who]}" + (f", {t.now()}'s turn, round {s['round']}]" if t.now() else ']')
+    text = '\n'.join(x for x in [head, news and '--- while you were busy ---\n' + news + '\n---', *out, board and t.board()] if x)
+    t.save()
+    open(f'{folder}/transcript.txt', 'a').write(f"\n===== {who}: {' || '.join(actions)}\n{text}\n")
+    print(text)
+
+
+if __name__ == '__main__': main()
