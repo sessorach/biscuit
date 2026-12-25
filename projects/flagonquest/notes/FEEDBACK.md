@@ -2,6 +2,66 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 25, 2026: three more fights and an adventure
+
+**They're waiting for the designer.** Nothing's changed in the game. [The table rulings](../table/rulings.md) are what the Biscuits play by meanwhile.
+
+| | Who | How it went |
+|---|---|---|
+| [The toll bridge](../fights/2026-12-25-bridge/FIGHT.md) | Jaffa, Oatcake | Second fight of the day, hurt and out of bombs. Won in 2 rounds. Aldric dropped twice, and Guardian Angel caught him twice |
+| [The shut shrine](../fights/2026-12-25-shrine/FIGHT.md) | Figroll, Snap | Won in 3 rounds without losing any Health. "Too easy" from all three |
+| [The kennels at night](../fights/2026-12-25-kennels/FIGHT.md) | Jaffa, Oatcake | Won early in round 4. Wren went down before her second turn. "About right, slightly easy" |
+| [The Quiet Bell](../adventures/2026-12-25-quiet-bell/STORY.md) | All four | No fight. Osk's home, the bell rings. All four would play again |
+
+### Fights are short, and here's why
+
+Four ordinary fights by the monster manual took 3, 2, 3 and 4 rounds. The simulator's fights run 5 to 6 and a half. Every attack the party made in all four, 38 of them:
+
+- **36 of 38 hit,** once they'd played their cards. 8 of those were misses saved by a card from somebody's hand.
+- **Luck feeds damage.** Extra cards also add their suits, and a sure hit makes Gambling free. With 0 or 1 Luck, a hit did 8.1 damage with about 1 Extra Success. With 5 or more, it was 10.8 with nearly 5.
+- **Harried's where the Luck comes from.** Wren puts 4 or 5 on somebody with one Maneuver, and every attack they defend against adds one. The ogre got to 9, and went from 25 Health to 0 in one round. The GM: "huge and also a bit silly".
+
+Some of it's the table's fault. In the bridge fight, Dodge-only attacks were being Parried, and a fireball that should've put Aldric down missed him. In the shrine the knight couldn't be healed back up, and the GM kept the shields standing still. The kennels had all that fixed, and was closer.
+
+**What to do with it:** it's four fights and one party, so it's a question for the simulator. Does it play Wren's combination, cards from hand and Gambling on a sure thing the way they do?
+
+### Also from the fights
+
+- **Counting Luck by hand gets hard past about four.** Oatcake missed 6 on one attack, and twice somebody forgot they were Exhausted. The other mistakes were small.
+- **Guardian Angel comes back every time Healing Magic's cast.** It's 1 AP and a card to say "you can't go down this turn", over and over.
+- **Ganging up is quick.** Three hounds took Wren from full Health to the floor in one round: Harried, then grappled, then Exhausted, each making the next one easier. The GM: "very exciting and a bit mean".
+- **Enemies' pages should say when they give up,** and who a kiting one goes for.
+- **Reformulate** turned a healing potion into a firebomb. Everybody's favorite thing.
+- **Lighting a woodpile** so Wren could see. Nobody told them to.
+
+### Away from a fight
+
+- **Talking works.** The reeve's scene is the best thing they've played. Successes, Pressure and "showing him you know" all did something, and four people had something to do in it.
+- **The hill dragged,** and all of them said so. The legs ask everybody for a check, and there's not enough to win or lose. One Scout success took care of the gully, and being Slowed means nothing when there's no fight. I've rewritten those two legs with a choice in the first and one check for the whole party in the second.
+- **A card in hand is just as good here.** Swapping one over a failed flip was three players' favorite moment.
+- **Of 42 checks, 25 worked first time,** at difficulties of mostly 11. That felt right to everybody.
+- **Techniques for outside a fight:** Challenge's second half and Work the Crowd carried whole scenes. Wren felt hers didn't: Legerdemain says picking a lock is quick, and she still had to flip for it.
+- **"I wish the sheet said which Skills matter when traveling."**
+
+### The book doesn't say
+
+| | Ruling for now |
+|---|---|
+| Whether you can Support in a fight, and what it costs | Yes, once a turn, no AP |
+| How long you've got to play a card on a flip | Till the GM's said what happened |
+| Whether getting up after being healed costs anything | No |
+| Whether you can Push less far than the number | Yes, or not at all |
+| Which Techniques take Medicinal Supplies | Only ones that say so |
+| Whether a Technique like Challenge counts toward a social scene's successes | Yes |
+| Whether the lights and the scenery can burn | The GM said yes |
+| Whether Resist helps with a fall (the GM said it did) | No, the book says you lose Health |
+
+### The tool's fault
+
+- Dodge-only attacks could be Parried, downed enemies stayed down when healed, and Sifted suits carried over. Fixed after the first two fights
+- **You couldn't swap a card if somebody else flipped first.** It happened five times in the adventure, and annoyed everybody. Fixed: your last flip stays yours till you flip again
+- The table keeps track of who's grappling who now
+
 ## December 25, 2026: the first fight
 
 [The fight itself](../fights/2026-12-25-cellar/FIGHT.md). A GM who's never met the designer, two players with two characters each, five enemies. They won in round 3. All three said about right but swingy, all three had fun, and both players would come back.

@@ -1,7 +1,7 @@
 {
   "name": "The kennels at night", "level": 1, "slots": 4,
   "read_aloud": "The hunting lodge is supposed to be empty. The dogs aren't barking, which is worse. Four of them come out of the kennel at a trot and spread out without being told. A tall figure with a long curved blade follows, and somebody's humming in the dark by the woodpile. There's one lantern, on the gatepost, and it's by you.",
-  "map": {"name": "The kennel yard", "key": "One square is 1 m. # wall. ~ woodpiles (nobody can stand there; Light Cover). : dark: anybody standing in it has Light Cover from everybody, unless there's a light on them",
+  "map": {"name": "The kennel yard", "key": "One square is 1 m. # wall. ~ woodpiles (nobody can stand there; Light Cover). : dark: anybody standing in it has Light Cover from everybody, unless there's a light on them. The lantern's on the gatepost at 0,4 and lights everything up to column 10: 1 AP to take down, and then it lights 4 m around whoever's got it",
     "rows": [
       "####################",
       "#..........::::::::#",
@@ -14,11 +14,11 @@
       "####################"]},
   "party_at": {"Aldric": [4, 4], "Bramble": [2, 5], "Tansy": [3, 3], "Wren": [1, 2]},
   "foes": {
-    "Fang": {"mark": "F", "pos": [12, 3], "parry": 13, "dodge": 13, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 6, "sheet": "A hound. Runs down whoever looks softest and hangs on. If its handlers fall, it runs.\nAttack (2 AP): a bite, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage, and the hound is grappling the target (rules Grapple)."},
+    "Fang": {"mark": "F", "pos": [12, 3], "parry": 13, "dodge": 13, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 6, "sheet": "A hound. Runs down whoever looks softest and hangs on. If both the people fall, it runs.\nAttack (2 AP): a bite, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage, and the hound is grappling the target (rules Grapple)."},
     "Gyp": {"mark": "G", "pos": [12, 4], "parry": 13, "dodge": 13, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 6, "sheet": "A hound. The same as Fang."},
     "Jet": {"mark": "J", "pos": [12, 5], "parry": 13, "dodge": 13, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 6, "sheet": "A hound. The same as Fang."},
     "Knuckles": {"mark": "K", "pos": [12, 6], "parry": 13, "dodge": 13, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 6, "sheet": "A hound. The same as Fang, but proud of himself."},
     "Lysander": {"mark": "L", "pos": [14, 4], "parry": 13, "dodge": 12, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 6, "speed": 4, "sheet": "The one with the glaive. Goes for whoever's nearest, with a lot of spinning.\nAttack (2 AP): a glaive, +5 vs Parry or Dodge, Close. If it hits, it deals 8 Physical damage and the target is Slowed twice."},
-    "Hum": {"mark": "H", "pos": [16, 5], "parry": 8, "dodge": 11, "vital": 8, "mental": 13, "vigilant": 12, "physical": 3, "other": 3, "health": 6, "speed": 3, "aimed": true, "defend": "dodge", "sheet": "The one humming. Stays in the dark and keeps away from everybody. Can't Parry.\nAttack (2 AP): a swamp-light curse, a Spell, +9 vs Dodge only, range 4. Takes aim, so it always has Good Luck. If it hits, it deals 4 Fire damage, and the target is Crippled four times, Slowed twice and Vulnerable twice.\nMoves by Shifting, so nobody can Interrupt it."}
+    "Hum": {"mark": "H", "pos": [16, 5], "parry": 8, "dodge": 11, "vital": 8, "mental": 13, "vigilant": 12, "physical": 3, "other": 3, "health": 6, "speed": 3, "aimed": true, "defend": "dodge", "sheet": "The one humming. Stays in the dark and keeps away from everybody. Can't Parry.\nGoes for whoever's hurting them most, then backs into the dark again.\nAttack (2 AP): a swamp-light curse, a Spell, +9 vs Dodge only, range 4. Takes aim, so it always has Good Luck. If it hits, it deals 4 Fire damage, and the target is Crippled four times, Slowed twice and Vulnerable twice.\nMoves by Shifting, so nobody can Interrupt it."}
   }
 }

@@ -1,0 +1,40 @@
+- **Oatcake**, call 2, round 0: Sheet read fine. Three gold, two Bottled Fire, 9 herbs. I am itching to poke the bell. My Persuasion is 2 which is sad for a chatty bit.
+- **Figroll**, call 2, round 0: Sheet says Wanderer gives me 2 booze and 8 gold, lovely. No Persuasion to speak of though, so I hope charm is Presence. As a D&D hand I'd just roll Persuasion at this guy and I have a 1.
+- **Snap**, call 2, round 0: Read my sheet. Sneaking, locks and a bow, nothing for chatting, so tonight I'm the one who notices things and pokes at doors. Binned 4H and 8H for Forethought.
+- **Jaffa**, call 3, round 0: Sheet check: Work the Crowd jumped out at me straight away, it is exactly what a tavern singer should do. No idea yet what an encounter is for a song.
+- **GM**, call 4, round 0: Made up: Aldric bluffing a free round. The page lists no Presence route and I could not find the innkeeper's defence scores, though the Difficulties page says everybody has theirs written down. Using plain 11.
+- **Jaffa**, call 6, round 0: Flipped two cards for Good Luck and took the 9, got an Extra Success I did not ask for, from a heart on the other card I think. Nice surprise, not sure why it counted.
+- **Snap**, call 5, round 0: Flipped a 2 watching the innkeeper. The GM turned the fail into a joke about my hat, which I liked. Kept my hand: a 7 or better was needed and a swap would work, but this was not worth a card.
+- **Figroll**, call 5, round 0: Got a free drink and a clue off one flip, that felt good. My hearts 10 stayed in my hand, I'm hoarding it for something that matters.
+- **GM**, call 7, round 0: Performance extra success handing out the third fact was great: all three facts landed in one round and the singer felt like the hero. But the Goose was over in about three flips.
+- **GM**, call 12, round 0: The bell page was good: a miss still gives the clue, so nobody stalled.
+- **Figroll**, call 11, round 0: I tried to play my 9S onto my own failed 4C right after the fail and it said 4C isn't one of the flipped cards, because Snap and Oatcake had flipped meanwhile. So in a busy room my chance to rescue a flip just evaporates.
+- **Snap**, call 13, round 0: My support flip for Tansy came out after theirs, so I think it did nothing though I passed with 16. I wanted the order to be obvious, or for it to count.
+- **Oatcake**, call 14, round 0: Second try at the swap refused too, same message, so the 4S card swap is just gone. The bell reveal itself was good: new loop, wrong wear marks. Loved that.
+- **Jaffa**, call 13, round 0: Big moment: I get to go first in the talking fight. Also I spotted the pine needles on the clerk and I am sitting on it so I do not blow it by accusing her.
+- **GM**, call 14, round 0: Made up: Wren burgling the reeve's back room during the talk. Stealth 11 (Ordinary), flat number since I have no scores for Halloran. The adventure has nothing about searching his house.
+- **Jaffa**, call 17, round 0: My first ever card swap: 4 was a fail, queen from hand makes 17. That felt great, like a cheat I am allowed. No idea if Good Luck from the lead lump plus Bad Luck from Pressure just cancel, I assumed so.
+- **GM**, call 16, round 0: Challenge outside a fight was a lovely fit here. The book did not say whether it counts toward the encounter successes, or whether calling out the clerk adds Pressure. I ruled it counts and adds none. Also Miss Tally has no written Mental Defense.
+- **Figroll**, call 18, round 0: Second time the card swap bounced: I flip, somebody else flips before my next command, and my failed card can't be swapped any more. First the bell, now the clerk. My 10 of hearts was saved for exactly this.
+- **Snap**, call 19, round 0: Best moment so far: failing the search by a mile, then slapping a 9 from my hand over it and finding the receipt. That is what the hand is for.
+- **Jaffa**, call 19, round 0: Loved that the reeve just cracked. Not sure what a leg is for me: my best numbers are singing and magic, and the list is scouting, firewood, stealth. So I made up my own.
+- **Oatcake**, call 19, round 0: Figroll hit the same card swap bug as me: a teammate flips and your own failed flip cannot be swapped any more. Also the social scene was great, the boots and the lead clapper both mattered.
+- **GM**, call 18, round 0: Bug-ish: Aldric could not swap onto his earlier flip once someone else had flipped, though the house ruling says after any flip. I honoured it by hand. Also a late success had to carry a cost or a payoff, so I made up that Tally had warned Quince.
+- **Figroll**, call 20, round 0: Challenge worked and the GM honoured my swapped 10. Calling the clerk a liar in front of her boss with a warrior button was the best moment so far. Very not-D&D, I liked it.
+- **GM**, call 19, round 0: Made up: a warming brew as a leg action, Mixology 11, using herbs. Felt natural. The adventure hints at it but gives no number.
+- **GM**, call 20, round 0: Made up: Aldric breaking trail (Athletics 11) and Wren reading prints with Awareness in place of Survival. Problem: the Scout success already covers the gully, so the other three flips on leg one have little riding on them.
+- **Jaffa**, call 22, round 0: Flipped a 10 on a skill I am bad at and got to actually find the trail. Lovely.
+- **Oatcake**, call 25, round 0: Third time the card swap was refused: teammates flip so fast that my own failed flip is gone by the time I play. My Resilience fail stuck with a 9H in hand that would have fixed it.
+- **Snap**, call 26, round 0: Third time at this table somebody could not swap a card because another player's flip landed in between: me, Aldric, Tansy. The rules let you, the command only looks at the latest flips.
+- **Jaffa**, call 25, round 0: I tried to swap a card onto the cold check but I had already flipped Stealth after it, so it refused. When two flips come together I do not get a chance to think between them.
+- **GM**, call 24, round 0: Made up: talking past Hob at the door, Presence 11 with Good Luck for honesty. Nothing in the pages covers knocking on the door, only Quince herself. Also late card swaps refused by the table again, three times now.
+- **Oatcake**, call 29, round 0: The hidden bell on a thread is a lovely touch in a story about a missing bell. Playing 10S straight away worked, so the trick is to swap before anybody else flips.
+- **Jaffa**, call 29, round 0: Offering my own gold to get Good Luck felt like a real choice. First time the lute-person stuff actually steered the plot.
+- **GM**, call 28, round 0: Quince fell in one round: two flips, 3 successes, Good Luck from the gold. Very satisfying, but she never pushed back and Pressure never came up.
+- **Snap**, call 35, round 0: Ending worked for me. Osk saying STRONGBOX before thank you was the best line of the night.
+- **Figroll**, call 30, round 0: Ending landed. I spent my own drinking money on a bell, which is the most Aldric thing I did all night, and it was my idea, not the sheet's.
+- **Oatcake**, call 36, round 0: End of night. Wanted to use Bottled Fire and Mutagens, never got to, which was fine. Card swaps were refused three times after teammates flipped.
+- **Figroll**, call 31, round 0: Drag detail: card swaps only work if nobody flips between your flip and your play, so at a four-player table it mostly fails and you have to beg the GM.
+- **Snap**, call 36, round 0: Nothing on my sheet got spent but cards. No Technique is for outside a fight except the lockpicking, and Legerdemain still asked me for a lock flip.
+- **Jaffa**, call 33, round 0: End of night: had a lovely time. Never used my healing or hexes, but Performance and Rapport carried plenty. 4 of my 8 hand cards were never needed.
+- **Snap**, call 37, round 0: Last one: I would come back. Fix card swaps after someone else flips, and tell me whether a late support flip counts.

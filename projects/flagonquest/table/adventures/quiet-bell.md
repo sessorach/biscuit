@@ -12,7 +12,7 @@ Easy but could go wrong 8. Ordinary 11. Hard 14. Very hard 17. Against a person,
 
 - Anybody can help with a check by flipping one of their own against 11, with any Skill that makes sense. If it works, whoever's doing it has Good Luck. That's Supporting.
 - One success is enough unless it says otherwise. Extra Successes should get them something more.
-- Lying to somebody is an attack against their Vigilant Defense. Scaring them is against Mental.
+- Lying to somebody is an attack against their Vigilant Defense. Scaring them, or calling them out, is against Mental. **Vigilant and Mental:** the innkeeper 10 and 11, Halloran 11 and 12, Miss Tally 13 and 11, Hob 10 and 10, Quince 12 and 13.
 - Keep an eye on who hasn't done anything for a while, and ask what they're up to.
 
 ## 1. The Crooked Goose
@@ -40,6 +40,8 @@ Halloran's house is the only one with a lit window. He's tired and decent, and h
 - **Pressure** starts at 0. It goes up by 1 when Miss Tally cuts in (once, when they've had their first success), when somebody insults him, and when a check fails badly enough to be funny. Each point is Bad Luck on every check in here, Supporting included. `track Pressure +1`.
 - **Things that help:** showing him they know about the clapper, or saying it kindly, is Good Luck on that check. Supporting works with anything sensible: Insight to see he's ashamed, Academics to read the ledger upside down.
 - **If Pressure gets to 3,** he shows them the door.
+- **Calling Miss Tally out** about the mud and pine needles on her boots counts as a success if it works, and if it doesn't it's 1 Pressure.
+- **Somebody poking about in the back** while they talk: Stealth 11 to get in, Awareness 11 to find the bill of sale (one silver clapper, 60 Gold, to Quince, in Miss Tally's writing). Showing it is a success by itself. Getting caught is 2 Pressure.
 
 **If they win,** he tells them all of it: Quince, the debt, and that she's staying at the old ice house by the tarn till the snow clears. He gives them the 12 Gold he's got left of the money, and asks them to bring Osk back.
 
@@ -54,9 +56,9 @@ Two legs, up through the pines and then across open hillside in the snow. In eac
 - **Stealth,** everybody together against 11. If at least half of them make it, nobody at the ice house sees them coming.
 - **Anything else** that makes sense. Tansy might want to brew something, and somebody could keep spirits up.
 
-**First leg, the gully.** The path's iced over. If nobody Scouted it, everybody makes an Acrobatics or Athletics check against 11 or slides, and loses 2 Health.
+**First leg, the gully.** The path's iced over. Scouting finds the easy way round, and there's something else to choose. The easy way takes an hour longer, and Osk's cold: Medicine's 14 for him in scene 4. Over the ice is quick, and somebody has to go first with a rope: Athletics or Acrobatics 11, with Good Luck for a rope or a kit. If it goes wrong, one thing they're carrying goes down the gully. They pick what.
 
-**Second leg, the wind.** Everybody makes a Resilience check against 11. Anybody who misses is Slowed twice when they get there. Having found firewood or a sheltered spot, or some clever use of a cloak or a brew, is Good Luck for everybody.
+**Second leg, the wind.** One check for the whole party: ask who's keeping everybody going, and how. Resilience, Survival, Performance or anything that fits, against 11, and the others can Support. If it works they get there together. If it doesn't, they get there one card poorer each, whichever they like.
 
 If they'd rather wait at the inn and go in the morning, they can `rest`. Osk will be worse for it: Medicine is 14 for him instead of 11.
 
@@ -74,6 +76,8 @@ A round stone hut by a frozen tarn, half dug into the hill. Smoke from the chimn
 
 **Listening at the inner door:** Awareness 11. Quince and her three, arguing about cards. One of them wants to go home.
 
+**Knocking at the far door instead:** Hob opens it with a stick in his hand. He's missing his own bed. Presence, Rapport or Persuasion 11 gets them in out of the cold, and honesty or a bottle is Good Luck.
+
 ## 5. Quince
 
 The far room's warm. There's a stove, a table with a card game on it, a bed with a strongbox under it, and Quince in her good coat. Hob's a big man with a kind face. Weasel and Little Ann are cousins, and they're bored.
@@ -82,7 +86,7 @@ She paid for the clapper, fair and square, 60 Gold, and she's got the paper. She
 
 **However they do this is fine:**
 
-- **Talk.** Difficulty 13 (her Composure's 5), and they need 3 successes. Persuasion, Presence or Rapport. Good Luck if Osk's standing there, or if they've something to offer: Halloran's 12 Gold, a tale about a curse, the trouble she'd be in if a man had died in her cellar. Lying's an attack against her Vigilant Defense, 12. At 3 Pressure she's had enough, and it's a fight. If they win she gives the clapper back for whatever they offered, and keeps the paper.
+- **Talk.** Difficulty 13 (her Composure's 5), and they need 3 successes. Persuasion, Presence or Rapport. Good Luck if Osk's standing there, or if they've something to offer: Halloran's 12 Gold, a tale about a curse, the trouble she'd be in if a man had died in her cellar. Lying's an attack against her Vigilant Defense, 12. She doesn't roll over: **after their first success she makes an offer of her own** (she'll sell it back for 40, or they can tell the village she was never here and owe her a favor), and if they turn it down without a better one, that's 1 Pressure. At 3 Pressure she's had enough, and it's a fight. If they win she gives the clapper back for whatever they offered, and keeps the paper.
 - **Pinch it.** Getting under the bed while somebody keeps her busy: Stealth 12, with Good Luck if the distraction's a good one. The box is locked, Craft 14, or carry the whole thing, Might 11.
 - **Cards.** She'll play for it, because she thinks she's good. One flip each, best of three: whoever's playing uses Insight, Composure or Masquerade against 13. If they lose, she wants something they'd miss.
 - **Fight.** `fight icehouse`, then `start`. They aren't in it to die: when two are down, the rest give up. If Quince knew they were coming (the bell, the boy, or a kicked door), her people have weapons out and stand by both doors. If not, they've all got cards in their hands, and it takes each of them 1 AP to draw.

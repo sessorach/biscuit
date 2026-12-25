@@ -1,0 +1,20 @@
+- **Jaffa**, call 3, round 0: Second game. I came in remembering to hoard cards for healing and count Luck first. The dark squares plus one lantern look like the interesting bit this time.
+- **Oatcake**, call 3, round 0: Gamble-free plan: the dark is at x 11+, dogs start in it. I want to use the woodpiles and the lantern.
+- **GM**, call 6, round 0: Neither my pages nor look told me where the gatepost lantern is or how far it reaches, and fire on woodpiles is not covered. I made all of it up. The players heard about a lantern in an opening I never saw.
+- **Oatcake**, call 6, round 1: Lit a woodpile with my first bomb instead of hitting a dog with it. Felt very clever. Automatic flip vs 8, so no risk. The range math (6 m, move 3, throw, move back) was fun to work out.
+- **GM**, call 9, round 1: Loved the Bottled Fire into the woodpile, a player turning the dark against me on turn one. Hum only reaches 4 m and starts 12 m off, so its first turn is just creeping forward.
+- **Oatcake**, call 9, round 1: One arrow, three flips, a whole dog down on round 1. Wren did it because Tansy lit the woodpile: no cover, Eagle Eyes on top. Loved that.
+- **Jaffa**, call 6, round 1: Turn one, nobody in Admonishment range, so the song was an easy pick. Nice to have a support button that works at any distance.
+- **Jaffa**, call 8, round 1: Counted Luck before flipping: one from the grapple, one from Calculated. Felt clever.
+- **Jaffa**, call 12, round 1: Two dogs down in round one. Heavy sword one-shotting a hound felt great. Lodestone push was useless here, everything pushed toward a wall or nowhere.
+- **GM**, call 14, round 1: Wren went from full to Downed before her second turn: two hounds bit her, she was grappled, Exhausted, and the third had Good Luck three times. Ganging up is brutal. It was very exciting and a bit mean.
+- **Oatcake**, call 13, round 2: Knife to make him Harried, bomb with the extra flip card, then QD from hand turned a miss into 11 fire. Best combo of the night so far. Both bombs gone by my second turn, though. Also wasn't sure how tough anybody is: no dog shows Health.
+- **Jaffa**, call 14, round 2: Best turn so far: move, two heals, hex, all four AP spent. Wren went from floor to Shallow 3. Hearts in hand made it easy.
+- **Jaffa**, call 18, round 2: Swapping the queen over the low card under Bad Luck was the clutch moment: 9 became 15. The ruling about the other low card mattered and I nearly misread it.
+- **GM**, call 20, round 2: What I have to hold in my head: who is grappling who (the table has no grapple marker), and whether the Downed still tick. Four down already by round 2, two of theirs and then two more. This is moving fast.
+- **Oatcake**, call 17, round 3: Dumping two diamonds onto a knife throw for +2 damage felt great: cards suddenly matter when the target is nearly dead.
+- **Oatcake**, call 21, round 3: Feint from the dark-proof side (vs Vigilant, cover does not apply), then Sift, then seven cards flipped at once. The most fun turn I have had: every piece clicked.
+- **Jaffa**, call 20, round 3: Flipped the king of spades with a lute-player's sword arm. Fang is nearly gone. Loved it.
+- **Jaffa**, call 22, round 3: Won in three rounds, nobody left down. Ending on Aldric's sword after Bramble set it up felt like a team thing.
+- **Oatcake**, call 22, round 4: Fight over in round 4, nobody lost. Wren went down once, got patched. Great night.
+- **GM**, call 22, round 4: Great ending: Wren got back up, feinted Hum in the dark and put him down with seven flipped cards. Both players used the healing and the Harried setups for each other.

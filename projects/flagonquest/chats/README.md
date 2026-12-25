@@ -18,3 +18,11 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-25 17:29 | [Biscuit GMs the shrine fight](2026-12-25-1729-biscuit-gms-the-shrine-fight.md) | 21 |
 | 2026-12-25 17:29 | [Biscuit Figroll plays the shrine fight](2026-12-25-1729-biscuit-figroll-plays-the-shrine-fight.md) | 25 |
 | 2026-12-25 17:29 | [Biscuit Snap plays the shrine fight](2026-12-25-1729-biscuit-snap-plays-the-shrine-fight.md) | 22 |
+| 2026-12-25 17:36 | [Biscuit GMs the kennels fight](2026-12-25-1736-biscuit-gms-the-kennels-fight.md) | 25 |
+| 2026-12-25 17:36 | [Biscuit Jaffa plays the kennels fight](2026-12-25-1736-biscuit-jaffa-plays-the-kennels-fight.md) | 24 |
+| 2026-12-25 17:36 | [Biscuit Oatcake plays the kennels fight](2026-12-25-1736-biscuit-oatcake-plays-the-kennels-fight.md) | 25 |
+| 2026-12-25 17:36 | [Biscuit GMs The Quiet Bell](2026-12-25-1736-biscuit-gms-the-quiet-bell.md) | 32 |
+| 2026-12-25 17:36 | [Biscuit Figroll plays The Quiet Bell](2026-12-25-1736-biscuit-figroll-plays-the-quiet-bell.md) | 33 |
+| 2026-12-25 17:36 | [Biscuit Snap plays The Quiet Bell](2026-12-25-1736-biscuit-snap-plays-the-quiet-bell.md) | 39 |
+| 2026-12-25 17:36 | [Biscuit Jaffa plays The Quiet Bell](2026-12-25-1736-biscuit-jaffa-plays-the-quiet-bell.md) | 35 |
+| 2026-12-25 17:36 | [Biscuit Oatcake plays The Quiet Bell](2026-12-25-1736-biscuit-oatcake-plays-the-quiet-bell.md) | 38 |

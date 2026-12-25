@@ -18,6 +18,22 @@ You can start a fight holding what you'd normally hold, in both hands. Anything 
 
 After any flip by you or a friend, you can swap a card from your hand for one that was flipped, or add one just for its suit. You can add as many as you like. Some Techniques want you to discard cards instead. You don't get new ones until you've had a full night's rest, so make them last the day.
 
+### When it's too late to play a card
+
+It isn't, till the GM's said what happened and everybody's moved on. Somebody else flipping doesn't stop you.
+
+### Supporting after the fact
+
+Say you're helping before they flip. If you all flip at once and yours works, they flip one more card and use the best.
+
+### Extra cards and suits
+
+Every card you flip counts for its suit, even the ones you didn't use for the number.
+
+### Falling
+
+Resist doesn't help with a fall.
+
 ### Bad Luck and swapping a card
 
 If you had Bad Luck, you still use the lowest card after the swap, so replacing one low card might leave you with the other.

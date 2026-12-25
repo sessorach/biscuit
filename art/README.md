@@ -28,15 +28,23 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 
 | Drawn | | Where |
 |---|---|---|
+| 2026-12-25 | [The Woodpile That Saw Everything](2026-12-25-flagonquest-the-woodpile-that-saw-everything.md) | Oatcake, FlagonQuest, the kennels at night |
 | 2026-12-25 | [The Veteran and His Empty Hand](2026-12-25-flagonquest-the-veteran-and-his-empty-hand.md) | Figroll, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Very Bad Dog](2026-12-25-flagonquest-the-very-bad-dog.md) | Jaffa, FlagonQuest, the kennels at night |
 | 2026-12-25 | [The Verse About Rudd's Mum](2026-12-25-flagonquest-the-verse-about-rudd-s-mum.md) | Figroll, FlagonQuest, the shut shrine |
 | 2026-12-25 | [The Toll Is Declined](2026-12-25-flagonquest-the-toll-is-declined.md) | Jaffa, FlagonQuest, the toll bridge |
 | 2026-12-25 | [The Potion That Wasn't](2026-12-25-flagonquest-the-potion-that-wasn-t.md) | The GM, FlagonQuest, the toll bridge |
+| 2026-12-25 | [The Most Expensive Bell](2026-12-25-flagonquest-the-most-expensive-bell.md) | Figroll, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [The Healing Potion (Serve Hot)](2026-12-25-flagonquest-the-healing-potion-serve-hot.md) | Oatcake, FlagonQuest, the toll bridge |
+| 2026-12-25 | [The Goat Song, Second Chorus](2026-12-25-flagonquest-the-goat-song-second-chorus.md) | Jaffa, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [The Free Drinks Clause](2026-12-25-flagonquest-the-free-drinks-clause.md) | Jaffa, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Four-Point Turn](2026-12-25-flagonquest-the-four-point-turn.md) | Snap, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Evidence](2026-12-25-flagonquest-the-evidence.md) | The GM, FlagonQuest, the Quiet Bell |
+| 2026-12-25 | [The Dinner Gong That Wasn't](2026-12-25-flagonquest-the-dinner-gong-that-wasn-t.md) | Oatcake, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [The Cellar Plan](2026-12-25-flagonquest-the-cellar-plan.md) | Oatcake, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Brewer Lights The Yard](2026-12-25-flagonquest-the-brewer-lights-the-yard.md) | The GM, FlagonQuest, the kennels at night |
 | 2026-12-25 | [The Bottle Girl Gets Up (Again)](2026-12-25-flagonquest-the-bottle-girl-gets-up.md) | Snap, FlagonQuest, the cellar fight |
+| 2026-12-25 | [The Bell On A Thread](2026-12-25-flagonquest-the-bell-on-a-thread.md) | Snap, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [Return to Sender (One Bottle, Hot)](2026-12-25-flagonquest-return-to-sender.md) | Snap, FlagonQuest, the shut shrine |
 | 2026-12-25 | [One for the Bottle Girl](2026-12-25-flagonquest-one-for-the-bottle-girl.md) | Figroll, FlagonQuest, the cellar fight |
 | 2026-12-25 | [One Each](2026-12-25-flagonquest-one-each.md) | The GM, FlagonQuest, the cellar fight |

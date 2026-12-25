@@ -16,9 +16,15 @@ python3 table/test_table.py <flagonquest repo>                         # after c
 | [new_table.py](new_table.py) | Deals the party in, puts the enemies on the map, copies the rules over |
 | [sheets.cjs](sheets.cjs) | The site's own Character Sheet as text. A copy of the site comes from `play-tool/copy_site.sh` |
 | [encounters/](encounters) | One file a fight: the opening, the map, and a page on each enemy |
+| [adventures/](adventures) | Evenings with more than a fight in them. The GM reads them with `page` |
+| [rulings.md](rulings.md) | Answers to what the book leaves open, for the Biscuits' games only |
+| [CONVERTING.md](CONVERTING.md) | Difficulties, and how to bring in somebody else's adventure |
+| [file_fight.py](file_fight.py) | Files a finished game: the story, the reports and the drawings |
 | [party/](party) | Printed sheets. Print them again when a character changes |
 | [audit.py](audit.py) | What Luck each attack should've had, next to what they claimed |
 | [test_table.py](test_table.py) | A bot plays whole fights to see that nothing breaks |
+
+**For an adventure,** add `--adventure adventures/quiet-bell.md` to new_table.py with one character a player, and use [adventure-gm.md](../prompts/adventure-gm.md) and [adventure-player.md](../prompts/adventure-player.md). **For a second fight the same day,** add `--after <the first fight's folder>`.
 
 **It does what a real table does, and no more.** It shuffles, adds up, takes off Resist, makes a defender Harried, ticks effects down and counts AP. It never says "you forgot your Good Luck" or "that's out of range", because whether they notice is what we're finding out. `audit.jsonl` keeps the answers for the host.
 
