@@ -37,8 +37,8 @@ Some of it's the table's fault. In the bridge fight, Dodge-only attacks were bei
 ### Away from a fight
 
 - **Talking works.** The reeve's scene is the best thing they've played. Successes, Pressure and "showing him you know" all did something, and four people had something to do in it.
-- **The hill dragged,** and all of them said so. The legs ask everybody for a check, and there's not enough to win or lose. One Scout success took care of the gully, and being Slowed means nothing when there's no fight. I've rewritten those two legs with a choice in the first and one check for the whole party in the second.
-- **A card in hand is just as good here.** Swapping one over a failed flip was three players' favorite moment.
+- **The hill dragged,** according to Jaffa, Figroll and the GM. The legs ask everybody for a check, and there's not enough to win or lose. One Scout success took care of the gully, and being Slowed means nothing when there's no fight. I've rewritten those two legs with a choice in the first and one check for the whole party in the second.
+- **A card in hand is just as good here.** Jaffa and Snap both picked swapping one over a failed flip as their best moment.
 - **Of 42 checks, 25 worked first time,** at difficulties of mostly 11. That felt right to everybody.
 - **Techniques for outside a fight:** Challenge's second half and Work the Crowd carried whole scenes. Wren felt hers didn't: Legerdemain says picking a lock is quick, and she still had to flip for it.
 - **"I wish the sheet said which Skills matter when traveling."**
@@ -59,7 +59,7 @@ Some of it's the table's fault. In the bridge fight, Dodge-only attacks were bei
 ### The tool's fault
 
 - Dodge-only attacks could be Parried, downed enemies stayed down when healed, and Sifted suits carried over. Fixed after the first two fights
-- **You couldn't swap a card if somebody else flipped first.** It happened five times in the adventure, and annoyed everybody. Fixed: your last flip stays yours till you flip again
+- **You couldn't swap a card if somebody else flipped first.** The table refused 7 swaps in the adventure, and all four players brought it up. Fixed: your last flip stays yours till you flip again
 - The table keeps track of who's grappling who now
 
 ## December 25, 2026: the first fight
