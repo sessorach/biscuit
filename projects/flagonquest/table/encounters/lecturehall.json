@@ -1,0 +1,24 @@
+{
+  "name": "The lecture hall", "level": 1, "slots": 3,
+  "read_aloud": "\"Class,\" says Esmee, \"is in session.\" Jane takes one step down from the desk, still smiling. Two erasers the size of armchairs flop off the board and shake themselves like dogs.",
+  "map": {"name": "The lecture hall", "key": "One square is 1 m. # wall. ~ benches (nobody can stand there; Light Cover). E Esmee's desk, and nothing gets near it",
+    "rows": [
+      "##################",
+      "#...~~~..~~~.....#",
+      "#...........~....#",
+      "#...~~~..~~~....E#",
+      "#...............E#",
+      "#...~~~..~~~....E#",
+      "#...........~....#",
+      "#...~~~..~~~.....#",
+      "##################"]},
+  "party_at": {"Aldric": [3, 4], "Bramble": [1, 4], "Tansy": [2, 6], "Wren": [2, 2]},
+  "foes": {
+    "Jane": {"mark": "J", "pos": [14, 4], "parry": 8, "dodge": 12, "vital": 8, "mental": 13, "vigilant": 12, "physical": 3, "other": 3, "health": 14, "speed": 4, "defend": "dodge",
+      "sheet": "Not the real one. Polite to everybody, and never stops smiling. Goes for whoever spoke last. Can't Parry. Twice as tough as an ordinary enemy.\nAttack (2 AP), up to twice a turn: a sharp remark in flying chalk, a Spell, +6 vs Mental, range 5. If it hits, it deals 5 Shadow damage and the target is Vulnerable twice.\nWhen she goes down she falls to dust, and Esmee stops writing."},
+    "Rubber": {"mark": "R", "pos": [12, 4], "parry": 13, "dodge": 12, "vital": 12, "mental": 8, "vigilant": 10, "physical": 5, "other": 3, "health": 4, "speed": 3,
+      "sheet": "A felt eraser as big as an armchair. Gets in the way. Goes for whoever's nearest.\nAttack (2 AP), once a turn: a flump, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."},
+    "Duster": {"mark": "D", "pos": [13, 6], "parry": 13, "dodge": 12, "vital": 12, "mental": 8, "vigilant": 10, "physical": 5, "other": 3, "health": 4, "speed": 3,
+      "sheet": "The other eraser, the same as Rubber. Sneezes.\nAttack (2 AP), once a turn: a flump, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."}
+  }
+}

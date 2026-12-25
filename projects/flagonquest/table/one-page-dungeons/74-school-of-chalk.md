@@ -16,3 +16,5 @@
 **The turn.** Jane is only a copy, and her mother knows.
 
 **In FlagonQuest.** Works on paper or in text, so it's perfect for our table tool. No map needed. Each room needs one or two checks at 11, and a clever edit can remove them. The one I'd most like to see Biscuits play.
+
+**Converted:** [School of Chalk for FlagonQuest](../adventures/school-of-chalk.md).

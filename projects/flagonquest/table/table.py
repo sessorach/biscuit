@@ -30,11 +30,30 @@ heal <name> <amount> <shallow or deep>
 use <name> <Technique or item>   says you've used it up | style <name> <Style or none>
 draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then keep <name> <cards to put back>
 defend <name> <parry or dodge>   what they'll use when attacked, till you change it
+board   what's written up, if there's a blackboard | chalk <name>: <the whole new sentence>   adds marks to it. You can't rub anything out
 order <name> <up or down> <N> | end <name>   end finishes their turn: effects tick down and AP refills to 4"""
 GM_HELP = """start   everybody flips Reflex and round 1 begins
 finish <how it ended>   the fight's over, or the night is if there wasn't one
 In an adventure: page <heading> (your notes; "page" lists them) | scene <what they see> | track <name> <+1 or a number>, like "track Pressure +1"
-fight <name> (puts that fight on the table, then "start") | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
+fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
+
+
+# What one more stroke of chalk can turn a letter into.
+STROKES = {'C': 'GOQ', 'F': 'EPR', 'I': 'BDEFHKLMNPRTJ', 'L': 'EBUD', 'N': 'MW', 'O': 'Q', 'P': 'RB', 'R': 'B', 'V': 'NWY', 'U': 'O', 'J': 'U', 'E': 'B', '.': ':!,', ',': ';'}
+
+
+def marks(old, new):
+    """The fewest marks that turn one sentence into the other, or None if something would have to go. Spaces are free."""
+    a, b = (re.sub(r'\s', '', x.upper().replace('\u2019', "'")) for x in (old, new))
+    row = list(range(len(b) + 1))
+    for x in a:
+        nxt = [None]
+        for j, y in enumerate(b):
+            ways = [nxt[j] + 1] if nxt[j] is not None else []
+            if row[j] is not None and (x == y or y in STROKES.get(x, '')): ways.append(row[j] + (x != y))
+            nxt.append(min(ways) if ways else None)
+        row = nxt
+    return row[-1]
 
 
 class Oops(Exception): pass
@@ -402,6 +421,20 @@ class Table:
         hit = next((x for x in secs[1:] if x.lower().startswith(a.lower())), None)
         return hit.strip() if hit else 'Pages: ' + ', '.join(x.split('\n')[0] for x in secs[1:])
     def do_scene(self, a): self.gm(); self.s['scene'] = a[:70]; self.s['map'] = None; self.s['order'] = []; self.log(f'"{a}"'); return '(said)'
+    def do_write(self, a):
+        self.gm(); k, _, t = a.partition(':'); k, t = k.strip(), t.strip().upper(); b = self.s.setdefault('board', {})
+        if not t: b.pop(k, None); return self.tell(f'{k} is wiped off the board.')
+        b[k] = t; return self.tell(f'On the board, {k}: {t}')
+    def do_board(self, a): return '\n'.join(f'{k}: {t}' for k, t in self.s.get('board', {}).items()) or 'Nothing written up.'
+    def do_chalk(self, a):
+        k, _, t = a.partition(':'); t = ' '.join(t.upper().split()); b = self.s.get('board', {})
+        k = next((x for x in b if x.lower() == k.strip().lower()), None)
+        if not k or not t: raise Oops('Write it like: chalk Door One: THE WHOLE NEW SENTENCE. ' + self.do_board(''))
+        n = marks(b[k], t)
+        if n is None: raise Oops(f"That would mean rubbing something out, and you can only add. It says: {b[k]}")
+        if not n: raise Oops("That's what it says already.")
+        if n > 5: raise Oops(f"That's {n} marks, and the chalk's only good for 5 at a time.")
+        old, b[k] = b[k], t; return self.tell(f'{self.who} chalks {k} ({n} mark{"s" * (n > 1)}): {old} is now {t}', ping=['GM'])
     def do_track(self, a):
         self.gm(); k, v = a.rsplit(' ', 1); t = self.s.setdefault('track', {}); t[k] = t.get(k, 0) + int(v) if v[0] in '+-' else int(v)
         return self.tell(f'{k}: {t[k]}')
