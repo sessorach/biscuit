@@ -33,5 +33,5 @@ play-tool/play.sh Jaffa "go builder" "press 19 x2"
 
 **For next time:**
 
-- They were started from inside the game's repo, so its `CLAUDE.md` came along with them. Starting one as an `Explore` agent instead kept it out, and he could still use the play tool.
+- They were started from inside the game's repo, so its `CLAUDE.md` came along with them. We tried `Explore` agents to keep it out, but those are meant to be read-only and two of them rightly refused to play. Use an ordinary agent and tell him those notes are for a different job.
 - All four at once was right for this, because they had to talk to each other.
