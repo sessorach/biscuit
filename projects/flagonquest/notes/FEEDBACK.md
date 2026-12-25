@@ -40,7 +40,7 @@ Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checke
 **For the designer**
 
 - **Work the Crowd ends fights.** It took three enemies out, the captain included, with two songs. The card says nothing about using it in a fight: no AP cost, no Defense, no limit. The GM made up 2 AP, against Mental, and called it far too strong.
-- **A King makes a Gamble safe.** You Gamble before the flip and swap cards after it, so holding a King means knowing you'll pass. Jaffa sang at Pepatong with 3 Gambles that way. She said it "feels too safe".
+- **A King makes a Gamble safe.** You Gamble before the flip and swap cards after it, so holding a King means knowing you'll pass. Jaffa sang at Pepatong with 3 Gambles that way. She said it "feels too safe". **The designer says it's meant to work like that:** it's one of the reasons to have cards in your hand. It's in the Biscuits' [notebook](../table/notebook/tricks.md) now.
 - **Paying for a miss is cheap.** They choose what to lose, so Jaffa gave the thorns her Firestarter and the others gave low cards. Nobody chose Health.
 - **Nothing lists what a brewer can make.** Reformulate says "which you know how to make", and Oatcake had to ask three times.
 - **Omniguard is invisible.** Snap spent two cards Harrying Bruznel before anybody said he can't be Harried.
