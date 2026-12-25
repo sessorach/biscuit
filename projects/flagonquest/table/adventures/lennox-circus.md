@@ -48,7 +48,7 @@ Nobody's in. Three mirrors under a cloth. Whoever looks sees themselves, and the
 
 The curtains are drawn and there's somebody breathing in the closet. This is Walter Lennox, called Bimble (he/him), Odile's brother, and the only one still awake. He'd stepped out for a pie when the rest of them signed.
 
-**A social encounter. Difficulty 12, and they need 3 successes.** Persuasion, Rapport, Presence, or Performance if it's funny. `track Bimble +1`. Extra Successes count too, but no one flip gets more than 2. Everybody can speak up once, then go round again.
+**A social encounter. Difficulty 12, and they need 3 successes.** Persuasion, Rapport, Presence, or Performance if it's funny. `track Bimble +1`. Extra Successes count too, but no one flip gets more than 2, the laugh included. Everybody can speak up once, then go round again.
 
 - **Pressure** goes up by 1 for a threat, for dragging the door open, or for laughing at him when he isn't joking. Each point is Bad Luck on every check with him. At 3 he bolts out of the back.
 - **Making him laugh** is a success by itself, once.
@@ -84,7 +84,7 @@ Locked (Craft 11, or 8 with somebody keeping watch), and there's a performer's p
 
 - **The contract,** in very small writing. Academics 11, or free if somebody says they're reading all of it: six souls held *for safekeeping*, to be returned for two others. It's signed *The Proprietor,* and somebody's crossed out what was there before. **It starts with a B.** That's worth one syllable later.
 - **A children's drawing** of a circus, with everybody labelled: MAMA, GUS, NELL, NED, ROZ, UNCLE WALTER, MARIGOLD, TOBIAS. That's all the names.
-- **A letter she never sent:** *I thought it was a loan.* Showing it to her in the last fight is a success by itself.
+- **A letter she never sent:** *I thought it was a loan.* Showing it to her in the last fight gives everybody Good Luck on talking to her.
 
 ## 8. Behind the tents
 
@@ -92,8 +92,9 @@ Locked (Craft 11, or 8 with somebody keeping watch), and there's a performer's p
 
 *"Ladies and gentlemen,"* they say, all together, in Odile's voice. *"This area is not open to the public."*
 
+- **Harried counts for them too.** Aldric's shield gets Harried every time he uses it, so the next attack on him has Good Luck once for each. If a dog grabs somebody, tell them how to get loose: 2 AP, `rules Grapple`.
 - **They're people.** Tell the players so: they're somebody's children, and asleep. Anybody Downed by an ordinary attack is really hurt. A non-lethal attack has Bad Luck, and only puts them out.
-- **Saying a real name** costs 2 AP, from within 6 meters: Rapport, Presence, Persuasion or Performance against their Mental Defense. The first time it works, they stop and blink, and **lose their next turn**. **The second time, they're awake** and out of the fight for good. One flip never does both. Nobody can do it to somebody whose name they don't know.
+- **Saying a real name** costs 2 AP, from within 6 meters: Rapport, Presence, Persuasion or Performance against **12**, whatever their sheet says, and **only one try on each of them a round**, from the whole party. The first time it works, they stop and blink, and **lose their next turn**. **The second time, they're awake** and out of the fight for good. One flip never does both. Nobody can do it to somebody whose name they don't know.
 - **The dogs** aren't asleep, they're just loyal. They stop when nobody else is fighting, or for a sausage: Survival or Rapport 11, 2 AP, once each.
 - **The bell rope's at R,** on the right-hand side. **The tumblers run for it.** Ringing it takes 2 AP standing next to it. If it rings, Odile knows exactly who's coming: in the last fight everybody on her side starts with Protected 3. Cutting the rope first is 2 AP next to it.
 - **Anybody they've woken** helps afterwards: they'll keep the townspeople calm, and tell them the names they're missing.
@@ -134,8 +135,9 @@ He isn't on the map, and nobody can hurt him. At the end of each round, do one o
 
 ### The others
 
-- **Roz and Long Tom** wake up the same way as before, if somebody has their names: twice each.
-- **Odile** can be talked to in the middle of it: 2 AP, Persuasion, Rapport or Insight against 13. She needs **3 successes**, and her letter's one of them. No one flip gets more than 1. Then she lets go of the winch and sits down, and the cage stops for good.
+- **Odile doesn't wait for them.** She'll take a step or two from the winch to get somebody in reach, and she attacks twice a turn till she's talked down. So do Roz and Long Tom till they're awake.
+- **Roz and Long Tom** wake up the same way as before, if somebody has their names: against 12, twice each, one try on each of them a round.
+- **Odile** can be talked to in the middle of it: 2 AP, Persuasion, Rapport or Insight against 13. She needs **3 successes, and she only takes in one a round,** however many people are talking. Her letter gives them all Good Luck. Then she lets go of the winch and sits down, and the cage stops for good.
 - **When Odile goes down or gives up,** the performers stop where they are. The hole's still open, though, and he's still in it.
 - **The crowd's on every side,** and they're having a lovely time. Performance 11, 2 AP, once a round, for one of these: they **shout a name** the party knows, and that performer loses 2 AP next turn; or they **clear out of the front rows**, so nobody's hurt; or they **boo** Odile, who has Bad Luck on her next attack. The crowd can't wake anybody by themselves.
 - **Bimble's pie,** once, when they ask for it.

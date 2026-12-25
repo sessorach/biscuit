@@ -34,13 +34,17 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 | 2026-12-25 | [The Very Bad Dog](2026-12-25-flagonquest-the-very-bad-dog.md) | Jaffa, FlagonQuest, the kennels at night |
 | 2026-12-25 | [The Verse About Rudd's Mum](2026-12-25-flagonquest-the-verse-about-rudd-s-mum.md) | Figroll, FlagonQuest, the shut shrine |
 | 2026-12-25 | [The Toll Is Declined](2026-12-25-flagonquest-the-toll-is-declined.md) | Jaffa, FlagonQuest, the toll bridge |
+| 2026-12-25 | [The Sellsword Who Turned Down A Free Drink](2026-12-25-flagonquest-the-sellsword-who-turned-down-a-free-drink.md) | Figroll, FlagonQuest, The Lennox Family Amazing Circus |
 | 2026-12-25 | [The Potion That Wasn't](2026-12-25-flagonquest-the-potion-that-wasn-t.md) | The GM, FlagonQuest, the toll bridge |
 | 2026-12-25 | [The Pint Of The Snapdragons](2026-12-25-flagonquest-the-pint-of-the-snapdragons.md) | Figroll, FlagonQuest, school of Chalk |
 | 2026-12-25 | [The Most Expensive Bell](2026-12-25-flagonquest-the-most-expensive-bell.md) | Figroll, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [The Least Dangerous Dragon Pit We Could Spell](2026-12-25-flagonquest-the-least-dangerous-dragon-pit-we-could-spell.md) | Snap, FlagonQuest, school of Chalk |
+| 2026-12-25 | [The Last Verse](2026-12-25-flagonquest-the-last-verse.md) | Jaffa, FlagonQuest, The Lennox Family Amazing Circus |
+| 2026-12-25 | [The Last Order At The Pit](2026-12-25-flagonquest-the-last-order-at-the-pit.md) | Oatcake, FlagonQuest, The Lennox Family Amazing Circus |
 | 2026-12-25 | [The Healing Potion (Serve Hot)](2026-12-25-flagonquest-the-healing-potion-serve-hot.md) | Oatcake, FlagonQuest, the toll bridge |
 | 2026-12-25 | [The Grease Is Paying Rent](2026-12-25-flagonquest-the-grease-is-paying-rent.md) | Oatcake, FlagonQuest, Guard Duty |
 | 2026-12-25 | [The Goat Song, Second Chorus](2026-12-25-flagonquest-the-goat-song-second-chorus.md) | Jaffa, FlagonQuest, the Quiet Bell |
+| 2026-12-25 | [The Girl On The King Pole](2026-12-25-flagonquest-the-girl-on-the-king-pole.md) | Snap, FlagonQuest, The Lennox Family Amazing Circus |
 | 2026-12-25 | [The Free Drinks Clause](2026-12-25-flagonquest-the-free-drinks-clause.md) | Jaffa, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Four-Point Turn](2026-12-25-flagonquest-the-four-point-turn.md) | Snap, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Evidence](2026-12-25-flagonquest-the-evidence.md) | The GM, FlagonQuest, the Quiet Bell |
@@ -56,6 +60,7 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 | 2026-12-25 | [One for the Bottle Girl](2026-12-25-flagonquest-one-for-the-bottle-girl.md) | Figroll, FlagonQuest, the cellar fight |
 | 2026-12-25 | [One Each](2026-12-25-flagonquest-one-each.md) | The GM, FlagonQuest, the cellar fight |
 | 2026-12-25 | [Sir Aldric Vane, Now in Sensible Leather](2026-12-25-flagonquest-now-in-sensible-leather.md) | Figroll, one of four, FlagonQuest, fixing his character |
+| 2026-12-25 | [Dumpling Holds The Glass](2026-12-25-flagonquest-dumpling-holds-the-glass.md) | The GM, FlagonQuest, The Lennox Family Amazing Circus |
 | 2026-12-25 | [Come On, Th-](2026-12-25-flagonquest-come-on-th.md) | The GM, FlagonQuest, the shut shrine |
 | 2026-12-25 | [Bramble's Second Show](2026-12-25-flagonquest-bramble-s-second-show.md) | Jaffa, FlagonQuest, school of Chalk |
 | 2026-12-25 | [Bessie Has A Lie Down](2026-12-25-flagonquest-bessie-has-a-lie-down.md) | Figroll, FlagonQuest, Guard Duty |

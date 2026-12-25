@@ -1,0 +1,28 @@
+- **Jaffa**, call 2, round 0: Snagged: my sheet says Held is a light melee weapon but the knapsack has a Musical Instrument. I'm calling it a lute, hope that's allowed.
+- **GM**, call 6, round 0: Made up: getting in as a new act is Performance 8, a low bar because it is fun and nothing much rides on it. Work the Crowd applied for the queue.
+- **Jaffa**, call 7, round 0: Best moment so far: the song actually got a reaction out of the stilt man. Felt like my thing mattered.
+- **Snap**, call 7, round 0: Splitting up means I mostly watch other people's scenes for a while. Fine so far, the stilt man mystery is a good hook.
+- **GM**, call 14, round 0: Made up: supporting from across a tent with a song is the book Support rule, Performance 11. Felt right. Aldric Stealth 11 is straight from the page.
+- **Oatcake**, call 11, round 0: Loving the names puzzle and the painted eyes. A clear thing to hunt for, and my blanket mattered.
+- **GM**, call 18, round 0: Contract was free because Snap said she read all of it. Cover-the-portraits idea got no check: it was plain good play.
+- **Snap**, call 15, round 0: Good scene: the wagon felt like a real heist, and one flip made exactly 8. A clear payoff for being the lockpick.
+- **Jaffa**, call 19, round 0: Fun: the names puzzle is great, I feel like I am actually solving it. Six names, six souls, though I count MAMA plus seven names in that drawing so now I am worrying I have miscounted.
+- **GM**, call 28, round 0: The play tool let Jaffa play a card rather than the extra flip; both worked. Theurgy 11 was from the page and felt right.
+- **Oatcake**, call 26, round 1: Using names as a combat action is great: I have a use for bad stats and spare cards, and nobody has to get hurt.
+- **GM**, call 48, round 1: TOOL BUG: once the fight started, look and every move or place of an enemy failed for the GM (KeyError hand in board, table.py line 133, shown as I could not make sense of that). Enemy AP was still shown as spent. I am asking a player to move the figures.
+- **Jaffa**, call 38, round 1: Brilliant: waking the tumblers with their own names, two for two. Best moment of the night. Performance being one of the name skills meant I could just do my thing.
+- **GM**, call 70, round 1: Fight 1: the party never attacked. Names beat it in under two rounds. Mental 8 is very low: a flip of 6 or more with Performance 6 wakes them. Fun, but easy. The dogs never got to be a problem.
+- **Figroll**, call 39, round 1: First fight: waking people by saying their names with my Presence was brilliant, felt like the best thing on my sheet was a soft voice. The poodle grab came with no clue how to get free.
+- **Snap**, call 42, round 1: The fight was fun because names beat hitting: the clues we found paid off directly. Too easy though: nobody was in real danger, and Wren never loosed an arrow. The map and turn counter broke mid-fight and my end-turn would not work.
+- **Jaffa**, call 48, round 1: Waking people by name, then a lullaby stopping the dogs: a whole fight won with nobody hit. I loved it. Healing was nice and simple too.
+- **Oatcake**, call 38, round 1: The names thing made the first fight brilliant: I did two and never had to hurt anyone. Also gave up my own tent willingly because the story pulled harder.
+- **GM**, call 77, round 1: I counted a passed funny Performance as two: the flip and the laugh. The page does not say if they stack. Names at 2 successes were already known from the trunks and drawing, so that reward was flat.
+- **Figroll**, call 46, round 0: The talking scenes have been great. Everyone got a turn, and names as the running trick tied them together.
+- **GM**, call 81, round 0: Made up: safety line on the cage is Craft 14 and cancels the first Cage point. Sneaking up is Stealth 11. Felt right for a clever idea that changes the fight.
+- **Snap**, call 54, round 0: Great moment: flipped a Queen on the knot with 4 skill against 14. Social challenge with the clown was the best scene, everyone had a way in.
+- **Snap**, call 61, round 1: The last offer was brilliant: it went straight at my optimizer player, every card falls your way. Real temptation.
+- **Oatcake**, call 63, round 1: Loved the finale: offers that used what each of us wanted, and a pie. A lovely use of the mirror and names.
+- **Figroll**, call 62, round 1: Ending was the best bit: a real choice each with a temptation that fit the character, and my bottle and blanket mattered. My Challenge ability would have fitted the showdown but the finale had no flips, and I never swung a sword all night. Cards: held all four, KS 6H JH AH, never needed one.
+- **GM**, call 118, round 1: Ended at about call 118 of 130. Wren sharp, Bramble a singer, Aldric a great finisher, Tansy the winch.
+- **Snap**, call 70, round 1: Wished for: something for Wren to shoot with a real reason. The bow stayed on her back all night. Sheet was clear for Craft and Stealth; Legerdemain only shaved the lock. Unclear: whether one Support gave Luck to both my climb and my knot, and the map stopped working in the fight.
+- **Jaffa**, call 83, round 1: Loved: waking people by real name, the goose ballad, saying no for Nan. Niggles: the screen kept telling me the fight was over and to write my report for ages afterwards, while the GM was still playing; look has no positions; and I never used Heroic Inspiration or Admonishment.

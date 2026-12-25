@@ -12,7 +12,7 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 - `ask Snap <question>` when you want one player to answer. `wait` hangs on till somebody says something
 - Players flip for their own checks: tell them the Skill and the difficulty. `track Pressure +1` keeps count of things everybody can see
 - `flip Hob 4 vs Aldric vigilant` is for a trap or an enemy going for somebody, `damage Wren 2 physical` or `heal` when it matters, `rest` for a night's sleep, `breather` for ten quiet minutes
-- If there's a fight, `rules Combat` and `rules Common Effects` first. Then the adventure's `fight` command, then `start`
+- If there's a fight, `rules Combat` and `rules Common Effects` first. Then the adventure's `fight` command, then `start`. When it's won, `finish <how it ended>`, and the evening carries on. If somebody's grappled, tell them how to get out of it. An enemy attacking a player who's Harried has Good Luck once for each
 
 Don't use dollar signs, backticks or double quotes inside an action.
 

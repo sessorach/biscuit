@@ -2,6 +2,37 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 25, 2026: The Lennox Family Amazing Circus
+
+[The story](../adventures/2026-12-25-lennox-circus/STORY.md), and [the pages the GM had](../adventures/2026-12-25-lennox-circus/adventure-as-played.md). Sleepwalking performers, a devil who's ashamed of his name, and a custard pie. All four would come back, and all four liked it better than a plain fight. Checked against the log and the rules.
+
+**The fights were too easy, and it's mostly the adventure's fault.** The GM and all four players said so. The party never made an attack, and the only damage in the whole evening was 3 Health, from a poodle.
+
+- **Saying somebody's name was too good.** It was 2 AP against Mental 8. Bramble needed a 2 or better on the card, and a bad flip could be swapped. Two of those took an enemy out for good.
+- **Odile was talked down before four of the seven people in the fight had a turn.** Her letter was one success of the three, and two flips did the rest. The cage, the mirror and the devil's offers never came up while they were fighting.
+- **The GM went easy too.** Odile passed on her only turn, because nobody was in reach. Three attacks on Aldric should've had Good Luck from Harried, one of them twice over, and had none. (The audit says four, but it didn't know his turn had ended.)
+- **Changed since, and not played yet:** names are against 12 with one try on each performer a round, the letter gives Good Luck and not a success, and Odile only takes in one success a round. Figroll would add an enemy who can't be talked round.
+
+**What worked**
+
+- **Names.** Everybody's favorite. They worked it out from a strongman's barbell, some trunks and a child's drawing, and then used what they'd found.
+- **Offers made for each player.** Free drinks for life for Aldric, a job that never goes wrong for Wren. All four said no, and three of them called it a highlight. The GM noticed that saying no cost nothing.
+- **Choosing the order.** They gave up the hissing tent, which Oatcake had wanted all night, because the clown sounded more useful.
+
+**For the designer**
+
+- **What one good conversation is worth in a fight,** next to an attack. This is two evenings running that talking has ended a fight early.
+- **Does one Support cover two checks?** Bramble's show gave Wren Good Luck on the climb. Nobody was sure about the knot after it. The book says "a check", so probably not.
+- **Work the Crowd's Good Luck in a fight.** Jaffa couldn't tell whether it counts when there's no crowd, only enemies.
+- **Getting out of a grapple** is in the book, but Figroll had no idea it was there.
+- **What raw materials do for a hurt friend.** Oatcake has nine Medicinal ones and asked the GM.
+- **The table ruling on songs wasn't really tested.** Jaffa's one song landed as the fight ended.
+
+**The tool's fault, both fixed**
+
+- **The map vanished in both fights.** If the GM set a scene once a fight was on the table, the table threw the map and the turn order away. After that `look` crashed for the GM, and moves failed. The GM carried on out loud, and wrote a little script to get round it.
+- **"The fight is over, write your report" kept showing** through the clown and the whole ending. All four mentioned it, and Figroll nearly left.
+
 ## December 25, 2026: Guard Duty
 
 [The story](../adventures/2026-12-25-guard-duty/STORY.md). A cart of worthless pots, a stolen seed, two fights and a giant scorpion called Bessie. All four would come back, and all four liked it better than a plain fight. Checked against the log and the rules.

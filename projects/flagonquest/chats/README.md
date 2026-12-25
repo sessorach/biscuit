@@ -14,3 +14,8 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-25 19:39 | [Biscuit Jaffa plays Guard Duty](2026-12-25-1939-biscuit-jaffa-plays-guard-duty.md) | 63 |
 | 2026-12-25 19:39 | [Biscuit Oatcake plays Guard Duty](2026-12-25-1939-biscuit-oatcake-plays-guard-duty.md) | 62 |
 | 2026-12-25 19:39 | [Biscuit Snap plays Guard Duty](2026-12-25-1939-biscuit-snap-plays-guard-duty.md) | 69 |
+| 2026-12-25 20:16 | [Biscuit Figroll plays the Circus](2026-12-25-2016-biscuit-figroll-plays-the-circus.md) | 63 |
+| 2026-12-25 20:16 | [Biscuit GMs the Circus](2026-12-25-2016-biscuit-gms-the-circus.md) | 100 |
+| 2026-12-25 20:16 | [Biscuit Jaffa plays the Circus](2026-12-25-2016-biscuit-jaffa-plays-the-circus.md) | 85 |
+| 2026-12-25 20:16 | [Biscuit Oatcake plays the Circus](2026-12-25-2016-biscuit-oatcake-plays-the-circus.md) | 66 |
+| 2026-12-25 20:16 | [Biscuit Snap plays the Circus](2026-12-25-2016-biscuit-snap-plays-the-circus.md) | 71 |

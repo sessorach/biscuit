@@ -10,6 +10,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 25, 2026** | Their first adventure, [The Quiet Bell](adventures/2026-12-25-quiet-bell/STORY.md) | They talked their way through the whole thing |
 | **December 25, 2026** | [School of Chalk](adventures/2026-12-25-school-of-chalk/STORY.md), somebody else's one-page dungeon, converted | They argued about single letters for four doors and never drew a weapon. The best reading in here |
 | **December 25, 2026** | [Guard Duty](adventures/2026-12-25-guard-duty/STORY.md), a whole day with two fights in it, also converted | They won both fights, mostly by singing and making offers. Nobody died, on either side |
+| **December 25, 2026** | [The Lennox Family Amazing Circus](adventures/2026-12-25-lennox-circus/STORY.md), six tents to visit in any order and two fights, also converted | They won both fights without hitting anybody, by calling people by their real names. All four said too easy |
 
 ## Read these first
 

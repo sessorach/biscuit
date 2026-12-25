@@ -33,7 +33,7 @@ defend <name> <parry or dodge>   what they'll use when attacked, till you change
 board   what's written up, if there's a blackboard | chalk <name>: <the whole new sentence>   adds marks to it. You can't rub anything out
 order <name> <up or down> <N> | end <name>   end finishes their turn: effects tick down and AP refills to 4"""
 GM_HELP = """start   everybody flips Reflex and round 1 begins. "start warned" gives the party Good Luck on it
-finish <how it ended>   the fight's over, or the night is if there wasn't one
+finish <how it ended>   the fight's over. In an adventure, use it again when the whole evening is
 In an adventure: page <heading> (your notes; "page" lists them) | scene <what they see> | track <name> <+1 or a number>, like "track Pressure +1"
 fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
 
@@ -422,7 +422,8 @@ class Table:
         if not a: return secs[0].strip() + '\nPages: ' + ', '.join(x.split('\n')[0] for x in secs[1:])
         hit = next((x for x in secs[1:] if x.lower().startswith(a.lower())), None)
         return hit.strip() if hit else 'Pages: ' + ', '.join(x.split('\n')[0] for x in secs[1:])
-    def do_scene(self, a): self.gm(); self.s['scene'] = a[:70]; self.s['map'] = None; self.s['order'] = []; self.log(f'"{a}"'); return '(said)'
+    def fighting(self): return self.s.get('adventure') and any(c['side'] == 'foe' for c in self.c.values())
+    def do_scene(self, a): self.gm(); self.s['scene'] = a[:70]; self.s.update({} if self.fighting() else {'map': None, 'order': []}); self.log(f'"{a}"'); return '(said)'
     def do_write(self, a):
         self.gm(); k, _, t = a.partition(':'); k, t = k.strip(), t.strip().upper(); b = self.s.setdefault('board', {})
         if not t: b.pop(k, None); return self.tell(f'{k} is wiped off the board.')
@@ -462,7 +463,10 @@ class Table:
         self.s.update(map=e['map'], order=[], round=0, flips={}, last={}, over=False); self.log(f'"{e["read_aloud"]}"'); return self.board()
     def do_finish(self, a):
         if self.who != 'GM': raise Oops('The GM ends it.')
-        self.s['over'] = True; return self.tell(f'THE FIGHT IS OVER. {a}')
+        if self.fighting():  # in an adventure the evening goes on, so only the enemies and the map go
+            for n in [n for n, c in self.c.items() if c['side'] == 'foe']: del self.c[n]
+            self.s.update(map=None, order=[], turn=0); return self.tell(f'THE FIGHT IS OVER, and the evening goes on. {a}')
+        self.s['over'] = True; return self.tell(f"THE {'EVENING' if self.s.get('adventure') else 'FIGHT'} IS OVER. {a}")
 
 
 def main():
@@ -488,7 +492,7 @@ def main():
         except (ValueError, TypeError, AttributeError, IndexError) as e: out.append(f'> {a[:80]}\n!! I couldn\'t make sense of that.'); break
         if o: out.append(o)
     news = t.news()
-    if s['over'] and news: out.append('The fight is over. Say your last remarks, then write your report.')
+    if s['over'] and news: out.append('It\'s all over. Say your last remarks, then write your report.')
     head = f"[{who}, call {s['calls'][who]} of {s['limit'][who]}" + (f", {t.now()}'s turn, round {s['round']}]" if t.now() else ']')
     text = '\n'.join(x for x in [head, news and '--- while you were busy ---\n' + news + '\n---', *out, board and t.board()] if x)
     t.save()
