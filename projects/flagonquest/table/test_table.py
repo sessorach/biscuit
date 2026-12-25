@@ -3,9 +3,9 @@
 import json, random, subprocess, sys, tempfile
 H = __file__.rsplit('/', 1)[0] if '/' in __file__ else '.'
 run = lambda *a: subprocess.run([sys.executable, *a], capture_output=True, text=True)
-won = 0; fights = int(sys.argv[2]) if len(sys.argv) > 2 else 3
-for _ in range(fights):
-    T = tempfile.mkdtemp() + '/t'; r = run(f'{H}/new_table.py', T, f'{H}/encounters/cellar.json', sys.argv[1], 'P=Aldric,Bramble', 'Q=Wren,Tansy', '--calls', '999', '--gm-calls', '999'); assert not r.returncode, r.stderr
+fights = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+for enc in ['cellar', 'bridge', 'shrine', 'kennels'][:fights]:
+    T = tempfile.mkdtemp() + '/t'; r = run(f'{H}/new_table.py', T, f'{H}/encounters/{enc}.json', sys.argv[1], 'P=Aldric,Bramble', 'Q=Wren,Tansy', '--calls', '999', '--gm-calls', '999'); assert not r.returncode, r.stderr
     def go(who, *acts):
         r = run(f'{H}/table.py', T, who, *acts); assert not r.returncode, r.stderr[-900:]; return r.stdout
     go('GM', 'start'); S = lambda: json.load(open(f'{T}/state.json'))
@@ -20,10 +20,10 @@ for _ in range(fights):
             o = go(who, f"move {n} {me['pos'][0] + max(-me['speed'], min(me['speed'], c[t]['pos'][0] - me['pos'][0] - (1 if c[t]['pos'][0] > me['pos'][0] else -1)))},{random.randint(1, 7)}")
             s = S(); c = s['creatures']; me = c[n]
             if '!!' in o: break
-        acc, dmg, *_, = bow or HIT[n]
+        acc, dmg, *_, = bow or HIT.get(n, (6, 6))
         if bow or far(t) <= 1: acts = [f'flip {n} {acc} vs {t} parry suit spades good {random.randint(0, 2)} gamble {random.randint(0, 1)} ap 2', f'hit: damage {t} {dmg}+es physical', f'hit: give {t} {random.choice(["crippled", "bleeding", "taunted", "protected", "slowed"])} 1+clubs']
         o = go(who, *acts, f'end {n}'); assert "couldn't make sense" not in o, o
         if '!!' in o: go(who, f'end {n}')
     s = S(); up = [k for k, v in s['creatures'].items() if not v['down']]; cards = [len(v['hand']) + len(v['deck']) + len(v['discard']) for v in s['creatures'].values() if v['side'] == 'pc']
     assert set(cards) == {52}, cards; assert len(s['gm']['deck']) + len(s['gm']['discard']) == 52
-    print(f"round {s['round']}, still up: {', '.join(up)}")
+    print(f"{enc}: round {s['round']}, still up: {', '.join(up)}")

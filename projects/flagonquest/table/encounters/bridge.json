@@ -1,0 +1,24 @@
+{
+  "name": "The toll bridge", "level": 1, "slots": 4,
+  "read_aloud": "It's getting dark, and you're bringing Marda's nine casks home on a borrowed cart. There's somebody on the bridge. Somebody very large, sitting on the rail, which is bending. Two people in singed robes step out beside it. \"Evening,\" says the older one. \"There's a toll. It's nine casks.\" The big one stands up. The rail doesn't quite go back.",
+  "map": {"name": "The toll bridge", "key": "One square is 1 m. # trees, too thick to go through. , the stream, knee deep: 1 degree of Difficult Terrain. = the bridge. ~ the cart (nobody can stand there; Light Cover)",
+    "rows": [
+      "####################",
+      "#........,,........#",
+      "#........,,........#",
+      "#...~....,,........#",
+      "#...~....==........#",
+      "#........==........#",
+      "#........,,........#",
+      "#........,,........#",
+      "####################"]},
+  "party_at": {"Aldric": [5, 4], "Bramble": [3, 5], "Tansy": [3, 3], "Wren": [2, 2]},
+  "foes": {
+    "Gristle": {"mark": "G", "pos": [12, 4], "parry": 12, "dodge": 9, "vital": 13, "mental": 8, "vigilant": 10, "physical": 5, "other": 3, "health": 25, "speed": 4,
+      "sheet": "An ogre. Worth two of anybody else. Goes for whoever's nearest, grabs them, and keeps pounding.\nAttack (2 AP): fists like barrels, +5 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, the target is Crippled twice, and Gristle is grappling them (rules Grapple).\nSturdy: anybody trying to grapple Gristle has Bad Luck, and Pushes only move it half as far."},
+    "Cinda": {"mark": "C", "pos": [14, 6], "parry": 8, "dodge": 10, "vital": 8, "mental": 12, "vigilant": 10, "physical": 3, "other": 3, "resist": {"fire": 7, "frost": 2}, "health": 7, "speed": 4, "aimed": true, "defend": "dodge",
+      "sheet": "The young one. Likes fire too much. Goes for whoever's nearest. Can't Parry.\nAttack (2 AP): a bolt of fire, a Spell, +5 vs Dodge, range 4. Takes aim, so it always has Good Luck. If it hits, it deals 6 Fire damage and the target is Vulnerable twice.\nResist 7 against Fire, and only 2 against Frost."},
+    "Pomeroy": {"mark": "P", "pos": [14, 2], "parry": 8, "dodge": 11, "vital": 8, "mental": 13, "vigilant": 12, "physical": 3, "other": 3, "health": 6, "speed": 3, "aimed": true, "defend": "dodge",
+      "sheet": "The older one, who does the talking. Aims for wherever most people are standing. Can't Parry.\nAttack (2 AP): a ball of fire, a Spell, +7 vs Dodge, range 4. Everybody adjacent to the target is attacked as well, friends included. Takes aim, so it has Good Luck. If it hits, it deals 5 Fire damage."}
+  }
+}

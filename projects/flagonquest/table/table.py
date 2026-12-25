@@ -159,7 +159,7 @@ class Table:
     def do_rules(self, a):
         """Sections of the rulebook and glossary: by heading first, then anything that mentions it."""
         secs = []
-        for f in ('rulebook', 'glossary'):
+        for f in ('rulings', 'rulebook', 'glossary'):
             cur = None
             for l in open(f'{self.dir}/rules/{f}.md'):
                 m = re.match(r'(#+) (.*)', l)
@@ -238,7 +238,7 @@ class Table:
         self.s['flip'] = {'by': n, 'bonus': int(m[1]) - 2 * opt.get('gamble', 0), 'gamble': opt.get('gamble', 0), 'net': net, 'need': need, 'suit': suit,
                           'cards': cards, 'pool': [c[1] for c in cards] + self.c[n].pop('sifted', []), 'target': target, 'dfn': dfn}
         t = self.settle()
-        if target and dfn in ('parry', 'dodge'): self.chip(target, 'harried', 1, n); t += f' {target} is Harried once for defending.'
+        if target and dfn in ('parry', 'dodge') and not self.c[target].get('omniguard'): self.chip(target, 'harried', 1, n); t += f' {target} is Harried once for defending.'
         return self.tell(f"{n} flips {' '.join(name_of(c) for c in cards)}{f' (Luck {net:+d})' if net else ''}" + (f" against {target}" if target else '') + f': {t}')
 
     def settle(self):

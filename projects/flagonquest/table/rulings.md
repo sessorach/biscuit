@@ -1,0 +1,39 @@
+# Table Rulings
+
+House answers for things the book leaves open. They're only for these games until the designer decides.
+
+### Close and adjacent
+
+Close means any of the eight spaces around you. Distances count a diagonal step as 1 meter. Adjacent means the same thing.
+
+### Grenades
+
+Throwing one is an attack, so it takes 2 AP, and it hits one target unless it says otherwise. It uses Acrobatics against Dodge. Add any damage your Techniques give your Grenades. Taking one out takes AP like any other item.
+
+### Things in your hands
+
+You can start a fight holding what you'd normally hold, in both hands. Anything else has to be taken out: 1 AP from a belt or pocket, 2 AP from a bag.
+
+### What cards in your hand are for
+
+After any flip by you or a friend, you can swap a card from your hand for one that was flipped, or add one just for its suit. You can add as many as you like. Some Techniques want you to discard cards instead. You don't get new ones until you've had a full night's rest, so make them last the day.
+
+### Bad Luck and swapping a card
+
+If you had Bad Luck, you still use the lowest card after the swap, so replacing one low card might leave you with the other.
+
+### Getting a friend back up
+
+Any healing gets a Downed friend up: the first point can go to Deep Health. Effects they already had are still on them.
+
+### Two copies of a Technique
+
+If your sheet says "known 2x", you can use it twice in a fight.
+
+### Bigger creatures' areas
+
+When an attack hits several people, flip once for each of them.
+
+### Between fights
+
+If you get ten quiet minutes, everything that's once an encounter comes back and all your effects wear off. Health and cards don't come back by themselves. You can use healing Techniques and items as much as your cards and supplies allow.

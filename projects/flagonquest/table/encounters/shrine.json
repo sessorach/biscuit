@@ -1,0 +1,28 @@
+{
+  "name": "The shut shrine", "level": 1, "slots": 4,
+  "read_aloud": "The shrine at Hallow Cross has been shut to pilgrims for a week, and the village wants to know why. The door wasn't locked. Inside, two people with big shields are standing in the only gap in the pews. Behind them there's a knight in good mail, a man winding a bandage, and an old woman in black who doesn't look up. \"Shrine's closed,\" says the knight. \"I won't say it twice.\" She does draw her sword, though.",
+  "map": {"name": "The shut shrine", "key": "One square is 1 m. # wall. ~ pews (nobody can stand there; Light Cover if they're between you and the attacker)",
+    "rows": [
+      "####################",
+      "#........~~........#",
+      "#........~~........#",
+      "#........~~........#",
+      "#..................#",
+      "#..................#",
+      "#........~~........#",
+      "#........~~........#",
+      "####################"]},
+  "party_at": {"Aldric": [4, 4], "Bramble": [2, 5], "Tansy": [3, 3], "Wren": [2, 2]},
+  "foes": {
+    "Orsin": {"mark": "O", "pos": [13, 4], "parry": 13, "dodge": 11, "vital": 12, "mental": 8, "vigilant": 10, "physical": 5, "other": 3, "health": 10, "speed": 3, "omniguard": true,
+      "sheet": "The knight. Wants every swing aimed at her, not at the others. Goes for whoever's nearest.\nAttack (2 AP): sword and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more.\nCome on, then (0 AP, once a turn): a creature within 6 meters is Taunted once. No flip.\nOmniguard: she can't be Harried."},
+    "Lefty": {"mark": "L", "pos": [10, 4], "parry": 13, "dodge": 12, "vital": 12, "mental": 8, "vigilant": 10, "physical": 5, "other": 3, "health": 4, "speed": 3,
+      "sheet": "Holds the gap with the other one. Goes for whoever's nearest and doesn't like leaving.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."},
+    "Rudd": {"mark": "R", "pos": [10, 5], "parry": 13, "dodge": 12, "vital": 12, "mental": 8, "vigilant": 10, "physical": 5, "other": 3, "health": 4, "speed": 3,
+      "sheet": "The same as Lefty, and stands next to him.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."},
+    "Dunstan": {"mark": "D", "pos": [16, 3], "parry": 8, "dodge": 12, "vital": 12, "mental": 13, "vigilant": 10, "physical": 5, "other": 4, "health": 7, "speed": 4, "defend": "dodge",
+      "sheet": "The one with the bandages. Keeps well back and patches the others. Can't Parry.\nMend (2 AP): an ally within 3 meters heals 3 Health. He can get somebody who's down back up. Once a turn.\nAttack (2 AP), when nobody needs him: a bow, +2 vs Parry or Dodge, range 5. If it hits, it deals 5 Physical damage and the target is Slowed twice."},
+    "Vesper": {"mark": "V", "pos": [15, 5], "parry": 8, "dodge": 12, "vital": 8, "mental": 13, "vigilant": 12, "physical": 3, "other": 3, "health": 7, "speed": 3, "aimed": true, "defend": "dodge",
+      "sheet": "The old woman. Finds whoever's mind is weakest and leans on it. Can't Parry.\nAttack (2 AP): a whispered curse, a Spell, +8 vs Mental, range 4. Takes aim, so it always has Good Luck. If it hits, it deals 4 Shadow damage, and the target is Vulnerable four times and Frightened of her four times."}
+  }
+}
