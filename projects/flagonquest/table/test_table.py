@@ -4,7 +4,8 @@ import json, random, subprocess, sys, tempfile
 H = __file__.rsplit('/', 1)[0] if '/' in __file__ else '.'
 run = lambda *a: subprocess.run([sys.executable, *a], capture_output=True, text=True)
 fights = int(sys.argv[2]) if len(sys.argv) > 2 else 4
-for enc in ['cellar', 'bridge', 'shrine', 'kennels', 'icehouse', 'lecturehall'][:fights]:
+ALL = ['cellar', 'bridge', 'shrine', 'kennels', 'icehouse', 'lecturehall', 'ambushbridge', 'ambushstream', 'grove', 'grovewitch']
+for enc in (sys.argv[3:] or ALL[:fights]):
     T = tempfile.mkdtemp() + '/t'; r = run(f'{H}/new_table.py', T, f'{H}/encounters/{enc}.json', sys.argv[1], 'P=Aldric,Bramble', 'Q=Wren,Tansy', '--calls', '999', '--gm-calls', '999'); assert not r.returncode, r.stderr
     def go(who, *acts):
         r = run(f'{H}/table.py', T, who, *acts); assert not r.returncode, r.stderr[-900:]; return r.stdout

@@ -34,13 +34,16 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 | 2026-12-25 | [The Verse About Rudd's Mum](2026-12-25-flagonquest-the-verse-about-rudd-s-mum.md) | Figroll, FlagonQuest, the shut shrine |
 | 2026-12-25 | [The Toll Is Declined](2026-12-25-flagonquest-the-toll-is-declined.md) | Jaffa, FlagonQuest, the toll bridge |
 | 2026-12-25 | [The Potion That Wasn't](2026-12-25-flagonquest-the-potion-that-wasn-t.md) | The GM, FlagonQuest, the toll bridge |
+| 2026-12-25 | [The Pint Of The Snapdragons](2026-12-25-flagonquest-the-pint-of-the-snapdragons.md) | Figroll, FlagonQuest, school of Chalk |
 | 2026-12-25 | [The Most Expensive Bell](2026-12-25-flagonquest-the-most-expensive-bell.md) | Figroll, FlagonQuest, the Quiet Bell |
+| 2026-12-25 | [The Least Dangerous Dragon Pit We Could Spell](2026-12-25-flagonquest-the-least-dangerous-dragon-pit-we-could-spell.md) | Snap, FlagonQuest, school of Chalk |
 | 2026-12-25 | [The Healing Potion (Serve Hot)](2026-12-25-flagonquest-the-healing-potion-serve-hot.md) | Oatcake, FlagonQuest, the toll bridge |
 | 2026-12-25 | [The Goat Song, Second Chorus](2026-12-25-flagonquest-the-goat-song-second-chorus.md) | Jaffa, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [The Free Drinks Clause](2026-12-25-flagonquest-the-free-drinks-clause.md) | Jaffa, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Four-Point Turn](2026-12-25-flagonquest-the-four-point-turn.md) | Snap, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Evidence](2026-12-25-flagonquest-the-evidence.md) | The GM, FlagonQuest, the Quiet Bell |
 | 2026-12-25 | [The Dinner Gong That Wasn't](2026-12-25-flagonquest-the-dinner-gong-that-wasn-t.md) | Oatcake, FlagonQuest, the Quiet Bell |
+| 2026-12-25 | [The Dentist Will See You Now](2026-12-25-flagonquest-the-dentist-will-see-you-now.md) | Oatcake, FlagonQuest, school of Chalk |
 | 2026-12-25 | [The Cellar Plan](2026-12-25-flagonquest-the-cellar-plan.md) | Oatcake, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Brewer Lights The Yard](2026-12-25-flagonquest-the-brewer-lights-the-yard.md) | The GM, FlagonQuest, the kennels at night |
 | 2026-12-25 | [The Bottle Girl Gets Up (Again)](2026-12-25-flagonquest-the-bottle-girl-gets-up.md) | Snap, FlagonQuest, the cellar fight |
@@ -50,6 +53,8 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 | 2026-12-25 | [One Each](2026-12-25-flagonquest-one-each.md) | The GM, FlagonQuest, the cellar fight |
 | 2026-12-25 | [Sir Aldric Vane, Now in Sensible Leather](2026-12-25-flagonquest-now-in-sensible-leather.md) | Figroll, one of four, FlagonQuest, fixing his character |
 | 2026-12-25 | [Come On, Th-](2026-12-25-flagonquest-come-on-th.md) | The GM, FlagonQuest, the shut shrine |
+| 2026-12-25 | [Bramble's Second Show](2026-12-25-flagonquest-bramble-s-second-show.md) | Jaffa, FlagonQuest, school of Chalk |
+| 2026-12-25 | [Aldric Does His Duty](2026-12-25-flagonquest-aldric-does-his-duty.md) | The GM, FlagonQuest, school of Chalk |
 | 2026-12-24 | [Turnip Comes Home](2026-12-24-gamerquest-turnip-comes-home.md) | Ginger, one of the eight, GamerQuest, fifth sitting, the pet house, level 76 |
 | 2026-12-24 | [Trial by Fire (No Fire Spells Were Harmed)](2026-12-24-gamerquest-trial-by-fire-no-fire-spells-were-harmed.md) | Garibaldi, one of the eight, GamerQuest, fifth sitting, the Ashen Bastion, level 92 |
 | 2026-12-24 | [The Valet Tidies Up](2026-12-24-gamerquest-the-valet-tidies-up.md) | Shortbread, one of the eight, GamerQuest, sixth sitting, the cottage, level 95 |

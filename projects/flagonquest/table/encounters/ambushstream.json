@@ -1,0 +1,129 @@
+{
+ "name": "Past the uphill stream",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "\"Morning,\" says a dwarf in full plate, stepping into the road with his hammer over his shoulder. \"We'd like the seed back, please.\" Two more clank out behind him. Somewhere up in the leaves, somebody lights a pipe.",
+ "map": {
+  "name": "Past the uphill stream",
+  "key": "One square is 1 m. # trees, too thick to go through. ~ the cart, a fallen log and Krikkers's tree (nobody can stand there but Krikkers, Light Cover). Cheechak's under the cart. , the stream that runs uphill: anybody who steps in it floats 2 meters up, and has Bad Luck on attacks till they've spent 1 AP getting down",
+  "rows": [
+   "####################",
+   "#.........#........#",
+   "#...,,...........~.#",
+   "#...~,,............#",
+   "#...~.,,......~....#",
+   "#.....,,...........#",
+   "#......,,..........#",
+   "#......,,.#........#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   9,
+   4
+  ],
+  "Bramble": [
+   3,
+   5
+  ],
+  "Tansy": [
+   3,
+   2
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Bruznel": {
+   "mark": "Z",
+   "pos": [
+    13,
+    4
+   ],
+   "parry": 13,
+   "dodge": 11,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 10,
+   "speed": 3,
+   "omniguard": true,
+   "sheet": "The dwarf in plate. Honest, loud, and always comes straight at you. Goes for whoever's nearest.\nAttack (2 AP): hammer and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more.\nOi, me (0 AP, once a turn): a creature within 6 meters is Taunted once. No flip.\nOmniguard: he can't be Harried."
+  },
+  "Clank": {
+   "mark": "C",
+   "pos": [
+    13,
+    2
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 4,
+   "speed": 3,
+   "sheet": "One of Bruznel's two, in armor that doesn't fit. Heads for the cart if nobody's in the way.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."
+  },
+  "Dent": {
+   "mark": "D",
+   "pos": [
+    13,
+    6
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 4,
+   "speed": 3,
+   "sheet": "The other one. The helmet's why they call him that. Goes for whoever's nearest.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."
+  },
+  "Krikkers": {
+   "mark": "K",
+   "pos": [
+    17,
+    2
+   ],
+   "parry": 8,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 6,
+   "speed": 4,
+   "aimed": true,
+   "defend": "dodge",
+   "sheet": "A blue frog of a man with a pipe, up a tree. Picks on whoever looks softest. Can't Parry.\nAttack (2 AP): bow, +6 vs Parry or Dodge, range 10. Takes aim, so it always has Good Luck. If it hits, it deals 6 Physical damage, and the target is Crippled twice and Vulnerable twice.\nHe's 3 meters up, so nobody can reach him with a hand weapon till they climb (Athletics 11, 1 AP) or he's knocked down. The branches give him Light Cover. If he's Pushed, he falls out: 3 meters."
+  },
+  "Sorrel": {
+   "mark": "S",
+   "pos": [
+    15,
+    6
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 8,
+   "speed": 5,
+   "sheet": "Quick with a knife, and mostly after Cheechak. Otherwise goes for whoever looks softest.\nAttack (2 AP): a hooked knife, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nParting Shot (2 AP, Interrupt: a creature moves out of Sorrel's reach): make the attack against them."
+  }
+ }
+}

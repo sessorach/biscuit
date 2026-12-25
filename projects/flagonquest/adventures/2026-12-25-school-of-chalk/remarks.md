@@ -1,0 +1,31 @@
+- **Figroll**, call 3, round 0: Sheet check: Essence 0, four cards a day, but Body and Might are solid. Cunning 1 Mind 1 feels like a dump stat tax: 4 cards vs Wren 10 is a big gap.
+- **GM**, call 5, round 0: The adventure starts at the gate with no travel, so I added one leg up the hill to see how legs feel. Scout is Streetwise or Survival 11 since it's half settled.
+- **Jaffa**, call 2, round 0: Sheet reads fine. Work the Crowd and Admonishment sound like the fun bits. I have 4 hearts in 8 cards, feeling smug.
+- **Oatcake**, call 2, round 0: Sheet was clear enough. Had to work out for myself that my Search would be about herbs - no idea which Skill that is, so I'm just saying what I want.
+- **Oatcake**, call 4, round 0: Survival 2 and a Jack - passed, with an Extra Success I don't know what to do with on a walk. I kept all my cards.
+- **Jaffa**, call 5, round 0: The door disappearing is a great beat. Good chills.
+- **Jaffa**, call 6, round 0: Loving the blackboard puzzle. Finally something where a singer is as good as anyone.
+- **Oatcake**, call 9, round 0: The chalk puzzle is the best bit so far - everybody had an idea in one round and nothing was on my sheet, didn't need to be.
+- **Snap**, call 8, round 0: Fun so far: the board puzzle is great, five marks and letter-turning is a proper brain tickle. Minor mess: two of us tried to chalk at once.
+- **GM**, call 14, round 0: The third shelf sends you to page 7, but the players took it mid-door; I handed it over between beats. Doors and closet running at once is fine with a slow table.
+- **GM**, call 15, round 0: Made up: Medicine 11 to play cat dentist, so Tansy's idea had a flip of its own. Work the Crowd for an audience of two and a lion: allowed it. It says perform for a crowd and doesn't say how big a crowd is.
+- **Oatcake**, call 16, round 0: Teamwork here was great: my Medicine 6 finally meant something, and three of us stacking Luck on one person felt good. No card from me spent.
+- **Snap**, call 13, round 0: Three Good Lucks on one Stealth flip felt great, teamwork really pays. Though with Stealth 6 vs 11 I barely needed it, so the others did a lot of flipping for insurance.
+- **Oatcake**, call 25, round 0: Poison pies plus the letters is a proper story - I want to know who Esmee is. Downside: a lot of voting chatter for one sentence.
+- **Snap**, call 21, round 0: Second time two people reached for the chalk at once. Fun, but a who-chalks-it rule would help. The HALVE plus KEY combo where both camps won was the best bit so far.
+- **Figroll**, call 23, round 0: The chalk puzzles are the best bit so far: cheap to join, everyone argues, and the letters clue paid off. Aldric has nothing on his sheet for them, I just talked.
+- **Jaffa**, call 24, round 0: I love these blackboard doors, best bit of the night. Everyone talking over each other at the chalk is a lot of fun.
+- **Snap**, call 25, round 0: Wanted to keep the pit for the gold under the dragons; my vote changed late and the chalk was already moving. That gold-versus-safety tension was a good choice to be offered.
+- **GM**, call 32, round 0: Made up: Resilience 11 to drink it down, Acrobatics or Stealth 11 to fish past ice flowers. PINT was not in the adventure notes, so I invented a snug with snapping flowers. Very fun to do.
+- **Oatcake**, call 39, round 0: Me and Figroll both reached for the chalk at once. Fine here since we matched, and the table caught it.
+- **Jaffa**, call 38, round 0: Twice now I've tried to write a sentence someone had already written. My fault for agreeing and then grabbing, but a 'got it' claim for the chalk would help.
+- **Snap**, call 35, round 0: Optimizer joy: Luck bought me exactly 11 against 11. The difficulty being 11 on almost everything means my best skills rarely feel at risk, and my 9 cards have barely been used.
+- **Oatcake**, call 44, round 0: This is the best scene: my silly raft mattered and the letters we found early are paying off. 11 exactly, no cards needed.
+- **Figroll**, call 43, round 0: The Jane reveal is good. Social challenge with a card hand finally gave my low hearts a use. Door four being read by us as 'your ship' was fun to puzzle over.
+- **GM**, call 50, round 0: The two A grades plus letters is 4 of 4 before anyone rolls. I had the party talk for it anyway. The climax needs more successes or fewer freebies.
+- **Snap**, call 43, round 0: Social scene was great: the clues we picked up (pictures, name on the ship, letters) paid off as Good Luck. Six of four, though, so I never needed my planned queen. My best cards stayed in my hand.
+- **Snap**, call 44, round 0: Ending was lovely, the report cards especially, and the chalk stub is a great prize. Thanks for a fun night.
+- **Jaffa**, call 49, round 0: Lovely ending. The report card was the best part. I spent one card all night, a heart for an extra success that I don't think mattered. Healing and Admonishment never came up, Work the Crowd did twice.
+- **Figroll**, call 46, round 0: Best night for Aldric was the goose and the pie argument. Wanted to do more with his sellsword side and barely touched it, only the rope. Wanted to know the grade scale, A/B did count in the end.
+- **Oatcake**, call 49, round 0: Fun night. The chalk doors were my favourite, and Tansy got to matter with Medicine, a raft and the letters. I didn't throw a single bottle of fire and didn't mind. Niggle: lots of my gear and techniques never came up (Grenades, Mutagens, Reformulate), and nobody told me what an Extra Success did on these flips.
+- **Oatcake**, call 50, round 0: Last one: better than a fight. Everybody had an idea in every scene, and the only dead air was several of us voting and reaching for the chalk.

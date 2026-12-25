@@ -1,0 +1,111 @@
+{
+ "name": "The burnt grove",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "Cheechak bolts for the middle of the ring, tearing the seed out of their coat. \"Stop them,\" says Pepatong, very quietly. Something with too many legs unfolds out of the cage.",
+ "map": {
+  "name": "The burnt grove",
+  "key": "One square is 1 m. # the ring of dead oaks. ~ stumps (nobody can stand there; Light Cover). X Cheechak, digging",
+  "rows": [
+   "####################",
+   "#..~............~..#",
+   "#..................#",
+   "#.....~............#",
+   "#........X.........#",
+   "#.....~............#",
+   "#..................#",
+   "#..~............~..#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   4
+  ],
+  "Bramble": [
+   2,
+   5
+  ],
+  "Tansy": [
+   3,
+   3
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Scorpion": {
+   "mark": "O",
+   "pos": [
+    15,
+    4
+   ],
+   "parry": 12,
+   "dodge": 9,
+   "vital": 13,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 25,
+   "speed": 4,
+   "sheet": "As big as the cart, and only Pepatong can tell it anything. Worth two of anybody else. Goes for whoever's nearest, grabs them, and keeps at it.\nAttack (2 AP): claws, then the sting, +5 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, the target is Crippled twice, and the scorpion is grappling them (rules Grapple).\nSturdy: anybody trying to grapple it has Bad Luck, and Pushes only move it half as far."
+  },
+  "Pepatong": {
+   "mark": "P",
+   "pos": [
+    16,
+    2
+   ],
+   "parry": 8,
+   "dodge": 11,
+   "vital": 8,
+   "mental": 13,
+   "vigilant": 12,
+   "physical": 3,
+   "other": 3,
+   "health": 6,
+   "speed": 3,
+   "aimed": true,
+   "defend": "dodge",
+   "sheet": "The captain. Angry, sad and very good with fire. Aims for wherever most people are standing, but never at Cheechak. Can't Parry.\nAttack (2 AP): a thrown flask of fire, +7 vs Dodge only, range 4. Everybody adjacent to the target is attacked as well, friends included. Takes aim, so it has Good Luck. If it hits, it deals 5 Fire damage."
+  },
+  "Tick": {
+   "mark": "I",
+   "pos": [
+    14,
+    6
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 4,
+   "sheet": "Fifteen or so. Heads for the hole Cheechak's digging. Gives up if somebody's nice about it.\nAttack (2 AP): a kitchen knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice."
+  },
+  "Tock": {
+   "mark": "K",
+   "pos": [
+    14,
+    2
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 4,
+   "sheet": "Tick's twin. Does whatever Tick does, a second later.\nAttack (2 AP): the other kitchen knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice."
+  }
+ }
+}

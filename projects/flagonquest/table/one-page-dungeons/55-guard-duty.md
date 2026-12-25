@@ -15,3 +15,5 @@
 **The turn.** The bandit chief is Cheechak's sibling, and the seed's stolen.
 
 **In FlagonQuest.** Every leg is a choice with something to do, which is what our travel lacked. Two ambushes of two Slots each, then the siblings. The sphinx takes a riddle of yours, so nobody gets stuck.
+
+**Converted:** [Guard Duty for FlagonQuest](../adventures/guard-duty.md).

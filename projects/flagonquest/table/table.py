@@ -223,7 +223,7 @@ class Table:
         return self.tell(f"{n} ends up at {m[1]},{m[2]}, {self.put(n, int(m[1]), int(m[2]))} m away")
     def put(self, n, x, y):
         rows = self.s['map']['rows']
-        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~': raise Oops(f'Nobody can stand at {x},{y}.')
+        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~XE': raise Oops(f'Nobody can stand at {x},{y}.')
         who = next((m for m, c in self.c.items() if c['pos'] == [x, y] and m != n and not c['down']), None)
         if who: raise Oops(f'{who} is standing there.')
         p = self.c[n]['pos']; self.c[n]['pos'] = [x, y]; return max(abs(p[0] - x), abs(p[1] - y))
@@ -424,17 +424,18 @@ class Table:
     def do_write(self, a):
         self.gm(); k, _, t = a.partition(':'); k, t = k.strip(), t.strip().upper(); b = self.s.setdefault('board', {})
         if not t: b.pop(k, None); return self.tell(f'{k} is wiped off the board.')
-        b[k] = t; return self.tell(f'On the board, {k}: {t}')
+        b[k] = t; self.s['chalked'] = [x for x in self.s.get('chalked', []) if x != k]; return self.tell(f'On the board, {k}: {t}')
     def do_board(self, a): return '\n'.join(f'{k}: {t}' for k, t in self.s.get('board', {}).items()) or 'Nothing written up.'
     def do_chalk(self, a):
         k, _, t = a.partition(':'); t = ' '.join(t.upper().split()); b = self.s.get('board', {})
         k = next((x for x in b if x.lower() == k.strip().lower()), None)
         if not k or not t: raise Oops('Write it like: chalk Door One: THE WHOLE NEW SENTENCE. ' + self.do_board(''))
+        if k in self.s.get('chalked', []): raise Oops(f'Somebody has already changed that one. It says: {b[k]}')
         n = marks(b[k], t)
         if n is None: raise Oops(f"That would mean rubbing something out, and you can only add. It says: {b[k]}")
         if not n: raise Oops("That's what it says already.")
         if n > 5: raise Oops(f"That's {n} marks, and the chalk's only good for 5 at a time.")
-        old, b[k] = b[k], t; return self.tell(f'{self.who} chalks {k} ({n} mark{"s" * (n > 1)}): {old} is now {t}', ping=['GM'])
+        old, b[k] = b[k], t; self.s.setdefault('chalked', []).append(k); return self.tell(f'{self.who} chalks {k} ({n} mark{"s" * (n > 1)}): {old} is now {t}', ping=['GM'])
     def do_track(self, a):
         self.gm(); k, v = a.rsplit(' ', 1); t = self.s.setdefault('track', {}); t[k] = t.get(k, 0) + int(v) if v[0] in '+-' else int(v)
         return self.tell(f'{k}: {t[k]}')

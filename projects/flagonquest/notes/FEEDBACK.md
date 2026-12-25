@@ -2,6 +2,20 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 25, 2026: School of Chalk
+
+[The story](../adventures/2026-12-25-school-of-chalk/STORY.md). Four doors with a sentence on each, a flood, and a teacher talked down off her desk. All four would come back, and three of them said it beat a fight.
+
+- **Everybody could join in.** A puzzle made of words doesn't care what's on your sheet, and nobody ran out of things to do. All of them brought up the arguing as a favorite or a funny part.
+- **Who holds the chalk?** All four players tripped over this. Two people wrote at once at the first door, and at the third somebody changed their vote as it was being written. Now the teacher picks one person a door, and the table takes one change.
+- **The ending was won too early.** Two A grades and the letters added up to all 4 successes she needed. It's 5 now, and the letters count for 1.
+- **What does an Extra Success do on an ordinary check?** Oatcake, Jaffa and Figroll all asked. The rulebook says when you'd want one, not what a GM should do with it.
+- **What's a crowd?** Bramble's Work the Crowd worked on a girl and a lion. The card doesn't say how many it takes.
+- **Forethought:** Wren draws two and discards two "before the fight". Nobody knew what happens on a day with no fight.
+- **11 for nearly everything.** Snap, the optimizer, said her best Skills never felt at risk.
+- **Fight Techniques had nothing to do,** and neither did Grenades or healing. Two of them mentioned it and neither minded.
+- **The GM opened with a leg of travel that isn't in the adventure,** and called it thin: failing cost nothing.
+
 ## December 25, 2026: three more fights and an adventure
 
 **They're waiting for the designer.** Nothing's changed in the game. [The table rulings](../table/rulings.md) are what the Biscuits play by meanwhile.

@@ -43,7 +43,7 @@ The front door opens on one classroom. It's all there is, though it looked bigge
 
 Put up the first sentence, with `write Door One: THE WEE GAL'S PET CAT IS HUNGRY FOR TOES`, and tell them the players' command: `chalk Door One: the whole new sentence`. The table counts the marks and stops anybody rubbing something out. A letter, a comma or an apostrophe is one mark, and so is a stroke that turns one letter into another, like a P into an R. Grammar's up to you, and be generous.
 
-They only get one go at each door, so make them agree first. Ask them, "Is that your answer?"
+**One of them holds the chalk at each door.** The voice picks who, a different one each time ("You. At the back."). The others can argue, but only that one writes, and the table only takes one change a door. Ask, "Is that your answer?"
 
 **Grades.** When they're back from each door the voice gives them one. **A** if the sentence made you laugh or got them out of trouble cleverly, **B** if it worked, **C** if it didn't. `track A grades +1` for an A. They'll matter at the end, and she gives everybody a short, dry remark.
 
@@ -87,7 +87,7 @@ They only get one go at each door, so make them agree first. Ask them, "Is that 
 
 **As it stands:** a storm, a ship that's going down, and a door somewhere aboard. It'll be under water in about ten minutes.
 
-**What they might write:** THE SEAL IS, STINKING, SHRINKING, or something about whose ship. Whatever it says now, there's still a sea.
+**What they might write:** THE SEAL IS, STINKING, SHRINKING, or something about whose ship. Whatever it says now, there's still a sea. If the ship's safe, the door's easy to find: no check.
 
 **If it's still sinking:** two things need doing at once, so split them up. Holding the ship together is Might, Craft or Athletics 11. Finding the door is Awareness or Survival 11. The other two can Support.
 
@@ -105,16 +105,16 @@ Esmee's at the top of a tall desk in a cloud of rulers and compasses that nothin
 
 She says that one of them can stay, and be Jane. She's quite serious, and she thinks it's an honor. **Let them answer.** Whatever they say, this can go two ways, and it can change halfway:
 
-**Talking her down.** Difficulty 14, and they need 4 successes. **Each A grade is a success already, up to 2.** Persuasion, Rapport, Presence, Insight or Performance, one check each time somebody speaks up. `track Esmee +1` for each success.
+**Talking her down.** Difficulty 14, and they need 5 successes. **Each A grade is a success already, up to 2,** and she tells them so when she reads out their marks. Persuasion, Rapport, Presence, Insight or Performance, one check each time somebody speaks up. `track Esmee +1` for each success.
 
 - Good Luck for using something they saw: the pictures, the little girl, the gran who never gets a letter, the prizes.
-- **The letters from page 7, put in her hand, are 2 successes by themselves.**
+- **The letters from page 7, put in her hand, are 1 success by themselves,** and everybody has Good Luck with her from then on.
 - Pressure goes up by 1 when somebody calls Jane a fake to her face or insults the teaching, and it goes up the first time they turn down the place without being kind about it. Each point is Bad Luck on every check in here. At 3, class is over: it's a fight.
 
 **Fighting.** `fight lecturehall`, then `start`. They can go on talking in the middle of it: it costs 2 AP, it's the same check, and she's still listening.
 
 - **Esmee isn't in the turn order and can't be hurt.** She writes. At the start of round 1 put up the first sentence with `write Spell: ...`. **It comes true at the start of the next round,** and then she writes another. So they've always got one round to do something about it.
-- **Anybody can change it:** 2 AP, `chalk Spell: the whole new sentence`, up to five marks, no flip. The chalk's floating all round them. Each sentence can be changed once by each side, and what it says when the round starts is what happens.
+- **Anybody can change it:** 2 AP, `chalk Spell: the whole new sentence`, up to five marks, no flip. The chalk's floating all round them. Each sentence can be changed once, and what it says when the round starts is what happens.
 - **Her sentences, in this order:**
   1. IF YOU ARE BAD, YOU ARE OUT. Whoever's been rudest: +5 against Mental Defense. If it hits, they're standing in the corridor and miss their next turn.
   2. DESKS END YOUR APPROACH. A wall of desks across the hall, column 9. Shoving through is 2 AP and Might 11.
