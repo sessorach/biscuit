@@ -1,0 +1,9 @@
+- 01:22, call 8, index: D&D brain: Body is my Con and Str, Melee is my attack bonus. I expected a Class and hit dice to pick. There's none, so I'm just buying numbers. 75 XP, no idea yet if that's a lot.
+- 01:23, call 11, index: Battle Maneuver is build-your-own attack with points. I half-expected a list like D&D Battle Master, this is nicer. Calculated = advantage, sold.
+- 01:23, call 16, index: Every shield style is Level 4. A level 1 fighter with a shield gets nothing shield-flavoured, unless I buy up to it now. Let's see the price.
+- 01:23, call 20, index: Gold box starts at 0. I'd have expected it to already hold my 20 plus the 8 from Wanderer. I'm typing 28 myself.
+- 01:24, call 23, index: Heavy Armor wants Might 7, I have 6. Classic D&D Str requirement, at least they show it. Also the shop doesnt take my gold, I have to subtract it by hand.
+- 01:24, call 27, index: Upgrading Battle Maneuver from 2 to 3 only cost 2 XP. Bargain. 14 XP left so I'm shopping for a taunt and a Second Wind.
+- 01:24, call 31, index: Cards Per Day = 0 on my sheet. In a card game. Is that right?? Going to the rulebook, which I swore I wouldnt.
+- 01:24, call 32, rulebook: Found it: the quick guide says spread stats 3/2/2/1/1. I dumped Cunning, Mind and Essence like D&D dump stats, so I'd get zero cards a day. Nothing on the builder warned me.
+- 01:25, call 34, index: Spent all 75 XP exactly. Also the guide says everyone gets a Camping Kit, Rope and Firestarter free, and the sheet didnt give me any of them. Nor my two bottles of Wanderer booze.

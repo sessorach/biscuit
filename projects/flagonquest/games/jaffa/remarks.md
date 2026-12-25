@@ -1,0 +1,16 @@
+- 01:22, call 4, rulebook: The Quick Guide with the 3/2/1 recipe is exactly what I needed. Huge relief, I was bracing for maths.
+- 01:22, call 6, index: Bolstering Refrain was the only thing under song and it needs Performance 4, but at creation the cap is 3. Aww.
+- 01:22, call 7, index: Healing Magic needs Theurgy and Theurgy is under Essence, same as Performance. My singing witch gets to be one stat. Lovely. I do not know what Theurgy means though. Sounds like a sneeze.
+- 01:23, call 9, index: Picked by vibes: Work the Crowd (the whole tavern sings along, YES) and Heroic Inspiration. Both need Performance 3, which I will have. Red Not Met everywhere is a bit stern when I have not set my skills yet.
+- 01:23, call 11, index: Healing Magic made me BUILD it. A shopping list with 1 pt. I did not expect homework. I took Guardian Angel because the name.
+- 01:23, call 13, index: Spent exactly 75, zero left, without doing any sums myself. That felt great. The little green ticks are nice.
+- 01:23, call 14, index: Entertainer gives me an instrument and Storied means my drinks are on the house. Easiest pick of the night.
+- 01:23, call 15, index: Gold says 0 but the book says I get 20 (and my Entertainer 5). I expected the site to hand it to me. Typing 25 myself and hoping that is legal.
+- 01:23, call 17, index: Armour list shows no price or numbers until I add it, so I am adding Light and seeing what it costs.
+- 01:23, call 18, index: Light Armor wants Might Req 3 and my singer has Might 1. Good thing it said so. Taking it off again. I guess I just get hit.
+- 01:23, call 20, index: The gold box does not go down when I add things. So I do the subtraction myself? And my free Entertainer lute shows 3 Gold like any other. I expected a buy button or free-from-background.
+- 01:24, call 22, index: Oops, my sheet says Professional, I meant Storied. I pressed the old number after picking Entertainer and the list had moved. Fixing.
+- 01:24, call 25, index: Correction, that one was on me: the Select button sits UNDER each card, so I grabbed the one above Storied. Took me two calls to undo. Profession left with Professional, good.
+- 01:24, call 29, index: Sheet check: dagger shows as an attack, but my Admonishment hex, the thing I will actually do, has no line under Attacks. What do I add to the flip for it? Question for the GM: is a spell attack just flip + Theurgy 6?
+- 01:24, call 31, rulebook: Oh no, I nearly forgot the free Camping Kit, Rope and Firestarter. Nothing on the site puts them in for me.
+- 01:25, call 35, glossary: I still do not know for sure how a spell attack rolls. I am assuming flip a card plus Theurgy 6 against their Mental Defense, and Clubs adds extra Crippled. Also both my showy moves are once per fight, so after that I am a heal and a butter knife.

@@ -1,0 +1,22 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:8130",
+      "localStorage": [
+        {
+          "name": "flagonquest-active-character",
+          "value": "my2b2krj-xssvfi"
+        },
+        {
+          "name": "flagonquest-char-my2b2krj-xssvfi",
+          "value": "{\"build\":[{\"uid\":\"my2b519p-4pn6pb\",\"id\":\"T034\"},{\"uid\":\"my2b53hg-oog6yr\",\"id\":\"T137\"},{\"uid\":\"my2b53y0-wktk1u\",\"id\":\"T074\"},{\"uid\":\"my2b5bcx-ovrvw7\",\"id\":\"T072\"},{\"uid\":\"my2b5kak-8smsyc\",\"id\":\"T072\"}],\"notes\":{},\"configs\":{\"my2b5bcx-ovrvw7\":{\"level\":2,\"picks\":{\"F007\":3,\"F006\":3}},\"my2b5kak-8smsyc\":{\"level\":2,\"picks\":{\"F012\":3,\"F016\":1}}},\"renames\":{},\"expended\":{},\"statPoints\":{\"Agility\":3,\"Body\":1,\"Cunning\":2,\"Mind\":2,\"Essence\":1},\"skillPoints\":{\"Acrobatics\":2,\"Archery\":3,\"Brawl\":0,\"Melee\":0,\"Stealth\":3,\"Athletics\":0,\"Awareness\":2,\"Might\":0,\"Presence\":0,\"Resilience\":1,\"Insight\":2,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":2,\"Survival\":0,\"Academics\":0,\"Composure\":1,\"Craft\":2,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":0,\"Rapport\":0,\"Sorcery\":0,\"Theurgy\":0},\"xpBudget\":\"75\",\"charName\":\"Wren Latchkey\",\"charConcept\":\"A lockpick who shoots from the rafters and only takes jobs with good odds\",\"charNotes\":\"\",\"noteRows\":[],\"customTechniques\":[],\"selectedBackgrounds\":[\"B017\",\"B003\"],\"backgroundType\":\"Settler\",\"inventory\":[{\"uid\":\"my2b3iqw-spgdzm\",\"itemId\":\"I123\",\"qty\":1,\"equipped\":true},{\"uid\":\"my2b6m9i-5un5mf\",\"itemId\":\"I043\",\"qty\":1,\"level\":2},{\"uid\":\"my2b6pjh-bbpuns\",\"itemId\":\"I007\",\"qty\":1,\"level\":1},{\"uid\":\"my2b6rnp-mgl3sz\",\"itemId\":\"I014\",\"qty\":1,\"level\":1},{\"uid\":\"my2b6txf-4f34fo\",\"itemId\":\"I016\",\"qty\":1,\"level\":1},{\"uid\":\"my2b7692-rw88l9\",\"itemId\":\"I015\",\"qty\":1,\"level\":1},{\"uid\":\"my2b78b1-e80w8n\",\"itemId\":\"I228\",\"qty\":1,\"level\":1},{\"uid\":\"my2b7azb-0zroj9\",\"itemId\":\"I229\",\"qty\":1,\"level\":1},{\"uid\":\"my2b7d0i-mvkbso\",\"itemId\":\"I230\",\"qty\":1,\"level\":1}],\"gold\":\"2\",\"customItems\":[],\"customMaterials\":[],\"customAttacks\":[],\"sheetSectionOrder\":[\"backgrounds\",\"techniques\"],\"enabledSupplements\":[\"Base Game\"],\"currentHealth\":{\"shallow\":null,\"deep\":null},\"currentFullness\":null,\"activeStyle\":null,\"history\":[{\"id\":\"my2b4syo-8f8sgf\",\"at\":\"2026-12-25T01:24:01.824Z\",\"spent\":57,\"budget\":\"75\",\"changes\":[{\"text\":\"Agility 0 → 3\",\"xp\":12},{\"text\":\"Body 0 → 1\",\"xp\":2},{\"text\":\"Cunning 0 → 2\",\"xp\":6},{\"text\":\"Mind 0 → 2\",\"xp\":6},{\"text\":\"Essence 0 → 1\",\"xp\":2},{\"text\":\"Acrobatics 0 → 2\",\"xp\":3},{\"text\":\"Archery 0 → 3\",\"xp\":6},{\"text\":\"Stealth 0 → 3\",\"xp\":6},{\"text\":\"Awareness 0 → 2\",\"xp\":3},{\"text\":\"Resilience 0 → 1\",\"xp\":1},{\"text\":\"Insight 0 → 2\",\"xp\":3},{\"text\":\"Streetwise 0 → 2\",\"xp\":3},{\"text\":\"Composure 0 → 1\",\"xp\":1},{\"text\":\"Craft 0 → 2\",\"xp\":3},{\"text\":\"Added Light Bow\",\"xp\":null}]}],\"historyBase\":{\"stats\":{\"Agility\":3,\"Body\":1,\"Cunning\":2,\"Mind\":2,\"Essence\":1},\"skills\":{\"Acrobatics\":2,\"Archery\":3,\"Brawl\":0,\"Melee\":0,\"Stealth\":3,\"Athletics\":0,\"Awareness\":2,\"Might\":0,\"Presence\":0,\"Resilience\":1,\"Insight\":2,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":2,\"Survival\":0,\"Academics\":0,\"Composure\":1,\"Craft\":2,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":0,\"Rapport\":0,\"Sorcery\":0,\"Theurgy\":0},\"budget\":\"75\",\"gold\":\"\",\"techs\":{},\"bgs\":[],\"items\":{\"my2b3iqw-spgdzm\":{\"itemId\":\"I123\",\"qty\":1,\"level\":null}}}}"
+        },
+        {
+          "name": "flagonquest-characters",
+          "value": "[{\"id\":\"my2b2krj-xssvfi\",\"name\":\"Wren Latchkey\"}]"
+        }
+      ]
+    }
+  ]
+}

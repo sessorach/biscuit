@@ -1,0 +1,2 @@
+- FlagonQuest: Stat and Skill math from the quick build lands exactly on 75. Use the Meet prereqs filter. Gold box starts at 0, set it yourself, adds do not charge.
+- Items only show price and stats after adding, unless in Browse. Tick Equipped or the weapon does not appear in Attacks.

@@ -1,0 +1,16 @@
+- 01:22, call 3, rulebook: Optimizer here. Quick Start is nice and short. Key numbers so far: Skill point costs new total, Stat point costs twice new total, Technique costs 2x Level. Stats raise five skills at once, so I want to see the Stat vs Skill math.
+- 01:22, call 4, rulebook: Quick-build math checks out: 29 skills + 28 stats + 18 techniques = exactly 75. I like that. Optimizer question: does a Stat point beat 2 Skill points? Stats hit five skills plus derived stuff, so probably yes for my main stat.
+- 01:22, call 8, rulebook: Question for the GM: which Skill picks a lock? The book says hairpin vs proper tools but I haven't found the Skill yet. Stealth absorbed sleight of hand, so I'm guessing Stealth.
+- 01:23, call 11, index: The weapon list only shows names. I had to add a bow to see its damage and range, and Add did not take Gold off. As an optimizer I want the stats and price before adding.
+- 01:23, call 13, index: Found Master Lockpick in the techniques: needs Stealth 2 and Craft 2. That settles my lockpicking. Building stats now.
+- 01:23, call 15, index: Stat and skill math landed exactly: 57 spent, 18 left, 9 Technique levels. Skill totals update live next to each skill, very nice.
+- 01:23, call 17, index: A Meet prereqs filter! That is exactly what I want. Ticking it.
+- 01:24, call 22, index: Plan for 9 levels: Legerdemain (3, locks), Eagle Eyes (1), Feint (1), two Battle Maneuvers at Lv 2. Eagle Eyes shot is 3 AP plus Feint 1 AP = exactly my 4 AP turn. Love that.
+- 01:24, call 24, index: The builder lets me pick features with point counters. The counters sit above the feature names, which made me read it twice.
+- 01:24, call 27, index: The finished build summary reads nicely: Harried 4+Diamonds and Crippled 3+Clubs per hit. Now a second copy with Calculated (Good Luck) plus Blade of Four Fates.
+- 01:24, call 29, index: 75 of 75 spent and every prereq green, and the Prereq Checker rolls it all into one line. Very satisfying.
+- 01:24, call 30, index: Backgrounds: Forethought (draw 2 extra then discard 2 = better cards) and Dilettante (free Tinker and Disguise kits). Value over flavour, but Settler or Wildfolk being hidden as two buttons was odd.
+- 01:25, call 36, index: Light Armor needs Might 3 and mine is 1, and the list let me add it anyway. Removing it. Also neither the Dilettante kits nor the starting rope etc. got added for me, and Gold reads 0, not 20.
+- 01:25, call 42, index: Attacks said no weapons until I ticked Equipped. As a new player I'd have thought the bow was missing.
+- 01:26, call 48, index: Sheet check: Light Bow +7, 5 damage, range 19. Very clear. I don't know what Harried, Crippled, or Enter Style cost, so I'm checking the Glossary.
+- 01:26, call 49, glossary: Harried is a great team effect and the Glossary explains it in one line. GM question: do I need arrows? Nothing listed them.

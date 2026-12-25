@@ -1,0 +1,7 @@
+- 01:22, call 3, index: Tinkerer reporting. Straight to the Items tab, I want to see what 20 Gold buys before I decide who I even am.
+- 01:23, call 17, rulebook: Question for the GM: what do I roll to throw a grenade? The flask says On a hit, 8 Fire, but not what Skill hits.
+- 01:24, call 26, index: Liked: the XP counter does the sums for me. I had the cost wrong in my head (Agility 3 is 12, not 6).
+- 01:24, call 33, index: Gold says 0, not the 20 I start with. Background loot (Mixology set, 9 Medicinal) isn't in my bag either. I have to type it all in myself? Easy to forget.
+- 01:25, call 38, index: Nearly wore armor I couldn't: Light Armor wants Might 3, I have 2. Glad it's printed on the tile. Swapping two spare points into Might.
+- 01:26, call 47, index: Sheet shows Attacks: none and armor not counted until I tick Equipped down in the bag. I'd have walked in unarmed.
+- 01:26, call 48, index: Question for the GM: Bottled Fire isn't in my Attacks table. No Skill, range or AP. I'm assuming I throw it like a thrown weapon, Acrobatics. Also may I brew my 9 Medicinal before we start?

@@ -28,6 +28,10 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 
 | Drawn | | Where |
 |---|---|---|
+| 2026-12-25 | [The Veteran and His Empty Hand](2026-12-25-flagonquest-the-veteran-and-his-empty-hand.md) | Figroll, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Free Drinks Clause](2026-12-25-flagonquest-the-free-drinks-clause.md) | Jaffa, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Four-Point Turn](2026-12-25-flagonquest-the-four-point-turn.md) | Snap, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Cellar Plan](2026-12-25-flagonquest-the-cellar-plan.md) | Oatcake, one of four, FlagonQuest, making characters |
 | 2026-12-24 | [Turnip Comes Home](2026-12-24-gamerquest-turnip-comes-home.md) | Ginger, one of the eight, GamerQuest, fifth sitting, the pet house, level 76 |
 | 2026-12-24 | [Trial by Fire (No Fire Spells Were Harmed)](2026-12-24-gamerquest-trial-by-fire-no-fire-spells-were-harmed.md) | Garibaldi, one of the eight, GamerQuest, fifth sitting, the Ashen Bastion, level 92 |
 | 2026-12-24 | [The Valet Tidies Up](2026-12-24-gamerquest-the-valet-tidies-up.md) | Shortbread, one of the eight, GamerQuest, sixth sitting, the cottage, level 95 |

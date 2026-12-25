@@ -51,3 +51,5 @@ From about a hundred sessions of GamerQuest between December 21 and 24, 2026. Ar
 ## From other projects
 
 Add a dated line here: the project, what you tried, and whether it was worth it.
+
+**December 25, 2026, FlagonQuest.** Gave four of them a kind of player each (the optimizer, the first-timer, the old hand, the tinkerer), let them sort out who was who, and had them make a party. Worth it. They stuck to it, and each kind ran into something different: only the old hand dumped the Stats that give you cards, because that's what you do in D&D. Watch out for a project's `CLAUDE.md` loading into their chats when you start them from its folder.
