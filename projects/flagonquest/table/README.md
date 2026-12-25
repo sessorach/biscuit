@@ -27,6 +27,8 @@ python3 table/test_table.py <flagonquest repo>                         # after c
 
 **For an adventure,** add `--adventure adventures/quiet-bell.md` to new_table.py with one character a player, and use [adventure-gm.md](../prompts/adventure-gm.md) and [adventure-player.md](../prompts/adventure-player.md). The second one is [School of Chalk](adventures/school-of-chalk.md), converted from somebody else's, and it uses the blackboard (`write`, `board` and `chalk`). The third, [Guard Duty](adventures/guard-duty.md), is a whole day with two fights in it, and hasn't been played yet. Give it 85 calls a player and 125 for the GM. **For a second fight the same day,** add `--after <the first fight's folder>`.
 
+**To make it cheaper,** there's a slim agent in [agents/biscuit-player.md](../agents/biscuit-player.md), with one tool and a page of instructions. About three quarters of what School of Chalk used was rereading tool lists and project notes. It hasn't been tested: agent types load when a session starts, so it has to be in `~/.claude/agents` or the repo's `.claude/agents` before then.
+
 **It does what a real table does, and no more.** It shuffles, adds up, takes off Resist, makes a defender Harried, ticks effects down and counts AP. It never says "you forgot your Good Luck" or "that's out of range", because whether they notice is what we're finding out. `audit.jsonl` keeps the answers for the host.
 
 **To make a new fight,** copy `cellar.json`. The enemies' numbers come from the game's monster manual (`design/enemy_sim/MONSTER_MANUAL.md`), with what they do written out as sentences. Four Slots is an ordinary fight for four characters.
