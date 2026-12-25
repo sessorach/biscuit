@@ -1,6 +1,6 @@
 # What the Biscuits said, sorted
 
-Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. They're all in FlagonQuest's ideas backlog, with a proposal each. Nothing's been changed in the game yet.
+Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
 ## December 25, 2026: four of them make characters
 

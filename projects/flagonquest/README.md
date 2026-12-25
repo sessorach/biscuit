@@ -4,7 +4,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 
 | | What | What came of it |
 |---|---|---|
-| **December 25, 2026** | Four of him, new to it, each picked a kind of player and made a character for the same party | Four characters, one of them against the rules without knowing it. Waiting for the designer to go through |
+| **December 25, 2026** | Four of him, new to it, each picked a kind of player and made a character for the same party | Four characters, one of them against the rules without knowing it. Nine fixes to the character builder |
 
 ## Read these first
 
