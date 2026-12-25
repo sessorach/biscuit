@@ -7,3 +7,8 @@
 - 01:24, call 31, index: Cards Per Day = 0 on my sheet. In a card game. Is that right?? Going to the rulebook, which I swore I wouldnt.
 - 01:24, call 32, rulebook: Found it: the quick guide says spread stats 3/2/2/1/1. I dumped Cunning, Mind and Essence like D&D dump stats, so I'd get zero cards a day. Nothing on the builder warned me.
 - 01:25, call 34, index: Spent all 75 XP exactly. Also the guide says everyone gets a Camping Kit, Rope and Firestarter free, and the sheet didnt give me any of them. Nor my two bottles of Wanderer booze.
+- 04:55, call 3, index: Right, points off. Melee 4 to 3, Might 4 to 3. Heavy armour wants Might 7 and I have Might 7, so I bet that falls over.
+- 04:55, call 4, index: Gave me 8 XP back. Now Melee 4 is Not met: Crashing Wave and my level 3 Maneuver. Did the site tell me about armour? Checking sheet.
+- 04:55, call 11, rulebook: Hang on. Heavy Armor wants Might 7. Body 3 plus Might 3 is 6, and 3 is the cap, so no new character can wear it? Sheet still says Equipped, not a peep.
+- 04:55, call 14, index: Medium armour is Might 5 and I have 6, so swapping. Heavy was simply not possible for a new bloke. Now hunting a shield style under Melee 4.
+- 04:56, call 25, index: Medium armour went in unticked, so he was nearly fighting in his shirt. Now on. He shoves with his shield arm and taunts off his own swing, so still Aldric.

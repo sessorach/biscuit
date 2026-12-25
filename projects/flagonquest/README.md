@@ -28,6 +28,5 @@ play-tool/play.sh Jaffa "go builder" "press 19 x2"
 
 **For next time:**
 
-- They were started from inside the game's repo, so its `CLAUDE.md` came along with them. Start a new one somewhere that doesn't happen.
-- Show where every `find` landed, not only the last one in a call.
+- They were started from inside the game's repo, so its `CLAUDE.md` came along with them. Starting one as an `Explore` agent instead kept it out, and he could still use the play tool.
 - All four at once was right for this, because they had to talk to each other.

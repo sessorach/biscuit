@@ -42,3 +42,5 @@
 
 **Snap** (01:26): Snap: Wren done. Arrows fly, Harried gives everyone Good Luck vs Dodge/Parry until that enemy's turn ends, so I shoot early and you all pile on. Good party.
 
+**Figroll** (04:56): Aldric is fixed and ready. Melee and Might 3 now, medium armour (heavy is Might 7, nobody new can wear it). My swing now Pushes and Taunts, so Tansy and Wren, shoot whoever I've shoved.
+

@@ -1,6 +1,6 @@
 # What the Biscuits said, sorted
 
-Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Nothing's been changed in FlagonQuest yet: these are waiting for the designer to go through.
+Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. They're all in FlagonQuest's ideas backlog, with a proposal each. Nothing's been changed in the game yet.
 
 ## December 25, 2026: four of them make characters
 
@@ -19,8 +19,8 @@ Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checke
 
 ### The host noticed, from looking at what they made
 
-- **Heavy Armor can't be worn by a new character.** It wants Might 7, and 3 in the Stat plus 3 in the Skill is 6. Heirloom offers you a suit of it anyway.
-- **Every shield Style is Level 4,** so a new fighter with a shield can't have one. Figroll said the first half of that himself.
+- **Heavy Armor can't be worn by a new character.** It wants Might 7, and 3 in the Stat plus 3 in the Skill is 6. That turned out to be on purpose: it's the first thing you grow into. Heirloom offers you a suit of it anyway, though.
+- **The only shield Style is Level 4,** so a new fighter with a shield can't have one. Figroll said the first half of that himself.
 - **"Search everything" on the Techniques tab doesn't look inside Features.** Nobody tripped on it.
 - **Tansy's Grenades only go 6 meters** (Body 1), and the plan is for her to stand mid-back. Oatcake doesn't know yet.
 

@@ -67,7 +67,7 @@ async function act(p, line) {
       if (i < 0) i = ls.findIndex(l => l.toLowerCase().includes(q));
       if (i < 0) return `"${arg}" isn't on this page.`;
       p.q = q; p.hit = i; p.at = Math.max(0, i - 1); p.show = true;
-      return `(match ${ls.slice(0, i + 1).filter(l => l.toLowerCase().includes(q)).length} of ${ls.filter(l => l.toLowerCase().includes(q)).length})`;
+      return `${ls.slice(Math.max(0, i - 1), i + 3).join('\n').slice(0, 700)}\n(match ${ls.slice(0, i + 1).filter(l => l.toLowerCase().includes(q)).length} of ${ls.filter(l => l.toLowerCase().includes(q)).length})`;
     }
     case 'go': {
       const t = arg.toLowerCase();
