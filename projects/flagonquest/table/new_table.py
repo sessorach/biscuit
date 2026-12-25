@@ -11,6 +11,7 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 ap.add_argument('out'); ap.add_argument('encounter'); ap.add_argument('repo'); ap.add_argument('seats', nargs='+')
 ap.add_argument('--calls', type=int, default=60); ap.add_argument('--gm-calls', type=int, default=90)
 ap.add_argument('--after', help='an earlier table: Health, cards and what they used up carry over, for a second fight the same day')
+ap.add_argument('--adventure', help='a page from adventures/, for a night with more than a fight in it. The encounter is then only used if it says so')
 a = ap.parse_args()
 HERE = os.path.dirname(os.path.abspath(__file__)); e = json.load(open(a.encounter))
 if os.path.exists(f'{a.out}/state.json'): raise SystemExit(f"There's already a table at {a.out}.")
@@ -28,6 +29,24 @@ def deck():
     d = [[v, s] for v in range(1, 14) for s in 'SHDC']; random.shuffle(d); return d
 
 
+def foe(f):
+    return {'side': 'foe', 'owner': 'GM', 'mark': f['mark'], 'pos': f['pos'], 'max': f['health'], 'health': f['health'], 'speed': f['speed'], 'reflex': 3, 'aimed': f.get('aimed'), 'omniguard': f.get('omniguard'),
+                 'resist': {k: f['physical' if k == 'physical' else 'other'] for k in ('physical', 'fire', 'frost', 'brilliant', 'shadow')} | f.get('resist', {}),
+                 **{k: f[k] for k in ('parry', 'dodge', 'vital', 'mental', 'vigilant')}, 'defend': f.get('defend') or ('parry' if f['parry'] >= f['dodge'] else 'dodge'), 'ap': 4, 'fx': {}, 'used': [], 'down': False}
+
+
+def page(n, f):
+    return (f"{n}: Parry {f['parry']}, Dodge {f['dodge']}, Vital {f['vital']}, Mental {f['mental']}, Vigilant {f['vigilant']}. "
+            f"Resist {f['physical']} Physical, {f['other']} everything else. Health {f['health']}. Speed {f['speed']}.\n{f['sheet']}\n")
+
+
+if a.adventure:
+    shutil.copy(a.adventure, f'{a.out}/adventure.md'); os.makedirs(f'{a.out}/fights')
+    for name in re.findall(r'`fight (\w+)`', open(a.adventure).read()):
+        x = json.load(open(f'{HERE}/encounters/{name}.json'))
+        json.dump({**x, 'people': {n: foe(f) for n, f in x['foes'].items()}, 'sheets': {n: page(n, f) for n, f in x['foes'].items()}}, open(f'{a.out}/fights/{name}.json', 'w'))
+    e = {'name': 'An adventure', 'map': None, 'foes': {}, 'read_aloud': 'Good evening, everybody. Sheets out.'}
+
 people, log = {}, [{'who': 'GM', 'text': e['read_aloud'], 'only': None, 'ping': None, 'at': ''}]
 for seat in a.seats:
     who, names = seat.split('=')
@@ -38,20 +57,18 @@ for seat in a.seats:
         d = deck(); extra = 2 if re.search('^Forethought$', t, re.M) and n not in old else 0
         hand = [d.pop() for _ in range(num('Cards Per Day') + extra)]
         if extra: log.append({'who': 'the table', 'text': f'{n} drew two extra cards this morning for Forethought, and has to discard two before the fight.', 'only': [who], 'ping': None, 'at': ''})
-        c = {'side': 'pc', 'owner': who, 'mark': n[0], 'pos': e['party_at'][n], 'max': top, 'shallow': top[0], 'deep': top[1], 'hand': hand, 'deck': d, 'discard': [],
-             'speed': num('Speed'), 'reflex': num('Reflex'), 'resist': {k: num(f'{k.title()} Resist') for k in ('physical', 'fire', 'frost', 'brilliant', 'shadow')},
+        c = {'side': 'pc', 'owner': who, 'mark': n[0], 'pos': e.get('party_at', {}).get(n, [0, 0]), 'max': top, 'shallow': top[0], 'deep': top[1], 'hand': hand, 'deck': d, 'discard': [],
+             'speed': num('Speed'), 'cards': num('Cards Per Day'), 'body': num('Resting Health'), 'reflex': num('Reflex'), 'resist': {k: num(f'{k.title()} Resist') for k in ('physical', 'fire', 'frost', 'brilliant', 'shadow')},
              **{k: num(f'{k.title()} Defense') for k in ('parry', 'dodge', 'vital', 'mental', 'vigilant')}}
         if n in old:
             c.update({k: old[n][k] for k in ('shallow', 'deep', 'hand', 'deck', 'discard')})
             log.append({'who': 'the table', 'text': f"{n} has already been in a fight today. Health and cards are as they were. Techniques are back. Gone for good: {', '.join(u for u in old[n]['used'] if u.lower() in ITEMS) or 'nothing'}.", 'only': None, 'ping': None, 'at': ''})
         c['defend'] = 'parry' if c['parry'] >= c['dodge'] else 'dodge'; people[n] = c
+
 for n, f in e['foes'].items():
-    people[n] = {'side': 'foe', 'owner': 'GM', 'mark': f['mark'], 'pos': f['pos'], 'max': f['health'], 'health': f['health'], 'speed': f['speed'], 'reflex': 3, 'aimed': f.get('aimed'), 'omniguard': f.get('omniguard'),
-                 'resist': {k: f['physical' if k == 'physical' else 'other'] for k in ('physical', 'fire', 'frost', 'brilliant', 'shadow')} | f.get('resist', {}),
-                 **{k: f[k] for k in ('parry', 'dodge', 'vital', 'mental', 'vigilant')}, 'defend': f.get('defend') or ('parry' if f['parry'] >= f['dodge'] else 'dodge')}
-    open(f'{a.out}/sheets/{n}.md', 'w').write(f"{n}: Parry {f['parry']}, Dodge {f['dodge']}, Vital {f['vital']}, Mental {f['mental']}, Vigilant {f['vigilant']}. Resist {f['physical']} Physical, {f['other']} everything else. Health {f['health']}. Speed {f['speed']}.\n{f['sheet']}\n")
+    people[n] = foe(f); open(f'{a.out}/sheets/{n}.md', 'w').write(page(n, f))
 for c in people.values(): c.update(ap=4, fx={}, used=[], down=False)
 who = ['GM'] + [s.split('=')[0] for s in a.seats]
-json.dump({'map': e['map'], 'creatures': people, 'gm': {'deck': deck(), 'discard': []}, 'order': [], 'turn': 0, 'round': 0, 'over': False, 'flip': None, 'log': log,
+json.dump({'map': e['map'], 'creatures': people, 'gm': {'deck': deck(), 'discard': []}, 'order': [], 'turn': 0, 'round': 0, 'over': False, 'adventure': bool(a.adventure), 'track': {}, 'items': sorted(ITEMS), 'flip': None, 'log': log,
            'heard': {w: 0 for w in who}, 'calls': {w: 0 for w in who}, 'limit': {w: a.gm_calls if w == 'GM' else a.calls for w in who}}, open(f'{a.out}/state.json', 'w'))
 print(f"{e['name']}: {', '.join(people)} at {a.out}")

@@ -87,12 +87,11 @@ You start the game with an heirloom weapon or suit of armor of a type of your ch
 Wanderer
 General
 You start the game with 2 bottles of Level 1 Alcohol and 8 Gold.
-Battle Maneuver
+Battle Maneuver (Calculated, Half Guard, Distracting, Lodestone)
 Encounter
 Lv 2
 Martial
 Buildable
-Expended
 Action: 2 AP
 Make a weapon attack.
 Calculated — You have Good Luck on the attack.

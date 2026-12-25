@@ -12,7 +12,8 @@ http.createServer((q, s) => fs.readFile(path.join(SITE, q.url.split('?')[0]), (e
       document.querySelectorAll('button, select, header, input').forEach(e => e.remove());
       return { name: d.charName, text: document.querySelector('.app-root').innerText };
     });
-    fs.writeFileSync(path.join(OUT, name.replace(/^Sir /, '').split(' ')[0] + '.md'), text.replace(/^[❤️🤍⠿ ]+$/gmu, '').replace(/\n\s*\n+/g, '\n')
+    fs.writeFileSync(path.join(OUT, name.replace(/^Sir /, '').split(' ')[0] + '.md'), text.replace(/^[❤️🤍⠿ ]+$/gmu, '').replace(/\n\s*\n+/g, '\n').replace(/^Expended\n/gm, '')
+      .replace(/^Battle Maneuver\n((?:.*\n)*?Make a weapon attack\.\n)((?:.+ — .+\n?)+)/gm, (m, a, b) => `Battle Maneuver (${[...b.matchAll(/^(.+?)(?: ×\d+)? — /gm)].map(x => x[1]).join(', ')})\n${a}${b}`)
       .replace(/^([◆♠♣♥])\n(.+)\n(\d+)\n(\d+)$/gmu, '$1 $2: $3 points, Total $4').replace(/^(.+)\n(= .+)\n(\d+)$/gm, '$1: $3   ($2)').replace(/^(Agility|Body|Cunning|Mind|Essence)\n(\d+)$/gm, '$1: $2').replace(/^FlagonQuest\n.*\nRulebook\nGlossary\n/, '').replace(/FlagonQuest is a project[\s\S]*/, '').trim() + '\n');
     console.log(name);
   }

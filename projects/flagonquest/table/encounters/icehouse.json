@@ -1,0 +1,25 @@
+{
+  "name": "The ice house", "level": 1, "slots": 3,
+  "read_aloud": "The card table goes over. Hob sighs and picks up his stick. \"I had a flush,\" says Weasel.",
+  "map": {"name": "The warm room", "key": "One square is 1 m. # wall. ~ the stove, the upturned table and the bed (nobody can stand there; Light Cover)",
+    "rows": [
+      "################",
+      "#..........~~..#",
+      "#......~.......#",
+      "#......~.......#",
+      "#..............#",
+      "#..............#",
+      "#.........~....#",
+      "################"]},
+  "party_at": {"Aldric": [3, 4], "Bramble": [1, 4], "Tansy": [2, 3], "Wren": [1, 2]},
+  "foes": {
+    "Hob": {"mark": "H", "pos": [8, 4], "parry": 12, "dodge": 10, "vital": 13, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 9, "speed": 3,
+      "sheet": "A big man with a kind face. Goes for whoever's nearest, and says sorry.\nAttack (2 AP): a long stick, +5 vs Parry or Dodge, Close. If it hits, it deals 8 Physical damage and the target is Crippled twice."},
+    "Weasel": {"mark": "Z", "pos": [9, 2], "parry": 13, "dodge": 12, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 4,
+      "sheet": "Goes for whoever looks softest.\nAttack (2 AP): a knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice."},
+    "Annie": {"mark": "N", "pos": [9, 5], "parry": 13, "dodge": 12, "vital": 10, "mental": 8, "vigilant": 10, "physical": 4, "other": 3, "health": 3, "speed": 4,
+      "sheet": "Little Ann. Weasel's cousin, and the one who wants to go home. Goes where he goes.\nAttack (2 AP): a knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice."},
+    "Quince": {"mark": "Q", "pos": [12, 4], "parry": 8, "dodge": 12, "vital": 8, "mental": 13, "vigilant": 12, "physical": 3, "other": 3, "health": 7, "speed": 3, "aimed": true, "defend": "dodge",
+      "sheet": "Stays at the back and says unkind things that stick. Can't Parry. Gives up if she's hurt and losing.\nAttack (2 AP): a cold word, a Spell, +8 vs Mental, range 4. Takes aim, so it always has Good Luck. If it hits, it deals 4 Shadow damage, and the target is Vulnerable four times and Frightened of her four times."}
+  }
+}

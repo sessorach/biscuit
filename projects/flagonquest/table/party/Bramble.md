@@ -92,7 +92,6 @@ Heroic Inspiration
 Updated
 Encounter
 Lv 3
-Expended
 Action: 2 AP
 Target: Any number of allies who can see or hear you
 Choose one of the following, 3 [half your Performance Skill Total] times: a target is Protected twice (plus once per extra time targeted); remove a stack of Taunted or Frightened from a target; a target may adjust their position in turn order by 1.
@@ -101,7 +100,6 @@ Updated
 Encounter
 Lv 1
 Theurgy Spell
-Expended
 Action: 1 AP
 Target: A creature within 6 [Theurgy Skill Total] meters
 Make a Theurgy spell attack against the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs] times.

@@ -99,7 +99,6 @@ Reformulate
 Updated
 Encounter
 Lv 1
-Expended
 Action: 1 AP
 Choose a consumable item made with Mixology that you're holding. Until the end of the encounter, it becomes another item made with Mixology of the same Level or lower, which you know how to make. If it hasn't been used by then, it turns back.
 Artisanal Training

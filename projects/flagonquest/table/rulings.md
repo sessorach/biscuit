@@ -8,7 +8,7 @@ Close means any of the eight spaces around you. Distances count a diagonal step 
 
 ### Grenades
 
-Throwing one is an attack, so it takes 2 AP, and it hits one target unless it says otherwise. It uses Acrobatics against Dodge. Add any damage your Techniques give your Grenades. Taking one out takes AP like any other item.
+Throwing one is an attack, so it takes 2 AP, and it hits one target unless it says otherwise. It uses Acrobatics, against Dodge only. Add any damage your Techniques give your Grenades. Taking one out takes AP like any other item.
 
 ### Things in your hands
 
@@ -33,6 +33,22 @@ If your sheet says "known 2x", you can use it twice in a fight.
 ### Bigger creatures' areas
 
 When an attack hits several people, flip once for each of them.
+
+### Supporting in a fight
+
+You can Support a friend's attack or check in a fight, once a turn each, and it doesn't cost AP. Say so before they flip, and flip something sensible against 11. It has to be something you could really be doing from where you are.
+
+### Pushes
+
+You can always Push less far than the number, or not at all. A Push goes away from you.
+
+### Getting up
+
+Getting up after being healed is free, and you're still holding what you had.
+
+### Medicinal Supplies and raw materials
+
+Supplies only pay for Techniques that say they take them. Turning raw materials into something takes an hour, so not in a ten-minute break.
 
 ### Between fights
 

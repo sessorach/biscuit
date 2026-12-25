@@ -92,25 +92,22 @@ Feint
 Encounter
 Lv 1
 Martial
-Expended
 Action: 1 AP
 Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
-Battle Maneuver
+Battle Maneuver (Harrying, Wing Clip)
 Encounter
 Lv 2
 Martial
 Buildable
-Expended
 Action: 2 AP
 Make a weapon attack.
 Harrying ×3 — If the attack hits or is Parried, the target is Harried 4 + [Diamonds] times.
 Wing Clip ×3 — If the attack hits, the target is Crippled 3 + [Clubs] times.
-Battle Maneuver
+Battle Maneuver (Blade of Four Fates, Calculated)
 Encounter
 Lv 2
 Martial
 Buildable
-Expended
 Action: 2 AP
 Make a weapon attack.
 Blade of Four Fates ×3 — Sift 3 cards, adding each of their suits to the suit pool for all attacks made.
