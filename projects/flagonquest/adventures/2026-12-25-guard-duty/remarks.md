@@ -1,0 +1,37 @@
+- **Jaffa**, call 2, round 0: First-timer note: I can see Admonishment and Heroic Inspiration on my sheet but not sure yet when I'd use them outside a fight.
+- **Snap**, call 3, round 0: Forethought was fun but I only learned about the draw-two-discard-two from a table note. No clear way to tell which cards will matter today, so I ditched my lowest clubs.
+- **Oatcake**, call 2, round 0: Card count is 10 and I have mostly spades and hearts, but my two good Skills are both diamonds. Reading the sheet, I had to hunt for that.
+- **GM**, call 8, round 0: Made up: nothing so far. Three of four players flipped Insight 9 and all passed with an Extra Success; the adventure has nothing for an Extra Success on that read, so I invented detail (small thing in pocket, handled gently).
+- **Oatcake**, call 7, round 0: The support rule is nice but the timing is unclear at a live table: Snap flipped before my support could land.
+- **Jaffa**, call 9, round 0: That got a lovely reaction, Cheechak going quiet and then POTTH. A kind question with my actual best skill paid off.
+- **Figroll**, call 10, round 0: The rooster saint who sells Good Luck for 2 Gold is great. I paid because an old D&D player always tips the shrine.
+- **Jaffa**, call 11, round 0: Loved the shrine. Buying a Good Luck for 2 gold felt like a proper little decision, and I knew who he was because of Theurgy.
+- **Oatcake**, call 12, round 0: Choosing what to lose (Health, card, item) after a miss is a good little decision. Easy choice with a 2 in hand.
+- **GM**, call 13, round 0: Looked up: what a miss outside a fight costs is in the adventure page, fine. Snap flipped on the shrine names before I said which Skill; I let it stand.
+- **Snap**, call 13, round 0: The shrine was a great scene: paying real Gold for Good Luck is a trade I could weigh, and the names on the stone gave us a clue for free.
+- **Snap**, call 15, round 0: A failed scout cost a card or Health, or I could spend a card to fix it. That was a real choice and I liked it. My card play landed just as the GM ruled the failure, so the timing was muddled.
+- **GM**, call 20, round 0: Made up: Wren asked to be up a tree at the start of the fight; not on the map or in the book, so I allowed an edge square with Light Cover while she stays.
+- **Figroll**, call 24, round 1: Battle Maneuver is lovely, I feel like a real tank. But the GM had to tell me whether my shield counts as a weapon attack; it says so under Attacks, fine.
+- **GM**, call 38, round 1: Made up: Performance vs Mental (I set 11 and 12, though sheets say Mental 8). Big success plus suits: took the two 4-Health bandits out without damage, counted toward the rout. Work the Crowd felt great but very strong, a passive ending half a fight.
+- **Jaffa**, call 31, round 1: Work the Crowd took two of four enemies out of a fight with one song. Easily the best moment so far. Table shows 1 AP left but GM said 2, so I wasn't sure what I had.
+- **Snap**, call 33, round 1: That hurt. I spent two cards on a Harry and then learned Bruznel cannot be Harried. A visible hint like Omniguard when targeting, or the GM saying it before the card play, would have saved both cards. Also I could not tell whether 12 was a hit because the Defense number is hidden.
+- **Oatcake**, call 29, round 2: Grease on the bridge did more work than any weapon. Best moment so far. The GM ruling it on the fly made me feel clever.
+- **Figroll**, call 29, round 2: A great ending: the yield and the kids sitting down over their pay was the best bit, nobody died.
+- **Oatcake**, call 33, round 2: Reformulate says other items I know how to make, but neither the sheet nor the rules lists what I know. I had to ask.
+- **Snap**, call 41, round 2: The thorn fruit was lovely: a check with a real prize and a small price. Good scene.
+- **Jaffa**, call 39, round 2: Choosing what to lose is nice: I gave the thorns my Firestarter and kept Health and cards. Maybe too easy?
+- **GM**, call 59, round 2: Kloddwamis: the adventure gives successes and Pressure but not how many tries each player gets. I am ruling one flip each to start.
+- **GM**, call 61, round 2: Figroll flipped without naming a Skill; I took it as Presence.
+- **GM**, call 66, round 2: Made up: rope and rock sets off a buried trap (2 AP), soaked bedroll gives Fire Ward 2, and a frost version of Bottled Fire, since I could not find the list of Level 1 grenades.
+- **Oatcake**, call 46, round 2: Ruling rope plus rock as a trap trigger and a soaked bedroll as Fire Ward is exactly what I hoped to do as the tinkerer.
+- **Jaffa**, call 52, round 1: Sang Pepatong out of the fight with my last card. That was the best thing that has happened tonight, like the game wanted me to.
+- **Jaffa**, call 52, round 1: With 0 cards I still have AP next turn; I hope there is something for me to do with nothing in hand.
+- **Jaffa**, call 55, round 2: Supporting costs no AP or cards, so a singer with an empty hand still has something to do every turn. Very glad of that rule.
+- **GM**, call 78, round 2: Made up: climbing a dead oak to see over the mushroom wall, 1 AP, no check. The book gives climbing budgets by Athletics, which I skipped.
+- **Figroll**, call 56, round 2: Seven stacks of Harried and a Good Luck shout: I rolled nine cards on one swing and knocked out the giant scorpion. Genuinely a great moment.
+- **Snap**, call 63, round 2: The last fight was great: shooting over a wall meant climbing a tree for one AP, and stacking Feint, Harrying and Eagle Eyes made my turns a real puzzle. The one odd bit was waiting with no reply about line of sight.
+- **Oatcake**, call 59, round 2: Loved it. Rope, grease and a rock all did real work and the GM said yes to each. Wanted a list of what Tansy can brew, and more diamonds in my hand. Favourite scene: the oaks letting me pick the word.
+- **Snap**, call 66, round 2: Best moment: the song that made Pepatong drop both knives, and then stacking Good Luck to shoot over a mushroom wall. Social scenes worked better than I feared, but Wren with weak Persuasion mostly watched.
+- **Figroll**, call 60, round 2: Loved the ending: the seed, the song making a villain cry, and the oaks saying STAYED.
+- **Jaffa**, call 60, round 2: Best bits: Work the Crowd ending two fights' worth of people, and the rooster names paying off in my last song. Card play at the end felt great, not stressful.
+- **GM**, call 89, round 2: Fun to run. Best bits: the grease on the bridge, the dwarf yielding to a beer, Pepatong crying at the song, STAYED. Slow bits: waiting on players at the start of fights.

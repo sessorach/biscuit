@@ -2,6 +2,27 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 25, 2026: Guard Duty
+
+[The story](../adventures/2026-12-25-guard-duty/STORY.md). A cart of worthless pots, a stolen seed, two fights and a giant scorpion called Bessie. All four would come back, and all four liked it better than a plain fight. Checked against the log and the rules.
+
+**For the designer**
+
+- **Work the Crowd ends fights.** It took three enemies out, the captain included, with two songs. The card says nothing about using it in a fight: no AP cost, no Defense, no limit. The GM made up 2 AP, against Mental, and called it far too strong.
+- **A King makes a Gamble safe.** You Gamble before the flip and swap cards after it, so holding a King means knowing you'll pass. Jaffa sang at Pepatong with 3 Gambles that way. She said it "feels too safe".
+- **Paying for a miss is cheap.** They choose what to lose, so Jaffa gave the thorns her Firestarter and the others gave low cards. Nobody chose Health.
+- **Nothing lists what a brewer can make.** Reformulate says "which you know how to make", and Oatcake had to ask three times.
+- **Omniguard is invisible.** Snap spent two cards Harrying Bruznel before anybody said he can't be Harried.
+
+**The adventure, the GM and the table**
+
+- **Two of the four forgot the Good Luck they'd bought from Merx,** Aldric and Bramble. The page tells the GM to remind them once, and it didn't happen.
+- **Both fights were over in round 2.** The seed only got to 1 of 3 before Bessie went down.
+- **The GM set Mental at 11 and 12 on the bridge when the sheets say 8.** The song would've worked either way.
+- **Bruznel passed his check on the grease (13) and the GM said he fell over anyway.** It's Oatcake's favorite moment. The grease really did stop Sorrel.
+- **Changing the turn order before anybody had acted left the wrong person going first.** Fixed in the table.
+- **Not a bug:** Oatcake thought an 11 had missed a Defense of 11. Bruznel was using Parry, which is 13. The GM had only told her his Dodge.
+
 ## December 25, 2026: School of Chalk
 
 [The story](../adventures/2026-12-25-school-of-chalk/STORY.md). Four doors with a sentence on each, a flood, and a teacher talked down off her desk. All four would come back, and three of them said it beat a fight.

@@ -385,17 +385,17 @@ class Table:
         if self.who != 'GM': raise Oops('The GM starts it.')
         r = {n: (c['reflex'] + (k := self.top(n))[0], random.random(), k) for n, c in self.c.items()}
         for n, v in r.items(): self.deck(n)['discard'].append(v[2])
-        self.s['order'] = sorted(self.c, key=lambda n: r[n][:2], reverse=True); self.s['round'], self.s['turn'] = 1, 0
+        self.s['order'] = sorted(self.c, key=lambda n: r[n][:2], reverse=True); self.s['round'], self.s['turn'], self.s['acted'] = 1, 0, False
         for c in self.c.values(): c['ap'] = 4
         return self.tell('Reflex: ' + ', '.join(f'{n} {r[n][0]}' for n in self.s['order']) + f'. {self.now()} goes first.')
     def do_order(self, a):
         n, r = self.find(a); m = re.match(r'(up|down)\s+(\d+)', r, re.I); o = self.s['order']; cur = self.now(); i = o.index(n)
-        j = max(0, min(len(o) - 1, i + (-1 if m[1].lower() == 'up' else 1) * int(m[2]))); o.insert(j, o.pop(i)); self.s['turn'] = o.index(cur)
-        return self.tell(f"{n} is now {j + 1} of {len(o)} in turn order")
+        j = max(0, min(len(o) - 1, i + (-1 if m[1].lower() == 'up' else 1) * int(m[2]))); o.insert(j, o.pop(i)); self.s['turn'] = o.index(cur) if self.s.get('acted', True) else 0  # before anybody's finished a turn, whoever's on top starts
+        return self.tell(f"{n} is now {j + 1} of {len(o)} in turn order" + ('' if self.s.get('acted', True) else f'. {self.now()} goes first.'))
     def do_end(self, a):
         n, _ = self.find(a, own=True)
         if n != self.now(): raise Oops(f"It's {self.now()}'s turn.")
-        c = self.c[n]; t = []
+        self.s['acted'] = True; c = self.c[n]; t = []
         for e in list(c['fx']):
             if e not in c['fx'] or e == 'grappled': continue  # Bleeding can use up the last of your Protected
             v = c['fx'][e]
