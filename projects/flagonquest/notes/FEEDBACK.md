@@ -11,7 +11,7 @@ Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checke
 - **The ending was won too early.** Two A grades and the letters added up to all 4 successes she needed. It's 5 now, and the letters count for 1.
 - **What does an Extra Success do on an ordinary check?** Oatcake, Jaffa and Figroll all asked. The rulebook says when you'd want one, not what a GM should do with it.
 - **What's a crowd?** Bramble's Work the Crowd worked on a girl and a lion. The card doesn't say how many it takes.
-- **Forethought:** Wren draws two and discards two "before the fight". Nobody knew what happens on a day with no fight.
+- **Forethought was our mistake.** The table told Wren to discard two cards "before the fight", and there wasn't one. The game says to do it straight after the night's rest, and now the table does too.
 - **11 for nearly everything.** Snap, the optimizer, said her best Skills never felt at risk.
 - **Fight Techniques had nothing to do,** and neither did Grenades or healing. Two of them mentioned it and neither minded.
 - **The GM opened with a leg of travel that isn't in the adventure,** and called it thin: failing cost nothing.

@@ -56,7 +56,7 @@ for seat in a.seats:
         top = [int(x) for x in re.findall(r'^(?:Shallow|Deep) Health\n\d+/(\d+)', t, re.M)]
         d = deck(); extra = 2 if re.search('^Forethought$', t, re.M) and n not in old else 0
         hand = [d.pop() for _ in range(num('Cards Per Day') + extra)]
-        if extra: log.append({'who': 'the table', 'text': f'{n} drew two extra cards this morning for Forethought, and has to discard two before the fight.', 'only': [who], 'ping': None, 'at': ''})
+        if extra: log.append({'who': 'the table', 'text': f'{n} drew two extra cards this morning for Forethought, so {who} should discard any two now.', 'only': [who], 'ping': None, 'at': ''})
         c = {'side': 'pc', 'owner': who, 'mark': n[0], 'pos': e.get('party_at', {}).get(n, [0, 0]), 'max': top, 'shallow': top[0], 'deep': top[1], 'hand': hand, 'deck': d, 'discard': [],
              'speed': num('Speed'), 'cards': num('Cards Per Day'), 'body': num('Resting Health'), 'reflex': num('Reflex'), 'resist': {k: num(f'{k.title()} Resist') for k in ('physical', 'fire', 'frost', 'brilliant', 'shadow')},
              **{k: num(f'{k.title()} Defense') for k in ('parry', 'dodge', 'vital', 'mental', 'vigilant')}}
