@@ -102,6 +102,37 @@ What he loses is every old screen and button press, which is most of the bulk an
 
 Keep his screens short as well. Anything you print once gets paid for on every call after it.
 
+### Days and bedtime
+
+A real person does a few hours, goes to bed, and comes back tomorrow half remembering what they were up to. Biscuit does the same, whether it's a game or anything else you've got him using like a person would. It keeps his notes short, and it tests whether the important parts of a project stick.
+
+**1. Get the daily allotment.** How long would somebody spend on this in a day? Ask the user if you don't know, with a suggestion. Some starting points:
+
+| What it is | A day |
+|---|---|
+| A long game, played over a week | 3 hours |
+| A phone game, or something you check on | 10 to 20 minutes, maybe twice |
+| A tool for work | the length of the task, once or twice |
+| A website or a form | one visit, so no bedtime |
+
+The first one is what the user picked for GamerQuest. The others are guesses, so check them.
+
+**2. Work out when bedtime is.** If your tool keeps a clock, have it tell him when it's late. If it doesn't, run one sitting, estimate how long a person would've taken over it, and divide by his calls. A 3 hour day at 2 minutes a call is about 90 calls. Tell the user your estimate, and correct it as you go. Check that the clock counts everything, too: reading, menus and puzzles all take a person time.
+
+**3. At bedtime he sums up.** Under 150 words, replacing his whole notebook: the gist of how it works, roughly what he was doing, and the one or two things that stuck. No prices, numbers or long lists of names. Either he writes it before he stops, or you cut his notebook down to that yourself. Keep the full one where he can't see it.
+
+**4. Running out of calls isn't bedtime.** If a chat ends partway through a day, he keeps his proper notes and carries on.
+
+**5. Compare the two afterwards.** This is the useful part.
+
+- **What did he keep?** Those are the highlights. If they aren't the ones the project's built around, that's a finding.
+- **What did he drop that he needed?** See how long he took to pick it up again, and whether the screen helped him or he had to work it out.
+- **What did he remember wrong?** Something in the project probably gave him that idea.
+
+The shared page is separate. An experienced Biscuit still has it after he sleeps, because he knows how that kind of thing works. One who's never seen the project doesn't get it at all.
+
+GamerQuest's tool does this with `EVENING=3` and `bed <summary>`.
+
 ## 4. Eight of him
 
 Give them names so you can tell them apart. Ours are Hobnob, Shortbread, Ginger, Bourbon, Custard, Garibaldi, Jammie and Digestive.
