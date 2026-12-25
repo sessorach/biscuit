@@ -32,7 +32,7 @@ draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then
 defend <name> <parry or dodge>   what they'll use when attacked, till you change it
 board   what's written up, if there's a blackboard | chalk <name>: <the whole new sentence>   adds marks to it. You can't rub anything out
 order <name> <up or down> <N> | end <name>   end finishes their turn: effects tick down and AP refills to 4"""
-GM_HELP = """start   everybody flips Reflex and round 1 begins
+GM_HELP = """start   everybody flips Reflex and round 1 begins. "start warned" gives the party Good Luck on it
 finish <how it ended>   the fight's over, or the night is if there wasn't one
 In an adventure: page <heading> (your notes; "page" lists them) | scene <what they see> | track <name> <+1 or a number>, like "track Pressure +1"
 fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
@@ -383,8 +383,10 @@ class Table:
 
     def do_start(self, a):
         if self.who != 'GM': raise Oops('The GM starts it.')
-        r = {n: (c['reflex'] + (k := self.top(n))[0], random.random(), k) for n, c in self.c.items()}
-        for n, v in r.items(): self.deck(n)['discard'].append(v[2])
+        r = {}
+        for n, c in self.c.items():  # "start warned": the party saw it coming, so Good Luck on Reflex
+            k = [self.top(n) for _ in range(2 if a.strip().lower() == 'warned' and c['side'] == 'pc' else 1)]
+            self.deck(n)['discard'] += k; r[n] = (c['reflex'] + max(k)[0], random.random())
         self.s['order'] = sorted(self.c, key=lambda n: r[n][:2], reverse=True); self.s['round'], self.s['turn'], self.s['acted'] = 1, 0, False
         for c in self.c.values(): c['ap'] = 4
         return self.tell('Reflex: ' + ', '.join(f'{n} {r[n][0]}' for n in self.s['order']) + f'. {self.now()} goes first.')

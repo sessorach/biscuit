@@ -1,0 +1,144 @@
+{
+ "name": "Behind the tents",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "\"Ladies and gentlemen,\" say the performers, all together, in somebody else's voice. \"This area is not open to the public.\" They're still smiling. Two poodles in ruffs aren't.",
+ "map": {
+  "name": "Behind the tents",
+  "key": "One square is 1 m. # tents and wagons. ~ crates, barrels and a parked cannon (nobody can stand there, Light Cover). E the post with the bell rope on it. R the squares you can ring it from",
+  "rows": [
+   "####################",
+   "#......~.....~.....#",
+   "#..................#",
+   "#...~......~......R#",
+   "#........~........E#",
+   "#...~......~......R#",
+   "#..................#",
+   "#......~.....~.....#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   4
+  ],
+  "Bramble": [
+   2,
+   5
+  ],
+  "Tansy": [
+   3,
+   3
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Colossus": {
+   "mark": "C",
+   "pos": [
+    12,
+    4
+   ],
+   "parry": 12,
+   "dodge": 10,
+   "vital": 13,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 9,
+   "speed": 3,
+   "sheet": "The strongman, in a leopard skin. Goes for whoever's nearest. His real name's Gus.\nAttack (2 AP): a barbell, +5 vs Parry or Dodge, Close. If it hits, it deals 8 Physical damage and the target is Crippled twice.\nAsleep on their feet. Their real name, said twice, wakes them (page 8)."
+  },
+  "Zara": {
+   "mark": "Z",
+   "pos": [
+    14,
+    2
+   ],
+   "parry": 8,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 8,
+   "speed": 6,
+   "defend": "dodge",
+   "sheet": "The Mistress of Knives. Keeps her distance, and goes for whoever she can see best. Can't Parry. Her real name's Marigold.\nAttack (2 AP): throwing knives, +7 vs Parry or Dodge, range 5. If it hits, it deals 5 Physical damage, and the target is Slowed twice and Crippled twice.\nAsleep on their feet. Their real name, said twice, wakes them (page 8)."
+  },
+  "Hoop": {
+   "mark": "H",
+   "pos": [
+    7,
+    2
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 4,
+   "sheet": "One of the tumblers. Runs for the bell rope, and fights whoever gets in the way. Her real name's Nell.\nAttack (2 AP): a juggling club, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nAsleep on their feet. Their real name, said twice, wakes them (page 8)."
+  },
+  "Hopla": {
+   "mark": "O",
+   "pos": [
+    7,
+    6
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 4,
+   "sheet": "The other tumbler. Runs for the bell rope too. His real name's Ned.\nAttack (2 AP): a juggling club, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nAsleep on their feet. Their real name, said twice, wakes them (page 8)."
+  },
+  "Duchess": {
+   "mark": "D",
+   "pos": [
+    13,
+    5
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 6,
+   "sheet": "A very large poodle in a ruff. Awake, and just loyal. Goes for whoever's hurt.\nAttack (2 AP), once a turn: a bite, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and she's grappling the target (rules Grapple).\nStops for a sausage: Survival or Rapport 11, 2 AP."
+  },
+  "Biscotti": {
+   "mark": "Q",
+   "pos": [
+    13,
+    3
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 6,
+   "sheet": "The other poodle. Does what Duchess does.\nAttack (2 AP), once a turn: a bite, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and he's grappling the target (rules Grapple).\nStops for a sausage: Survival or Rapport 11, 2 AP."
+  }
+ }
+}

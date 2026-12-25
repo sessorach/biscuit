@@ -1,0 +1,94 @@
+{
+ "name": "The big top",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "The drums roll. \"Whenever you're ready, my dear,\" says the hole in the ground.",
+ "map": {
+  "name": "The big top",
+  "key": "One square is 1 m. # the front rows, full of people. X the pit. E the winch. W the squares next to the winch. ~ painted tubs (nobody can stand there, Light Cover)",
+  "rows": [
+   "####################",
+   "#..................#",
+   "#...~..........~...#",
+   "#........XXX...WWW.#",
+   "#........XXX...WEW.#",
+   "#........XXX...WWW.#",
+   "#...~..........~...#",
+   "#..................#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   4
+  ],
+  "Bramble": [
+   2,
+   5
+  ],
+  "Tansy": [
+   3,
+   3
+  ],
+  "Wren": [
+   2,
+   1
+  ]
+ },
+ "foes": {
+  "Odile": {
+   "mark": "O",
+   "pos": [
+    15,
+    4
+   ],
+   "parry": 8,
+   "dodge": 12,
+   "vital": 8,
+   "mental": 13,
+   "vigilant": 12,
+   "physical": 3,
+   "other": 3,
+   "health": 25,
+   "speed": 3,
+   "defend": "dodge",
+   "sheet": "The director, in a top hat. Stays by the winch. Goes for whoever's got the mirror, and if nobody has, whoever looks softest. Can't Parry. Worth two of anybody else.\nAttack (2 AP): a look, a Mental Spell, +8 vs Mental, range 4. If it hits, it deals 4 Shadow damage, and the target is Vulnerable twice and Frightened of her twice.\nShe can move, but she hates leaving the winch. Three successes talk her down (page 9)."
+  },
+  "Inferna": {
+   "mark": "I",
+   "pos": [
+    12,
+    2
+   ],
+   "parry": 8,
+   "dodge": 10,
+   "vital": 8,
+   "mental": 12,
+   "vigilant": 10,
+   "physical": 3,
+   "other": 3,
+   "health": 7,
+   "speed": 4,
+   "defend": "dodge",
+   "sheet": "The fire-eater. Goes for whoever's nearest. Can't Parry. Her real name's Roz.\nAttack (2 AP): a mouthful of fire, a Spell, +5 vs Dodge only, range 4. If it hits, it deals 6 Fire damage.\nAsleep on their feet. Their real name, said twice, wakes them (page 9)."
+  },
+  "LongTom": {
+   "mark": "L",
+   "pos": [
+    12,
+    6
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 6,
+   "speed": 4,
+   "sheet": "Three meters tall, on stilts, with a very long pole. Gets between them and the winch. His real name's Tobias.\nAttack (2 AP): the pole, +5 vs Parry or Dodge, reaches 2 meters. If it hits, it deals 8 Physical damage and the target is Slowed twice.\nIf he's Pushed, he falls over: he's Prone till he spends 1 AP getting up.\nAsleep on their feet. Their real name, said twice, wakes them (page 9)."
+  }
+ }
+}

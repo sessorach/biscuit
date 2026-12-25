@@ -69,3 +69,7 @@ Supplies only pay for Techniques that say they take them. Turning raw materials 
 ### Between fights
 
 If you get ten quiet minutes, everything that's once an encounter comes back and all your effects wear off. Health and cards don't come back by themselves. You can use healing Techniques and items as much as your cards and supplies allow.
+
+### Performing in a fight
+
+A song, a speech or a show meant to change an enemy's mood is 2 AP, and one Performance check against the Mental Defense of each enemy who can hear it. Any that it beats lose 2 AP on their next turn. One of them stops fighting for good for every 2 Extra Successes, starting with whoever had the least reason to be there. It doesn't work on anybody who's asleep, enchanted or mindless, or who's been hurt since their last turn.
