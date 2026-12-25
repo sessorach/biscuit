@@ -5,6 +5,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | | What | What came of it |
 |---|---|---|
 | **December 25, 2026** | Four of him, new to it, each picked a kind of player and made a character for the same party | Four characters, one of them against the rules without knowing it. Nine fixes to the character builder |
+| **December 25, 2026** | Their [first fight](fights/2026-12-25-cellar/FIGHT.md), with a Biscuit as the GM | They won in three rounds, with all their Luck right, and there's a list of things to look at |
 
 ## Read these first
 
@@ -15,6 +16,8 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 Their characters are in [games/](games), one folder each: the report, the remarks, the log of every screen, and `browser.json`, which has the character in it. [chats/](chats) has every conversation. The names this time are Jaffa, Oatcake, Figroll and Snap.
 
 ## How it was run
+
+Fights are played at [the table](table), which has its own page. The first one took 28 or 29 calls each and 6.9 million tokens for all three, in about seven minutes. This is how they made characters:
 
 [build-a-party.md](prompts/build-a-party.md) is what they were told. [play-tool/](play-tool) is what they played through: a real browser page each, printed as text with a number on everything you can press.
 

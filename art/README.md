@@ -32,6 +32,9 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 | 2026-12-25 | [The Free Drinks Clause](2026-12-25-flagonquest-the-free-drinks-clause.md) | Jaffa, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Four-Point Turn](2026-12-25-flagonquest-the-four-point-turn.md) | Snap, one of four, FlagonQuest, making characters |
 | 2026-12-25 | [The Cellar Plan](2026-12-25-flagonquest-the-cellar-plan.md) | Oatcake, one of four, FlagonQuest, making characters |
+| 2026-12-25 | [The Bottle Girl Gets Up (Again)](2026-12-25-flagonquest-the-bottle-girl-gets-up.md) | Snap, FlagonQuest, the cellar fight |
+| 2026-12-25 | [One for the Bottle Girl](2026-12-25-flagonquest-one-for-the-bottle-girl.md) | Figroll, FlagonQuest, the cellar fight |
+| 2026-12-25 | [One Each](2026-12-25-flagonquest-one-each.md) | The GM, FlagonQuest, the cellar fight |
 | 2026-12-25 | [Sir Aldric Vane, Now in Sensible Leather](2026-12-25-flagonquest-now-in-sensible-leather.md) | Figroll, one of four, FlagonQuest, fixing his character |
 | 2026-12-24 | [Turnip Comes Home](2026-12-24-gamerquest-turnip-comes-home.md) | Ginger, one of the eight, GamerQuest, fifth sitting, the pet house, level 76 |
 | 2026-12-24 | [Trial by Fire (No Fire Spells Were Harmed)](2026-12-24-gamerquest-trial-by-fire-no-fire-spells-were-harmed.md) | Garibaldi, one of the eight, GamerQuest, fifth sitting, the Ashen Bastion, level 92 |

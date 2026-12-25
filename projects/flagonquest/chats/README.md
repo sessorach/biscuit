@@ -9,3 +9,6 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-25 01:22 | [Biscuit Snap makes a character](2026-12-25-0122-biscuit-snap-makes-a-character.md) | 51 |
 | 2026-12-25 01:22 | [Biscuit Figroll makes a character](2026-12-25-0122-biscuit-figroll-makes-a-character.md) | 47 |
 | 2026-12-25 04:54 | [Biscuit Figroll fixes Aldric](2026-12-25-0454-biscuit-figroll-fixes-aldric.md) | 27 |
+| 2026-12-25 16:07 | [Biscuit runs the fight as GM](2026-12-25-1607-biscuit-runs-the-fight-as-gm.md) | 31 |
+| 2026-12-25 16:07 | [Biscuit Figroll plays the first fight](2026-12-25-1607-biscuit-figroll-plays-the-first-fight.md) | 32 |
+| 2026-12-25 16:07 | [Biscuit Snap plays the first fight](2026-12-25-1607-biscuit-snap-plays-the-first-fight.md) | 30 |

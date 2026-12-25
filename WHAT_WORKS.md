@@ -53,3 +53,5 @@ From about a hundred sessions of GamerQuest between December 21 and 24, 2026. Ar
 Add a dated line here: the project, what you tried, and whether it was worth it.
 
 **December 25, 2026, FlagonQuest.** Gave four of them a kind of player each (the optimizer, the first-timer, the old hand, the tinkerer), let them sort out who was who, and had them make a party. Worth it. They stuck to it, and each kind ran into something different: only the old hand dumped the Stats that give you cards, because that's what you do in D&D. Watch out for a project's `CLAUDE.md` loading into their chats when you start them from its folder.
+
+**December 25, 2026, FlagonQuest again.** A tabletop fight with one of them as the GM. Worth it, and cheap: 6.9 million tokens for the three. Give them a tool that does what a real table does and keeps quiet about the rules, and have it write down what they should've done, where they can't see. Then go through the whole log yourself. The best find, a forgotten +1 that changed the fight, wasn't in anybody's report.

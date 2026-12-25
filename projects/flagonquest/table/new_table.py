@@ -15,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); e = json.load(open(a.encounte
 if os.path.exists(f'{a.out}/state.json'): raise SystemExit(f"There's already a table at {a.out}.")
 os.makedirs(f'{a.out}/sheets', exist_ok=True); os.makedirs(f'{a.out}/rules', exist_ok=True)
 for f in ('rulebook', 'glossary'): shutil.copy(f'{a.repo}/scripts/{f}.md', f'{a.out}/rules/')
+for f in ('techniques', 'items'): shutil.copy(f'{a.repo}/data/{f}.json', f'{a.out}/rules/')
 
 
 def deck():

@@ -1,0 +1,27 @@
+# The table
+
+Everything it takes to play a FlagonQuest fight with several Biscuits: decks, hands, a map, turn order, chips for effects, and a log everybody shares. It's one command and one file on disk, so there's nothing to keep running, and a fight survives a restart.
+
+```bash
+node table/sheets.cjs <site copy> table/party games/*/browser.json     # print the character sheets
+python3 table/new_table.py <folder> table/encounters/cellar.json <flagonquest repo> Figroll=Aldric,Bramble Snap=Wren,Tansy
+python3 table/table.py <folder> Snap "move Wren 6,3" "flip Wren 7 vs Hodge dodge suit spades ap 2" "hit: damage Hodge 5+es physical" "end Wren" wait
+python3 table/audit.py <folder>                                        # afterwards
+python3 table/test_table.py <flagonquest repo>                         # after changing table.py
+```
+
+| | |
+|---|---|
+| [table.py](table.py) | The table. `help` lists what it can do |
+| [new_table.py](new_table.py) | Deals the party in, puts the enemies on the map, copies the rules over |
+| [sheets.cjs](sheets.cjs) | The site's own Character Sheet as text. A copy of the site comes from `play-tool/copy_site.sh` |
+| [encounters/](encounters) | One file a fight: the opening, the map, and a page on each enemy |
+| [party/](party) | Printed sheets. Print them again when a character changes |
+| [audit.py](audit.py) | What Luck each attack should've had, next to what they claimed |
+| [test_table.py](test_table.py) | A bot plays whole fights to see that nothing breaks |
+
+**It does what a real table does, and no more.** It shuffles, adds up, takes off Resist, makes a defender Harried, ticks effects down and counts AP. It never says "you forgot your Good Luck" or "that's out of range", because whether they notice is what we're finding out. `audit.jsonl` keeps the answers for the host.
+
+**To make a new fight,** copy `cellar.json`. The enemies' numbers come from the game's monster manual (`design/enemy_sim/MONSTER_MANUAL.md`), with what they do written out as sentences. Four Slots is an ordinary fight for four characters.
+
+**To run one,** start one GM and one Biscuit for every two characters, all at once, with [fight-gm.md](../prompts/fight-gm.md) and [fight-player.md](../prompts/fight-player.md). Start them as `Explore` agents, which keeps the game's `CLAUDE.md` out of their heads. Read the whole log afterwards as well as the audit. The audit only knows about Luck.

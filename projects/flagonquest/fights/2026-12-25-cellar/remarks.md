@@ -1,0 +1,26 @@
+- **GM**, call 3, round 0: Setup took one call for rules and one for enemy pages. Enemy pages are short and clear. One square is 1 m; I am assuming 'Close' means an adjacent square, diagonals included, because I have not looked up Close yet.
+- **Figroll**, call 4, round 0: Expected a D and D d20; instead it is flip a card plus skill. Aldric reads easy: stand in front and Challenge. Bramble has 8 cards and I do not know what they are for yet beyond swapping flips and Healing Magic discards.
+- **Snap**, call 4, round 0: Read both sheets. Wren has four spades in hand and feels amazing already. Tansy has zero diamonds for her bombs, which stings. I have no idea what these five enemies can do.
+- **GM**, call 10, round 1: Snap asked how Bottled Fire works. rules Bottled Fire finds nothing; I got it from Tansy's sheet plus the Grenade entry. Neither states AP or whether it splashes. I ruled 2 AP, one target.
+- **Snap**, call 8, round 1: No answer from the GM on what anyone is, so I am guessing Spit. Moved to 7,2 for a clean 4 m line. Lobbing a brew at a stranger.
+- **Snap**, call 10, round 1: ONE SHOT. First throw, 9 fire, goblin gone. Loved it. Also a bit worried the whole fight is this easy, and that I now only have one bomb left.
+- **GM**, call 14, round 1: Round 1: Tansy threw one bomb, then Quill and Hodge between them put her down before her second turn. Nine AP of enemy attention on a 5+5 character with Resist 1 is brutal, and the enemy pages' own targeting rules (softest, nearest) both pointed at her.
+- **Figroll**, call 8, round 1: Picking up a downed friend took two moves and the heal, my whole turn. Felt great and like the obvious thing to do.
+- **GM**, call 16, round 1: Good Luck three times over (Harried 2 plus Exhausted) and the four cards were 2 to 4. Drawn that hand, Nettle looked very silly, which was fun.
+- **Figroll**, call 13, round 1: Battle Maneuver is wonderful: one swing gives Good Luck, a shield-up, a shove and a taunt. Saved Tansy twice over. No idea why I would ever not use it, except it is once a fight.
+- **Snap**, call 12, round 1: Ouch. Tansy got one-shot-turn kill and then got flattened by Hodge, then shot again while already down by Fenn (6 luck cards on her, grim). Now the good part: Wren stacks Eagle Eyes on Four Fates. This is why I read the sheet.
+- **Snap**, call 16, round 1: Four Fates plus Eagle Eyes: six Extra Successes, goblin gone. Best turn I have had. Note: Aces count low and I did not know that until the table picked the 8 over my Ace. Tucking behind the cask so Fenn has to shoot through it.
+- **Figroll**, call 16, round 2: Bramble turn was great: hex, heal, shield three people. Tiny gripe: had to work out by hand who was in the song and how the 3 picks split.
+- **Figroll**, call 19, round 2: Fenn flipped six cards and whiffed on Tansy. Enormous cheer. Potion-feeding was the most sellsword thing I have done all night.
+- **Snap**, call 21, round 2: You can feed any number of spade cards into a hit for +1 damage each? I tried it with two and it worked. If that is right it is huge and a bit silly. Also the maneuver has Harry AND Wing Clip and I assumed I get both.
+- **Snap**, call 22, round 2: Quill deleted. Three of five enemies and Wren has done two. The rafters girl is a monster.
+- **Snap**, call 25, round 3: Crippled on a bomb thrower meant Bad Luck, the draw was a miss, and a held King turned it into a hit. Very satisfying. Tansy has zero bombs now and nothing interesting left to throw.
+- **GM**, call 23, round 3: That was a great moment: Hodge on 1 Health, Crippled, flips a Jack and drops Aldric. Protected 1 was exactly not enough.
+- **Figroll**, call 21, round 3: Table crashed: KeyError protected in do_end when I ran end Bramble. Bramble had Bleeding 1 and Protected 1. Looks like bleeding eats the last Protected and then the end-turn tick looks for it. Whole call got thrown away, actions before the end too.
+- **Figroll**, call 22, round 3: Did it twice, same crash, so end Bramble cannot run while Protected 1 meets Bleeding.
+- **GM**, call 25, round 3: Table problem: Figroll reports that ending Bramble's turn crashes the table (Bramble had Bleeding 1 and Protected 1 at end of turn). Worked around by hand with the same result. Also the rules search finds nothing for Healing Magic or Guardian Angel; only the player sheet has them.
+- **Figroll**, call 26, round 3: Flipped an ace, played my queen over it, dropped Hodge. Best moment so far. But swapping under Bad Luck confused me: I replaced the ace and got the OTHER bad card, 6.
+- **Figroll**, call 27, round 3: Surrender ending is a treat; talking our way to a free drink is exactly what Aldric came for.
+- **Snap**, call 26, round 3: Surrender! Nice way to end it, I did not expect an enemy to quit. Also I really wanted one more shot with QS in hand.
+- **Figroll**, call 28, round 3: Last word: great fight, I would come back. Fix the end-turn crash (Protected eaten by Bleeding), and tell me on screen what my cards are for.
+- **Snap**, call 28, round 3: GG. Wren never got touched and dropped two of five. Tansy got flattened, got up, and still landed a bomb. Would play again. I finished still holding QS.

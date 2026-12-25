@@ -2,6 +2,45 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 25, 2026: the first fight
+
+[The fight itself](../fights/2026-12-25-cellar/FIGHT.md). A GM who's never met the designer, two players with two characters each, five enemies. They won in round 3. All three said about right but swingy, all three had fun, and both players would come back.
+
+**Did they get the rules right?** Mostly, and better than expected. The host went through all 17 attacks:
+
+- **Luck was right all 17 times,** up to six kinds at once.
+- **Range was fine** on every attack, and so was AP, except for one thing below.
+- **Mighty Mixologist was forgotten, twice.** Tansy's Grenades do 1 more damage, and Snap threw both without it. The second one left Hodge on 1 Health. With the extra point he'd have gone down, and he wouldn't have flattened Aldric that same round.
+- **Nobody paid to take out the second bomb** (1 AP), or said they were entering the Eagle Eyes Style.
+
+### Worth looking at in the game
+
+| What | Who | Checked |
+|---|---|---|
+| **"Close" isn't defined anywhere,** and nothing says whether diagonals count. The GM guessed adjacent, diagonals included | GM | Yes. It's only mentioned in passing, under Range |
+| **A Grenade's own page doesn't say what it does with your Techniques.** The Attacks table on the sheet says "See item", the item says 8, and the +1 is on another card | the host, from what Snap forgot | Yes |
+| **"What are my cards for?"** Both players asked at the start. Figroll never swapped one of Bramble's | Figroll, Snap | It's in the book, under Your Hand and Playing Cards. The sheet says nothing |
+| **Playing extra cards just for their suit:** Wren put two Spades on a hit that had already landed, for +2 damage. "Huge and a bit silly" | Snap | It's allowed. They never found the line that says so |
+| **Wren's big shots.** Eagle Eyes on top of a Good Luck Maneuver and three Sifted suits: 6 or 7 Extra Successes, for 11 and 12 damage from a bow that does 5 | Snap, happily | By the rules, yes |
+| **Healing Magic gets a friend up for 1 AP and a card,** next to From the Brink of Death's 2 AP. Bramble used both and then stuck with the cheap one | Figroll | Yes. The other one's only point is that it costs no card |
+| **Everybody's rules send enemies at the same person.** "Softest" and "nearest" both meant Tansy, and she was down before her second turn | GM | It's how the monster manual plays them |
+| **Heroic Inspiration's three picks** took working out | Figroll | The wording's there, and it takes a second read |
+| **Aces count low,** which surprised somebody holding one | Snap | On purpose. D&D and poker habits |
+
+### What they liked
+
+- Picking friends up off the floor. "I ended up liking the cards, and picking friends off the floor most of all."
+- Battle Maneuver: one swing with a shield-up, a shove and a taunt
+- Playing a King on a throw that had missed
+- Fenn flipping six cards at Tansy and missing with all of them
+- The surrender. Nobody told the GM to do that
+
+### The tool's fault
+
+- Ending a turn crashed when Bleeding used up the last of your Protected. Fixed
+- `rules` didn't know Techniques or items. It does now
+- It didn't show how many of a Technique you'd used. It does now, and it keeps track of Styles
+
 ## December 25, 2026: four of them make characters
 
 ### Real, checked

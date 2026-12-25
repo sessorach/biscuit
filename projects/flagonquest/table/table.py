@@ -26,7 +26,7 @@ hit: <action> / miss: <action>   only happens if the last flip hit or missed
 damage <target> <amount> <type>   e.g. "damage Brute 6+es physical". es is your Extra Successes. Resist comes off by itself
 give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or all>   stacks can count suits: "3+clubs"
 heal <name> <amount> <shallow or deep>
-use <name> <Technique or item>   says you've used it up
+use <name> <Technique or item>   says you've used it up | style <name> <Style or none>
 draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then keep <name> <cards to put back>
 defend <name> <parry or dodge>   what they'll use when attacked, till you change it
 order <name> <up or down> <N> | end <name>   end finishes their turn: effects tick down and AP refills to 4"""
@@ -96,7 +96,7 @@ class Table:
         c = self.c[n]
         if c['side'] == 'pc':
             h = f"Shallow {c['shallow']}/{c['max'][0]}, Deep {c['deep']}/{c['max'][1]}" + (' DOWNED' if c['down'] else ' EXHAUSTED' if c['shallow'] <= 0 else '')
-            return f"{h}, {c['ap']} AP, {len(c['hand'])} cards in hand, defends with {c['defend']}" + (f"; {self.chips(n)}" if c['fx'] else '')
+            return f"{h}, {c['ap']} AP, {len(c['hand'])} cards in hand, defends with {c['defend']}" + (f", in {c['style']}" if c.get('style') else '') + (f"; {self.chips(n)}" if c['fx'] else '')
         w = c['health'] / c['max']
         h = 'DOWN' if c['down'] else f"Health {c['health']}/{c['max']}, {c['ap']} AP" if self.who == 'GM' else 'unhurt' if w == 1 else 'hurt' if w > .5 else 'badly hurt'
         return h + (f"; {self.chips(n)}" if c['fx'] else '')
@@ -114,7 +114,7 @@ class Table:
             if self.who == 'GM' and c['side'] == 'foe' and not c['down']: far = ' | ' + ', '.join(f"{p} {self.dist(n, p)} m" for p, q in self.c.items() if q['side'] == 'pc' and not q['down'])
             o.append(f"{'>>' if n == self.now() else '  '} [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}: {self.state_of(n)}{far}")
         for n in mine:
-            if self.c[n]['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'empty'}" + (f". Used up: {', '.join(self.c[n]['used'])}" if self.c[n]['used'] else ''))
+            if self.c[n]['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'empty'}" + (f". Used up: {', '.join(f'{u} x{self.c[n]["used"].count(u)}' if self.c[n]['used'].count(u) > 1 else u for u in dict.fromkeys(self.c[n]['used']))}" if self.c[n]['used'] else ''))
         return '\n'.join(o)
 
     def now(self): return self.s['order'][self.s['turn']] if self.s['order'] and not self.s['over'] else None
@@ -173,6 +173,9 @@ class Table:
                     if y[0] <= x[0] or y[3] != x[3]: break
                     t += f'\n\n## {y[1]}\n{y[2].strip()}'
                 return t
+        for f in ('techniques', 'items'):
+            for t in json.load(open(f'{self.dir}/rules/{f}.json')) if os.path.exists(f'{self.dir}/rules/{f}.json') else ():
+                if t['name'].lower() == q: return '\n'.join([f"# {t['name']}"] + [f'{k.title()}: {t[k]}' for k in ('tags', 'category', 'condition', 'action', 'cost', 'target', 'damage', 'range') if t.get(k)] + [t.get('effects') or ''])
         hits = [(x[1], p) for x in secs for p in x[2].split('\n') if q in p.lower()]
         return '\n'.join(f'[{h}] {p}' for h, p in hits[:6])[:3500] if hits else f'Nothing about "{a}" in the book.'
 
@@ -203,6 +206,9 @@ class Table:
         self.pay(n, int(m[1])); return self.tell(f"{n} spends {m[1]} AP{f' on {m[2]}' if m[2] else ''} ({self.c[n]['ap']} left)")
     def do_use(self, a):
         n, r = self.find(a, own=True); self.c[n]['used'].append(r); return self.tell(f'{n} uses {r}')
+    def do_style(self, a):
+        n, r = self.find(a, own=True); self.c[n]['style'] = '' if r.lower() == 'none' else r
+        return self.tell(f'{n} enters {r}' if self.c[n]['style'] else f'{n} leaves their Style')
     def do_defend(self, a):
         n, r = self.find(a, own=True)
         if r.lower() not in ('parry', 'dodge'): raise Oops('parry or dodge')
@@ -356,6 +362,7 @@ class Table:
         if n != self.now(): raise Oops(f"It's {self.now()}'s turn.")
         c = self.c[n]; t = []
         for e in list(c['fx']):
+            if e not in c['fx']: continue  # Bleeding can use up the last of your Protected
             v = c['fx'][e]
             if e == 'harried': del c['fx'][e]; t.append('Harried clears')
             elif e == 'bleeding': k = -(-v['n'] // 2); self.unchip(n, e, k); t.append(f'bleeds, {self.lose(n, k)}')
