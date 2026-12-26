@@ -16,10 +16,11 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 26, 2026** | [Fairy Train](adventures/2026-12-26-fairy-train/STORY.md), sixty nervous passengers, a fight that had to be quiet and one on a bridge, also converted | The longest fights in an adventure so far, and every flip the party made in them came good. Panic hardly came up, which was the thing being tested |
 | **December 26, 2026** | [Two new parties](characters/2026-12-26/README.md), a travelling show and a night shift, with ideas borrowed from films and games | Eight legal characters, and [how they compare with the designer's](characters/2026-12-26/COMPARISON.md) |
 | **December 26, 2026** | [The strongest party they can build](power/README.md), against the best one a computer search found | 3.5 days blind, 18 after testing, 25 for the computer. Then we tried every way of standing, and the Biscuits came out well ahead |
-| **December 26, 2026** | [The simulator's balance cases, played](balance/README.md): Taunts, Raise Spirits, Doubleshot and Commander's Gambit, two fights twice each | The simulator's enemies always obey a Taunt, and the GM's never did. Two of the four cases agree |
+| **December 26, 2026** | [The simulator's balance cases, played](balance/README.md): Taunts, Raise Spirits, Doubleshot and Commander's Gambit, two fights twice each | The simulator's enemies always obey a Taunt, and the GM's never did. Two of the four cases agree. One fight has [a replay](balance/replays/ford-A.html) |
 
 ## Read these first
 
+- **[How we test](TESTING.md):** the standard setup, one GM and four players, and where the results go
 - **[The party](notes/THE_PARTY.md):** who they made, and how the GM judged them
 - **[What they said, sorted](notes/FEEDBACK.md)**
 - **[What it's like to run one](notes/HOST.md),** from the host

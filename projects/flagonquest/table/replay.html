@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[[TITLE]]</title>
+<meta name="claude:search" content="[[SEARCH]]">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1f24);--ink:light-dark(#14262b,#e6f0ef);--soft:light-dark(#4d6267,#a3b9bb);--line:light-dark(#d5e0e0,#24434a);--deep:#0d4350;--onDeep:#f2f8f6;--water:light-dark(#8cc3c9,#1d5a66);--rip:light-dark(#b9dde0,#2f7683);--tree:light-dark(#2f5d43,#173a2b);--tree2:light-dark(#3c7152,#1f4a37);--rock:light-dark(#8d9293,#6d787b);--pc:light-dark(#fff,#f2f8f6);--foe:#b3261e;--hit:light-dark(#b3261e,#ff9d92);--said:light-dark(#eaf4f4,#12323a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans","Gill Sans",Candara,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3{line-height:1.08;font-weight:800;margin:0 0 .5em;text-wrap:balance}h1{font-size:clamp(33px,4.6vw,52px)}h2{font-size:clamp(26px,3vw,34px)}h3{font-size:26px;margin:36px 0 8px;scroll-margin-top:var(--top,72px)}
+p{margin:0 0 .7em;max-width:68ch}a{color:inherit}
+.top{background:var(--deep);color:var(--onDeep)}.top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);align-items:center}
+.top figure{margin:0}.top svg,.stage svg{display:block;width:100%;height:auto;border-radius:6px}.top figcaption{font-size:15px;margin-top:8px}
+.warn{border:1.5px solid currentColor;border-radius:6px;padding:12px 14px;margin-top:18px;font-size:16px}.warn p:last-child{margin:0}
+.water{fill:var(--water)}.ripple{fill:none;stroke:var(--rip);stroke-width:.09}.tree0{fill:var(--tree)}.tree1{fill:var(--tree2)}.rock{fill:var(--rock)}.grid{stroke:#0002;stroke-width:.02;fill:none}
+.tok circle{fill:var(--foe);stroke:#fff;stroke-width:.06}.tok.pc circle{fill:#fff;stroke:#0d4350;stroke-width:.09}.tok text{font:800 .58px "Alegreya Sans",sans-serif;text-anchor:middle;fill:#fff}.tok.pc text{fill:#0d4350}
+.tok text.nm{font-size:.5px;fill:#0b2a31;stroke:#cfe8ea;stroke-width:.13;paint-order:stroke}.ghost{opacity:.45}.gone{opacity:.25}.tok.on circle{stroke:#ffce3a;stroke-width:.16}
+.shot{fill:none;stroke:#b3261e;stroke-width:.09}.shot.obey{stroke:#0d4350}.m1{fill:#b3261e}.m2{fill:#0d4350}.line{stroke:#b3261e;stroke-width:.1}.line.no{stroke-dasharray:.22 .16;stroke:#14262b}
+.wall{fill:#24123c;opacity:.62}
+.stage .tok{transition:transform .35s}@media(prefers-reduced-motion:reduce){.stage .tok{transition:none}}
+table{border-collapse:collapse;width:100%}th{text-align:start;font-weight:700;font-size:15px;vertical-align:bottom}th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
+td.bar{position:relative;width:32%;min-width:150px}td.bar i,td.bar b{position:absolute;inset-inline-start:0;top:8px;bottom:8px;background:light-dark(#d9e8e9,#24434a)}td.bar b{background:light-dark(#8cc3c9,#1d6a78)}td.bar span{position:relative;padding-inline-start:8px;font-weight:700}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 48px}ul.plain{margin:0;padding:0;list-style:none}ul.plain li{padding:10px 0;border-top:1px solid var(--line);max-width:68ch}
+.replay{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:start}
+.stage{position:sticky;top:0;background:var(--bg);padding:12px 0;z-index:2}
+.ctl{display:flex;gap:8px;align-items:center;margin:0 0 8px}.ctl b{flex:1;font-size:18px;line-height:1.2}
+button{font:inherit;color:inherit;cursor:pointer}.ctl button{min-width:44px;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:none;border-radius:6px;font-weight:700}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+#roster{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:3px}#roster li{display:grid;grid-template-columns:24px 92px 76px 44px 1fr;gap:8px;align-items:center;font-size:15px;line-height:1.25;padding:2px 4px;border-radius:4px}
+#roster i{font-style:normal;font-weight:800;text-align:center;border-radius:50%;width:24px;height:24px;line-height:23px;background:var(--foe);color:#fff}#roster .pc i{background:#fff;color:#0d4350;box-shadow:inset 0 0 0 1.5px #0d4350}
+.hp{height:9px;background:var(--line);border-radius:3px;overflow:hidden}.hp u{display:block;height:100%;background:var(--ink)}#roster em{font-style:normal}#roster small{font-size:14px;color:var(--soft)}#roster li.on{background:var(--said)}
+.jump{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;margin:0 0 6px}.jump a,.jump label{min-height:44px;display:inline-flex;align-items:center;gap:8px}.jump input{width:20px;height:20px;accent-color:#0d4350}
+article{padding:12px 14px;margin:0 -14px;border-bottom:1px solid var(--line);scroll-margin-top:var(--top,72px)}article.on{background:light-dark(#f3f9f9,#0f2a31)}
+h4{margin:0 0 6px;font-size:20px;display:flex;flex-wrap:wrap;gap:0 10px;align-items:center}h4 button{border:0;background:none;padding:0;font-weight:800;min-height:44px}h4 small{font-weight:400;font-size:15px;color:var(--soft)}.foe h4 button{color:var(--hit)}
+.tag{font-size:14px;font-weight:700;background:#ffce3a;color:#14262b;border-radius:4px;padding:2px 8px}
+.acts,.num{font-size:15px;color:var(--soft)}.acts{margin:4px 0}.num{margin:0}.num b{color:var(--ink)}.red{color:var(--hit)}
+.flip{margin:10px 0}.flip p{margin:0}.res{font-weight:700}.hit .res{color:var(--hit)}.miss .res{color:var(--soft)}.then::before{content:"→ "}
+blockquote{margin:10px 0;padding:10px 14px;background:var(--said);border-radius:4px 14px 14px 14px;max-width:64ch}blockquote b,.talk b,.host b{margin-inline-end:4px}
+.talk{display:none;font-style:italic}.chat .talk{display:block}.host{border:1.5px dashed var(--soft);border-radius:6px;padding:8px 12px;font-size:16px}
+footer{font-size:15px;color:var(--soft)}
+@media(max-width:899px){.top .in,.replay{grid-template-columns:minmax(0,1fr)}.replay{gap:8px}.stage{margin:0 -4px}#roster{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px}#roster li{display:flex;gap:5px;padding:0 3px}#roster b,#roster small,#roster .hp{display:none}}
+@media(min-width:900px){.stage{max-height:100vh;overflow:auto}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-size:14px;color:var(--soft)}.stack td.bar{width:auto}.stack td.bar i,.stack td.bar b{inset-inline-start:9em;max-width:calc(100% - 9em);top:3px;bottom:3px}}
+</style></head><body>
+<header class="band top"><div class="in"><div><h1>[[TITLE]]</h1>[[LEAD]]<div class="warn">[[WARN]]</div></div><figure [[HIDE]]>[[PICTURE]]<figcaption>[[CAPTION]]</figcaption></figure></div></header>
+<main>
+<section class="band"><div class="in"><div [[HIDE]]><h2>What the Taunt did to each attack</h2>
+<p>The bar is the chance to hit, and the paler part is what it would've been without the Taunt. Average damage is the Health each choice takes off, from the odds before the flip and after Resist and Protected.</p>
+<table class="stack"><thead><tr><th>Round</th><th>Attack</th><th>Chance to hit</th><th>Average damage</th><th>If they'd gone for [[TAUNTER]]</th><th>What happened</th></tr></thead><tbody>[[ROWS]]</tbody></table></div>
+<div class="two" style="margin-top:36px"><div><h2>What to take from it</h2><ul class="plain">[[FOUND]]</ul></div><div><h2>Was it played right?</h2><ul class="plain">[[CHECKED]]</ul></div></div></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>The fight, turn by turn</h2>
+<div class="jump">[[JUMPS]]<label><input type="checkbox" id="chat"> Show table talk</label></div>
+<div class="replay" id="replay"><div class="stage" id="stage"><div class="ctl"><b id="now" aria-live="polite"></b><button type="button" id="prev">Back</button><button type="button" id="next">Next</button></div>[[BOARD]]<ul id="roster">[[ROSTER]]</ul></div>
+<div id="log">[[PLAY]]</div></div></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>What wasn't captured</h2><ul class="plain">[[MISSING]]</ul></div></section>
+</main>
+<script>{
+const D=[[DATA]],$=q=>document.querySelector(q),root=$('#stage'),arts=[...document.querySelectorAll('article')];let cur=-1,hold=0;
+document.querySelectorAll('.stack td').forEach(c=>c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent);
+function show(i){if(i===cur||!D.turns[i])return;cur=i;const t=D.turns[i];
+ $('#now').textContent=t.who?`Round ${t.round}, after ${t.who}'s turn`:'Before the fight';
+ for(const [n,[x,y,hp,fx,down,ex]] of Object.entries(t.s)){const g=root.querySelector(`[data-n="${n}"]`),r=root.querySelector(`[data-r="${n}"]`);
+  g.style.transform=`translate(${x+.5}px,${y+.5}px)`;g.classList.toggle('gone',down);g.classList.toggle('on',n===t.who);r.classList.toggle('on',n===t.who);
+  r.querySelector('u').style.width=hp/D.top[n]*100+'%';r.querySelector('em').textContent=hp+'/'+D.top[n];r.querySelector('small').textContent=[down?'Down':ex?'Exhausted':'',down?'':fx].filter(Boolean).join(', ')}
+ $('#marks').innerHTML=t.m.map(([,[a,b,c,d]])=>`<rect class="wall" x="${a}" y="${b}" width="${c-a+1}" height="${d-b+1}"/>`).join('');
+ $('#shots').innerHTML=t.a.map(([[a,b],[c,d],h])=>`<line class="line ${h?'':'no'}" x1="${a+.5}" y1="${b+.5}" x2="${c+.5}" y2="${d+.5}"/>`).join('');
+ arts.forEach((a,j)=>a.classList.toggle('on',j===i));$('#prev').disabled=!i;$('#next').disabled=i===D.turns.length-1}
+const wide=matchMedia('(min-width:900px)'),top_=()=>document.documentElement.style.setProperty('--top',(wide.matches?16:root.offsetHeight+8)+'px');
+function go(i){if(i<0||i>=arts.length)return;show(i);hold=Date.now()+250;arts[i].scrollIntoView({block:'start'})}
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
+$('#chat').onchange=e=>$('#log').classList.toggle('chat',e.target.checked);
+addEventListener('scroll',()=>{if(Date.now()<hold)return;const y=(wide.matches?140:root.offsetHeight+60),l=$('#log').getBoundingClientRect();if(l.top>innerHeight||l.bottom<0)return;let k=-1;arts.forEach((a,i)=>{if(a.getBoundingClientRect().top<=y)k=i});if(k>=0)show(k)},{passive:true});
+addEventListener('resize',top_);top_();show(D.start)
+}</script></body></html>

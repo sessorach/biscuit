@@ -1,0 +1,80 @@
+# How we test FlagonQuest
+
+The standard way, agreed with the user on December 26, 2026. Use it for any fight, Technique or rule they want tried at a table, unless they ask for something else.
+
+**One Biscuit is the GM and four are the party, one character each.** You're the host: you pick what to test, set all five up, check what they tell you and write down what matters. That's 5 agents at once, so say roughly what it'll cost first. The four balance fights are [the worked example](balance/README.md).
+
+## 1. Write the brief first
+
+A few lines in the test's own README, before anybody sits down:
+
+- **The question,** and what the designer or the simulator expects.
+- **What you'd need to see** to say it works or it doesn't, and what you'll count.
+- **The setup:** the fight, the party, their Level, and the one thing that changes if you're comparing. Swap one thing at a time if the usage allows.
+- **Anything different from the standard rules below,** like letting Taunted enemies choose.
+
+Look up what the designer has already decided, in `design/DESIGNER_NOTES.md` in the game's repo. A test that breaks one of those rules answers another question.
+
+## 2. Give each of them three things
+
+| | The GM | Each player |
+|---|---|---|
+| **Instructions** | [test-gm.md](prompts/test-gm.md), filled in | [test-player.md](prompts/test-player.md), filled in |
+| **A goal** | Play the enemies to win, by what they can see | Play their character to win, and use what's worth using |
+| **A short notebook** | The enemies' pages, and any ruling you already know they'll need | [basics.md](table/notebook/basics.md) and [tricks.md](table/notebook/tricks.md), their sheet, and half a page on this character: how they fight, who they stand with, what they carry |
+
+Tell them what they'd know, and nothing about what you expect to happen. They don't remember other fights.
+
+## 3. What the enemies may know
+
+From the designer's standing decisions ("Enemies don't know the party's Defenses", September 30, and how Assassins read "softest", October 28):
+
+- **They go by position and what they can see:** who's nearest, who looks worst hurt, who's in the lightest armor, who's Exhausted or Down.
+- **They don't know** Defenses, Resists, exact Health or cards, so "who's easiest to hit" is never the reason.
+- **A Taunted enemy goes for its Taunter.** The rule on the card only gives Bad Luck for going elsewhere, so a test can let them choose. If it does, the brief and the results both say so.
+
+Deal the table with `--cues` and the GM sees the party as unhurt, hurt or badly hurt, and can't open their sheets. The first four balance fights were played without it and with enemies told they could choose, so their Taunt results only cover that.
+
+## 4. Play it
+
+```bash
+python3 table/new_table.py <folder> <fight.json> <flagonquest repo> Figroll=Browndog Jaffa=Ashleigh Snap=Sable Oatcake=Beornhard --party <sheets> --seed 1 --cues --calls 50
+```
+
+Start all five together with the [slim agent](../../.claude/agents/biscuit-player.md). A replay is only as good as what they say while they play, so the prompts ask for:
+
+- **The GM,** before every enemy attack: who they're going for, what they can see that makes them, and who it would've been without a Taunt or a Fright.
+- **Each player,** at the start of their turn: what they're after. Then why they used a Technique or didn't.
+- **Everybody,** on every flip: where the Luck came from, with `because`.
+- **Whoever changes the map:** `mark 10,1 to 10,7 shadow wall`.
+
+The table keeps when each remark was made, and the AP, Luck and distance of every attack. Copy the five final reports into the test's folder the same day, because they're lost otherwise.
+
+## 5. Write it up here
+
+In the test's own folder, in this repo:
+
+1. **Key findings,** a few lines each, with the highlight that shows it: a number, or a moment.
+2. **What they said, only where it explains something.** "Archers ignored the Taunt" is half a finding. The GM saying "shooting Browndog through 6 Protected is pointless, so he takes the Bad Luck" is the other half. Don't paste whole chats.
+3. **What didn't line up:** rules played wrong, things the table can't do, and what you didn't check.
+4. **A replay, if one fight shows it best.** Not every fight needs one.
+
+Count from the odds before each flip and not from who won. Four fights can't tell you what a Technique is worth.
+
+### Making a replay
+
+```bash
+python3 table/replay.py <fight folder> <fight.json> <notes.json> <out.html>
+```
+
+It makes a page with the map, everybody's position and Health after each turn, every flip with its numbers, and the GM's and players' thinking beside what they did. It works the fight out again from the log, stops if the result isn't what the table had, and prints any enemy attack with the wrong Luck, range or damage.
+
+You write the notes: the title, what to look for, what was checked and what's missing. Copy [ford-A.json](balance/replays/ford-A.json). Keep the notes and the page in the test's `replays` folder, and publish the page as an artifact so the user can open it. The table of choices at the top is only for Taunts so far.
+
+## 6. What goes to the game's repo
+
+**High-level notes only,** for the user to go through in their own FlagonQuest session. A few lines for each thing worth another look:
+
+> **Re-evaluate The Gatekeeper.** We assumed a Taunt moves attacks onto the tank. With enemies free to choose, 15 of 20 went at somebody else, because the tank was so well protected. Details: a link to the test's folder here.
+
+Say what was assumed, what happened, and under what rules. Leave the logs, chats and replays here. Notes the user has asked for can go straight onto their working branch. Changes to rules, cards or the site are theirs to make.

@@ -22,6 +22,7 @@ python3 table/test_table.py <flagonquest repo>                         # after c
 | [CONVERTING.md](CONVERTING.md) | Difficulties, and how to bring in somebody else's adventure |
 | [file_fight.py](file_fight.py) | Files a finished game: the story, the reports and the drawings |
 | [party/](party) | Printed sheets. Print them again when a character changes |
+| [replay.py](replay.py) | Makes a finished fight into a page you can step through, using [replay.html](replay.html) |
 | [audit.py](audit.py) | What Luck each attack should've had, next to what they claimed |
 | [test_table.py](test_table.py) | A bot plays whole fights to see that nothing breaks |
 
@@ -36,5 +37,7 @@ python3 table/test_table.py <flagonquest repo>                         # after c
 **To make a new fight,** copy `cellar.json`. The enemies' numbers come from the game's monster manual (`design/enemy_sim/MONSTER_MANUAL.md`), with what they do written out as sentences. Four Slots is an ordinary fight for four characters.
 
 **To run one,** start one GM and one Biscuit for every two characters, all at once, with [fight-gm.md](../prompts/fight-gm.md) and [fight-player.md](../prompts/fight-player.md). Start them as ordinary agents that may run commands, because playing changes the shared table (`Explore` agents are read-only and shouldn't). The game's `CLAUDE.md` comes along when they're started from its repo, so tell them it's for a different job. Read the whole log afterwards as well as the audit. The audit only knows about Luck.
+
+**To keep the GM to what enemies could see,** add `--cues` to new_table.py. They get unhurt, hurt or badly hurt for the party, and no sheets. `mark` draws a new wall or fire on the map, and `because` at the end of a flip says where the Luck came from. [How we test](../TESTING.md) uses all three.
 
 **To play one fight two ways,** give new_table.py the same `--seed` both times, so the decks match, and `--party` for a folder of other sheets. `lend Ashleigh Raise Spirits 2` lets friends spend her AP on it during their own turns. [The balance fights](../balance/README.md) were done like that.

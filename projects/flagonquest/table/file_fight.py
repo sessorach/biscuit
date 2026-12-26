@@ -9,7 +9,7 @@ import datetime, json, os, re, shutil, sys
 T, OUT, TITLE, RAW, *WHO = sys.argv[1:]
 ART = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../art'); day = datetime.date.today().isoformat()
 os.makedirs(OUT, exist_ok=True)
-for f in ('state.json', 'audit.jsonl', 'remarks.md', 'transcript.txt'):
+for f in ('state.json', 'audit.jsonl', 'remarks.md', 'thoughts.jsonl', 'transcript.txt'):
     if os.path.exists(f'{T}/{f}'): shutil.copy(f'{T}/{f}', OUT)
 s = json.load(open(f'{T}/state.json')); out = [f'# {TITLE}', '', '*Everything that happened at the table, in order.*', '']; rnd = None
 for i, l in enumerate(s['log']):

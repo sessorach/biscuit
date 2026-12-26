@@ -13,6 +13,7 @@ ap.add_argument('--calls', type=int, default=60); ap.add_argument('--gm-calls', 
 ap.add_argument('--after', help='an earlier table: Health, cards and what they used up carry over, for a second fight the same day')
 ap.add_argument('--party', help='a folder of printed sheets to use instead of party/')
 ap.add_argument('--seed', type=int, help='deal the same decks every time, for playing one fight twice')
+ap.add_argument('--cues', action='store_true', help="the GM sees who's hurt and who's Exhausted, and not the party's exact Health, Resists or sheets")
 ap.add_argument('--adventure', help='a page from adventures/, for a night with more than a fight in it. The encounter is then only used if it says so')
 a = ap.parse_args(); PARTY = a.party
 HERE = os.path.dirname(os.path.abspath(__file__)); e = json.load(open(a.encounter)); PARTY = PARTY or f'{HERE}/party'
@@ -71,6 +72,6 @@ for n, f in e['foes'].items():
     people[n] = foe(f); open(f'{a.out}/sheets/{n}.md', 'w').write(page(n, f))
 for c in people.values(): c.update(ap=4, fx={}, used=[], down=False)
 who = ['GM'] + [s.split('=')[0] for s in a.seats]
-json.dump({'map': e['map'], 'creatures': people, 'gm': {'deck': deck('GM'), 'discard': []}, 'order': [], 'turn': 0, 'round': 0, 'over': False, 'adventure': bool(a.adventure), 'track': {}, 'items': sorted(ITEMS), 'flips': {}, 'last': {}, 'log': log,
+json.dump({'map': e['map'], 'creatures': people, 'gm': {'deck': deck('GM'), 'discard': []}, 'order': [], 'turn': 0, 'round': 0, 'over': False, 'adventure': bool(a.adventure), 'cues': a.cues, 'track': {}, 'items': sorted(ITEMS), 'flips': {}, 'last': {}, 'log': log,
            'heard': {w: 0 for w in who}, 'calls': {w: 0 for w in who}, 'limit': {w: a.gm_calls if w == 'GM' else a.calls for w in who}}, open(f'{a.out}/state.json', 'w'))
 print(f"{e['name']}: {', '.join(people)} at {a.out}")

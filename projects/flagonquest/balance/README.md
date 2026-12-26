@@ -4,6 +4,10 @@ FlagonQuest's balance notes price a lot of Techniques with a combat simulator. T
 
 **The main find: the simulator's enemies always obey a Taunt, and the GM's never did.** The Gatekeeper is still worth having, but as Bad Luck on every enemy and not as a way to choose who gets hit.
 
+**Read that with this in mind.** The designer's notes say a Taunted enemy goes for its Taunter, and that enemies go by position and what they can see. This GM was told Taunted enemies may choose, and the table showed exact Health and Protected. So the Taunt numbers here are for enemies who choose, and they don't show that the simulator has it wrong. [How we test](../TESTING.md) has the rules for next time.
+
+**[The replay of Ford A](replays/ford-A.html)** goes through one of these fights turn by turn, with what everybody was thinking. GitHub shows it as code, so download it to open it.
+
 ## What was tested
 
 The cases where the simulator's notes doubt their own answer, or where it depends on how somebody chooses to play. All four were measured on the same Level 3 party, so the squad played that one: Browndog (Figroll), Ashleigh (Jaffa), Sable (Snap) and Beornhard (Oatcake).
@@ -38,7 +42,7 @@ Table numbers are worked out from the odds of each flip, so a lucky card doesn't
 | **Suppressing Fire** | +0.5 / +1.1 | Only about two enemy attacks in two fights were Crippled by it alone. Sable's Wing Clip had usually done it already | Roughly. Weaker on her |
 | **Commander's Gambit** | +0.7 / +0.5, about once a fight | 3 free swings in two fights: a miss, a finishing blow that needed a Queen, and one the GM took back over a cover mistake | Yes, it's small and rare |
 
-**Why nobody obeyed the Taunt.** Browndog has Parry 19 and Physical Resist 6. For four of the five kinds of enemy that were or could have been Taunted, shooting Ashleigh with the Bad Luck is still worth more than hitting Browndog without it. Vesper is the exception, because she attacks Mental. So the better the tank, the less a Taunt moves anybody.
+**Why nobody obeyed the Taunt.** Browndog has Parry 19 and Physical Resist 6. For four of the five kinds of enemy that were or could have been Taunted, shooting Ashleigh with the Bad Luck is still worth more than hitting Browndog without it. Vesper is the exception, because she attacks Mental, but that's before Protected. In Ford A Browndog had 6 to 8 of it every time, so going for her was worth nothing to anybody. So the better the tank, the less a Taunt moves anybody.
 
 **Raise Spirits.** Ashleigh's other choice was a knife with 4 damage against Resist 5 to 7. She threw six in four fights and took no Health off anybody. Jaffa called it "the best one" both nights. We don't know why the simulator has it costing the party, but it spends it more freely than Jaffa did.
 
@@ -62,9 +66,10 @@ These came up without our testing for them, so they're leads.
 
 ## Files
 
+- [replays/](replays): Ford A as a page to step through, and the host's notes it's made from. Rebuild it with `python3 ../table/replay.py fights/ford-A ford.json replays/ford-A.json replays/ford-A.html`
 - [fights/](fights): each one as a story, with the log and the private remarks. Their final reports weren't kept, only what's quoted here
 - [count_uses.py](count_uses.py) and [what it printed](count_uses.txt): every use, with its odds
 - [compare_sim.py](compare_sim.py), [its results](sim.txt), and [the results if Taunts are ignored](sim_taunts_ignored.txt)
 - [prompts/](prompts): what they were told. [party/](party): the sheets
 
-**To test another case:** put the two versions of a sheet in `party/A` and `party/B`, deal both tables with the same `--seed`, and give the GM a line to `say` for whatever you need to count.
+**To test another case,** start from [TESTING.md](../TESTING.md). To compare two versions, put the two versions of a sheet in `party/A` and `party/B`, deal both tables with the same `--seed`, and give the GM a line to `say` for whatever you need to count.

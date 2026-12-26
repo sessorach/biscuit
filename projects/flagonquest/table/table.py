@@ -20,7 +20,7 @@ HELP = """look (the whole table) | sheet <name> | rules <heading or words> | han
 talk <what you say out loud> | ask <GM or player> <question> | say <a remark for the people who made this, private> | wait
 move <name> <x,y>   one move action, 1 AP. "move <name> <x,y> free" if it costs nothing, "place <name> <x,y>" for a Push or Shift
 spend <name> <AP> <on what>   for anything that isn't a move. On a flip you can write "ap 2" instead
-flip <name> <bonus> vs <target> <defense> suit <suit> [ap N] [good N] [bad N] [gamble N]   (the table doesn't add Luck for you, so count Harried and the rest yourself)   or "vs <number>" for a plain check
+flip <name> <bonus> vs <target> <defense> suit <suit> [ap N] [good N] [bad N] [gamble N] [because <where the Luck comes from>]   (the table doesn't add Luck for you, so count Harried and the rest yourself)   or "vs <number>" for a plain check
     Weapons are against Parry or Dodge, and the defender picks. Grenades and some Spells are Dodge only: write "dodge only"
 play <name> <card> [over <card>]   play a card from hand on the flip that just happened
 hit: <action> / miss: <action>   only happens if the last flip hit or missed
@@ -28,6 +28,7 @@ damage <target> <amount> <type>   e.g. "damage Brute 6+es physical". es is your 
 give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or all>   stacks can count suits: "3+clubs". "give Wren grappled 1 from Fang" (and Fang from Wren) keeps track of a hold
 heal <name> <amount> <shallow or deep>
 lend <name> <Technique> <times>   lets friends spend your AP on it, for something you'd do on their turn. "lend <name> <Technique> 0" stops
+mark <x,y> to <x,y> <what>   draws something new on the map as %, like "mark 10,1 to 10,7 shadow wall". "unmark <what>" when it's gone
 use <name> <Technique or item>   says you've used it up | style <name> <Style or none>
 draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then keep <name> <cards to put back>
 defend <name> <parry or dodge>   what they'll use when attacked, till you change it
@@ -117,8 +118,23 @@ class Table:
     def chips(self, n): return ', '.join(f"{k.title()} {v['n']}" + (f" (by {v['by']})" if k in ('taunted', 'frightened', 'grappled') else '') for k, v in self.c[n]['fx'].items())
 
     # ---- what a chair can see
+    # With new_table.py --cues, the GM sees the party the way an enemy would: who's hurt, not how much Health they've got.
+    def veiled(self): return self.who == 'GM' and self.s.get('cues')
+    def veil(self, text):
+        if not self.veiled(): return text
+        for n in (n for n, c in self.c.items() if c['side'] == 'pc'):
+            text = re.sub(rf'\b{n}\b[^\n]*', lambda m: self.vague(m[0]), text)
+        return re.sub(r'Protected( \d+( \(now \d+\))?| \(now \d+\)| down to \d+)', 'Protected', text)
+    @staticmethod
+    def vague(t):
+        t = re.sub(r': Shallow \d+, Deep \d+(, EXHAUSTED)?', lambda m: ', and is Exhausted' if m[1] else '', t)
+        t = re.sub(r'loses (\d+) Health', lambda m: 'loses some Health' if m[1] != '0' else 'loses no Health', t)
+        return re.sub(r'\d+ stopped by', 'some stopped by', re.sub(r' \(Resist \d+\)', '', t))
     def state_of(self, n):
         c = self.c[n]
+        if c['side'] == 'pc' and self.veiled():
+            w = (c['shallow'] + c['deep']) / sum(c['max']); h = 'DOWNED' if c['down'] else ('unhurt' if w == 1 else 'hurt' if w > .5 else 'badly hurt') + (', EXHAUSTED' if c['shallow'] <= 0 else '')
+            return self.veil(f"{h}, defends with {c['defend']}" + (f"; {self.chips(n)}" if c['fx'] else ''))
         if c['side'] == 'pc':
             h = f"Shallow {c['shallow']}/{c['max'][0]}, Deep {c['deep']}/{c['max'][1]}" + (' DOWNED' if c['down'] else ' EXHAUSTED' if c['shallow'] <= 0 else '')
             return f"{h}, {c['ap']} AP, {len(c['hand'])} cards in hand, defends with {c['defend']}" + (f", in {c['style']}" if c.get('style') else '') + (f"; {self.chips(n)}" if c['fx'] else '')
@@ -134,9 +150,11 @@ class Table:
                 if c['owner'] == self.who: o.append(f"  {n}'s hand: {' '.join(name_of(x) for x in c['hand']) or 'empty'}" + (f". Used so far: {', '.join(c['used'])}" if c['used'] else ''))
             return '\n'.join(o)
         g = self.s['map']; rows = [list(r) for r in g['rows']]
+        for x, y in (p for ps in self.s.get('marks', {}).values() for p in ps):
+            if rows[y][x] == '.': rows[y][x] = '%'
         for n, c in self.c.items():
             if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
-        o = [f"== Round {self.s['round']} == {g['name']}. " + g['key'], '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
+        o = [f"== Round {self.s['round']} == {g['name']}. " + g['key'] + ''.join(f' % {w}.' for w in self.s.get('marks', {})), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
         o += [f'{y:>3} ' + ''.join(r) for y, r in enumerate(rows)]
         mine = [n for n, c in self.c.items() if (c['owner'] == self.who) and not c['down']]
         for n in (self.s['order'] or self.c):
@@ -181,12 +199,26 @@ class Table:
         if not to: to = next((c['owner'] for n, c in self.c.items() if c['side'] == 'pc' and n.lower() == a.partition(' ')[0].lower().strip(',:')), None)  # "ask Aldric" goes to whoever plays Aldric
         if not to: raise Oops(f"Ask who? {', '.join(self.s['calls'])}")
         self.log(f'(to {to}) "{q}"', ping=[to]); return '(asked)'
-    def do_say(self, a): open(f'{self.dir}/remarks.md', 'a').write(f"- **{self.who}**, call {self.s['calls'][self.who]}, round {self.s['round']}: {a}\n"); return '(noted)'
+    def do_say(self, a): open(f'{self.dir}/remarks.md', 'a').write(f"- **{self.who}**, call {self.s['calls'][self.who]}, round {self.s['round']}: {a}\n"); self.think(a); return '(noted)'
+    def think(self, a):
+        """The same remark with its place in the log, so a replay can put it on the right turn."""
+        open(f'{self.dir}/thoughts.jsonl', 'a').write(json.dumps({'at': len(self.s['log']), 'round': self.s['round'], 'turn': self.now(), 'who': self.who, 'text': a}) + '\n')
+    def do_mark(self, a):
+        m = re.fullmatch(r'(\d+)\s*,\s*(\d+)(?:\s+to\s+(\d+)\s*,\s*(\d+))?\s+(.+)', a); rows = (self.s.get('map') or {}).get('rows')
+        if not m or not rows: raise Oops('Like this, with a map on the table: mark 10,1 to 10,7 shadow wall')
+        x, y = int(m[1]), int(m[2]); u, v = int(m[3] or x), int(m[4] or y)
+        if max(y, v) >= len(rows) or max(x, u) >= len(rows[0]): raise Oops("That's off the map.")
+        spots = [[i, j] for j in range(min(y, v), max(y, v) + 1) for i in range(min(x, u), max(x, u) + 1)]
+        self.s.setdefault('marks', {}).setdefault(m[5], []).extend(spots); return self.tell(f"{m[5]} on the map at {x},{y}" + (f' to {u},{v}' if m[3] else ''))
+    def do_unmark(self, a):
+        if not self.s.get('marks', {}).pop(a, None): raise Oops(f"There's no \"{a}\" marked. There's: {', '.join(self.s.get('marks', {})) or 'nothing'}.")
+        return self.tell(f'{a} is off the map')
     def do_hand(self, a):
         n, _ = self.find(a, own=True); return f"{n}: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'no cards'}"
     def do_sheet(self, a):
         n, _ = self.find(a)
         if self.c[n]['side'] == 'foe' and self.who != 'GM': raise Oops("That's the GM's.")
+        if self.c[n]['side'] == 'pc' and self.veiled(): raise Oops("That's the player's. Go by what an enemy could see, or ask them if you need a rule off it.")
         return open(f"{self.dir}/sheets/{n}.md").read()
 
     def do_rules(self, a):
@@ -262,7 +294,7 @@ class Table:
         if self.c[n]['down']: raise Oops(f'{n} is down.')
         m = re.match(r'\+?(-?\d+)\s+vs\.?\s+(.*)', r, re.I)
         if not m: raise Oops('Like this: flip Wren 7 vs Brute dodge suit spades good 1 gamble 1. For a plain check: flip Wren 5 vs 11 suit diamonds')
-        rest = m[2]; opt = {k: int(v) for k, v in re.findall(r'\b(good|bad|gamble|ap)\s+(\d+)', rest, re.I)}
+        rest, _, why = m[2].partition(' because '); opt = {k: int(v) for k, v in re.findall(r'\b(good|bad|gamble|ap)\s+(\d+)', rest, re.I)}
         opt = {k.lower(): v for k, v in opt.items()}
         suit = (re.search(r'\bsuit\s+(spade|heart|diamond|club)', rest, re.I) or [None, ''])[1].lower()
         target = dfn = None; num = re.match(r'(\d+)\b', rest)
@@ -276,7 +308,7 @@ class Table:
             if dfn in ('parry', 'dodge') and not only: dfn = self.c[target]['defend']
             need = 8 if dfn == 'none' else self.c[target][dfn]
         if opt.get('ap'): self.pay(n, opt['ap'])
-        if target: self.check(n, target, dfn, opt)
+        if target: self.check(n, target, dfn, opt, why)
         good, bad = opt.get('good', 0), opt.get('bad', 0); net = good - bad
         cards = [self.top(n) for _ in range(1 + abs(net))]; self.deck(n)['discard'] += cards
         self.s['last'][self.who] = n; f = self.s['flips'][n] = {'by': n, 'at': len(self.s['log']), 'bonus': int(m[1]) - 2 * opt.get('gamble', 0), 'gamble': opt.get('gamble', 0), 'net': net, 'need': need, 'suit': suit,
@@ -305,7 +337,7 @@ class Table:
         h.remove(card); self.c[n]['discard'].append(card); f['pool'].append(card[1])
         return self.tell(f"{n} plays {name_of(card)}{f' over {w[-1].upper()}' if len(w) > 2 else ''} on {f['by']}'s flip: {self.settle(f)}")
 
-    def check(self, n, t, dfn, opt):
+    def check(self, n, t, dfn, opt, why=''):
         """What Luck the chips say this attack should've had, for the host to compare."""
         a, b = self.c[n], self.c[t]; g, d = [], []
         if dfn in ('parry', 'dodge') and 'harried' in b['fx']: g += ['harried'] * b['fx']['harried']['n']
@@ -318,7 +350,8 @@ class Table:
         if 'taunted' in a['fx'] and a['fx']['taunted']['by'] != t: d.append('taunted by somebody else')
         if 'frightened' in a['fx'] and a['fx']['frightened']['by'] == t: d.append('frightened')
         self.audit(kind='luck', by=n, target=t, defense=dfn, good_from_chips=g, bad_from_chips=d, claimed=[opt.get('good', 0), opt.get('bad', 0)],
-                   net_expected=len(g) - len(d), net_claimed=opt.get('good', 0) - opt.get('bad', 0), distance=self.dist(n, t))
+                   net_expected=len(g) - len(d), net_claimed=opt.get('good', 0) - opt.get('bad', 0), distance=self.dist(n, t),
+                   at=len(self.s['log']), ap=opt.get('ap', 0), gamble=opt.get('gamble', 0), why=why.strip())
 
     def do_damage(self, a):
         n, r = self.find(a); w = r.split(); kind = w[-1].lower()
@@ -472,7 +505,7 @@ class Table:
     def ready(self):
         for n in [n for n, c in self.c.items() if c['side'] == 'foe']: del self.c[n]
         for c in self.c.values(): c.update(fx={}, used=[u for u in c['used'] if u.lower() in self.s.get('items', [])], ap=4, style='')
-        self.s.update(order=[], map=None, flips={}, last={}, over=False)
+        self.s.update(order=[], map=None, marks={}, flips={}, last={}, over=False)
     def do_breather(self, a): self.gm(); self.ready(); return self.tell('Ten quiet minutes. Effects have worn off and Techniques are back. Health and cards are as they were.')
     def do_rest(self, a):
         self.gm(); self.ready(); t = []
@@ -487,12 +520,12 @@ class Table:
         e = json.load(open(f)); pcs = {n: c for n, c in self.c.items() if c['side'] == 'pc'}
         for n, c in pcs.items(): c.update(pos=e['party_at'][n], ap=4)
         for n, x in e['people'].items(): self.c[n] = x; open(f'{self.dir}/sheets/{n}.md', 'w').write(e['sheets'][n])
-        self.s.update(map=e['map'], order=[], round=0, flips={}, last={}, over=False); self.log(f'"{e["read_aloud"]}"'); return self.board()
+        self.s.update(map=e['map'], marks={}, order=[], round=0, flips={}, last={}, over=False); self.log(f'"{e["read_aloud"]}"'); return self.board()
     def do_finish(self, a):
         if self.who != 'GM': raise Oops('The GM ends it.')
         if self.fighting():  # in an adventure the evening goes on, so only the enemies and the map go
             for n in [n for n, c in self.c.items() if c['side'] == 'foe']: del self.c[n]
-            self.s.update(map=None, order=[], turn=0); return self.tell(f'THE FIGHT IS OVER, and the evening goes on. {a}')
+            self.s.update(map=None, marks={}, order=[], turn=0); return self.tell(f'THE FIGHT IS OVER, and the evening goes on. {a}')
         self.s['over'] = True; return self.tell(f"THE {'EVENING' if self.s.get('adventure') else 'FIGHT'} IS OVER. {a}")
 
 
@@ -521,6 +554,7 @@ def main():
     news = t.news()
     if s['over'] and news: out.append('It\'s all over. Say your last remarks, then write your report.')
     head = f"[{who}, call {s['calls'][who]} of {s['limit'][who]}" + (f", {t.now()}'s turn, round {s['round']}]" if t.now() else ']')
+    news, out = t.veil(news), [t.veil(x) for x in out]
     text = '\n'.join(x for x in [head, news and '--- while you were busy ---\n' + news + '\n---', *out, board and t.board()] if x)
     t.save()
     open(f'{folder}/transcript.txt', 'a').write(f"\n===== {who}: {' || '.join(actions)}\n{text}\n")

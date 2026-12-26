@@ -1,0 +1,35 @@
+{
+ "title": "The ford, and the Taunt nobody obeyed",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. Built to see why Taunted enemies ignored the tank. A combat log, battle report or fight viewer.",
+ "lead": "<p>Browndog Taunted four of the five enemies for the whole fight. They made {attacks} attacks after that, and {past} went at somebody else with the Bad Luck. The other was Mudge, who'd have hit Browndog anyway.</p><p>By the odds, ignoring the Taunt was the better choice all {past} times. Browndog had 6 to 8 Protected by then, so going for her was worth nothing.</p>",
+ "warning": "<p><b>The enemies had more to go on here than your notes allow.</b> Your designer notes say enemies don't know the party's Defenses, go by position and what they can see, and that a Taunted enemy goes for its Taunter.</p><p>This GM was told Taunted enemies may choose. The table also showed exact Health, Protected, and whether each character Parries or Dodges. So this shows what happens when enemies choose, and not that a Taunt fails under your rule.</p>",
+ "caption": "The {attacks} attacks by Taunted enemies, from where each one stood. Red went past Browndog. Faded markers are the same person in a later round.",
+ "scenery": [{"name": "Wall of Shadows", "after": "Wall of Shadows at x=10", "spots": [10, 1, 10, 7]}],
+ "found": [
+  "<b>The Taunt worked as Bad Luck, and only as Bad Luck.</b> It saved the party about {saved} Health over those {past} attacks, for 1 AP.",
+  "<b>The better protected the tank, the less reason to obey.</b> Parry 19 and Resist 6 are part of it. Half Guard and Brace gave her 7 Protected on the same turn as the Taunt, and that took the average damage of obeying to nothing.",
+  "<b>Seeing less might not have changed who they wanted.</b> In {worst} of the {past}, the target was the worst hurt of the party still standing, which is how your notes say Assassins pick. What would've changed is the rule about going for the Taunter.",
+  "<b>Challenge and Exert Pressure had nothing left to do.</b> Browndog's player had AP over in round 3 and called both “dead buttons” after The Gatekeeper.",
+  "<b>Wall of Shadows helped both sides.</b> It split the enemy in round 1, and from round 3 they hid in it."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "All {foeflips} enemy attacks had the Luck their effects called for, were in range, and did the damage on their page.",
+  "Nobody moved further than their Speed or spent more than 4 AP in a turn, counting what Ashleigh lent.",
+  "<b>Three slips, all by Sable against herself.</b> She took one Good Luck too few on both attacks in round 2 and the first in round 3. All three hit anyway. She also didn't get her Good Luck on Reflex, which the table doesn't add.",
+  "Not checked: Light Cover from the boulders, and the range on the party's own attacks."
+ ],
+ "missing": [
+  "<b>The GM's longer thinking.</b> There's one line for each attack, saying who the enemy goes for and why. The final reports weren't kept.",
+  "<b>When each remark was made.</b> The log only kept the round, so remarks are placed on that character's turn. A few were about something a moment earlier.",
+  "<b>The route of each move.</b> Only where it ended.",
+  "<b>The shadow wall.</b> The table had no way to draw it, so it's added here from what Beornhard's player typed.",
+  "<b>Where the players' extra Luck came from,</b> beyond the effects on the board.",
+  "From the next game on, the table keeps the timing of remarks, the reason for any Luck, and anything new on the map."
+ ],
+ "turns": {
+  "2 Sable": "Both attacks are one Good Luck short. Raise Spirits gives two, Perfect Strike gave one to the first, and Calculated gave one to the second.",
+  "3 Sable": "The first shot is one Good Luck short. Reed was already Harried from Beornhard's spell.",
+  "2 Hatch": "Hatch is the one The Gatekeeper missed, so this was a free choice. The Bad Luck is from being Crippled."
+ }
+}
