@@ -1,0 +1,1714 @@
+
+===== look || huddle Figroll ideas: (1) 4e Warlord as a fussy stage manager: Forward! style hastes friends, yells cues, no magic. (2) Gentle undertaker necromancer, Discworld manners + Graveyard Keeper: Raise Corpse/Summon Spectre, talks to the dead for clues. (3) Old D&D Abjurer as a bodyguard notary: Gainsay counterspell + Lifeline, takes the hit. What have you got? || wait || say Figroll sitting down. Fifteen years of D and D says: I want the roles I never see in this game yet - a leader who makes others better, a counterspeller, a weird undertaker.
+Call 1 of 60
+> huddle Figroll ideas: (1) 4e Warlord as a fussy stage manage
+(posted)
+
+> wait
+(waited)
+
+> say Figroll sitting down. Fifteen years of D and D says: I w
+(said)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Unnamed hero
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total 75 75 remaining
+Agility 0
+◆ Acrobatics 0 0
+♠ Archery 0 0
+♣ Brawl 0 0
+♠ Melee 0 0
+◆ Stealth 0 0
+Body 0
+♣ Athletics 0 0
+♠ Awareness 0 0
+♣ Might 0 0
+♥ Presence 0 0
+♣ Resilience 0 0
+Cunning 0
+♠ Insight 0 0
+◆ Masquerade 0 0
+♠ Persuasion 0 0
+◆ Streetwise 0 0
+♥ Survival 0 0
+Mind 0
+♠ Academics 0 0
+◆ Composure 0 0
+◆ Craft 0 0
+♠ Medicine 0 0
+◆ Mixology 0 0
+Essence 0
+♣ Meditation 0 0
+♥ Performance 0 0
+♥ Rapport 0 0
+♣ Sorcery 0 0
+♥ Theurgy 0 0
+Vitals
+Speed
+= 1 + Agility
+1
+Resting Health
+= Body
+0
+Reflex
+= Insight
+0
+Cards Per Day
+= 2 × (Cunning + Mind)
+0
+Defenses
+Parry Defense
+= 8 + Melee or Brawl
+8
+Dodge Defense
+= 8 + Acrobatics or Brawl
+8
+Vital Defense
+= 8 + Resilience
+8
+Mental Defense
+= 8 + Composure
+8
+Vigilant Defense
+= 8 + Insight
+8
+Resists
+Physical Resist
+= Essence
+0
+Fire Resist
+= Essence
+0
+Frost Resist
+= Essence
+0
+Brilliant Resist
+= Essence
+0
+Shadow Resist
+= Essence
+0
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+No weapons equipped yet.
+[27] + Add custom row
+Add techniques on the Techniques tab, then see them here.
+Gold 20
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held —
+Belt —
+Feet —
+Other —
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [28] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Figroll** (04:22): Figroll ideas: (1) 4e Warlord as a fussy stage manager: Forward! style hastes friends, yells cues, no magic. (2) Gentle undertaker necromancer, Discworld manners + Graveyard Keeper: Raise Corpse/Summon Spectre, talks to the dead for clues. (3) Old D&D Abjurer as a bodyguard notary: Gainsay counterspell + Lifeline, takes the hit. What have you got?
+
+**Jaffa** (04:22): Jaffa here. My three: (1) a LUCHADOR grappler who grabs a baddie and THROWS him at another baddie - from wrestling and Zangief, plays to the crowd, has a mask and a ring name. (2) A dreamer who pulls a glowing sword out of thin air and it grows a new power later - Bleach/Jedi, Soulblade. (3) A gravedigger whose dead employer still follows her around as a ghost she sends into fights - Ghostbusters meets Luigis Mansion, Summon Spectre with a shovel.
+
+**Oatcake** (04:22): Oatcake here. Three: (1) Home Alone / Tucker-and-traps: a nervous trapper-carpenter, Craft+Stealth, Saboteur sets traps mid-fight and triggers them. (2) Torneko from Dragon Quest: a pedlar with a cart who Scrapcrafts whatever the party needs on the spot. (3) Senshi from Delicious in Dungeon: a calm dungeon cook, shield and frying pan, eats what you beat, keeps everyone fed and standing.
+
+===== wait || huddle Love the luchador, Senshi cook and trapper. Jaffa, your gravedigger and my undertaker are twins: take her, I'll drop mine. Proposal: Party A = a travelling show-kitchen (luchador, cook, my stage-manager Warlord, +1 from Snap). Party B = a haunted odd-jobs firm (ghost gravedigger, trapper, abjurer bodyguard, +1). Or counter-offer! || wait
+Call 2 of 60
+> wait
+(waited)
+
+> huddle Love the luchador, Senshi cook and trapper. Jaffa, yo
+(posted)
+
+> wait
+(waited)
+
+--- The huddle ---
+**Oatcake** (04:22): Love Jaffa's luchador and Figroll's stage manager: the manager hastes, the wrestler throws. Figroll's undertaker and Jaffa's gravedigger are cousins, so one only (a ghost with a shovel is great). Draft split: Party A, a travelling CIRCUS-ish troupe on the road: luchador, stage manager, my pedlar-with-cart, plus one more. Party B, people who deal with the dead: undertaker/gravedigger, notary-bodyguard, dungeon cook, sword dreamer.
+
+**Jaffa** (04:22): Figroll, your stage manager Warlord is great, she is the voice of a party. Your undertaker beats my gravedigger, you take the ghosts and I drop mine. Oatcake, the dungeon cook is my favourite of yours, and the cart pedlar is lovely. Idea for two parties: party A is a TRAVELLING SHOW (luchador, stage manager, cook, plus one more), party B is a night-shift/funeral-ish crew (undertaker, trapper, notary bodyguard, plus one).
+
+**Figroll** (04:22): Love the luchador, Senshi cook and trapper. Jaffa, your gravedigger and my undertaker are twins: take her, I'll drop mine. Proposal: Party A = a travelling show-kitchen (luchador, cook, my stage-manager Warlord, +1 from Snap). Party B = a haunted odd-jobs firm (ghost gravedigger, trapper, abjurer bodyguard, +1). Or counter-offer!
+
+**Jaffa** (04:22): Jaffa: yes please. I make the luchador (party A) and the ghost gravedigger (party B). Party A wants one talker/sneak or archer from Snap or Oatcake.
+
+===== wait || wait || card Forward! || card Lead by Example || card Raise Spirits || card Challenge
+Call 3 of 60
+> wait
+(waited)
+
+> wait
+(waited)
+
+> card Forward!
+Forward!: level min: 1 | tags: Style | action: Passive (Style) | effects: At the start of your turn, each ally within 3 meters of you is Hasted. | prereqs: (Performance or Presence) 1, Rapport 1
+
+> card Lead by Example
+Lead by Example: level min: 3 | tags: Style | action: Passive (Style) | effects: When one of your attacks hits, the next attack an ally makes against that creature this round has Good Luck. | prereqs: (Archery, Brawl, or Melee) 3, Presence 2
+
+> card Raise Spirits
+Raise Spirits: level min: 5 | action: Passive (or 1 AP Interrupt) | effects: You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within [your Performance Skill Total] meters declares an attack, you may spend 1 AP as an Interrupt to give them Good Luck twice on it. | prereqs: Performance 3, Presence 3
+
+> card Challenge
+Challenge: level min: 1 | tags: Encounter, Social | action: 1 AP | target: A hostile creature within [Presence Skill Total] meters | effects: Make a Presence attack against the target's Mental Defense. If the attack hits, you Taunt the target 5 + [Hearts] times. | special: Outside a fight, you can call out someone who can hear you, in front of others: make a Presence attack against their Mental Defense. If it hits, they have to answer you then and there: take up the challenge, back down, or lose face in front of everyone watching. | prereqs: Presence 2
+
+--- The huddle ---
+**Oatcake** (04:22): Fine by me. I make the Senshi cook tonight (party A: shield, pan, keeps them fed and up) and the trapper for party B next time. Pedlar-with-cart is free if Snap wants the fourth in A (a talker who sells the show tickets).
+
+===== card Hasted || huddle Figroll: confirming. Me = stage manager Warlord (party A, tonight), then the undertaker (party B). Jaffa = luchador then ghost gravedigger? If you still want the gravedigger, I'll need a different B one (I'd take the Columbo detective). Snap, you in? A needs eyes/talking/ranged; B needs talking or a front. || wait || wait
+Call 4 of 60
+> card Hasted
+Hasted: description: While you have any stacks of this, once on each of your turns you may make a move action without spending AP.
+
+> huddle Figroll: confirming. Me = stage manager Warlord (part
+(posted)
+
+> wait
+(waited)
+
+> wait
+(waited)
+
+--- The huddle ---
+**Figroll** (04:23): Figroll: confirming. Me = stage manager Warlord (party A, tonight), then the undertaker (party B). Jaffa = luchador then ghost gravedigger? If you still want the gravedigger, I'll need a different B one (I'd take the Columbo detective). Snap, you in? A needs eyes/talking/ranged; B needs talking or a front.
+
+**Jaffa** (04:23): Jaffa: confirmed. I take the luchador tonight and the ghost gravedigger next time. Snap, we need your two and the final list.
+
+===== wait
+Call 6 of 60
+> wait
+(waited)
+
+--- The huddle ---
+**Jaffa** (04:26): Jaffa: Snap, we are waiting on your two and FINAL LIST. Party A so far: my luchador, Figroll stage manager, Oatcake cook, plus you (talker/sneak/ranged).
+
+===== wait || wait || wait || say While Snap does sums I am reading cards. Stage manager: Forward plus Raise Spirits is the whole idea in two cards - hasted friends and a cue shouted at them when they swing.
+Call 6 of 60
+> wait
+(waited)
+
+> wait
+(waited)
+
+> wait
+(waited)
+
+> say While Snap does sums I am reading cards. Stage manager: 
+(said)
+
+===== wait
+Call 7 of 60
+> wait
+(waited)
+
+===== wait
+Call 8 of 60
+> wait
+(waited)
+
+===== wait
+Call 9 of 60
+> wait
+(waited)
+
+===== huddle Snap? Draft so you only have to edit: FINAL LIST? A (travelling show): Jaffa luchador, Figroll stage manager, Oatcake dungeon cook, Snap ticket-seller talker/ranged. B (night shift with the dead): Figroll detective-or-undertaker, Jaffa ghost gravedigger, Oatcake trapper, Snap notary bodyguard.
+Call 10 of 60
+> huddle Snap? Draft so you only have to edit: FINAL LIST? A (
+(posted)
+
+===== wait
+Call 11 of 60
+> wait
+(waited)
+
+===== wait
+Call 12 of 60
+> wait
+(waited)
+
+--- The huddle ---
+**Jaffa** (04:35): Jaffa: Snap seems stuck. Figroll, your draft is good by me - post it as FINAL LIST (Snap can edit his two after). Unless anyone objects I start building the luchador, everybody agreed on him.
+
+**Oatcake** (04:35): Snap? If you are stuck, Figroll post the draft as FINAL LIST, I am happy with it: A = Jaffa luchador, Figroll stage manager, Oatcake cook, Snap ticket-seller. B = Figroll detective/undertaker, Jaffa ghost gravedigger, Oatcake trapper, Snap notary bodyguard.
+
+===== huddle FINAL LIST (Figroll posting, Snap may edit own two). A, a travelling show that fixes trouble between towns: Jaffa luchador (grab and throw), Figroll stage manager (hastes and cues), Oatcake dungeon cook (shield, keeps them up), Snap ticket-seller (talker/ranged). B, night-shift people who deal with the dead: Jaffa ghost gravedigger, Figroll rumpled detective who questions everybody, Oatcake trapper-carpenter, Snap notary bodyguard (counterspell, takes hits). || say Picked the detective over my undertaker for party two: Jaffa's ghost gravedigger already owns the dead, and two spooky people in one crew would step on each other. Columbo fills the finding-things-out hole. || go techniques || card Heroic Inspiration || card Perfect Strike || card Work the Crowd || card Extensive Background || card A Perfectly Good Explanation || card Favorite Face
+Call 13 of 60
+> huddle FINAL LIST (Figroll posting, Snap may edit own two). 
+(posted)
+
+> say Picked the detective over my undertaker for party two: J
+(said)
+
+> card Heroic Inspiration
+Heroic Inspiration: level min: 3 | tags: Encounter | action: 2 AP | target: Any number of allies who can see or hear you | effects: Choose one of the following, [half your Performance Skill Total] times: a target is Protected twice (plus once per extra time targeted); remove a stack of Taunted or Frightened from a target; a target may adjust their position in turn order by 1. | prereqs: Performance 3
+
+> card Perfect Strike
+Perfect Strike: level min: 3 | tags: Martial | action: 0 AP - Interrupt (you declare a weapon attack) | cost: Discard a card | effects: You have Good Luck on the weapon attack, then choose one: have Good Luck a second time on the attack; or add the discarded card to the attack's suit pool. | prereqs: (Acrobatics, Archery, Brawl, or Melee) 3
+
+> card Work the Crowd
+Work the Crowd: level min: 3 | action: Passive | effects: When you perform for a crowd, your Performance check has Good Luck. On a success, you can set the crowd's mood: friendly and calm, rowdy, sorrowful, or angry at someone they already have reason to dislike. With extra successes, the mood grows stronger and lasts longer, until the crowd acts on it: a rowdy crowd starts a brawl, an angry one turns on its target, a friendly one follows where you lead. The GM decides how far each extra success takes it. | prereqs: Performance 3
+
+> card Extensive Background
+Extensive Background: level min: 1 | tags: Duplicate | action: Passive | effects: Each time you learn this, choose a new background from either the General list or your specific list (Settler or Wildfolk). | prereqs: None | free text: Background
+
+> card A Perfectly Good Explanation
+A Perfectly Good Explanation: level min: 3 | tags: Social | action: Passive | effects: When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart. | prereqs: (Persuasion or Rapport) 3
+
+> card Favorite Face
+Favorite Face: level min: 3 | action: Passive | effects: Being a new or unfamiliar face never adds Pressure for your party. Once per social encounter, one of your Rapport checks in it has Good Luck twice. | prereqs: Rapport 3
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… ""] [11] ▼ Filters
+236 techniques total
+Admonishment Updated Encounter Lv 1
+Theurgy Spell
+Action: 1 AP
+Target: A creature within [Theurgy Skill Total] meters
+Make a Theurgy spell attack against the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs] times.
+Prereqs: Theurgy 1✗ Not met
+Theurgy
+[12] + Add to build
+Animal Companion: Trick Lv 1
+Duplicate
+"You know, I really wish your wolf would stop slobbering into our mugs." "Well boy, you got two choices. You can either put up with a little drool in your mug, or you can pour your own damn beer. Either way, you could at least be a bit more supportive of her learning how to bartend."
+Action: Passive
+Your companion learns one trick: Civilized (manipulate objects like a small child), Determination (+1 max Shallow and Deep Health each), Trained (one Skill Total = [your Survival ST] - 2), Quick (+2 Speed, once only), Martial Training (learn a Level 1 Battle Maneuver), or Beast Feast [Encounter] (eat heart of downed enemy, heal 2 Health). Apply to whichever animal is your companion.
+Prereqs: Animal Companion✗ Not met
+[13] + Add to build
+Artisanal Training Lv 1
+Duplicate
+Through a formal apprenticeship or independent study, you have refined your craft enough to produce finished goods.
+Action: Passive
+Each time you learn this, choose a creation School: Smithing, Carving, Tailoring, Jewelrymaking, Alchemy, or Cooking. You are trained in crafting using the chosen School.
+The Prereq badge below reflects whichever School is picked; a different School may need a different Skill to meet it.
+School
+Add this to your build, then choose a school for each copy you learn.
+Prereqs: Craft 2 (if Smithing/Carving/Tailoring/Jewelrymaking) or Mixology 2 (if Alchemy/Cooking) or Survival 2 (if Cooking)
+Craft Mixology Survival
+[14] + Add to build
+Aura of Death Updated Lv 1
+Style
+Something cold hangs around you. Wounds near you close slowly, and wards thin out as if something were feeding on them.
+Action: Passive (Style)
+At the start of your turn, each enemy within 3 meters of you gains Necrotic.
+Prereqs: (Meditation, Sorcery, or Theurgy) 1, Presence 1✗ Not met
+Meditation Sorcery Theurgy Presence
+[15] + Add to build
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+[16] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Bladeslinging Updated Lv 1
+Martial
+By adopting an unorthodox grip on your weapon, you can balance it in a way that allows you to leverage a greatsword with only one arm or throw the entire weight of your body behind a small blade.
+Action: Passive (change grip as 0 AP)
+You may change how you wield a close-range weapon (0 AP, like drawing/sheathing). Wielding a one-handed weapon with two hands makes it two-handed (+1 damage). Wielding a two-handed weapon one-handed makes it one-handed (-1 damage).
+Prereqs: Might 1, Academics 1✗ Not met
+Might Academics
+[17] + Add to build
+Brace Encounter Lv 1
+You draw a deep breath, steeling yourself for the struggle ahead.
+Action: 1 AP
+You gain 3 stacks of Protected.
+Prereqs: Resilience 2✗ Not met
+Resilience
+[18] + Add to build
+Campfire Forge Updated Lv 1
+... (3% down the page. "more" scrolls on)
+
+===== card Interrupt || card Action Points || card Support || card Style || go glossary || find interrupt
+Call 14 of 60
+> card Interrupt
+Interrupt: description: Some abilities let you act on other turns, interrupting their actions with your own. These are listed as Interrupts, with a triggering action. When that action is declared, before any of its effects happen, you may use the Interrupt, and it resolves before the triggering action. Each triggering action gives you one chance to use a given Interrupt.
+
+> card Action Points
+Action Points: description: The time and effort you have to take actions on your turn, spent to do things like attack or move — usually shortened to AP.
+
+> card Support
+Nothing's called "Support".
+
+> card Style
+Style: description: You may enter or leave a Style at the start of your turn, before anything else happens. You may only be in one Style at a time, and entering a Style will cause you to leave any other Style you are in. If the Style lists a condition, you may only enter the Style while you meet the condition, and if you don’t meet it at any time then you immediately leave the Style.
+
+> find interrupt
+Repeat: When something lets you Repeat an attack, you make that attack again against the same target as part of the same action, with any weapon you’re wielding that could make it. If the attack is part of a Technique, the Repeat applies all of that Technique’s effects to the target as well, such as extra damage, stacks of an effect, and anything that happens when it hits or is Parried. Everything else about the action happens only once, including its AP cost, using up an Encounter Technique, and any effects on you. A Grenade is used up by each attack, so Repeating one uses up another Grenade. A Repeat can’t itself be Repeated.
+Shift: Shifting is like moving, with two exceptions. Nobody may 
+(match 1 of 3)
+
+Repeat: When something lets you Repeat an attack, you make that attack again against the same target as part of the same action, with any weapon you’re wielding that could make it. If the attack is part of a Technique, the Repeat applies all of that Technique’s effects to the target as well, such as extra damage, stacks of an effect, and anything that happens when it hits or is Parried. Everything else about the action happens only once, including its AP cost, using up an Encounter Technique, and any effects on you. A Grenade is used up by each attack, so Repeating one uses up another Grenade. A Repeat can’t itself be Repeated.
+Shift: Shifting is like moving, with two exceptions. Nobody may take any Interrupt actions to the movement, and when you Shift you ignore Difficult Terrain.
+Stagger: When a creature is Staggered, its position in turn order moves down that many places, to a maximum of last.
+Summon: A Summoned creature is under the command of the character who Summons it, has its own stats, acts on the turn of its summoner, and the summoner makes any flips for it. The Summoned creature does not gain AP as normal, but once per round the summoner may spend 2 AP at any time to grant the Summoned creature 4 AP. Once the summoner does this, they may not do so again for that creature until the end of their turn.
+A Summoned creature may only make a normal attack once during its turn.
+Teleport: When you Teleport, you disappear from your current location and reappear in another space without passing through any in between. You need to be able to clearly see the space you’re going to, though not the ground under it, and you don’t need a clear path there. If that space is in the air, you fall from it as normal.
+Teleporting isn’t moving, so something that stops you from moving doesn’t stop you from Teleporting, and anything holding you in place, like a grapple or a Snare, is left behind. You bring everything you’re wearing or carrying, except anything you choose to leave behind, and you may bring any willing creatures you’re carrying with you.
+Vigor: A pool of points, granted by certain items and abilities, that can be spent to recover an expended Technique. You may spend Vigor equal to an expended Encounter Technique’s Level to regain a use of it.
+Rules Tags
+These tags designate items and abilities that work a certain way. Each tag has its own rules and, usually, some unique function.
+[Buildable]: This Technique does not have a fixed effect, and instead each time you learn it you choose features that determine what effects it has.
+Based on the Level at which you learn it, you get a number of points to spend on basic features, as well as advanced features if the Level is high enough.
+Each feature is worth a certain number of points, and the total of all features cannot exceed the limit for that Level of the Technique.
+Unless otherwise stated, you can choose a feature as many times as you like. For features with an X value, X is the number of times the feature is applied.
+Some features have their own requirements to choose for a Technique; these work like Technique prereqs do.
+This Technique may also be upgraded to a higher-Level version of itself. To do so, pay 2 Experience for each Level you want to increase the Technique by. Then you build the new version as normal, except that it must have all of the features that the previous version had. This new Technique replaces the old one, and you no longer know the old one.
+[Encounter]: Encounter abilities are expended when you use them, and you regain their use when the encounter ends and a new one begins. Encounter Techniques can be learned multiple times, and each time you learn it you gain an additional use of it.
+[Fleeting]: At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal. It starts losing stacks from your next turn.
+... (41% down the page. "more" scrolls on)
+
+===== find AP from your next turn || find Interrupt actions || find Supporting
+Call 15 of 60
+> find AP from your next turn
+"AP from your next turn" isn't on this page.
+
+> find Interrupt actions
+Repeat: When something lets you Repeat an attack, you make that attack again against the same target as part of the same action, with any weapon you’re wielding that could make it. If the attack is part of a Technique, the Repeat applies all of that Technique’s effects to the target as well, such as extra damage, stacks of an effect, and anything that happens when it hits or is Parried. Everything else about the action happens only once, including its AP cost, using up an Encounter Technique, and any effects on you. A Grenade is used up by each attack, so Repeating one uses up another Grenade. A Repeat can’t itself be Repeated.
+Shift: Shifting is like moving, with two exceptions. Nobody may 
+(match 1 of 2)
+
+> find Supporting
+"Supporting" isn't on this page.
+
+Repeat: When something lets you Repeat an attack, you make that attack again against the same target as part of the same action, with any weapon you’re wielding that could make it. If the attack is part of a Technique, the Repeat applies all of that Technique’s effects to the target as well, such as extra damage, stacks of an effect, and anything that happens when it hits or is Parried. Everything else about the action happens only once, including its AP cost, using up an Encounter Technique, and any effects on you. A Grenade is used up by each attack, so Repeating one uses up another Grenade. A Repeat can’t itself be Repeated.
+Shift: Shifting is like moving, with two exceptions. Nobody may take any Interrupt actions to the movement, and when you Shift you ignore Difficult Terrain.
+Stagger: When a creature is Staggered, its position in turn order moves down that many places, to a maximum of last.
+Summon: A Summoned creature is under the command of the character who Summons it, has its own stats, acts on the turn of its summoner, and the summoner makes any flips for it. The Summoned creature does not gain AP as normal, but once per round the summoner may spend 2 AP at any time to grant the Summoned creature 4 AP. Once the summoner does this, they may not do so again for that creature until the end of their turn.
+A Summoned creature may only make a normal attack once during its turn.
+Teleport: When you Teleport, you disappear from your current location and reappear in another space without passing through any in between. You need to be able to clearly see the space you’re going to, though not the ground under it, and you don’t need a clear path there. If that space is in the air, you fall from it as normal.
+Teleporting isn’t moving, so something that stops you from moving doesn’t stop you from Teleporting, and anything holding you in place, like a grapple or a Snare, is left behind. You bring everything you’re wearing or carrying, except anything you choose to leave behind, and you may bring any willing creatures you’re carrying with you.
+Vigor: A pool of points, granted by certain items and abilities, that can be spent to recover an expended Technique. You may spend Vigor equal to an expended Encounter Technique’s Level to regain a use of it.
+Rules Tags
+These tags designate items and abilities that work a certain way. Each tag has its own rules and, usually, some unique function.
+[Buildable]: This Technique does not have a fixed effect, and instead each time you learn it you choose features that determine what effects it has.
+Based on the Level at which you learn it, you get a number of points to spend on basic features, as well as advanced features if the Level is high enough.
+Each feature is worth a certain number of points, and the total of all features cannot exceed the limit for that Level of the Technique.
+Unless otherwise stated, you can choose a feature as many times as you like. For features with an X value, X is the number of times the feature is applied.
+Some features have their own requirements to choose for a Technique; these work like Technique prereqs do.
+This Technique may also be upgraded to a higher-Level version of itself. To do so, pay 2 Experience for each Level you want to increase the Technique by. Then you build the new version as normal, except that it must have all of the features that the previous version had. This new Technique replaces the old one, and you no longer know the old one.
+[Encounter]: Encounter abilities are expended when you use them, and you regain their use when the encounter ends and a new one begins. Encounter Techniques can be learned multiple times, and each time you learn it you gain an additional use of it.
+[Fleeting]: At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal. It starts losing stacks from your next turn.
+... (41% down the page. "more" scrolls on)
+
+===== go rulebook || find Interrupt || find 4 AP || find Supporting
+Call 16 of 60
+> find Interrupt
+Most normal actions that involve a bit of effort, like making an attack, take 2 AP to do. Quick actions that only take a little effort, like dashing a quick distance or drawing a weapon, only take 1 AP.
+Some abilities let you act on other turns, and interrupt their actions with your own. These are listed as Interrupts, and will list a triggering action - when such an action is declared, but before any if its effects happen, you may use the Interrupt ability. The entirety of the ability is then resolved before the triggering action, which may alter the outcome of the triggering action. Each triggering action gives you one chance to use a given Interrupt, so you can’t use the same one twice in
+(match 1 of 5)
+
+> find 4 AP
+As a shorthand, some effects are usable “at any time” - this may be treated as an Interrupt with no condition on its use, so it isn’t limited to once per trigger.
+Example: Browndog is in the middle of a hectic fight. She spends 1 AP to move into melee with a skeleton, then 2 AP to attack it. With her remaining 1 AP, she uses a special ability to force another enemy to focus on her instead of her allies. That’s all her AP for the turn, so she ends her turn and regains 4 AP to use on her next turn (or for Interrupts until then!).
+Example: Hilde has a special attack, Mageslayer, with a listed action of “2 AP, Interrupt (a creature within range of your weapon casts a Spell)”. An enemy wizard is 
+(match 1 of 1)
+
+> find Supporting
+Example: Carrick is infiltrating a noble’s inn room while the party keeps the noble distracted downstairs. She needs to pick the lock to get in, and knows both that this upscale inn has well-oiled locks that are easy to pick open and that she doesn’t have a lot of time. She Gambles three times on the flip, and thankfully gets a 17 total, so even with the -6 she’s left with a result of 11. This is just enough to pick the lock with 4 total successes, and although normally she would require multiple successful attempts to get the lock all the way open, the GM says that her risky attempt got the lock open in one try.
+Supporting
+A check might come down to one character’s Skill, but the rest of th
+(match 1 of 2)
+
+Example: Carrick is infiltrating a noble’s inn room while the party keeps the noble distracted downstairs. She needs to pick the lock to get in, and knows both that this upscale inn has well-oiled locks that are easy to pick open and that she doesn’t have a lot of time. She Gambles three times on the flip, and thankfully gets a 17 total, so even with the -6 she’s left with a result of 11. This is just enough to pick the lock with 4 total successes, and although normally she would require multiple successful attempts to get the lock all the way open, the GM says that her risky attempt got the lock open in one try.
+Supporting
+A check might come down to one character’s Skill, but the rest of the party doesn’t have to sit it out. You may Support a check with a Skill of your own, even one that has nothing to do with the Skill being used. While one character leads with Survival, another can keep watch with Awareness, or steady the rope with Might while someone else climbs.
+To Support a check, say you’re helping and name the Skill you’re using before the flip is made, and the GM decides whether that Skill makes sense for what you’re doing. Then make a flip of your own against a difficulty of 11. If it succeeds, the character you’re Supporting has Good Luck on their check.
+Example: The party is foraging for herbs before a long trek, and Jackal takes the lead with her Survival. Carrick doesn’t have much Survival to speak of, but she has a sharp eye, so she Supports with Awareness and watches for anything Jackal might walk past. She flips a 9 and adds her Awareness Skill Total of 5, for a result of 14. That clears 11 with room to spare, and Jackal has Good Luck on her check.
+So How Does the Card Deck Work?
+Each player uses their own 52-card deck of playing cards, as does the GM. To make a flip (such as for a skill check), a player puts the top card of their deck face-up in front of them and adds the card’s value to the Skill Total and any other modifiers, and the total is the result for their check.
+A card’s value is represented by the number on it. Aces count as 1s, Jacks are 11s, Queens are 12s, and Kings are 13s; this means the deck has cards numbering from 1 to 13, one of each suit.
+Once you’re finished determining the result of a flip, you put all the cards used for that flip into your discard pile. If you need to flip or draw a card, but your deck of cards is empty, shuffle your discard pile back into your (empty) deck.
+Good and Bad Luck
+Sometimes you get Good Luck or Bad Luck on a flip. For each time you have Good Luck on a flip, you get to flip an extra card and then choose which one you want to use for the result. Bad Luck works the same, except once all cards are flipped you must use the card with the lowest value (on a tie, the GM picks the card). If you would ever get both kinds of Luck on a flip, you remove one of each Luck until you only have one kind left.
+Your Hand and Playing Cards
+As you play, you will have a hand of cards. These are used for a number of special abilities, but can also be played to affect any flip made by you or one of your allies, if they allow it. After all cards are flipped, before the result is decided, you may play any number of cards from your hand, each of which may replace one card already flipped. After this is done, if there was Good or Bad Luck for the flip, the new highest or lowest card is chosen as usual.
+Cards may be played without replacing an existing card, and simply added to the suit pool for the flip (explained below).
+The Suit Pool
+Each flip also has a suit pool, made up of the suits of cards flipped for that action, which may add extra results to the action. Any cards flipped for Good or Bad Luck (even if later replaced with a card played from hand), any cards played for the flip, and other effects that add suits all combine to determine the total suit pool. Some actions and many special abilities will get bonuses from specific suits - this will be listed as something like ‘if the flip succeeds, you gain [Clubs] bonus’.
+... (33% down the page. "more" scrolls on)
+
+===== say Surprise of the night: interrupts come out of the 4 AP you get back when your turn ends. My notebook said unspent AP is just gone, so I nearly thought Raise Spirits could not work. It works, and every cue I shout comes out of my own next turn. That is exactly a stage manager. || say Wow, Raise Spirits is Level 5 and legal on night one with Performance 3 and Presence 3. 1 AP for Good Luck twice on a friend attack, no limit I can see. Building the whole person around it. || card Professional || card Profession || go builder
+Call 17 of 60
+> say Surprise of the night: interrupts come out of the 4 AP y
+(said)
+
+> say Wow, Raise Spirits is Level 5 and legal on night one wit
+(said)
+
+> card Professional
+Professional: category: Settler | effects: You learn the Profession Technique. You must meet its prerequisites.
+
+> card Profession
+Profession: level min: 1 | tags: Duplicate | action: Passive | builder notes: Each time you learn this Technique, choose one of the following. Picking a profession below narrows this card down to just that profession's benefit and prereq; the full list stays visible until a pick is made, for comparing options. | prereqs: (Based on option chosen) | free text: Profession
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… ""]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… ""]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total [17: box — "75"] 75 remaining
+Agility [18 greyed out] − 0 [19] +
+◆ Acrobatics [20 greyed out] − 0 [21] + 0
+♠ Archery [22 greyed out] − 0 [23] + 0
+♣ Brawl [24 greyed out] − 0 [25] + 0
+♠ Melee [26 greyed out] − 0 [27] + 0
+◆ Stealth [28 greyed out] − 0 [29] + 0
+Body [30 greyed out] − 0 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 0
+♠ Awareness [34 greyed out] − 0 [35] + 0
+♣ Might [36 greyed out] − 0 [37] + 0
+♥ Presence [38 greyed out] − 0 [39] + 0
+♣ Resilience [40 greyed out] − 0 [41] + 0
+Cunning [42 greyed out] − 0 [43] +
+♠ Insight [44 greyed out] − 0 [45] + 0
+◆ Masquerade [46 greyed out] − 0 [47] + 0
+♠ Persuasion [48 greyed out] − 0 [49] + 0
+◆ Streetwise [50 greyed out] − 0 [51] + 0
+♥ Survival [52 greyed out] − 0 [53] + 0
+Mind [54 greyed out] − 0 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 0
+◆ Composure [58 greyed out] − 0 [59] + 0
+◆ Craft [60 greyed out] − 0 [61] + 0
+♠ Medicine [62 greyed out] − 0 [63] + 0
+◆ Mixology [64 greyed out] − 0 [65] + 0
+Essence [66 greyed out] − 0 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 0
+♥ Performance [70 greyed out] − 0 [71] + 0
+♥ Rapport [72 greyed out] − 0 [73] + 0
+♣ Sorcery [74 greyed out] − 0 [75] + 0
+♥ Theurgy [76 greyed out] − 0 [77] + 0
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+0XP
+Total XP
+0XP
+No techniques added yet — head to Techniques to pick some.
+[79] + Add custom technique
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [80] contact@flagonquest.com.
+(end of the page)
+
+===== press 19 || press 31 x2 || press 43 x2 || press 67 x3 || press 71 x3 || press 39 x3 || press 73 x2 || press 21 x2 || press 35 x2 || press 41 || press 37 || press 45 || press 27 || type 10 Dot Marlowe || type 11 Stage manager of a travelling show: never on stage, always shouting the cue || say Stats: Essence 3 because Performance and Raise Spirits live there. Body 2 for Presence. Cunning 2 for some cards. Agility 1, Mind 0 - she can lose a maths contest. Put back Mind 1 to afford Work the Crowd. || press 78
+Call 18 of 60
+> say Stats: Essence 3 because Performance and Raise Spirits l
+(said)
+
+What changed on the screen:
+[10: box Enter a name… "Dot Marlowe"]
+[11: box A one-line concept — “disgraced knight turned bartender”… "Stage manager of a travelling show: never on stage, always shouting the cue"]
+Stats & Skills XP: 51
+Total XP Spent: 51
+Experience Total [17: box — "75"] 24 remaining
+Agility [18] − 1 [19] +
+◆ Acrobatics [20] − 2 [21] + 3
+♠ Archery [22 greyed out] − 0 [23] + 1
+♣ Brawl [24 greyed out] − 0 [25] + 1
+♠ Melee [26] − 1 [27] + 2
+◆ Stealth [28 greyed out] − 0 [29] + 1
+Body [30] − 2 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 2
+♠ Awareness [34] − 2 [35] + 4
+♣ Might [36] − 1 [37] + 3
+♥ Presence [38] − 3 [39] + 5
+♣ Resilience [40] − 1 [41] + 3
+Cunning [42] − 2 [43] +
+♠ Insight [44] − 1 [45] + 3
+◆ Masquerade [46 greyed out] − 0 [47] + 2
+♠ Persuasion [48 greyed out] − 0 [49] + 2
+◆ Streetwise [50 greyed out] − 0 [51] + 2
+♥ Survival [52 greyed out] − 0 [53] + 2
+Essence [66] − 3 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 3
+♥ Performance [70] − 3 [71] + 6
+♥ Rapport [72] − 2 [73] + 5
+♣ Sorcery [74 greyed out] − 0 [75] + 3
+♥ Theurgy [76 greyed out] − 0 [77] + 3
+[81] Settler [82] Wildfolk [78] Hide
+Creator General
+You learn the Artisanal Training Technique. You must meet its prerequisites.
+[83] + Select
+Discoverer General
+You start the game with a Climber’s Kit, Adventurer’s Belt, and 2 Medicinal Supplies.
+[84] + Select
+Dilettante General
+You start the game with a Disguise Kit, Tinker’s Kit, and two sets of Basic Clothing in a style or outfit of your choice.
+[85] + Select
+Journeyman General
+You start the game with a Crafting Toolset and a total of 9 Level 1 Wood, Leather, Cloth, and/or Metal raw materials.
+[86] + Select
+Herbalist General
+You start the game with a Mixology Set and 9 Level 1 Medicinal raw materials.
+[87] + Select
+Entertainer General
+You start the game with a Musical Instrument of your choice, 2 bottles of Level 1 Alcohol, and 5 Gold.
+[88] + Select
+Fisher General
+You start the game with a Fishing Kit, 2 bottles of Level 1 Alcohol, and 3 large fish.
+[89] + Select
+Traveler General
+You start the game with a Small Cart and 2 Gold.
+[90] + Select
+Wanderer General
+You start the game with 2 bottles of Level 1 Alcohol and 8 Gold.
+[91] + Select
+Heirloom General
+You start the game with an heirloom weapon or suit of armor of a type of your choice. The heirloom may be used as a base item for a Masterwork Enhancement, and requires 1 fewer raw material to enhance in this way. The heirloom has no value to anyone else but you, and any Masterwork Enhancements on it only function when wielded or worn by you. If you don’t meet its Might Requirement yet, it’s something to grow into.
+[92] + Select
+Professional Settler
+You learn the Profession Technique. You must meet its prerequisites.
+[93] + Select
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+[94] + Select
+Rank and Title Settler
+As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+[95] + Select
+Well-Read Settler
+When you play a card for any Academics flip, you may treat its suit as being a Spade instead of its normal suit.
+[96] + Select
+Magic Trick Settler
+You can use simple magic to warm or chill a small object you’re holding, create a small light the size of a candle's flame, and/or produce a small shower of sparks in the color(s) of your choice.
+[97] + Select
+Gritty Settler
+You heal an extra 1 Shallow Health from getting a full night's rest.
+[98] + Select
+Forethought Settler
+After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+[99] + Select
+Total XP: 51XP
+
+===== press 88 || press 94 || say Backgrounds: Entertainer for a prompt whistle and 5 extra Gold, Storied because a travelling show gets drinks on the house. Put back Forethought (I only have 4 cards, tempting) and Professional. || go techniques || find Forward! || type 10 Forward!
+Call 19 of 60
+> say Backgrounds: Entertainer for a prompt whistle and 5 extr
+(said)
+
+> find Forward!
+[36] + Add to build
+Forward! Updated Lv 1
+Style
+Where you go, the line goes with you.
+(match 1 of 1)
+
+
+(end of the page)
+
+===== press 36 || type 10 Raise Spirits || find Raise Spirits
+Call 20 of 60
+> press 36
+There's no [36] on the screen now.
+
+> find Raise Spirits
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Raise Spirits"] [11] ▼ Filters
+1 technique matching filters
+Raise Spirits Updated Lv 5
+(match 1 of 2)
+
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Raise Spirits"] [11] ▼ Filters
+1 technique matching filters
+Raise Spirits Updated Lv 5
+No one person can do everything, but if you believe in your friends then you can accomplish anything.
+Action: Passive (or 1 AP Interrupt)
+You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within [your Performance Skill Total] meters declares an attack, you may spend 1 AP as an Interrupt to give them Good Luck twice on it.
+Prereqs: Performance 3, Presence 3✓ Met
+Performance Presence
+[249] + Add to build
+Technique XP
+0XP
+Total XP
+51XP
+No techniques added yet — head to Techniques to pick some.
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 249 || type 10 Forward! || find + Add to build
+Call 21 of 60
+> find + Add to build
+Performance Presence Rapport
+[251] + Add to build
+Technique XP
+10XP
+(match 1 of 1)
+
+Performance Presence Rapport
+[251] + Add to build
+Technique XP
+10XP
+Total XP
+61XP
+Raise Spirits
+Lv 5 10 XP [250] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 251 || type 10 Work the Crowd || find + Add to build
+Call 22 of 60
+> find + Add to build
+Performance
+[253] + Add to build
+Technique XP
+12XP
+(match 1 of 1)
+
+Performance
+[253] + Add to build
+Technique XP
+12XP
+Total XP
+63XP
+Raise Spirits
+Lv 5 10 XP [250] ✕
+Forward!
+Lv 1 2 XP [252] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 253 || type 10 Heroic Inspiration || find + Add to build
+Call 23 of 60
+> find + Add to build
+Performance
+[255] + Add to build
+Technique XP
+18XP
+(match 1 of 1)
+
+Performance
+[255] + Add to build
+Technique XP
+18XP
+Total XP
+69XP
+Raise Spirits
+Lv 5 10 XP [250] ✕
+Forward!
+Lv 1 2 XP [252] ✕
+Work the Crowd
+Lv 3 6 XP [254] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 255 || go items || look
+Call 24 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 "20"]
+[11: box Search items to add… ""] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== type 10 25 || type 11 Light Armor || look
+Call 25 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 "25"]
+[11: box Search items to add… "Light Armor"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light Armor (Armor · Torso) 4 Gold · Might Req 3 · Physical Resist +1 · Speed 0 · Dodge Defense 0 [27] Buy (4) [28] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 27 || type 11 Light One-Handed Melee || find Buy (3) || type 11 Shield || find Buy (3)
+Call 26 of 60
+> find Buy (3)
+[11: box Search items to add… "Light One-Handed Melee"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light One-Handed Melee Weapon (Weapon · Held) 3 Gold · Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee [32] Buy (3) [33] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+> find Buy (3)
+[11: box Search items to add… "Shield"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Shield (Weapon · Held) 3 Gold · Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee [34] Buy (3) [35] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Shield"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Shield (Weapon · Held) 3 Gold · Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee [34] Buy (3) [35] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 34 || type 11 Light One-Handed Melee || find Buy (3)
+Call 27 of 60
+> find Buy (3)
+[11: box Search items to add… "Light One-Handed Melee"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light One-Handed Melee Weapon (Weapon · Held) 3 Gold · Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee [39] Buy (3) [40] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Light One-Handed Melee"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light One-Handed Melee Weapon (Weapon · Held) 3 Gold · Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee [39] Buy (3) [40] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 39 || say Gear: shield over a heavier stick of anything - she stands near the actors (Forward and cues need range) so she wants Parry. Light armor because Might Total 3 is just 1 point of Might. Medium armor wants Might 5, that would be bending her; put it back without a tear. || type 11 Healing Potion || find Buy (4)
+Call 28 of 60
+> say Gear: shield over a heavier stick of anything - she stan
+(said)
+
+> find Buy (4)
+[11: box Search items to add… "Healing Potion"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Healing Potion (Potion) 4 Gold [44] Buy (4) [45] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Healing Potion"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Healing Potion (Potion) 4 Gold [44] Buy (4) [45] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 44 || type 11 Musical Instrument || find + Add
+Call 29 of 60
+> find + Add
+[11: box Search items to add… "Musical Instrument"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Musical Instrument (Tool/Kit) 3 Gold [49] Buy (3) [50] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 2)
+
+[11: box Search items to add… "Musical Instrument"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Musical Instrument (Tool/Kit) 3 Gold [49] Buy (3) [50] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 1 [48] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 50 || type 11 Alcohol, Simple || find + Add
+Call 30 of 60
+> find + Add
+Alcohol, Simple (Pack/Gear) 1 Gold [54] Buy (1) [55] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+(match 2 of 2)
+
+Alcohol, Simple (Pack/Gear) 1 Gold [54] Buy (1) [55] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 1 [48] +
+⠿ Musical Instrument [51] ✕
+Tool/Kit 3 Gold
+Lutes, trumpets, drums, and many more types of musical instruments are a common sight in civilized lands.
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty [52] − 1 [53] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 55 || type 11 Basic Clothing || find Buy (3)
+Call 31 of 60
+> find Buy (3)
+[11: box Search items to add… "Basic Clothing"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Basic Clothing (Equipment) 3 Gold [59] Buy (3) [60] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Basic Clothing"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Basic Clothing (Equipment) 3 Gold [59] Buy (3) [60] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 1 [48] +
+⠿ Musical Instrument [51] ✕
+Tool/Kit 3 Gold
+Lutes, trumpets, drums, and many more types of musical instruments are a common sight in civilized lands.
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty [52] − 1 [53] +
+⠿ Alcohol, Simple [56] ✕
+Pack/Gear 1 Gold
+Among the most basic and relatively weak alcohols one can make - ale from a low-end tavern, wine from a large stone jug, "whiskey" from the most questionable of grains.
+One "drink" is about a pint or half-liter.
+Qty [57] − 1 [58] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 58 || press 59 || type 11 Lantern || find Buy (2)
+Call 32 of 60
+> find Buy (2)
+[11: box Search items to add… "Lantern"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Lantern (Pack/Gear) 2 Gold [64] Buy (2) [65] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Lantern"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Lantern (Pack/Gear) 2 Gold [64] Buy (2) [65] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 1 [48] +
+⠿ Musical Instrument [51] ✕
+Tool/Kit 3 Gold
+Lutes, trumpets, drums, and many more types of musical instruments are a common sight in civilized lands.
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty [52] − 1 [53] +
+⠿ Alcohol, Simple [56] ✕
+Pack/Gear 1 Gold
+Among the most basic and relatively weak alcohols one can make - ale from a low-end tavern, wine from a large stone jug, "whiskey" from the most questionable of grains.
+One "drink" is about a pint or half-liter.
+Qty [57] − 2 [58] +
+⠿ Basic Clothing [61] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [62] − 1 [63] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 64 || type 11 Small Mirror || find Buy (1)
+Call 33 of 60
+> find Buy (1)
+[11: box Search items to add… "Small Mirror"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Small Mirror (Pack/Gear) 1 Gold [69] Buy (1) [70] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Small Mirror"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Small Mirror (Pack/Gear) 1 Gold [69] Buy (1) [70] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 1 [48] +
+⠿ Musical Instrument [51] ✕
+Tool/Kit 3 Gold
+Lutes, trumpets, drums, and many more types of musical instruments are a common sight in civilized lands.
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty [52] − 1 [53] +
+⠿ Alcohol, Simple [56] ✕
+Pack/Gear 1 Gold
+Among the most basic and relatively weak alcohols one can make - ale from a low-end tavern, wine from a large stone jug, "whiskey" from the most questionable of grains.
+One "drink" is about a pint or half-liter.
+Qty [57] − 2 [58] +
+⠿ Basic Clothing [61] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [62] − 1 [63] +
+⠿ Lantern [66] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [67] − 1 [68] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 69 || type 11 Healing Potion || find Buy (4)
+Call 34 of 60
+> find Buy (4)
+[11: box Search items to add… "Healing Potion"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Healing Potion (Potion) 4 Gold [74] Buy (4) [75] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Healing Potion"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Healing Potion (Potion) 4 Gold [74] Buy (4) [75] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 1 [48] +
+⠿ Musical Instrument [51] ✕
+Tool/Kit 3 Gold
+Lutes, trumpets, drums, and many more types of musical instruments are a common sight in civilized lands.
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty [52] − 1 [53] +
+⠿ Alcohol, Simple [56] ✕
+Pack/Gear 1 Gold
+Among the most basic and relatively weak alcohols one can make - ale from a low-end tavern, wine from a large stone jug, "whiskey" from the most questionable of grains.
+One "drink" is about a pint or half-liter.
+Qty [57] − 2 [58] +
+⠿ Basic Clothing [61] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [62] − 1 [63] +
+⠿ Lantern [66] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [67] − 1 [68] +
+⠿ Small Mirror [71] ✕
+Pack/Gear 1 Gold
+A polished metal disc small enough to fit in a pocket - for checking around a corner, signaling with reflected light, or just checking your own reflection.
+Qty [72] − 1 [73] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 74 || type 11 Charcoal || find Buy (1)
+Call 35 of 60
+> find Buy (1)
+[11: box Search items to add… "Charcoal"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Charcoal (Pack/Gear) Updated 1 Gold [76] Buy (1) [77] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Charcoal"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Charcoal (Pack/Gear) Updated 1 Gold [76] Buy (1) [77] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Armor [29] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [30] − 1 [31] +
+⠿ Shield [36] ✕
+Weapon · Held 3 Gold
+A shield, occupying one Held slot — used for its high Defense bonus rather than to deal damage.
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty [37] − 1 [38] +
+⠿ Light One-Handed Melee Weapon [41] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [42] − 1 [43] +
+⠿ Healing Potion [46] ✕
+Potion 4 Gold
+A staple of any true adventurer, healing potions contain a mix of specially prepared medicines that help the body resist trauma and shock and aid in blood clotting and other functions that are pretty useful to someone who has been stabbed.
+When consumed, you heal 2 Health.
+Qty [47] − 2 [48] +
+⠿ Musical Instrument [51] ✕
+Tool/Kit 3 Gold
+Lutes, trumpets, drums, and many more types of musical instruments are a common sight in civilized lands.
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty [52] − 1 [53] +
+⠿ Alcohol, Simple [56] ✕
+Pack/Gear 1 Gold
+Among the most basic and relatively weak alcohols one can make - ale from a low-end tavern, wine from a large stone jug, "whiskey" from the most questionable of grains.
+One "drink" is about a pint or half-liter.
+Qty [57] − 2 [58] +
+⠿ Basic Clothing [61] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [62] − 1 [63] +
+⠿ Lantern [66] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [67] − 1 [68] +
+⠿ Small Mirror [71] ✕
+Pack/Gear 1 Gold
+A polished metal disc small enough to fit in a pocket - for checking around a corner, signaling with reflected light, or just checking your own reflection.
+Qty [72] − 1 [73] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 76 || go sheet || look || find Equipped
+Call 36 of 60
+> find Equipped
+Attacks
+No weapons equipped yet. Tick Equipped on one in your inventory below.
+[27] + Add custom row
+⠿
+(match 1 of 5)
+
+Attacks
+No weapons equipped yet. Tick Equipped on one in your inventory below.
+[27] + Add custom row
+⠿
+Entertainer General
+You start the game with a Musical Instrument of your choice, 2 bottles of Level 1 Alcohol, and 5 Gold.
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+⠿
+Raise Spirits Updated Lv 5
+Action: Passive (or 1 AP Interrupt)
+You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within 6 [your Performance Skill Total] meters declares an attack, you may spend 1 AP as an Interrupt to give them Good Luck twice on it.
+Forward! Updated Lv 1
+Style [28] Enter Style
+Action: Passive (Style)
+At the start of your turn, each ally within 3 meters of you is Hasted.
+Work the Crowd Updated Lv 3
+Action: Passive
+When you perform for a crowd, your Performance check has Good Luck. On a success, you can set the crowd's mood: friendly and calm, rowdy, sorrowful, or angry at someone they already have reason to dislike. With extra successes, the mood grows stronger and lasts longer, until the crowd acts on it: a rowdy crowd starts a brawl, an angry one turns on its target, a friendly one follows where you lead. The GM decides how far each extra success takes it.
+Heroic Inspiration Updated Encounter Lv 3
+[29: tickbox not ticked] Expended
+Action: 2 AP
+Target: Any number of allies who can see or hear you
+Choose one of the following, 3 [half your Performance Skill Total] times: a target is Protected twice (plus once per extra time targeted); remove a stack of Taunted or Frightened from a target; a target may adjust their position in turn order by 1.
+Gold 0
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held —
+Belt —
+Feet —
+Other —
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+Light Armor
+Armor · Torso
+· Might Req 3
+Physical Resist +1
+Qty 1
+[30: tickbox not ticked] Equipped
+Shield
+Weapon · Held
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty 1
+[31: tickbox not ticked] Equipped
+Light One-Handed Melee Weapon
+Weapon · Held
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty 1
+[32: tickbox not ticked] Equipped
+Healing Potion
+Potion
+When consumed, you heal 2 Health.
+Qty 2
+Musical Instrument
+Tool/Kit
+Not required to use Performance - a voice, a pair of hands, or whatever's within reach works just as well - but a proper instrument suits some Performances better than others.
+Qty 1
+Alcohol, Simple
+Pack/Gear
+One "drink" is about a pint or half-liter.
+Qty 2
+Basic Clothing
+Equipment
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty 1
+Lantern
+Pack/Gear
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty 1
+Small Mirror
+Pack/Gear
+Qty 1
+Charcoal
+Pack/Gear Updated
+If a creature eats a mouthful of charcoal within 1 minute of an ingested Poison hitting it, the Poison makes its attack again, with Bad Luck. If that attack misses, the creature is no longer suffering the Poison's effects.
+Qty 1
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [33] contact@flagonquest.com.
+(end of the page)
+
+===== press 30 || press 31 || press 32 || look
+Call 37 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Dot Marlowe
+Stage manager of a travelling show: never on stage, always shouting the cue
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+51
+Total XP Spent
+75
+Experience Total 75 0 remaining
+Agility 1
+◆ Acrobatics 2 3
+♠ Archery 0 1
+♣ Brawl 0 1
+♠ Melee 1 2
+◆ Stealth 0 1
+Body 2
+♣ Athletics 0 2
+♠ Awareness 2 4
+♣ Might 1 3
+♥ Presence 3 5
+♣ Resilience 1 3
+Cunning 2
+♠ Insight 1 3
+◆ Masquerade 0 2
+♠ Persuasion 0 2
+◆ Streetwise 0 2
+♥ Survival 0 2
+Mind 0
+♠ Academics 0 0
+◆ Composure 0 0
+◆ Craft 0 0
+♠ Medicine 0 0
+◆ Mixology 0 0
+Essence 3
+♣ Meditation 0 3
+♥ Performance 3 6
+♥ Rapport 2 5
+♣ Sorcery 0 3
+♥ Theurgy 0 3
+Vitals
+Speed
+= 1 + Agility
+2
+Resting Health
+= Body
+2
+Reflex
+= Insight
+3
+Cards Per Day
+= 2 × (Cunning + Mind)
+4
+Defenses
+Parry Defense
+= 8 + Melee or Brawl (+2 equipped)
+12
+Dodge Defense
+= 8 + Acrobatics or Brawl
+11
+Vital Defense
+= 8 + Resilience
+11
+Mental Defense
+= 8 + Composure
+8
+Vigilant Defense
+= 8 + Insight
+11
+Resists
+Physical Resist
+= Essence (+1 equipped)
+4
+Fire Resist
+= Essence
+3
+Frost Resist
+= Essence
+3
+Brilliant Resist
+= Essence
+3
+Shadow Resist
+= Essence
+3
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+Name
+Accuracy
+Damage
+Range
+Notes
+Shield
++2
+4 Physical
+Close
+[34: box Reminder… ""]
+Light One-Handed Melee Weapon
++3
+5 Physical
+Close
+[35: box Reminder… ""]
+[27] + Add custom row
+⠿
+Entertainer General
+You start the game with a Musical Instrument of your choice, 2 bottles of Level 1 Alcohol, and 5 Gold.
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+⠿
+Raise Spirits Updated Lv 5
+Action: Passive (or 1 AP Interrupt)
+You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within 6 [your Performance Skill Total] meters declares an attack, you may spend 1 AP as an Interrupt to give them Good Luck twice on it.
+Forward! Updated Lv 1
+Style [28] Enter Style
+Action: Passive (Style)
+At the start of your turn, each ally within 3 meters of you is Hasted.
+Work the Crowd Updated Lv 3
+Action: Passive
+When you perform for a crowd, your Performance check has Good Luck. On a success, you can set the crowd's mood: friendly and calm, rowdy, sorrowful, or angry at someone they already have reason to dislike. With extra successes, the mood grows stronger and lasts longer, until the crowd acts on it: a rowdy crowd starts a brawl, an angry one turns on its target, a friendly one follows where you lead. The GM decides how far each extra success takes it.
+Heroic Inspiration Updated Encounter Lv 3
+[29: tickbox not ticked] Expended
+Action: 2 AP
+Target: Any number of allies who can see or hear you
+Choose one of the following, 3 [half your Performance Skill Total] times: a target is Protected twice (plus once per extra time targeted); remove a stack of Taunted or Frightened from a target; a target may adjust their position in turn order by 1.
+Gold 0
+Equipped
+Head —
+Neck —
+Torso Light Armor
+Hands —
+Ring —
+Held Shield, Light One-Handed Melee Weapon
+Belt —
+Feet —
+Other —
+Light Armor
+Armor · Torso
+· Might Req 3
+Physical Resist +1
+Qty 1
+[30: tickbox ticked] Equipped
+Shield
+Weapon · Held
+Accuracy +0 · Damage 2 + [Body] · Range Close · Skill Melee · Parry +2
+Qty 1
+[31: tickbox ticked] Equipped
+Light One-Handed Melee Weapon
+Weapon · Held
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty 1
+[32: tickbox ticked] Equipped
+... (80% down the page. "more" scrolls on)
+
+===== card Command the Tempo || card Bolstering Refrain || card Rally to Victory || huddle Figroll done: Dot Marlowe, stage manager. Performance 3 / Presence 3, Raise Spirits (1 AP interrupt, Good Luck twice on your attack, within 6 m), Forward! (start your turn within 3 m of her for a free move), Work the Crowd, Heroic Inspiration. Shield, no Persuasion to speak of. Luchador and cook: stay near me.
+Call 38 of 60
+> card Command the Tempo
+Command the Tempo: level min: 4 | tags: Style | action: Passive (Style) | effects: When one of your attacks hits, you may Stagger the target once, and an ally of your choice Outflanks once. | prereqs: (Performance or Presence) 4, Insight 3
+
+> card Bolstering Refrain
+Bolstering Refrain: level min: 4 | action: 2 AP | cost: Discard 2 cards | target: Up to [half your Performance Skill Total] allies who can see or hear you | effects: Each target heals 1 Shallow Health. | prereqs: Performance 4
+
+> card Rally to Victory
+Rally to Victory: level min: 5 | action: 1 AP | cost: Discard a card | target: Any number of willing allies who can see or hear you | effects: Each target Sifts X cards (X = [half your Performance Skill Total]), then discards up to X cards, then draws a card for each one discarded. | prereqs: Performance 5
+
+> huddle Figroll done: Dot Marlowe, stage manager. Performance
+(posted)
+
+===== say Look over: 75 of 75 XP, 0 Gold, shield, dagger and light armor all ticked. Sheet says Parry 12, Physical Resist 4. Gold did not move for Entertainer - I typed 25 and added the free whistle and 2 ales myself. || say Best moment: finding Raise Spirits is legal on night one. Worst: Gold and free kit by hand. Small doubt: a 1 AP, every-attack double Good Luck with no limit may be too good next to Encounter things like Heroic Inspiration. || say Shelf: Challenge (2 XP I did not have), Lead by Example (needs an attack Skill 3, she is not a fighter - next-time wish, not a hurt), more cards (only 4 a day). || wait
+Call 39 of 60
+> say Look over: 75 of 75 XP, 0 Gold, shield, dagger and light
+(said)
+
+> say Best moment: finding Raise Spirits is legal on night one
+(said)
+
+> say Shelf: Challenge (2 XP I did not have), Lead by Example 
+(said)
+
+> wait
+(waited)

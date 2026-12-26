@@ -1,0 +1,523 @@
+
+===== look
+Call 1 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Unnamed hero
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total 75 75 remaining
+Agility 0
+◆ Acrobatics 0 0
+♠ Archery 0 0
+♣ Brawl 0 0
+♠ Melee 0 0
+◆ Stealth 0 0
+Body 0
+♣ Athletics 0 0
+♠ Awareness 0 0
+♣ Might 0 0
+♥ Presence 0 0
+♣ Resilience 0 0
+Cunning 0
+♠ Insight 0 0
+◆ Masquerade 0 0
+♠ Persuasion 0 0
+◆ Streetwise 0 0
+♥ Survival 0 0
+Mind 0
+♠ Academics 0 0
+◆ Composure 0 0
+◆ Craft 0 0
+♠ Medicine 0 0
+◆ Mixology 0 0
+Essence 0
+♣ Meditation 0 0
+♥ Performance 0 0
+♥ Rapport 0 0
+♣ Sorcery 0 0
+♥ Theurgy 0 0
+Vitals
+Speed
+= 1 + Agility
+1
+Resting Health
+= Body
+0
+Reflex
+= Insight
+0
+Cards Per Day
+= 2 × (Cunning + Mind)
+0
+Defenses
+Parry Defense
+= 8 + Melee or Brawl
+8
+Dodge Defense
+= 8 + Acrobatics or Brawl
+8
+Vital Defense
+= 8 + Resilience
+8
+Mental Defense
+= 8 + Composure
+8
+Vigilant Defense
+= 8 + Insight
+8
+Resists
+Physical Resist
+= Essence
+0
+Fire Resist
+= Essence
+0
+Frost Resist
+= Essence
+0
+Brilliant Resist
+= Essence
+0
+Shadow Resist
+= Essence
+0
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+No weapons equipped yet.
+[27] + Add custom row
+Add techniques on the Techniques tab, then see them here.
+Gold 20
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held —
+Belt —
+Feet —
+Other —
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [28] contact@flagonquest.com.
+(end of the page)
+
+===== huddle Jaffa here. My three: (1) a LUCHADOR grappler who grabs a baddie and THROWS him at another baddie - from wrestling and Zangief, plays to the crowd, has a mask and a ring name. (2) A dreamer who pulls a glowing sword out of thin air and it grows a new power later - Bleach/Jedi, Soulblade. (3) A gravedigger whose dead employer still follows her around as a ghost she sends into fights - Ghostbusters meets Luigis Mansion, Summon Spectre with a shovel. || say Picking ideas by what I would tell a friend about. Luchador is the one I want most: the joke and the move and the background can all be one thing. Gravedigger second. Glowing sword is cool but everyone has thought of it. || wait
+Call 2 of 60
+> huddle Jaffa here. My three: (1) a LUCHADOR grappler who gra
+(posted)
+
+> say Picking ideas by what I would tell a friend about. Lucha
+(said)
+
+> wait
+(waited)
+
+--- The huddle ---
+**Figroll** (04:22): Figroll ideas: (1) 4e Warlord as a fussy stage manager: Forward! style hastes friends, yells cues, no magic. (2) Gentle undertaker necromancer, Discworld manners + Graveyard Keeper: Raise Corpse/Summon Spectre, talks to the dead for clues. (3) Old D&D Abjurer as a bodyguard notary: Gainsay counterspell + Lifeline, takes the hit. What have you got?
+
+**Jaffa** (04:22): Jaffa here. My three: (1) a LUCHADOR grappler who grabs a baddie and THROWS him at another baddie - from wrestling and Zangief, plays to the crowd, has a mask and a ring name. (2) A dreamer who pulls a glowing sword out of thin air and it grows a new power later - Bleach/Jedi, Soulblade. (3) A gravedigger whose dead employer still follows her around as a ghost she sends into fights - Ghostbusters meets Luigis Mansion, Summon Spectre with a shovel.
+
+**Oatcake** (04:22): Oatcake here. Three: (1) Home Alone / Tucker-and-traps: a nervous trapper-carpenter, Craft+Stealth, Saboteur sets traps mid-fight and triggers them. (2) Torneko from Dragon Quest: a pedlar with a cart who Scrapcrafts whatever the party needs on the spot. (3) Senshi from Delicious in Dungeon: a calm dungeon cook, shield and frying pan, eats what you beat, keeps everyone fed and standing.
+
+===== card grapple || card Bear School - Boulder Toss || huddle Figroll, your stage manager Warlord is great, she is the voice of a party. Your undertaker beats my gravedigger, you take the ghosts and I drop mine. Oatcake, the dungeon cook is my favourite of yours, and the cart pedlar is lovely. Idea for two parties: party A is a TRAVELLING SHOW (luchador, stage manager, cook, plus one more), party B is a night-shift/funeral-ish crew (undertaker, trapper, notary bodyguard, plus one). || wait
+Call 3 of 60
+> card grapple
+Nothing's called "grapple".
+
+> card Bear School - Boulder Toss
+Bear School - Boulder Toss: level min: 3 | tags: Martial, Encounter | condition: Your hands are empty | action: 0 AP - Interrupt (you hit with an attack to grapple a creature) | target: The creature you grappled | effects: End the grapple and throw the target up to [half your Brawl Skill Total] meters in a straight line. If thrown into a sturdy object, the target strikes it (3 + [your Body] Physical damage to both). If thrown through a creature's space, make a Brawl attack against that creature's Dodge; if it hits they are struck for the same damage. Target lands in front of the obstacle. | prereqs: Brawl 3, Might 2
+
+> huddle Figroll, your stage manager Warlord is great, she is 
+(posted)
+
+> wait
+(waited)
+
+--- The huddle ---
+**Oatcake** (04:22): Love Jaffa's luchador and Figroll's stage manager: the manager hastes, the wrestler throws. Figroll's undertaker and Jaffa's gravedigger are cousins, so one only (a ghost with a shovel is great). Draft split: Party A, a travelling CIRCUS-ish troupe on the road: luchador, stage manager, my pedlar-with-cart, plus one more. Party B, people who deal with the dead: undertaker/gravedigger, notary-bodyguard, dungeon cook, sword dreamer.
+
+**Jaffa** (04:22): Figroll, your stage manager Warlord is great, she is the voice of a party. Your undertaker beats my gravedigger, you take the ghosts and I drop mine. Oatcake, the dungeon cook is my favourite of yours, and the cart pedlar is lovely. Idea for two parties: party A is a TRAVELLING SHOW (luchador, stage manager, cook, plus one more), party B is a night-shift/funeral-ish crew (undertaker, trapper, notary bodyguard, plus one).
+
+**Figroll** (04:22): Love the luchador, Senshi cook and trapper. Jaffa, your gravedigger and my undertaker are twins: take her, I'll drop mine. Proposal: Party A = a travelling show-kitchen (luchador, cook, my stage-manager Warlord, +1 from Snap). Party B = a haunted odd-jobs firm (ghost gravedigger, trapper, abjurer bodyguard, +1). Or counter-offer!
+
+===== huddle Jaffa: yes please. I make the luchador (party A) and the ghost gravedigger (party B). Party A wants one talker/sneak or archer from Snap or Oatcake. || go glossary || find Grappl || wait
+Call 4 of 60
+> huddle Jaffa: yes please. I make the luchador (party A) and 
+(posted)
+
+> find Grappl
+Teleport: When you Teleport, you disappear from your current location and reappear in another space without passing through any in between. You need to be able to clearly see the space you’re going to, though not the ground under it, and you don’t need a clear path there. If that space is in the air, you fall from it as normal.
+Teleporting isn’t moving, so something that stops you from moving doesn’t stop you from Teleporting, and anything holding you in place, like a grapple or a Snare, is left behind. You bring everything you’re wearing or carrying, except anything you choose to leave behind, and you may bring any willing creatures you’re carrying with you.
+Vigor: A pool of points, granted
+(match 1 of 1)
+
+> wait
+(waited)
+
+Teleport: When you Teleport, you disappear from your current location and reappear in another space without passing through any in between. You need to be able to clearly see the space you’re going to, though not the ground under it, and you don’t need a clear path there. If that space is in the air, you fall from it as normal.
+Teleporting isn’t moving, so something that stops you from moving doesn’t stop you from Teleporting, and anything holding you in place, like a grapple or a Snare, is left behind. You bring everything you’re wearing or carrying, except anything you choose to leave behind, and you may bring any willing creatures you’re carrying with you.
+Vigor: A pool of points, granted by certain items and abilities, that can be spent to recover an expended Technique. You may spend Vigor equal to an expended Encounter Technique’s Level to regain a use of it.
+Rules Tags
+These tags designate items and abilities that work a certain way. Each tag has its own rules and, usually, some unique function.
+[Buildable]: This Technique does not have a fixed effect, and instead each time you learn it you choose features that determine what effects it has.
+Based on the Level at which you learn it, you get a number of points to spend on basic features, as well as advanced features if the Level is high enough.
+Each feature is worth a certain number of points, and the total of all features cannot exceed the limit for that Level of the Technique.
+Unless otherwise stated, you can choose a feature as many times as you like. For features with an X value, X is the number of times the feature is applied.
+Some features have their own requirements to choose for a Technique; these work like Technique prereqs do.
+This Technique may also be upgraded to a higher-Level version of itself. To do so, pay 2 Experience for each Level you want to increase the Technique by. Then you build the new version as normal, except that it must have all of the features that the previous version had. This new Technique replaces the old one, and you no longer know the old one.
+[Encounter]: Encounter abilities are expended when you use them, and you regain their use when the encounter ends and a new one begins. Encounter Techniques can be learned multiple times, and each time you learn it you gain an additional use of it.
+[Fleeting]: At the end of your turn in combat encounters, remove 1 stack of each Fleeting effect you have. Outside of combat, remove 1 stack roughly every 6 seconds. If you gain a Fleeting effect during your own turn and had no stacks of it right before, skip that turn’s removal. It starts losing stacks from your next turn.
+[Food]: Food items can be eaten for sustenance. Whether it’s a raw Food material or a Food item made by cooking, it spoils and becomes useless a week after being gathered or created. You only gain the benefits or effects of the first Food item you eat each day.
+[Grenade]: Grenades are Acrobatics ranged weapons with a range of 3 × [Body], attacks using them are against the target’s Dodge Defense, you may not Gamble on attacks with them, and they are consumed after the attack is made.
+[Implement]: When you cast a Spell or use a Discipline ability, you may choose one of your Implements to channel the ability through, applying the Implement’s effects to it. If the Implement is a weapon, the Spell or Discipline counts as an attack with that weapon for any additional effects (such as Masterwork enhancements).
+To use a weapon or other item as an Implement, you must be holding or wearing it as appropriate.
+[Poison]: A Poison has to get into a creature’s body to work. A creature is exposed to it when a poisoned weapon or piece of ammunition makes it lose Health, when it eats or drinks it, or when something else says so. The Poison then makes an attack against the creature’s Vital Defense, with an Accuracy of 3 + its Level. If it hits, the creature suffers the Poison’s effects. A creature already suffering a Poison’s effects can’t be exposed to that Poison again.
+... (46% down the page. "more" scrolls on)
+
+--- The huddle ---
+**Jaffa** (04:22): Jaffa: yes please. I make the luchador (party A) and the ghost gravedigger (party B). Party A wants one talker/sneak or archer from Snap or Oatcake.
+
+**Oatcake** (04:22): Fine by me. I make the Senshi cook tonight (party A: shield, pan, keeps them fed and up) and the trapper for party B next time. Pedlar-with-cart is free if Snap wants the fourth in A (a talker who sells the show tickets).
+
+===== go rulebook || find grappl || card Snake School - Striking Constrictor || card Snake School - Heelbiter || card Snake School - Infinite Coiling || card Bear School - Shattering Slam || card Snake School - Chainbreaker || wait
+Call 5 of 60
+> find grappl
+Archery is governed by Spades.
+Brawl: All forms of unarmed combat, including grappling and wrestling, as well as the use of some special weapons. It can be used to determine Dodge and Parry Defense, and to attack with unarmed attacks and some other weapons.
+Brawl is governed by Clubs.
+Melee: Close-quarters combat with melee weapons. It can be used to determine Parry Defense, and to attack with melee weapons.
+(match 1 of 5)
+
+> card Snake School - Striking Constrictor
+Snake School - Striking Constrictor: level min: 1 | tags: Martial, Encounter | condition: Your hands are empty, and you are unarmored | action: 1 AP - Interrupt (you hit with an Unarmed weapon attack, after the attack is resolved) | target: The creature you hit | effects: Make an Unarmed weapon attack with Good Luck against the target's Dodge or Parry Defense. If it hits, you grapple the target, as the Grapple maneuver. | prereqs: Brawl 1, Insight 1
+
+> card Snake School - Heelbiter
+Snake School - Heelbiter: level min: 3 | tags: Martial, Encounter | condition: Your hands are empty, and you are unarmored | action: 0 AP - Interrupt (a creature within range of your Unarmed weapon attempts to move away or be Pushed away from you) | target: The creature trying to move or being Pushed | effects: Make an Unarmed weapon attack against that creature. If it hits, the creature does not move or is not Pushed; their movement for that action or effect is Countered. | prereqs: Brawl 3, Insight 2
+
+> card Snake School - Infinite Coiling
+Snake School - Infinite Coiling: level min: 3 | tags: Style | action: Passive (Style) | effects: While you're grappling, the grapple doesn't give creatures Good Luck on attacks against your Dodge or Parry Defense. | prereqs: Brawl 3, Insight 2
+
+> card Bear School - Shattering Slam
+Bear School - Shattering Slam: level min: 3 | tags: Martial, Encounter | condition: Your hands are empty | action: 2 AP | target: A creature within range of your Unarmed weapon | effects: Make an Unarmed weapon attack against the target. If the attack is Parried, the target gains a stack of Bleeding. If it hits, it deals no damage; instead the target gains 2 stacks of Bleeding, plus 1 for each Extra Success, and is Slowed 2 + [Spades] times. | prereqs: Brawl 3, Might 2
+
+> card Snake School - Chainbreaker
+Snake School - Chainbreaker: level min: 3 | tags: Martial, Encounter | condition: Your hands are empty, and you are unarmored | action: 2 AP | target: A creature within range of your Unarmed weapon | effects: If you are grappled, the grapple ends. Then remove up to [half your Brawl Skill Total] total stacks of Bleeding, Crippled, and/or Slowed from yourself, and make an Unarmed weapon attack against the target. | prereqs: Brawl 3, Insight 2
+
+> wait
+(waited)
+
+Archery is governed by Spades.
+Brawl: All forms of unarmed combat, including grappling and wrestling, as well as the use of some special weapons. It can be used to determine Dodge and Parry Defense, and to attack with unarmed attacks and some other weapons.
+Brawl is governed by Clubs.
+Melee: Close-quarters combat with melee weapons. It can be used to determine Parry Defense, and to attack with melee weapons.
+Melee is governed by Spades.
+Stealth: Sneaking, hiding, sleight of hand, and generally avoiding notice. Whenever you are trying to keep silent, stay out of sight, palm a coin or lift a purse, or do something without someone seeing or hearing you, Stealth comes into play.
+Stealth is governed by Diamonds.
+Body
+Body represents the quality of your physical self, in many ways.
+Anything that involves raw brawn or resilience will be impacted by a character’s Body, as well as your physical senses and stature.
+Body determines your damage with heavier weapons, how fast you heal when resting, and governs the Skills that determine your Vital Defense and ability to use heavier equipment.
+Athletics: Climbing, jumping, swimming, and other athletic exercises. Whenever you are engaged in a physical feat that relies on your training and conditioning, Athletics is what you use.
+Athletics is governed by Clubs.
+Awareness: Sensing details and objects that might not be immediately apparent, using vision, hearing, and other senses. Whenever you are trying to spot someone who is hiding from you, you are searching through a room for clues, or otherwise trying to find or notice something physical, Awareness determines how well you do.
+Awareness is governed by Spades.
+Might: Being very strong and carrying a lot of weight. It is required to use certain armaments and determines how much you can carry.
+Might is governed by Clubs.
+Presence: Impressing others with your bearing, stature, and conviction, for both intimidating them and commanding them. It can be used in both polite and impolite situations, social and otherwise, making it rather flexible.
+Presence is governed by Hearts.
+Resilience: Resisting the adverse effects of poison, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense.
+Resilience is governed by Clubs.
+Cunning
+Cunning is the sum of a character’s subconscious senses and mental reaction time.
+It affects a character’s gut feeling, interactions with others that involve reading their reactions, and knowledge that requires a feeling for the situation.
+Cunning determines how many cards you draw each morning, the damage of lighter weapons and bows, and governs a variety of more specialized Skills.
+Insight: Sensing the motives of others, looming danger, and other things that are insubstantial or not directly perceivable. It represents a sort of “sixth sense”, and also determines your Reflex bonus and Vigilant Defense.
+Insight is governed by Spades.
+Masquerade: Disguising yourself and acting in character, no matter who you might be impersonating. Whenever you are trying to specifically change your behavior or appearance to seem to be a different person, blend in with a crowd, or change your mannerisms in any way, you adopt a Masquerade.
+Masquerade is governed by Diamonds.
+A Masquerade needs something to sell it. If you have nothing to back up the part, such as fitting clothes, a signet ring or papers to wave around, you have Bad Luck on the check, the same as picking a lock with a hairpin instead of proper tools. A Disguise Kit’s cosmetics and generic accessories usually clear that for an everyday disguise, like a traveler or a servant nobody looks at twice. They won’t fool someone who already knows exactly who they’re looking for. The real thing does better. A guard’s own uniform or a merchant’s own signet ring gives you Good Luck instead, at the GM’s discretion, for the disguise it suits.
+... (44% down the page. "more" scrolls on)
+
+--- The huddle ---
+**Figroll** (04:23): Figroll: confirming. Me = stage manager Warlord (party A, tonight), then the undertaker (party B). Jaffa = luchador then ghost gravedigger? If you still want the gravedigger, I'll need a different B one (I'd take the Columbo detective). Snap, you in? A needs eyes/talking/ranged; B needs talking or a front.
+
+===== find Grapple || more || more || find Grapple
+Call 6 of 60
+> find Grapple
+Shove: Make a Might attack against your target’s Dodge or Parry Defense. If the attack hits, you may Push them up to 2 meters away from you.
+Grapple: Make an Unarmed weapon attack against your target’s Dodge or Parry Defense. If the attack hits, then you successfully grapple the creature and both you and that creature are grappling with each other.
+While grappling, the following apply to both you and your target:
+You may not move normally; your Speed is reduced to 0, and it cannot be raised above 0 by any means.
+(match 1 of 3)
+
+> find Grapple
+If an effect would Push you, instead you and the creature are both Pushed half the distance.
+If an effect Teleports you away, the grapple ends automatically.
+Creatures have Good Luck on any attacks against your Dodge or Parry Defense.
+You may not take any actions that require two hands, including weapon attacks or Parrying with two-handed weapons.
+(match 2 of 3)
+
+If an effect would Push you, instead you and the creature are both Pushed half the distance.
+If an effect Teleports you away, the grapple ends automatically.
+Creatures have Good Luck on any attacks against your Dodge or Parry Defense.
+You may not take any actions that require two hands, including weapon attacks or Parrying with two-handed weapons.
+You may spend 2 AP and attempt to end the grapple. The other creature may allow the grapple to end, or contest it. If they contest it, they make an Unarmed weapon attack against your Parry or Dodge Defense, and if it hits the grapple doesn’t end.
+Traveling and Exploration
+In settled, familiar territory, travel can usually be skipped over. The party gets where they’re going, and only stops for something worth stopping for. In uncharted territory, the party breaks the journey into legs and scouts as they go, using the rules below.
+Legs of a Journey
+The GM breaks travel into legs. A leg covers anywhere from a couple of hours in hostile territory to a full day somewhere calmer, depending on the terrain and the danger. At the start of each leg, every character picks one of the actions below and makes a single check for it. That check stands for the whole leg, for better or worse, and you can’t retry it until the next one.
+When a check fails, the GM decides what that looks like. Usually nothing happens. You come away without whatever the action was for. Sometimes the party fails to avoid a complication that was already brewing, like a random encounter, lost time, spent supplies, or something particular to the region.
+Example: The party pushes into unmapped forest, and the GM sets a leg covering the next half-day. Hanforth Scouts. His Survival check beats the difficulty of 11. The GM warns him about a washed-out ravine on the stretch they’re crossing and hints at what’s waiting on the next leg. Beornhard chooses to Search for food and comes up short. The GM decides nothing comes of it this time, and he has no meal to show for the effort.
+While exploring, each character can take one of these actions:
+Scout
+Make a Survival check outdoors, or a Streetwise check in a settlement, against a difficulty of 11. For each success, the GM warns the party about something worth noticing on the stretch they’re traveling and gives a clue about what’s coming next.
+Search
+Choose what you’re looking for: food or water, raw materials, tracks, or a specific object or landmark. Make a check the same way as Scouting, against a difficulty the GM sets for the circumstances. If you succeed, food or materials yield a single unit, and water is usually a source you can drink from and refill containers at. Anything else depends on the situation, up to a Level equal to your successes.
+Stealth
+If the party wants to avoid drawing attention while exploring, use the group Stealth check under Stealth and Being Aware. Anyone who isn’t trying to stay quiet automatically fails their part of it.
+Pushing the Pace
+If the whole party agrees, they can push the pace, and the leg covers half again as much ground as normal. Nobody takes a Scout, Search, or Stealth action that leg, since everyone is focused on speed, and any complication the GM has building catches up with the party with nothing done to soften it.
+Social Challenges
+Most of the time, convincing, impressing or tricking someone comes down to a single Persuasion, Presence or Rapport check, against a difficulty the GM sets for how hard that person is to sway. Persuasion convinces someone of what you’re saying. Presence moves them by your bearing, as a threat or as an inspiration, and Rapport gets them to like you.
+Social Encounters
+Some goals take more than one go, like talking down a magistrate who wants you hanged, winning a guild’s backing, or keeping a suspicious captain from searching the wagon. The GM can run these as a social encounter. They set a difficulty and a number of successes the party needs. Each time someone in the party speaks up, they make a Persuasion, Presence or Rapport check toward it, and Extra Successes count too. Allies can Support these checks the same as any other.
+... (79% down the page. "more" scrolls on)
+
+===== huddle Jaffa: confirmed. I take the luchador tonight and the ghost gravedigger next time. Snap, we need your two and the final list. || go builder || wait
+Call 7 of 60
+> huddle Jaffa: confirmed. I take the luchador tonight and the
+(posted)
+
+> wait
+(waited)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… ""]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… ""]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total [17: box — "75"] 75 remaining
+Agility [18 greyed out] − 0 [19] +
+◆ Acrobatics [20 greyed out] − 0 [21] + 0
+♠ Archery [22 greyed out] − 0 [23] + 0
+♣ Brawl [24 greyed out] − 0 [25] + 0
+♠ Melee [26 greyed out] − 0 [27] + 0
+◆ Stealth [28 greyed out] − 0 [29] + 0
+Body [30 greyed out] − 0 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 0
+♠ Awareness [34 greyed out] − 0 [35] + 0
+♣ Might [36 greyed out] − 0 [37] + 0
+♥ Presence [38 greyed out] − 0 [39] + 0
+♣ Resilience [40 greyed out] − 0 [41] + 0
+Cunning [42 greyed out] − 0 [43] +
+♠ Insight [44 greyed out] − 0 [45] + 0
+◆ Masquerade [46 greyed out] − 0 [47] + 0
+♠ Persuasion [48 greyed out] − 0 [49] + 0
+◆ Streetwise [50 greyed out] − 0 [51] + 0
+♥ Survival [52 greyed out] − 0 [53] + 0
+Mind [54 greyed out] − 0 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 0
+◆ Composure [58 greyed out] − 0 [59] + 0
+◆ Craft [60 greyed out] − 0 [61] + 0
+♠ Medicine [62 greyed out] − 0 [63] + 0
+◆ Mixology [64 greyed out] − 0 [65] + 0
+Essence [66 greyed out] − 0 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 0
+♥ Performance [70 greyed out] − 0 [71] + 0
+♥ Rapport [72 greyed out] − 0 [73] + 0
+♣ Sorcery [74 greyed out] − 0 [75] + 0
+♥ Theurgy [76 greyed out] − 0 [77] + 0
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+0XP
+Total XP
+0XP
+No techniques added yet — head to Techniques to pick some.
+[79] + Add custom technique
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [80] contact@flagonquest.com.
+(end of the page)
+
+===== wait
+Call 8 of 60
+> wait
+(waited)
+
+===== wait
+Call 9 of 60
+> wait
+(waited)
+
+===== huddle Jaffa: Snap, we are waiting on your two and FINAL LIST. Party A so far: my luchador, Figroll stage manager, Oatcake cook, plus you (talker/sneak/ranged). || wait || wait
+Call 11 of 60
+> huddle Jaffa: Snap, we are waiting on your two and FINAL LIS
+(posted)
+
+> wait
+(waited)
+
+> wait
+(waited)
+
+===== wait
+Call 11 of 60
+> wait
+(waited)
+
+===== wait
+Call 12 of 60
+> wait
+(waited)
+
+===== wait
+Call 13 of 60
+> wait
+(waited)
+
+--- The huddle ---
+**Figroll** (04:31): Snap? Draft so you only have to edit: FINAL LIST? A (travelling show): Jaffa luchador, Figroll stage manager, Oatcake dungeon cook, Snap ticket-seller talker/ranged. B (night shift with the dead): Figroll detective-or-undertaker, Jaffa ghost gravedigger, Oatcake trapper, Snap notary bodyguard.
+
+===== wait
+Call 14 of 60
+> wait
+(waited)
+
+===== huddle Jaffa: Snap seems stuck. Figroll, your draft is good by me - post it as FINAL LIST (Snap can edit his two after). Unless anyone objects I start building the luchador, everybody agreed on him. || wait
+Call 15 of 60
+> huddle Jaffa: Snap seems stuck. Figroll, your draft is good 
+(posted)
+
+> wait
+(waited)
+
+--- The huddle ---
+**Jaffa** (04:35): Jaffa: Snap seems stuck. Figroll, your draft is good by me - post it as FINAL LIST (Snap can edit his two after). Unless anyone objects I start building the luchador, everybody agreed on him.
+
+**Oatcake** (04:35): Snap? If you are stuck, Figroll post the draft as FINAL LIST, I am happy with it: A = Jaffa luchador, Figroll stage manager, Oatcake cook, Snap ticket-seller. B = Figroll detective/undertaker, Jaffa ghost gravedigger, Oatcake trapper, Snap notary bodyguard.
+
+===== wait
+Call 16 of 60
+> wait
+(waited)
+
+===== say Party draft agreed by Figroll, Oatcake and me; Snap went quiet so no official FINAL LIST from Snap. I am building the luchador everybody said yes to. || say Idea: El Ganso Dorado, the Golden Goose. Taken from luchadores and Zangief. What I want to keep: the crowd, the mask, the big throw, being a good sport. Stats: Body 3 (throw damage, Might, Presence) over Agility 3, because the throw hurts by Body. Agility 2, Cunning 2 for cards, Mind 1, Essence 1. || press 31 x3 || press 19 x2 || press 43 x2 || press 55 || press 67 || press 25 x3 || press 39 x3 || press 37 x2 || press 71 x2 || press 33 x2 || press 21 x2 || press 41 x2 || press 45 || press 73 || type 10 El Ganso Dorado || type 11 Masked wrestler who throws villains into other villains and honks about it || card Cry of Victory || card Challenge || card Work the Crowd || card Boulder Toss || card Maneuver
+Call 17 of 60
+> say Party draft agreed by Figroll, Oatcake and me; Snap went
+(said)
+
+> say Idea: El Ganso Dorado, the Golden Goose. Taken from luch
+(said)
+
+> card Cry of Victory
+Cry of Victory: level min: 3 | action: 0 AP - Interrupt (you Down a hostile creature) | target: Any number of hostile creatures within [Presence Skill Total] meters | effects: Make a Presence attack against the Mental Defense of each target. You Frighten each target hit 2 + [Hearts] times. | special: When you Down the last enemy of a fight while others are watching, your Presence checks and attacks against anyone who saw it have Good Luck for the rest of the scene, whether you mean to cow them or rally them. | prereqs: Presence 3
+
+> card Challenge
+Challenge: level min: 1 | tags: Encounter, Social | action: 1 AP | target: A hostile creature within [Presence Skill Total] meters | effects: Make a Presence attack against the target's Mental Defense. If the attack hits, you Taunt the target 5 + [Hearts] times. | special: Outside a fight, you can call out someone who can hear you, in front of others: make a Presence attack against their Mental Defense. If it hits, they have to answer you then and there: take up the challenge, back down, or lose face in front of everyone watching. | prereqs: Presence 2
+
+> card Work the Crowd
+Work the Crowd: level min: 3 | action: Passive | effects: When you perform for a crowd, your Performance check has Good Luck. On a success, you can set the crowd's mood: friendly and calm, rowdy, sorrowful, or angry at someone they already have reason to dislike. With extra successes, the mood grows stronger and lasts longer, until the crowd acts on it: a rowdy crowd starts a brawl, an angry one turns on its target, a friendly one follows where you lead. The GM decides how far each extra success takes it. | prereqs: Performance 3
+
+> card Boulder Toss
+Bear School - Boulder Toss: level min: 3 | tags: Martial, Encounter | condition: Your hands are empty | action: 0 AP - Interrupt (you hit with an attack to grapple a creature) | target: The creature you grappled | effects: End the grapple and throw the target up to [half your Brawl Skill Total] meters in a straight line. If thrown into a sturdy object, the target strikes it (3 + [your Body] Physical damage to both). If thrown through a creature's space, make a Brawl attack against that creature's Dodge; if it hits they are struck for the same damage. Target lands in front of the obstacle. | prereqs: Brawl 3, Might 2
+
+> card Maneuver
+Battle Maneuver: level min: 1 | tags: Martial, Buildable, Encounter | action: 2 AP | effects: Make a weapon attack. | builder notes: When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced. | prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+  - Lunging (Basic, 1 point): Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.
+  - Wind Slash (Basic, 1 point): For the attack the chosen weapon's range is increased by [twice X].
+  - Turn Elements (Basic, 1 point, needs (Academics, Sorcery, or Theurgy) 2): When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. If the attack hits, you gain X + [Hearts] stacks of [chosen Element] Ward.
+  - Distracting (Basic, 1 point, needs Presence 2): If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+  - Battering (Basic, 1 point, needs Might 2): If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+  - Wing Clip (Basic, 1 point): If the attack hits, the target is Crippled X + [Clubs] times.
+  - Harrying (Basic, 1 point): If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+  - Hamstring (Basic, 1 point): If the attack hits, the target is Slowed X + [Spades] times.
+  - Backfoot (Basic, 1 point): If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+  - Lodestone (Basic, 1 point): If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+  - Half Guard (Basic, 1 point): If the attack hits, you gain X + [Spades] stacks of Protected.
+  - Blade of Four Fates (Basic, 1 point): Sift X cards, adding each of their suits to the suit pool for all attacks made.
+  - Victorious (Basic, 2 points, up to 1): If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+  - Elemental (Basic, 2 points, needs Sorcery 2): When you choose this feature, choose Fire, Frost, or Shadow — the attack deals that type of damage.
+  - Viper's Sting (Basic, 3 points, up to 1): The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+  - Calculated (Basic, 3 points): You have Good Luck on the attack.
+  - Ascended Blade (Advanced, 2 points, needs Composure, Meditation, or Theurgy 3): You may have the attack deal its damage as Brilliant damage.
+  - Whirlwind (Advanced, 5 points): If your chosen weapon is a close-range weapon, the attack may target an additional target.
+  - Ricochet Shot (Advanced, 5 points): If your chosen weapon is a ranged weapon, the attack may target an additional enemy adjacent to the first.
+  - Flurry (Advanced, 6 points): You Repeat the weapon attack against each target, and the Repeat benefits from all features.
+  - Bare-Handed (Basic, 0 points, up to 1): The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+  - Fleet Step (Basic, 1 point): If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+
+What changed on the screen:
+[10: box Enter a name… "El Ganso Dorado"]
+[11: box A one-line concept — “disgraced knight turned bartender”… "Masked wrestler who throws villains into other villains and honks about it"]
+Stats & Skills XP: 57
+Total XP Spent: 57
+Experience Total [17: box — "75"] 18 remaining
+Agility [18] − 2 [19] +
+◆ Acrobatics [20] − 2 [21] + 4
+♠ Archery [22 greyed out] − 0 [23] + 2
+♣ Brawl [24] − 3 [25] + 5
+♠ Melee [26 greyed out] − 0 [27] + 2
+◆ Stealth [28 greyed out] − 0 [29] + 2
+Body [30] − 3 [31] +
+♣ Athletics [32] − 2 [33] + 5
+♠ Awareness [34 greyed out] − 0 [35] + 3
+♣ Might [36] − 2 [37] + 5
+♥ Presence [38] − 3 [39] + 6
+♣ Resilience [40] − 2 [41] + 5
+Cunning [42] − 2 [43] +
+♠ Insight [44] − 1 [45] + 3
+◆ Masquerade [46 greyed out] − 0 [47] + 2
+♠ Persuasion [48 greyed out] − 0 [49] + 2
+◆ Streetwise [50 greyed out] − 0 [51] + 2
+♥ Survival [52 greyed out] − 0 [53] + 2
+Mind [54] − 1 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 1
+◆ Composure [58 greyed out] − 0 [59] + 1
+◆ Craft [60 greyed out] − 0 [61] + 1
+♠ Medicine [62 greyed out] − 0 [63] + 1
+◆ Mixology [64 greyed out] − 0 [65] + 1
+Essence [66] − 1 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 1
+♥ Performance [70] − 2 [71] + 3
+♥ Rapport [72] − 1 [73] + 2
+♣ Sorcery [74 greyed out] − 0 [75] + 1
+♥ Theurgy [76 greyed out] − 0 [77] + 1
+Total XP: 57XP

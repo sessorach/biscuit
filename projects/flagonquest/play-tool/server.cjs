@@ -7,6 +7,18 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applic
 const TABS = { builder: 'build', techniques: 'techniques', items: 'items', sheet: 'sheet', notes: 'notes' };
 const players = {}, huddle = path.join(GAMES, 'HUDDLE.md');
 const add = (f, s) => fs.appendFileSync(f, s), read = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
+const norm = s => (s || '').toLowerCase().replace(/[’']/g, "'"), DATA = {};
+for (const f of ['techniques', 'items', 'backgrounds', 'glossary', 'features']) DATA[f] = JSON.parse(read(path.join(SITE, 'data', f + '.json')) || '[]');
+// The full wording of one Technique, item, background or glossary word, straight from the site's data.
+function card(q) {
+  const hide = /^(id|patch|supplement|levels|level_max|builder_notes_old|value_per_level|prereq_check|choice_effects|feature_budget|relevant_skills|grants_technique|starting_gear|total_materials|description|name|term)$/;
+  const all = ['techniques', 'items', 'backgrounds', 'glossary'].flatMap(f => DATA[f].map(x => [x, x.name || x.term]));
+  const hits = all.filter(([, n]) => norm(n) === norm(q)), found = hits.length ? hits : all.filter(([, n]) => norm(n).includes(norm(q)));
+  if (!found.length) return `Nothing's called "${q}".`;
+  if (found.length > 3) return `Which one? ${found.map(x => x[1]).join(', ')}`;
+  return found.map(([x, n]) => `${n}: ` + Object.entries(x).filter(([k, v]) => !(hide.test(k) && !(k === 'description' && x.term)) && v !== null && typeof v !== 'object' && typeof v !== 'boolean').map(([k, v]) => `${k.replace(/_/g, ' ')}: ${v}`).join(' | ')
+    + DATA.features.filter(f => f.technique_id === x.id).map(f => `\n  - ${f.feature_name} (${f.tier}, ${f.point_cost} point${f.point_cost === 1 ? '' : 's'}${f.max_copies ? `, up to ${f.max_copies}` : ''}${f.prereq ? `, needs ${f.prereq}` : ''}): ${f.effects}`).join('')).join('\n\n');
+}
 const clock = () => new Date().toISOString().slice(11, 16);
 
 // In the page: the text as a person sees it, a line per row, with a number on everything you can press.
@@ -95,13 +107,14 @@ async function act(p, line) {
       if (Math.abs(s.top - y) > 60) { p.at = Math.max(0, s.lines.findIndex(l => l[1] >= s.top - 5)); p.show = true; } // it scrolled them somewhere
       return;
     }
+    case 'card': return card(arg);
     case 'say': add(log, `- ${clock()}, call ${p.calls}, ${where}: ${arg}\n`); return '(said)';
     case 'huddle': add(huddle, `**${p.name}** (${clock()}): ${arg}\n\n`); return '(posted)';
     case 'wait': { const n = read(huddle).length, t = Date.now(); while (read(huddle).length === n && Date.now() - t < 60000) await new Promise(f => setTimeout(f, 1000)); return '(waited)'; }
     case 'remember': add(path.join(p.dir, 'notebook.md'), `- ${arg}\n`); return '(noted)';
     case 'journal': add(path.join(p.dir, 'journal.md'), arg + '\n\n'); return '(written)';
     case 'draw': fs.writeFileSync(path.join(p.dir, `drawing-${p.calls}.md`), line.trim().slice(5) + '\n'); return '(hung up)';
-    default: return `I don't know "${verb}". Try: look, more, find, press, type, pick, go, say, huddle, wait, remember, journal, draw.`;
+    default: return `I don't know "${verb}". Try: look, more, find, card, press, type, pick, go, say, huddle, wait, remember, journal, draw.`;
   }
 }
 
