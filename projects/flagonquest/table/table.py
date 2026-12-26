@@ -142,7 +142,87 @@ class Table:
         h = 'DOWN' if c['down'] else f"Health {c['health']}/{c['max']}, {c['ap']} AP" if self.who == 'GM' else 'unhurt' if w == 1 else 'hurt' if w > .5 else 'badly hurt'
         return h + (f"; {self.chips(n)}" if c['fx'] else '')
 
+    # ---- the brief
+    # With new_table.py --brief, everybody gets a short page on their turn in place of the whole log: who the enemies are,
+    # how hurt they are, the map, what's happened since, and the notes that still count. A new player could sit down with it.
+    def tally(self, foe): return self.s.setdefault('tally', {}).setdefault(foe, {'worst': 0, 'did': '', 'downed': []})
+    def drama(self, n, k, gone):
+        """Remember the worst thing each enemy has done, for the brief."""
+        f = self.mine()
+        if not f or f['target'] != n or self.c[f['by']]['side'] != 'foe' or self.c[n]['side'] != 'pc': return
+        d = self.tally(f['by'])
+        if k > d['worst']: d.update(worst=k, did=f'hit {n} for {k} Health')
+        if gone and n not in d['downed']: d['downed'].append(n)
+    def note(self, text):
+        """What somebody's said out loud. It stays up till their own next turn, and a new one replaces it."""
+        c = self.now() if self.who == 'GM' else next((n for n, c in self.c.items() if c['owner'] == self.who), None)
+        self.s.setdefault('notes', {})[self.who] = {'text': text[:240], 'till': c, 'round': self.s['round']}
+    def wipe(self):
+        """Take down the notes of whoever's turn it is now. A note from somebody who's Down goes after a full round."""
+        for w, x in list(self.s.get('notes', {}).items()):
+            if x['till'] == self.now() or (self.s['round'] > x['round'] + 1): del self.s['notes'][w]
+    def since(self):
+        """What's happened since you last looked, one short line for each creature that did something."""
+        out, cur = [], None
+        def add(who, what):
+            nonlocal cur
+            if cur != who: out.append([who, []]); cur = who
+            out[-1][1].append(what)
+        for l in self.s['log'][self.s['heard'][self.who]:]:
+            t = l['text']
+            if l['who'] == self.who or t[0] in '"(' or l['only']: continue
+            if m := re.match(r'(.+?) flips .*?(?: against (.+?))?: -?\d+[+-]\d+ = -?\d+, (\w+)', t): add(m[1], f"{m[3]} {m[2]}" if m[2] else m[3])
+            elif m := re.match(r"(.+?) plays \w+.* on (.+?)'s flip: .*?= -?\d+, (\w+)", t): add(m[2], f'{m[3]} after a card')
+            elif m := re.match(r'(.+?) takes \d+ \w+ damage, loses (\d+) Health', t): add(cur, f"{m[1]} loses {m[2]} Health{' and IS DOWN' if 'IS DOWN' in t else ''}")
+            elif m := re.match(r'(.+?) gets (\w+(?: \w+)?) \d+', t): add(cur, f'{m[1]} {m[2]}')
+            elif m := re.match(r'(.+?) heals ', t): add(cur, t.split(':')[0])
+            elif m := re.match(r'(.+?) (uses|enters|leaves) ', t): add(m[1], t[len(m[1]) + 1:])
+            elif 'IS DOWN' in t: add(cur, re.split(r"'s turn ends", t)[0] + ' IS DOWN')
+            elif re.match(r'.+ on the map at |.+ is off the map', t): add(cur, t)
+        return [f"  {w + ': ' if w else ''}{'; '.join(x)}" for w, x in out]
+    def about(self, n):
+        """The first sentence of an enemy's page, which is what anybody can see. The rest is the GM's."""
+        try: t = open(f'{self.dir}/sheets/{n}.md').read().split('\n')[1]
+        except (OSError, IndexError): return ''
+        return re.split(r'(?<=[.!?])\s', t)[0]
+    def brief(self):
+        g = self.s['map']; rows = [list(r) for r in g['rows']]
+        for x, y in (p for ps in self.s.get('marks', {}).values() for p in ps):
+            if rows[y][x] == '.': rows[y][x] = '%'
+        for c in self.c.values():
+            if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
+        mine = [n for n, c in self.c.items() if c['owner'] == self.who and not c['down']]; now = self.now()
+        near = [now] if now in mine else mine if self.who != 'GM' else []
+        o = [f"== Round {self.s['round']}{f', {now} to go' if now else ''} == {g['key']}" + ''.join(f' % {w}.' for w in self.s.get('marks', {})), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
+        o += [f'{y:>3} ' + ''.join(r) for y, r in enumerate(rows)]
+        for side, title in (('foe', 'ENEMIES'), ('pc', 'THE PARTY')):
+            o.append(title); down = []
+            for n in (self.s['order'] or self.c):
+                c = self.c[n]
+                if c['side'] != side: continue
+                if c['down']: down.append(n); continue
+                far = ', ' + ', '.join(f'{self.dist(m, n)} m from {m}' for m in near if m != n) if [m for m in near if m != n] else ''
+                t = f"  [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}{far}: {self.state_of(n)}"
+                if side == 'foe':
+                    d = self.s.get('tally', {}).get(n, {}); lost = c['max'] - c['health']; w = self.about(n)
+                    if lost and self.who != 'GM': t += f' (lost {lost} Health so far)'
+                    t += f". {w}" if w else ''
+                    if self.who == 'GM': pass
+                    elif d.get('downed'): t += f" WATCH OUT: has put {' and '.join(d['downed'])} Down."
+                    elif d.get('worst', 0) >= 4: t += ' WATCH OUT: ' + d['did'] + '.'
+                o.append(t)
+            if down: o.append(f"  Down: {', '.join(down)}")
+        if x := self.since(): o += ['SINCE YOU LAST LOOKED', *(self.veil(y) for y in x)]
+        if x := [f'  {w}: "{v["text"]}"' for w, v in self.s.get('notes', {}).items() if w != self.who]: o += ['NOTES', *x]
+        if x := [f"  {l['who']} asks you: {l['text'].partition(') ')[2]}" for l in self.s['log'][self.s['heard'][self.who]:] if l['text'].startswith(f'(to {self.who})')]: o += x
+        for n in mine:
+            c = self.c[n]
+            if c['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in c['hand']) or 'empty'}" + (f". Used so far: {', '.join(f'{u} x{c["used"].count(u)}' if c['used'].count(u) > 1 else u for u in dict.fromkeys(c['used']))}" if c['used'] else ''))
+        self.s['heard'][self.who] = len(self.s['log'])
+        return '\n'.join(o)
+
     def board(self):
+        if self.s.get('brief') and self.s.get('map'): return self.brief()
         if not self.s.get('map'):
             o = [f"== {self.s.get('scene') or 'Between scenes'} =="] + ([', '.join(f'{k} {v}' for k, v in self.s['track'].items())] if self.s.get('track') else [])
             for n, c in self.c.items():
@@ -170,10 +250,12 @@ class Table:
 
     def needed(self):
         n = self.now(); new = self.s['log'][self.s['heard'][self.who]:]
+        if self.s.get('brief') and not n and not self.s['over'] and self.who == 'GM': return all(w in self.s.get('notes', {}) for w in self.s['calls'] if w != 'GM')
         if not n and self.s.get('adventure') and any(l['text'].startswith('"') and l['who'] != self.who and (self.who == 'GM' or l['who'] == 'GM') for l in new): return True
         return self.s['over'] or (n and self.c[n]['owner'] == self.who) or any(self.who in (l['ping'] or []) for l in self.s['log'][self.s['heard'][self.who]:])
 
     def news(self):
+        if self.s.get('brief') and not self.s['over']: return ''  # the brief says it shorter
         new = [l for l in self.s['log'][self.s['heard'][self.who]:] if l['who'] != self.who and (not l['only'] or self.who in l['only'])]
         self.s['heard'][self.who] = len(self.s['log'])
         return '\n'.join(f"{l['who']}: {l['text']}" for l in new)
@@ -193,7 +275,9 @@ class Table:
 
     def do_help(self, a): return HELP + ('\n' + GM_HELP if self.who == 'GM' else '')
     def do_look(self, a): return self.board()
-    def do_talk(self, a): return self.tell(f'"{a}"', ping=[r for r in self.s['calls'] if re.search(rf'\b{r}\b', a, re.I) and r != self.who]) and '(said)'
+    def do_talk(self, a):
+        if self.s.get('brief'): self.note(a); self.log(f'"{a}"'); return '(said. It stays up till your next turn)'
+        return self.tell(f'"{a}"', ping=[r for r in self.s['calls'] if re.search(rf'\b{r}\b', a, re.I) and r != self.who]) and '(said)'
     def do_ask(self, a):
         to, _, q = a.partition(' '); to = next((r for r in self.s['calls'] if r.lower() == to.lower().strip(',:')), None)
         if not to: to = next((c['owner'] for n, c in self.c.items() if c['side'] == 'pc' and n.lower() == a.partition(' ')[0].lower().strip(',:')), None)  # "ask Aldric" goes to whoever plays Aldric
@@ -368,7 +452,7 @@ class Table:
         if c['side'] == 'pc':
             s = min(k, c['shallow']); c['shallow'] -= s; d = min(k - s, c['deep']); c['deep'] -= d; gone = c['deep'] <= 0
         else: c['health'] = max(0, c['health'] - k); gone = c['health'] <= 0
-        t = f'loses {k} Health' + (f" ({', '.join(note)})" if note else '')
+        self.drama(n, k, gone); t = f'loses {k} Health' + (f" ({', '.join(note)})" if note else '')
         if gone and not c['down']:
             c['down'] = True; t += f". {n} IS DOWN"
             for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e in ('taunted', 'grappled') and v['by'] == n)}
@@ -437,6 +521,7 @@ class Table:
             self.deck(n)['discard'] += k; r[n] = (c['reflex'] + max(k)[0], random.random())
         self.s['order'] = sorted(self.c, key=lambda n: r[n][:2], reverse=True); self.s['round'], self.s['turn'], self.s['acted'] = 1, 0, False
         for c in self.c.values(): c['ap'] = 4
+        self.wipe()
         return self.tell('Reflex: ' + ', '.join(f'{n} {r[n][0]}' for n in self.s['order']) + f'. {self.now()} goes first.')
     def do_order(self, a):
         n, r = self.find(a); m = re.match(r'(up|down)\s+(\d+)', r, re.I); o = self.s['order']; cur = self.now(); i = o.index(n)
@@ -459,6 +544,7 @@ class Table:
             self.s['turn'] = (self.s['turn'] + 1) % len(o)
             if self.s['turn'] == 0: self.s['round'] += 1
             if not self.c[self.now()]['down']: break
+        self.wipe()
         return self.tell(f"{n}'s turn ends{': ' + ', '.join(t) if t else ''}. Now {self.now()} (round {self.s['round']}).")
     # ---- between fights
     def gm(self):
@@ -539,12 +625,11 @@ def main():
     s['calls'][who] += 1; out = []; board = False
     for a in actions:
         if a.strip().lower() == 'wait':
-            t.save(); end = time.time() + 95
-            while True:
+            t.save(); end = time.time() + (570 if s.get('brief') else 95)
+            while not t.needed() and time.time() < end:
                 fcntl.flock(lock, fcntl.LOCK_UN); time.sleep(1); fcntl.flock(lock, fcntl.LOCK_EX)
                 t.__init__(folder, who); s = t.s
-                if t.needed() or time.time() > end: break
-            board = bool(t.now() and t.c[t.now()]['owner'] == who)
+            board = bool(t.now() and t.c[t.now()]['owner'] == who) or bool(s.get('brief') and s.get('map') and t.needed() and not s['over'])
             if not t.needed(): out.append('(nobody\'s needed you yet, so "wait" again)')
             continue
         try: o = t.do(a)

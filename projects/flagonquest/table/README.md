@@ -40,4 +40,6 @@ python3 table/test_table.py <flagonquest repo>                         # after c
 
 **To keep the GM to what enemies could see,** add `--cues` to new_table.py. They get unhurt, hurt or badly hurt for the party, and no sheets. `mark` draws a new wall or fire on the map, and `because` at the end of a flip says where the Luck came from. [How we test](../TESTING.md) uses all three.
 
+**To keep the chats short,** add `--brief`: a one-page summary on each turn in place of the log, and notes that last a round. [TESTING.md](../TESTING.md) has what's on it. `python3 table/test_table.py <flagonquest repo> 4 --brief` checks it.
+
 **To play one fight two ways,** give new_table.py the same `--seed` both times, so the decks match, and `--party` for a folder of other sheets. `lend Ashleigh Raise Spirits 2` lets friends spend her AP on it during their own turns. [The balance fights](../balance/README.md) were done like that.

@@ -19,21 +19,26 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 - `hit: damage Hatch 6+es physical` and `hit: give Hatch crippled 3+clubs from Sable` only happen if that flip hit. es is your Extra Successes, and a suit counts how many of that suit came up. If you might want to play a card on it, flip first, look, and do the damage in your next call
 - `play Sable QS over 4H` swaps a card from your hand into a flip, yours or a friend's, or `play Sable QS` adds its suit
 - `use Sable Battle Maneuver` when you've used up an Encounter Technique. `style Sable Suppressing Fire` when you go into a Style: do that before the fight, it's free
-- `end Sable` finishes that turn, then `wait` hangs on till you're needed
+- `end Sable` finishes that turn, then `wait` hangs on till you're needed. It can take nine minutes, so give that command a 10 minute timeout
+
+**You get a brief, not a log.** When it's your turn, `wait` gives you one short page: the map, each enemy and how hurt they look, what's on them, who's dangerous, how your friends are, what's happened since your last turn, and your hand. It's all you need, so don't `look` again unless something's changed.
+
+**Notes last one round.** What you `talk` goes on everybody's brief, and comes down when your next turn starts. One line, only if it changes what a friend would do: "get behind me, I'll heal you next turn". A new one replaces the old one.
 
 **The table never adds Luck for you.** Check your target with `look`, and say where it came from at the end of the flip: `good 3 ap 2 because Harried, Raise Spirits`. Good Luck: 1 for each Harried on them (Parry or Dodge attacks), plus whatever your Techniques say. Bad Luck: 1 if you're Crippled, 1 if you're Frightened of them, 1 if you're Exhausted.
 
 **Doing things on somebody else's turn.** Your 4 AP come back the moment your turn ends, so what you spend on their turn comes out of your next one.
 
-- For a Technique you'd use on a friend's attack, `lend Ashleigh Raise Spirits 2` at the end of your turn says how many times you'll pay for it before your next one. Then a friend writes `spend Ashleigh 1 Raise Spirits for Sable` just before their flip and adds the Luck. Lend as many or as few as you think it's worth, and `talk` if you'd like it kept for somebody
-- For an attack you give a friend, `ask Snap <what they can do>` and `wait`. They flip it with no `ap`
+- For a Technique you'd use on a friend's attack, `lend Ashleigh Raise Spirits 2` at the end of your turn says how many times you'll pay for it before your next one. Then a friend writes `spend Ashleigh 1 Raise Spirits for Sable` just before their flip and adds the Luck. Lend as many or as few as you think it's worth, and put it in your note if you'd like it kept for somebody
+- For an attack you give a friend, `ask Snap <what they can do>` and `wait`. They flip it with no `ap`. `ask` is the only thing that interrupts somebody, so save it for that
+- For an Interrupt on an enemy's turn, put it in your note before you `end`: "Gainsay the first spell at me". The GM does it for you
 - Drinking a Healing Potion takes 2 AP in all, 1 to take it out and 1 to drink. You can feed one to a friend next to you
 
 Don't use dollar signs, backticks or double quotes inside an action.
 
 ## Playing
 
-- Sheet, `look`, go into a Style if you've got one, `talk` to say you're ready, and `wait`. A line or two of planning together is good.
+- Sheet, `look`, go into a Style if you've got one, then `talk` your plan in a line and `wait`, all in one call if you can. The GM starts when all four of you have said something.
 - You've got 50 calls. Try to do a turn in one or two, and end your call with `end <name>` and `wait`.
 - It's the first fight of the day and there's another later, so your cards have to last.
 - `say` what you're after at the start of each of your turns, in a line, like "keep Fen off Ashleigh". That one's private, for the people who made this. If something goes differently from how you thought it would, say that too.

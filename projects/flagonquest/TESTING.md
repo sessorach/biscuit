@@ -38,10 +38,25 @@ Deal the table with `--cues` and the GM sees the party as unhurt, hurt or badly 
 ## 4. Play it
 
 ```bash
-python3 table/new_table.py <folder> <fight.json> <flagonquest repo> Figroll=Browndog Jaffa=Ashleigh Snap=Sable Oatcake=Beornhard --party <sheets> --seed 1 --cues --calls 50
+python3 table/new_table.py <folder> <fight.json> <flagonquest repo> Figroll=Browndog Jaffa=Ashleigh Snap=Sable Oatcake=Beornhard --party <sheets> --seed 1 --cues --brief --calls 50
 ```
 
-Start all five together with the [slim agent](../../.claude/agents/biscuit-player.md). A replay is only as good as what they say while they play, so the prompts ask for:
+Start all five together with the [slim agent](../../.claude/agents/biscuit-player.md).
+
+**`--brief` keeps the rereading down.** Nobody gets the log. On their turn they get one page of about 2,000 characters, which the table writes:
+
+- **The enemies:** who each one is, where, how far away, unhurt, hurt or badly hurt, the Health they've lost so far, what's on them, and a warning on any that has hit for 4 Health or more or put somebody Down
+- **The party:** everybody's Health, effects and Style. With `--cues`, the GM only sees how hurt they look
+- **The map,** with anything that's been drawn on it
+- **What's happened since they last looked,** a line for each creature
+- **Notes:** the last thing each person said. It comes down when their own next turn starts
+- **Their hand,** and what they've used up
+
+An Interrupt on an enemy's turn goes in a note, and the GM does it for them. The whole log is still kept for you, the audit and the replay.
+
+**What it should save:** about a third, from 4.2 to 2.7 million tokens a fight. That's worked out from the four balance fights by [brief_saving.py](balance/brief_saving.py) and hasn't been measured. Shorter pages alone save about 14%. The rest is the GM playing each enemy's whole turn in one call. Starting five new Biscuits every round saves nothing more, because they'd all read their sheets again. It'd be worth it if one gets cut off, since the brief is enough to sit down with halfway.
+
+A replay is only as good as what they say while they play, so the prompts ask for:
 
 - **The GM,** before every enemy attack: who they're going for, what they can see that makes them, and who it would've been without a Taunt or a Fright.
 - **Each player,** at the start of their turn: what they're after. Then why they used a Technique or didn't.
