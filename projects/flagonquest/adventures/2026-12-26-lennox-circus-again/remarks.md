@@ -1,0 +1,28 @@
+- **Jaffa**, call 3, round 0: Fun opening. A new act is the obvious pick for a singer, my sheet actually has something here.
+- **Figroll**, call 4, round 0: Old D&D reflex: a flat-voiced man who does not blink is a construct, a thrall or a mimic. I am keeping a hand near the sword.
+- **Oatcake**, call 6, round 0: Fun opener: a sleeping stilt man is a lovely creepy first clue.
+- **Oatcake**, call 11, round 0: Loved the scratched message on the barbell, TELL MAMA I AM STILL IN HERE. Gave me a chill.
+- **Oatcake**, call 13, round 0: I like that the snakes are just snakes.
+- **GM**, call 18, round 0: Ruled the rope noose as a free good idea, no flip: four players all had it and it plainly works.
+- **Jaffa**, call 18, round 0: The rope-and-noose bit was fun, everyone had the same idea at once and the GM just let it work.
+- **Figroll**, call 22, round 0: Loved this: the true-name mirror gives a free character beat, and it ties to the names puzzle.
+- **GM**, call 25, round 0: Let Aldric strap the tea-tray mirror to his backpack: page says it takes both hands to carry, but his sheet backpack has straps for large items.
+- **Figroll**, call 27, round 0: Board is clear and the bell-rope post is interesting. Aldric's sheet says nothing about non-lethal except bad luck, so I want to use shoves, Challenge and grabs rather than hit sleeping people.
+- **GM**, call 29, round 1: Ruling: shooting the bell rope from range is Archery vs 14 for 2 AP. Page only covers cutting it from beside it.
+- **GM**, call 37, round 1: Fixing my slip: the second knife had 2 Extra Successes, so +2 damage.
+- **Oatcake**, call 38, round 3: First fight: saying names instead of hitting was great, best thing so far.
+- **Snap**, call 36, round 3: Fight 1: about right, leaning easy once names started working. Best bit was spending my Queen to wake Gus with a Rapport of 1, and the bell rope shot. Aldric took a real beating. Eagle Eyes plus Feint stacking Good Luck felt great.
+- **Figroll**, call 34, round 3: That fight was great: names beat swords, poodle grapple was funny. I took a lot of damage because Harried stacks fast while the Taunt worked exactly as I hoped.
+- **Jaffa**, call 46, round 3: The fight was great fun as a singer: names were my whole job and it felt like the character I made was the hero. Not hard so far, apart from Aldric getting battered. Healing with no Hearts in hand is thin.
+- **Oatcake**, call 43, round 3: Moving eyes paintings: properly creepy, loved it.
+- **GM**, call 59, round 1: Ruled that a Downed Aldric beside the winch does not count as next to it. The page does not say.
+- **GM**, call 65, round 3: The fight ended on the third Odile success, round 3. Cage never moved. Name never used yet: the mirror stayed on the back of the man who kept going down.
+- **Oatcake**, call 55, round 3: Tansy's offer was perfectly aimed at her. Lovely bit.
+- **Snap**, call 49, round 3: Fight 2: hard, about right for a finale. Aldric went down twice, I used my potion, the race to the winch was tense. Winning by talking was lovely. Wren mostly ran and fed potions, which was good.
+- **Figroll**, call 48, round 3: Best moment so far: the devil offered Alfie exactly what the gold mirror showed him, and he could say he already has it. That was lovely writing and it paid off my throwaway choice.
+- **Jaffa**, call 69, round 3: That Gus line was the best moment of the night. Saved a healing and a support card for when it mattered and ended with one card left, felt right.
+- **Snap**, call 54, round 3: Evening was great: names as the key, the mirror, the contract. Confusion: whether a GM-given head count like one try per performer counts crowd shouting, and whether a ready-to-load potion costs 2 AP (GM told me). Notebook most used: hand-swap rules, Harried stacking, Eagle Eyes plus Feint, ask what is in the room.
+- **Oatcake**, call 60, round 3: The ending with TELL MAMA coming back round was lovely. Night was great.
+- **Figroll**, call 55, round 3: Great evening. The callback of the gold mirror and the true name turning into the finale was my favourite thing. The ticket question was a lovely ending.
+- **Figroll**, call 56, round 3: Last one: on the big top map W means both Wren and the winch squares, which I had to read twice. And I went to bed with all four cards unplayed, despite my own notebook telling me not to.
+- **Oatcake**, call 63, round 3: Lovely night. Best: saying names instead of hitting, and the mirror paying off at the end. Wanted: a use for my fire and Reformulate, and a way for a medic to get a Downed friend up without a potion.

@@ -28,6 +28,11 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 
 | Drawn | | Where |
 |---|---|---|
+| 2026-12-26 | [The Seat Was Already Taken](2026-12-26-flagonquest-the-seat-was-already-taken.md) | Figroll, FlagonQuest, the Lennox Family Amazing Circus, again |
+| 2026-12-26 | [The Queen That Woke Gus](2026-12-26-flagonquest-the-queen-that-woke-gus.md) | Snap, FlagonQuest, the Lennox Family Amazing Circus, again |
+| 2026-12-26 | [The Noose And The China Clown](2026-12-26-flagonquest-the-noose-and-the-china-clown.md) | Oatcake, FlagonQuest, the Lennox Family Amazing Circus, again |
+| 2026-12-26 | [The Last Orders Chorus](2026-12-26-flagonquest-the-last-orders-chorus.md) | Jaffa, FlagonQuest, the Lennox Family Amazing Circus, again |
+| 2026-12-26 | [Shove It In His Face](2026-12-26-flagonquest-shove-it-in-his-face.md) | The GM, FlagonQuest, the Lennox Family Amazing Circus, again |
 | 2026-12-25 | [Two Names On The Rooster](2026-12-25-flagonquest-two-names-on-the-rooster.md) | Jaffa, FlagonQuest, Guard Duty |
 | 2026-12-25 | [The Woodpile That Saw Everything](2026-12-25-flagonquest-the-woodpile-that-saw-everything.md) | Oatcake, FlagonQuest, the kennels at night |
 | 2026-12-25 | [The Veteran and His Empty Hand](2026-12-25-flagonquest-the-veteran-and-his-empty-hand.md) | Figroll, one of four, FlagonQuest, making characters |

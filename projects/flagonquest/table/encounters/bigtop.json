@@ -5,14 +5,14 @@
  "read_aloud": "The drums roll. \"Whenever you're ready, my dear,\" says the hole in the ground.",
  "map": {
   "name": "The big top",
-  "key": "One square is 1 m. # the front rows, full of people. X the pit. E the winch. W the squares next to the winch. ~ painted tubs (nobody can stand there, Light Cover)",
+  "key": "One square is 1 m. # the front rows, full of people. X the pit. E the winch. = the squares next to the winch. ~ painted tubs (nobody can stand there, Light Cover)",
   "rows": [
    "####################",
    "#..................#",
    "#...~..........~...#",
-   "#........XXX...WWW.#",
-   "#........XXX...WEW.#",
-   "#........XXX...WWW.#",
+   "#........XXX...===.#",
+   "#........XXX...=E=.#",
+   "#........XXX...===.#",
    "#...~..........~...#",
    "#..................#",
    "####################"
