@@ -2,6 +2,63 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 26, 2026: Fairy Train
+
+[The story](../adventures/2026-12-26-fairy-train/STORY.md), and [the pages the GM had](../adventures/2026-12-26-fairy-train/adventure-as-played.md). Undercover guards, a Panic count, a fight that had to be quiet and one in a dining car. They chose third class, the sleeping car, first class and the galley. All four would come back. Checked against the log and the rules. What it was like to run is in [HOST.md](HOST.md).
+
+**The fights**
+
+| | The baggage car | The dining car |
+|---|---|---|
+| Lasted | into round 4 | 4 rounds, which is as long as the bridge |
+| Health lost | 5, all Aldric's | 11, all Aldric's. He was Downed once |
+| Panic | up 1, from the only mandrake that screamed | went as high as 2, ended at 0 |
+| What ended it | all three saboteurs down | the train got across |
+
+- **They liked fights with something to do in them.** Pots to race for, being quiet, and squares that mattered. Figroll: "The last fight was about where people stood, not how much damage, and that is what I want from a fight."
+- **Neither fight ended early,** and both lasted longer than any other fight in an adventure so far. The first ended only when all three were down, and the second when the clock ran out.
+- **Neither was in much danger of being lost.** Every flip the party made in a fight came good in the end, 36 of 36, eight of them after playing a card. The enemies hit with 6 of 16, all six on Aldric.
+
+**Panic hardly mattered, and that was the experiment.** It was the book's Pressure rule, running all evening.
+
+- **It was 0 for every check until after the first fight.** After that, four checks were made with Panic at 1, and each time Work the Crowd or a Support cancelled the Bad Luck. Nobody tried one at 2. So we still don't know what Pressure feels like at 2 or more.
+- **That's the adventure's fault.** There were five ways to bring it down and hardly any way for it to go up by itself. The Admiral's speech and the pudding were never needed, and two pots of tea were left.
+- **The one time it got to 2,** they changed what they did: tea, and shoving the knight off the squares. That part worked.
+
+**Too easy to work out**
+
+- All 12 of their own checks outside a fight passed, four after swapping a card. The only two misses all evening were Supports.
+- They had all three saboteurs by the third place, and naming them was free. It took 2 AP off each one's first turn and gave the party Good Luck on Reflex as well.
+- Vetch was unmasked by the first person to act. The page said to mention the medals once. The GM also told them what it meant and what to spend.
+
+**What went wrong at the table**
+
+- **Aldric played his last card on a hit that had already landed.** Vetch can't Parry, so he defends with Dodge, 10. Figroll typed "vs 13", which is what everybody else had. His 10 hit, the table said it failed, and he played a Jack over it. Nobody noticed, him included.
+- **The same habit hid all his attacks from the audit,** and kept the table from giving enemies Harried for defending against him.
+- **The GM asked for the price of a miss four times** when the player had already swapped a card and made it. Everybody types at once, and the messages crossed.
+- **Good Luck from Harried was forgotten** on one attack on Aldric, twice over (it missed). Vetch had one too few on another (it hit), and Bracken had one Bad Luck too few (it missed). It's the same kind of slip as in the last few evenings.
+- **Potions were cheap.** Aldric got one out of his pack and drank it for 2 AP, and it should be 3. Tansy never paid to take her bottles out. In the last fight that 1 AP would've cost her the tea.
+- **The GM read out exact Health** for enemies several times. The table hides it on purpose.
+- **Two people took turns after the bridge was crossed,** and Snap spent a Queen on one of them. The first fight had six empty turns at the end, too.
+
+**For the designer.** These are in FlagonQuest's backlog.
+
+- **How rarely this party misses.** Over the five evenings with fights in them, 101 of 106 flips in a fight came good, and 71 of them did before anybody played a card.
+- **One point of Pressure is cancelled by one Support.**
+- **Two people talking can take a whole turn off somebody.** A song and a bribe, both against Mental 8, took all 4 AP from the last saboteur.
+- **Sift** puts kept cards on the bottom and then shuffles, so the bottom means nothing. Snap expected to draw them.
+- **What Reformulate can make.** Oatcake asked again. It's on the Mixology Set, which has every standard recipe, and nobody's found it there.
+- **Guardian Angel:** Jaffa has never used it, because it "never made sense to me".
+
+**Changed since, and not played yet.** Only things that were unclear, and nothing about how hard it is.
+
+- The table won't take "vs 13 parry" in a fight. You have to say who.
+- "Used up: Brace" says "Used so far", because Aldric has two.
+- The GM's told to leave room for a card before asking what a miss costs, and to say how hurt somebody looks and not their Health.
+- On the page: a missed Support costs nothing, it's the Admiral's left knee, and both fights stop the moment they're over.
+
+**What would make Panic matter,** if it's played again: start it at 2, have it go up by 1 at every new place while a saboteur's still loose, drop the pudding and one pot of tea, and give naming only one reward.
+
 ## December 26, 2026: Do Goblins Actually Force-Feed Giants in Caves?
 
 [The story](../adventures/2026-12-26-goblins-giants/STORY.md), and [the pages the GM had](../adventures/2026-12-26-goblins-giants/adventure-as-played.md). Seven places, four visits, and they chose the barracks, payroll, the kitchen and the Overseer's office. All four would come back. Checked against the log and the rules.

@@ -22,7 +22,7 @@ Easy but could go wrong 8. Ordinary 11. Hard 14. Very hard 17. Anybody can Suppo
 
 **Vigilant and Mental:** passengers 10 and 8, the saboteurs 10 and 8, the Admiral 10 and 12.
 
-A miss outside a fight costs whoever flipped it 1 Health or a card, **or Panic +1.** They pick.
+A miss outside a fight costs whoever flipped it 1 Health or a card, **or Panic +1.** They pick. A missed Support costs nothing.
 
 **Cards and Health don't come back tonight.** Tell them early: "It's a night train, and you're not the ones sleeping."
 
@@ -85,7 +85,7 @@ Curtains, bunks, and a lot of people pretending to be asleep. Under the last bun
 
 ## 5. First class
 
-Velvet, palms in pots, and **Admiral Bartholomew Crumb** (he/him), eighty, retired, telling a bishop about a storm. People are calmer near him, without knowing why. He's very vain and quite kind, and **his medals are on his left.** Say that when you describe him, along with his whiskers and his bad knee. Don't make a fuss of it.
+Velvet, palms in pots, and **Admiral Bartholomew Crumb** (he/him), eighty, retired, telling a bishop about a storm. People are calmer near him, without knowing why. He's very vain and quite kind, and **his medals are on his left.** Say that when you describe him, along with his whiskers and his bad left knee. Don't make a fuss of it.
 
 - **A social encounter. Difficulty 12, and they need 3 successes.** Persuasion, Rapport, Presence, or Performance if it's flattering. `track Admiral +1`. Panic is the Pressure. Extra Successes count, but no one flip gets more than 2. Everybody can speak up once, then go round again. Asking about the storm, or knowing one thing about boats, is a success by itself.
 - **At 2** he likes them: `track Friends +1` (page 10, table C).
@@ -132,7 +132,7 @@ They can do this whenever they like.
 - **Being quiet.** Anything loud is **Panic +1, once a round at most:** a Bottled Fire, a song with some welly in it, breaking something big, one of the party being Downed. Say so **before** they do it, and let them change their minds. Swords and arrows are fine if nobody shouts.
 - **The burrs** are dogs made of thistles, and they don't bark. They grab. `rules Grapple`: tell whoever's caught that it's 2 AP to try and get loose.
 - **Nobody's dead.** A fairy at 0 Health is a heap of leaves, and wakes up at home with a headache. Say so when the first one goes.
-- **They don't give up,** and they can't be talked round, because they've got money on it. A quiet song still costs them AP (`rules Performing in a fight`), but nobody stops for good. **It ends when Larch, Dapple and Sedge are all down.** Then the burrs blow away.
+- **They don't give up,** and they can't be talked round, because they've got money on it. A quiet song still costs them AP (`rules Performing in a fight`), but nobody stops for good. **It ends when Larch, Dapple and Sedge are all down.** Then the burrs blow away: `finish` it straight away, before anybody else has a turn.
 - **If Panic gets to 5 in here,** finish the fight first. Then it's a riot: page Difficulties.
 
 The last of them says, as it falls to bits: *"He'll do it himself, then. On the bridge. You won't even know it's him."* If they don't know about the bet, that's when they hear it.
@@ -143,9 +143,9 @@ Then ten quiet minutes: `breather`. They've time for one more place.
 
 *Read out, or say it your way:* Dinner is served. It's the only carriage with room for everybody, and Mrs. Halloran has lit the good candles. Then the sound of the wheels changes, and it goes hollow, and through the windows there isn't any ground. And at the far end of the car an old man with white whiskers stands up and taps his glass. So does the old man with white whiskers at the third table.
 
-**Set it up.** Dinner: **Panic -1,** and another -1 with Cook's pudding, never below 0. `fight diningcar`. Vetch is the Admiral who's standing. **When you describe him, say that his medals are on his right.** Say it once, plainly, and see if anybody notices. The two knights are dressed as waiters. Then `start`.
+**Set it up.** Dinner: **Panic -1,** and another -1 with Cook's pudding, never below 0. `fight diningcar`. Vetch is the Admiral who's standing. **When you describe him, say that his medals are on his right,** and it's his right knee that's bad. Say it once, plainly, and see if anybody notices. Don't tell them what it means. The two knights are dressed as waiters. Then `start`.
 
-**Tell the players all of this at the start:** you can't stop the train, and you don't have to win. **You have to get across.** `track Bridge 4` (3 if they cleared the brake), and it goes down by 1 at the end of every round. **At 0 you're over. If Panic's under 5, you've won, whoever's still standing.** Nothing makes the bridge shorter, and Vetch can't be talked out of it. The passengers think it's the entertainment, for as long as it looks like the entertainment.
+**Tell the players all of this at the start:** you can't stop the train, and you don't have to win. **You have to get across.** `track Bridge 4` (3 if they cleared the brake), and it goes down by 1 at the end of every round. **At 0 you're over, and the fight stops there,** before anybody else has a turn: `finish` it. **If Panic's under 5, you've won, whoever's still standing.** Nothing makes the bridge shorter, and Vetch can't be talked out of it. The passengers think it's the entertainment, for as long as it looks like the entertainment.
 
 ### At the end of each round, in this order
 

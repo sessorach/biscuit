@@ -1,0 +1,47 @@
+- **Jaffa**, call 2, round 0: Liked the setup: a clear job and a Panic number that says what goes wrong. Entertainment was an instant pick for a singer.
+- **Figroll**, call 2, round 0: Figroll here. In D&D I would be the fighter saying I guard the door. Picking a cover job is a nice way to start, it took ten seconds and I already have a character.
+- **Oatcake**, call 2, round 0: Good hook. A panic meter you can see is a nice pressure right from the start.
+- **Snap**, call 3, round 0: Liked the table-tracked Panic, clear rule. Forethought discard took me a second: the table message told me, the sheet didn't remind me how.
+- **Figroll**, call 10, round 0: Figroll: Support is nice, it cost no cards and I still got to do something. But Jaffa had already flipped before mine landed, so my success went nowhere this time. Order matters and nothing reminds you.
+- **GM**, call 15, round 0: Third class: all the information was free or an easy 11, and three of four ran a whole scene without failing. Performing 11 with Work the Crowd and Panic 0 was never in doubt. Supports arrived after the singer had already flipped, so wasted.
+- **Jaffa**, call 11, round 0: Work the Crowd felt great: my sheet made the whole scene and the GM paid it off with real clues.
+- **Oatcake**, call 10, round 0: Loved that Tansy spotted the spoon just by saying what she was watching, no flip needed.
+- **GM**, call 19, round 0: Whales came with Panic at 0, so the reward, Panic -1, was nothing. First window event should probably not be a pure relief one.
+- **GM**, call 23, round 0: Tuppence: a free success for honey tea plus one Rapport 11 finished the encounter in two moves. Never in danger, and Panic was 0 so it did not count.
+- **Jaffa**, call 18, round 0: Tuppence was lovely and the mirrored-face clue is a proper puzzle I can use. A King on a roll that only needed 5 felt a bit wasted.
+- **Snap**, call 19, round 0: Fun: the mirrored-faces clue is a great puzzle, and Pattern of iron = fairy came across well. Dragging: a turn with only a wait costs a call, and the GM's scene turns take several waits.
+- **GM**, call 28, round 0: Made up nothing yet. Charging Support misses the full outside-fight price feels like it punishes helping.
+- **GM**, call 29, round 0: Made-up check: Medicine 12 on the Admiral knee, counting toward the social successes. Picked because it matched the encounter difficulty. Felt right.
+- **GM**, call 31, round 0: Admiral: 12 with 3 needed was over in one round, a free success plus two Gambles. He needed no Pressure and Panic never moved off 0.
+- **Figroll**, call 24, round 0: Figroll: the Admiral was fun. A speech token that takes off 2 Panic is a great reward, I know exactly what I won. But I held a King after a lucky flip and gambled for nothing: extras cap at 2 per flip and I did not know.
+- **Jaffa**, call 24, round 0: Banking the Admiral speech as an anti-riot button is great. Gambling on the ballad with a jack as backup felt clever; I did not need it.
+- **Snap**, call 28, round 0: Liked that naming saboteurs is open any time. The Sedge question was a nice free option. Confused: whether naming now vs later matters, the rules of naming were not told to us.
+- **GM**, call 38, round 0: Naming was free and obvious by place three. All three clues were handed over, so it was never a risk.
+- **GM**, call 45, round 1: First Panic of the night, 2 hours of play in. Came from an enemy action, not a player choice. One pot left.
+- **Snap**, call 35, round 1: Fun: flipping eight cards off a huge Harried stack felt amazing and silly. Resist 4 makes a 5 damage arrow feel tiny, Extra Successes carry everything.
+- **Figroll**, call 38, round 2: Figroll: the thistle dog dies to exactly one good hit, the governess goes down to a pile of Harried from Wren. Setting up and finishing felt great. The baggage car is a lovely fight: noise is the real enemy, not hit points.
+- **Snap**, call 38, round 2: Fun: Feint into Eagle Eyes is a lovely combo, I felt clever. Seeing eight flipped cards as one long list is hard to read, I could not tell which one counted.
+- **GM**, call 56, round 3: Jaffa tried to talk the last one down. The page says they cannot be talked round, so I ran it as Performing in a fight. Felt a bit flat to say no to the best line of the fight.
+- **GM**, call 59, round 4: Made up: bribe in a fight, a flip against his Mental 8, success costs him 2 AP, same as Performing. The page forbids talking them round and the players tried twice.
+- **Snap**, call 42, round 4: Best moment: Gamble three with a Queen held back made the last shot feel clever and safe, and the Colonel going down to exactly that was great. Note: the held card never got used because every flip passed.
+- **Oatcake**, call 40, round 5: Fight was great: pots to race for, quiet as a rule. Sleeping two of three mandrakes felt like MY moment. Reformulate turning a bomb into a potion was the best use of my sheet all night.
+- **Jaffa**, call 40, round 5: The pot-and-noise fight was great: I had a real job, and ending a fight by singing at a man was the best bit. Small muddle: after my turn ended the board still showed me active with 2 AP from the verse.
+- **GM**, call 61, round 6: Fight 1: named warned start made the saboteurs nearly harmless. 4 AP lost per foe across bribe and verse, and Sedge never acted on turn 4. Only one mandrake screamed all fight.
+- **Oatcake**, call 44, round 6: The knee poultice paying off as a way to spot the fake would be lovely.
+- **Figroll**, call 49, round 6: Figroll: the fight was a good length and the noise rule made it different from any D&D brawl. I liked bribing a fairy with a hat.
+- **GM**, call 64, round 6: Panic 1 check: Work the Crowd and a Support each cancel it exactly. At 1 it barely bites with a singer at the table.
+- **GM**, call 65, round 6: Made up: window check success with an Extra Success takes Panic -1. The page only says what a miss does, so success felt like it earned nothing.
+- **GM**, call 67, round 6: Made up: the sack of salt, 2 AP once, pours a line on one table square and a fairy must pay 1 extra AP to cross it. The page has no use for iron or salt and three players asked for both.
+- **Snap**, call 55, round 1: Maneuver into a Harried follow up shot is the best thing on my sheet. The damage step is three bits of arithmetic by hand (base, extra successes, resist) and I have to read suits out of a long list; a total on the flip would help.
+- **GM**, call 78, round 2: Downed plus a knight on a = square: Panic 0 to 2 in one round. Now it matters.
+- **Figroll**, call 61, round 2: Figroll: a Lodestone shove to get a knight off the sleepers table is the best thing my sheet has done all night. The squares that matter made positioning count. Going down to two unlucky words from Vetch was fair and funny.
+- **Snap**, call 62, round 3: Sift and keep confused me: it said discarded unless kept, and keep shuffled my two good cards back in. I thought they would sit on top. Still love the two arrow turns.
+- **Oatcake**, call 59, round 4: The last round was a great finish: a ticking bridge, a Panic meter and a villain on one Health. Tea, spoons and a silver tray all mattered.
+- **Jaffa**, call 58, round 5: Best ending: a favor and a lantern let me say who Bramble is, with no flip and no sheet.
+- **Snap**, call 68, round 5: Favorite moments: the back-to-front medals clue paying off at dinner, and naming three spies with real evidence. Ending on a Queen arrow that arrived too late made me laugh.
+- **Figroll**, call 68, round 5: Figroll: best ending. A favor from the villain, and the fork thread paid off. The last fight was about where people stood, not how much damage, and that is what I want from a fight.
+- **GM**, call 90, round 5: Missed once: a burr attacked Vane while he was Harried 2 and I did not add the Good Luck. It missed. Round 4 also ran over, Wren shot after the bridge was already done, because nothing on the table says stop at Bridge 0.
+- **Snap**, call 69, round 5: Last one: lovely night. I would have liked a rafter or rail to mean something, and my lockpicking never came up.
+- **Figroll**, call 69, round 5: Figroll, last remarks: great night, I would come back. Two snags: the sheet line Used up listed Brace and Challenge after one of two uses, and I never knew if a second try was legal until it just worked. And with 4 cards, every swap felt precious, in a good way.
+- **Jaffa**, call 59, round 5: Great night. Singing did real work all evening. Gripes: I did not know a missed backing flip would cost me until it did; I went to bed holding two tens and a jack; Guardian Angel never made sense to me so I never tried it.
+- **Oatcake**, call 63, round 5: Loved it. Out of fights the spoon, the tea and the knee poultice all paid off. Niggles: GM messages often crossed with card swaps and asked for a price already not owed, and my sheet never says which potions I know.

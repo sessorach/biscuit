@@ -130,7 +130,7 @@ class Table:
             o = [f"== {self.s.get('scene') or 'Between scenes'} =="] + ([', '.join(f'{k} {v}' for k, v in self.s['track'].items())] if self.s.get('track') else [])
             for n, c in self.c.items():
                 o.append(f'  {n}: {self.state_of(n)}')
-                if c['owner'] == self.who: o.append(f"  {n}'s hand: {' '.join(name_of(x) for x in c['hand']) or 'empty'}" + (f". Used up: {', '.join(c['used'])}" if c['used'] else ''))
+                if c['owner'] == self.who: o.append(f"  {n}'s hand: {' '.join(name_of(x) for x in c['hand']) or 'empty'}" + (f". Used so far: {', '.join(c['used'])}" if c['used'] else ''))
             return '\n'.join(o)
         g = self.s['map']; rows = [list(r) for r in g['rows']]
         for n, c in self.c.items():
@@ -144,7 +144,7 @@ class Table:
             if self.who == 'GM' and c['side'] == 'foe' and not c['down']: far = ' | ' + ', '.join(f"{p} {self.dist(n, p)} m" for p, q in self.c.items() if q['side'] == 'pc' and not q['down'])
             o.append(f"{'>>' if n == self.now() else '  '} [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}: {self.state_of(n)}{far}")
         for n in mine:
-            if self.c[n]['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'empty'}" + (f". Used up: {', '.join(f'{u} x{self.c[n]["used"].count(u)}' if self.c[n]['used'].count(u) > 1 else u for u in dict.fromkeys(self.c[n]['used']))}" if self.c[n]['used'] else ''))
+            if self.c[n]['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in self.c[n]['hand']) or 'empty'}" + (f". Used so far: {', '.join(f'{u} x{self.c[n]["used"].count(u)}' if self.c[n]['used'].count(u) > 1 else u for u in dict.fromkeys(self.c[n]['used']))}" if self.c[n]['used'] else ''))
         return '\n'.join(o)
 
     def now(self): return self.s['order'][self.s['turn']] if self.s['order'] and not self.s['over'] else None
@@ -256,6 +256,7 @@ class Table:
         opt = {k.lower(): v for k, v in opt.items()}
         suit = (re.search(r'\bsuit\s+(spade|heart|diamond|club)', rest, re.I) or [None, ''])[1].lower()
         target = dfn = None; num = re.match(r'(\d+)\b', rest)
+        if num and self.s['order'] and re.match(r'\d+\s+(parry|dodge|vital|mental|vigilant)\b', rest, re.I): raise Oops('In a fight, say who and not a number: "vs Brute parry". The table knows their Defense, and it gives them Harried for defending.')
         if num: need = int(num[1])
         else:
             target, tail = self.find(rest); dfn = (re.match(r'(parry|dodge|vital|mental|vigilant|none)', tail, re.I) or [None, None])[1]; only = re.match(r'(parry|dodge) only', tail, re.I)

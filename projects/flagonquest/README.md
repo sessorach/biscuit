@@ -13,11 +13,13 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 25, 2026** | [The Lennox Family Amazing Circus](adventures/2026-12-25-lennox-circus/STORY.md), six tents to visit in any order and two fights, also converted | They won both fights without hitting anybody, by calling people by their real names. All four said too easy |
 | **December 26, 2026** | [The circus again](adventures/2026-12-26-lennox-circus-again/STORY.md), with harder fights, and new notebooks for the players | Three rounds a fight, Aldric Downed twice, and they still won by talking. The first fight's a bit easy, the second about right |
 | **December 26, 2026** | [Do Goblins Actually Force-Feed Giants in Caves?](adventures/2026-12-26-goblins-giants/STORY.md), a badly run workplace, two rows of chutes and a giant with wax in his ears, also converted | The first fight was easy. The second was a puzzle with a bell in it, and the favorite of three of them. They got everybody paid |
+| **December 26, 2026** | [Fairy Train](adventures/2026-12-26-fairy-train/STORY.md), sixty nervous passengers, a fight that had to be quiet and one on a bridge, also converted | The longest fights in an adventure so far, and every flip the party made in them came good. Panic hardly came up, which was the thing being tested |
 
 ## Read these first
 
 - **[The party](notes/THE_PARTY.md):** who they made, and how the GM judged them
 - **[What they said, sorted](notes/FEEDBACK.md)**
+- **[What it's like to run one](notes/HOST.md),** from the host
 - **[The huddle](HUDDLE.md):** them working out who's who
 
 Their characters are in [games/](games), one folder each: the report, the remarks, the log of every screen, and `browser.json`, which has the character in it. [chats/](chats) has every conversation. The names this time are Jaffa, Oatcake, Figroll and Snap.

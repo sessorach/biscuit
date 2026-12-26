@@ -23,3 +23,5 @@ Every conversation in order. A second number after a title is the next part of a
 The second circus evening, December 26, has no pages here, because the chats couldn't be got at from where it was run. Everything they typed and saw at the table is in [its transcript](../adventures/2026-12-26-lennox-circus-again/transcript.txt).
 
 Neither has the goblins' evening, the same day, for the same reason. [Its transcript](../adventures/2026-12-26-goblins-giants/transcript.txt) has everything.
+
+Nor has Fairy Train, the same day. [Its transcript](../adventures/2026-12-26-fairy-train/transcript.txt) has everything.
