@@ -21,3 +21,5 @@ Every conversation in order. A second number after a title is the next part of a
 | 2026-12-25 20:16 | [Biscuit Snap plays the Circus](2026-12-25-2016-biscuit-snap-plays-the-circus.md) | 71 |
 
 The second circus evening, December 26, has no pages here, because the chats couldn't be got at from where it was run. Everything they typed and saw at the table is in [its transcript](../adventures/2026-12-26-lennox-circus-again/transcript.txt).
+
+Neither has the goblins' evening, the same day, for the same reason. [Its transcript](../adventures/2026-12-26-goblins-giants/transcript.txt) has everything.

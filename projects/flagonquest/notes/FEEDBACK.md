@@ -2,6 +2,51 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 26, 2026: Do Goblins Actually Force-Feed Giants in Caves?
+
+[The story](../adventures/2026-12-26-goblins-giants/STORY.md), and [the pages the GM had](../adventures/2026-12-26-goblins-giants/adventure-as-played.md). Seven places, four visits, and they chose the barracks, payroll, the kitchen and the Overseer's office. All four would come back. Checked against the log and the rules.
+
+**The fights**
+
+| | The sorting floor | The loading doors |
+|---|---|---|
+| Lasted | into round 2 | into round 3, the quickest the page allows |
+| Health lost | 3, all Bramble's, and healed | 9, all Bramble's. She was Exhausted, with 2 Deep left |
+| What the players said | easy, all four | medium to hard, and three of them liked it best |
+| What ended it | both shields out | Ollie sat down |
+
+- **The first one was over before it began.** The page says they stop when both shields are out, and the shields have 4 Health each. Sergeant Pike had one turn and never swung.
+- **The second was a puzzle, and they loved it.** One card, HE GOES TO WHOEVER RANG IT LAST, and all four of them had a plan. Wren shot the bell loose twice, Aldric ran off with it, Tansy got both ears and Bramble sang from inside Ollie's fist. Nobody attacked Ollie to hurt him.
+- **The doors stayed at 0.** Bramble banged a bowl in both of the first two rounds, for 2 AP against 12, and that did the bell's job from the far end of the cave. She missed both times and swapped in a 9.
+- **Talking didn't end either fight early,** which is what this one was for.
+
+**What the GM missed, all of it kind to the players**
+
+- **Good Luck from Harried,** on three attacks on Aldric: Mallet's in round 1 (it hit anyway), Quarrel's, which should have flipped five cards and missed by 2, and one of Hinge's. Aldric losing no Health all night is partly that.
+- **One success a round.** Ollie's second landed in the same round as his first. Bramble was up next, so it hardly mattered.
+
+**And one that wasn't kind:** Ollie was Crippled in round 2 and flipped without Bad Luck. He made it exactly, for 6 Health, and that's what Exhausted Bramble. Bramble's own hex had missed out its Bad Luck just before. Jaffa wondered if being grappled cancels it. It doesn't.
+
+**Not used:** the goat, the Whistles, King Stew, either Bottled Fire, and 15 cards. Aldric had the goat's rope in both fights, and nobody mentioned it once they'd started.
+
+**The notebook.** Jaffa looked up three rules, Figroll two, and Snap and Oatcake none. Nothing's been added. The best suggestions (step round so the hole's behind him, use the thing in the room) are either in there already or about this adventure.
+
+**For the designer**
+
+- **How high Harried should go.** Feint and a Harrying Maneuver put 11 on Dent in one turn, and Tansy flipped eleven cards for a kitchen knife. It's by the book: a stack is one Good Luck, with no limit. They all thought it was funny, and three of them called it silly.
+
+**The tool's fault, fixed**
+
+- **Nobody knew the table doesn't add Harried's Good Luck.** Three of them said so. `help` says it now, and so does what the players are told.
+- **"Mallet takes 99 damage"** for somebody who's unhurt. There's an `out` command now.
+- **`ask Aldric`** goes to Figroll.
+- **The page didn't say** how close you have to be to show Pike the bill, or that a chute's worse for them than for you. It does now.
+
+**Not decided, both the host's ideas**
+
+- Make the first fight go on till three of the four hobgoblins are out.
+- Make the bell beat a pan: banging something doesn't work if the bell's been rung since Ollie's last turn.
+
 ## December 26, 2026: The circus again, with harder fights
 
 [The story](../adventures/2026-12-26-lennox-circus-again/STORY.md), and [the pages the GM had](../adventures/2026-12-26-lennox-circus-again/adventure-as-played.md). Same adventure, same characters, and players who didn't know they'd been before. It's the first game with the [starting notebook](../table/notebook/README.md). All four would come back. Checked against the log and the rules.

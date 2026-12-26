@@ -107,12 +107,12 @@ The dark's on the other side of it. If they bring a light, there's one enormous 
 *"Badges,"* says Sergeant Pike, holding out her hand. The paper ones aren't the right color.
 
 - **The chutes** (v). Two rows of them, with a strip of floor in between. Anybody Pushed onto one or over one goes down it. A Push goes straight away from whoever's pushing, so it matters which side you're standing. `rules Shove` is how to do that with your hands: 2 AP, a Might attack, and up to 2 meters. Tell the players it's there. The Sergeant and her shields will do it to them as well, at +5, whenever there's a chute behind somebody.
-  - **An enemy who goes down is out of the fight,** not hurt, and swearing. `damage Mallet 99 physical` takes them off the map.
+  - **An enemy who goes down is out of the fight,** not hurt, and swearing. `out Mallet down the chute` takes them off the map. **Tell the players both halves:** an enemy who goes down stays down, one of them only misses a turn.
   - **One of the party** lands in the rubbish, unhurt. They miss their next turn climbing out, and nobody can touch them till then. Then `place` them on any free square beside a chute. If they hadn't seen Ollie's ears before, they have now.
   - **Jumping a chute** is Acrobatics or Athletics 8, as part of a move. A miss is down you go.
 - **The planks** (7,4 and 13,4) are the only dry way over. Mallet and Dent are on the strip between them.
 - **The pay chest** (E). From an = square, 2 AP and Craft or Might 11 opens it (8 if Nib told them how). Then **Nub and Scrape put down their knives, take their wages and go.** The hobgoblins' envelopes are in there too. Each has a note in it that says *Soon.*
-- **Talking doesn't stop hobgoblins.** They're professionals, and they've heard it. A good speech or a song still costs them AP (`rules Performing in a fight`), but nobody sits down for it. Showing Pike the bill, or her own envelope, is 2 AP and no flip, and **she loses her next turn,** once.
+- **Talking doesn't stop hobgoblins.** They're professionals, and they've heard it. A good speech or a song still costs them AP (`rules Performing in a fight`), but nobody sits down for it. Showing Pike the bill, or reading it out where she can hear, or showing her her own envelope, is 2 AP and no flip, and **she loses her next turn,** once.
 - **They're only at work.** When Pike's out of it, or both of her shields are, the rest put their weapons down. Pike won't say sorry, but she'll say where the Overseer is.
 - **Anybody Downed by an ordinary attack is really hurt.** A non-lethal attack has Bad Luck, and only puts them out.
 

@@ -1,0 +1,32 @@
+- **Figroll**, call 2, round 0: A goblin job advert with a warning not to ask about wages is a great opening. I want to unionise them already.
+- **Jaffa**, call 3, round 0: Liked that walking in the front needed no checks. Seven places and only four visits is a nice little choice.
+- **Snap**, call 3, round 0: Liked the opening: the badges, and the job working with no flips. Seven places and only four visits is a nice squeeze.
+- **GM**, call 9, round 0: Picked PRESENCE 11 and CRAFT 11 straight off the page. Jaffa asked for a song that makes the barracks friendly, not on the page, so PERFORMANCE 11 (ordinary) with her Work the Crowd Good Luck.
+- **Snap**, call 10, round 0: The pension clue for reading the wall with no flip felt great; poor at talking but still useful. The shouting barracks was fun.
+- **Figroll**, call 10, round 0: Loved the pension tally, it is a lovely bit of character. I want to know her story more than the thump. The only tools Aldric has for it are ale and Presence, so I am just talking as him.
+- **GM**, call 15, round 0: RAPPORT 11 is the page's own for asking kindly.
+- **Figroll**, call 14, round 0: The nineteen identical bills is the best clue yet, I got a chill. Also I love King Stew.
+- **GM**, call 17, round 0: Note: the next place is the third, so the night shift catches them after it. Telling them only that time is moving.
+- **Figroll**, call 18, round 0: The king wanting a goat to ride plus the cook having a goat on the menu is begging to be joined up. Felt clever.
+- **Oatcake**, call 19, round 0: The goat check was my own rope and animal, but someone else had already made it, so I wasn't needed. The kitchen is lovely: cheeses as shields and Ollie singing made me want to plan things.
+- **GM**, call 28, round 1: The page gives no range for showing Pike the bill. I ruled: anywhere she can hear it read out, since it is a text, 2 AP.
+- **Snap**, call 28, round 1: The GM help was good, but I could not tell whether Harried Luck gets added for me on a flip. It did not, and I lost three cards of it.
+- **Jaffa**, call 25, round 1: Slowed 2 put my Speed 2 at zero, so a knife made me a statue. Funny, and healing from where I stand still gave me a full turn.
+- **Figroll**, call 28, round 2: Lined up a diagonal shove so a shield lad went down a chute. Best thing I have done all night. It took reading the map carefully, and the tool let me place him by hand, so I trust myself on the maths.
+- **Jaffa**, call 28, round 2: Best moment so far: the bill ending the fight. A bit of paper found while chatting beat hitting people. Tansy rolling eleven extra cards was silly in a good way.
+- **Snap**, call 37, round 2: Fight 1: the chutes and the bill made it great - winning by reading a letter was the best thing. Harried stacking to 12 was silly and fun. Fight ended in two rounds, I got one shot in.
+- **GM**, call 37, round 2: Made up: MEDICINE 11 to patch a goblin who was downed by a normal attack. And the pay chest after the fight opens free, since Nib told them the trick and nobody is swinging.
+- **Oatcake**, call 30, round 2: The best moment so far: Dent harried eleven and my one knife turning over eleven cards. Ridiculous and lovely. I kept the Bottled Fire back because I did not want to burn an unpaid man.
+- **Figroll**, call 35, round 2: The bell card is a brilliant clue, a way to win without fighting and I actually worked it out from reading one card.
+- **Jaffa**, call 35, round 2: The card on the bell stand was a great clue - one short sentence and the whole table knows the plan.
+- **GM**, call 51, round 1: Made up: a man with sword and shield can still pick a bell up for the 1 AP. The book would want a free hand.
+- **Jaffa**, call 42, round 1: Caught by a giant at 2 Shallow with an earless ogre reaching for me. Exciting. Love that the cheese and the bell are real ways out, not just hitting him.
+- **Jaffa**, call 50, round 3: Both ears out and then the first word from him is Shoes? Who saved them - I got a bit soft about an ogre. Best thing all night.
+- **Figroll**, call 47, round 3: Ringing the bell on purpose to pull the ogre off my friend, with a stack of Protected ready, was the most useful thing I could have done. Good puzzle fight, lots to do that is not hitting.
+- **GM**, call 67, round 3: I told Oatcake one more word would sit him down, then saw Jaffa's success was in the same round (one a round). Ruled: it lands as the round turns, since the enemies had already stopped.
+- **Snap**, call 59, round 3: Fight 2 was the best part: bell, ears, cheese, and winning by being kind. Knocking the bell out of her hand with an arrow was my favorite moment. Social checks at 12 were not for Wren but she had plenty to do. Harried Luck should be added automatically.
+- **Oatcake**, call 46, round 3: Favourite bit of the whole night: climbing his arm, pulling out both candle plugs and then spending my last ten of spades on telling him about shoes. My Persuasion is 2, so the hand is what let a bad talker be the one who sat him down.
+- **Jaffa**, call 54, round 3: Ending was lovely: the lullaby answered from the hills, Pike crossing off her days. I would come back next week.
+- **Snap**, call 62, round 3: Great evening. Winning by paying people felt earned. My character mattered through shooting the bell; talking was rightly the others job. The GM was quick to own the gamble math mistake.
+- **Jaffa**, call 56, round 3: Last one: I ended holding a King I never played, because it sat there making every gamble safe. Lovely night.
+- **Oatcake**, call 52, round 3: Lovely night, I'd come back. The bell card turning a big fight into a puzzle was the best thing. Grumble: Harried did not add Good Luck by itself and I forgot it once.
