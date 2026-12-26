@@ -1,0 +1,3 @@
+- Took Doubleshot archer plus two 1 AP Flurry Battle Maneuvers over a War Magic blaster: shots every turn beat one big spell per fight, and Toughened Body taken twice beat more Stats. Armor cards do not say what armor does, so I guessed.
+- Snap: tried Ascended Blade on a Flurry bow maneuver (Brilliant damage) to get past heavy armor; typical days went 9 to 11 in one test, partly luck.
+- Snap: final Tally is two Level 4 Brilliant Flurry bow maneuvers (with Hamstring) plus three 1 AP quick shots. Brilliant damage was the big jump against heavy armor, and 2 XP Viper's Sting attacks look very strong for their price.

@@ -1,0 +1,2225 @@
+[
+ {
+  "character": {
+   "player": "Snap",
+   "charName": "Tally Fenwick",
+   "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+   "statPoints": {
+    "Agility": 4,
+    "Body": 2,
+    "Cunning": 5,
+    "Mind": 1,
+    "Essence": 1
+   },
+   "skillPoints": {
+    "Melee": 0,
+    "Acrobatics": 4,
+    "Stealth": 0,
+    "Archery": 5,
+    "Brawl": 0,
+    "Resilience": 3,
+    "Awareness": 0,
+    "Might": 2,
+    "Athletics": 0,
+    "Presence": 0,
+    "Persuasion": 0,
+    "Insight": 2,
+    "Streetwise": 0,
+    "Survival": 0,
+    "Masquerade": 0,
+    "Composure": 3,
+    "Craft": 0,
+    "Medicine": 0,
+    "Academics": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 0,
+    "Sorcery": 0,
+    "Theurgy": 0
+   },
+   "techniques": [
+    {
+     "id": "T177",
+     "name": "Doubleshot",
+     "level": 5
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 3,
+     "features": [
+      {
+       "name": "Flurry",
+       "count": 1
+      },
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "id": "T014",
+     "name": "Toughened Body",
+     "level": 3
+    },
+    {
+     "id": "T014",
+     "name": "Toughened Body",
+     "level": 3
+    },
+    {
+     "id": "T078",
+     "name": "Perfect Strike",
+     "level": 3
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 4,
+     "features": [
+      {
+       "name": "Flurry",
+       "count": 1
+      },
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      },
+      {
+       "name": "Ascended Blade",
+       "count": 1
+      },
+      {
+       "name": "Harrying",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "gear": [
+    "Light Bow",
+    "Light Armor"
+   ],
+   "attack": "Light Bow",
+   "style": "Back-liner"
+  },
+  "party": {
+   "Jaffa": "Bristlecone Pim",
+   "Oatcake": "Oatcake Thimblequiver",
+   "Figroll": "Mother Crumble",
+   "Snap": "Tally Fenwick"
+  },
+  "others": {
+   "Jaffa": {
+    "player": "Jaffa",
+    "charName": "Bristlecone Pim",
+    "concept": "A retired oak monk who found that not being there to get hit beats refusing to fall over",
+    "statPoints": {
+     "Agility": 4,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 2,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 3,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 2,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Calculated",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   },
+   "Oatcake": {
+    "player": "Oatcake",
+    "charName": "Oatcake Thimblequiver",
+    "concept": "A tinker-archer with a pocket full of spare strings who simply refuses to fall down",
+    "statPoints": {
+     "Agility": 5,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 2,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 0,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Wing Clip",
+        "count": 2
+       },
+       {
+        "name": "Hamstring",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   },
+   "Figroll": {
+    "player": "Figroll",
+    "charName": "Mother Crumble",
+    "concept": "A retired hearth-priest who takes other peoples bruises and complains about it",
+    "statPoints": {
+     "Agility": 1,
+     "Body": 2,
+     "Cunning": 2,
+     "Mind": 4,
+     "Essence": 5
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 0,
+     "Stealth": 0,
+     "Archery": 0,
+     "Brawl": 0,
+     "Resilience": 0,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 0,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 5,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 5
+    },
+    "techniques": [
+     {
+      "id": "T110",
+      "name": "Lifeline",
+      "level": 3
+     },
+     {
+      "id": "T117",
+      "name": "Cloak of Command",
+      "level": 4
+     },
+     {
+      "id": "T105",
+      "name": "Healing Magic",
+      "level": 3,
+      "features": [
+       {
+        "name": "Reach",
+        "count": 1
+       },
+       {
+        "name": "Vitality",
+        "count": 1
+       },
+       {
+        "name": "Triage",
+        "count": 1
+       },
+       {
+        "name": "Deep Mending",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T021",
+      "name": "Mind and Body Unbroken",
+      "level": 5
+     },
+     {
+      "id": "T019",
+      "name": "Toughened Resolve",
+      "level": 5
+     },
+     {
+      "id": "T190",
+      "name": "Lifeward",
+      "level": 4
+     },
+     {
+      "id": "T106",
+      "name": "From the Brink of Death",
+      "level": 1
+     }
+    ],
+    "gear": [
+     "Light Armor",
+     "Shield"
+    ],
+    "attack": "Shield",
+    "style": "Back-liner"
+   },
+   "Snap": {
+    "player": "Snap",
+    "charName": "Tally Fenwick",
+    "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+    "statPoints": {
+     "Agility": 4,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 2,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 3,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 2,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Calculated",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   }
+  },
+  "easy": [
+   100.0,
+   74.7
+  ],
+  "own": [
+   100.0,
+   100
+  ],
+  "median": 11.0,
+  "mean": 12.2,
+  "se": 0.9,
+  "cap": 0,
+  "days": [
+   20,
+   13,
+   11,
+   23,
+   61,
+   30,
+   4,
+   5,
+   12,
+   24,
+   15,
+   2,
+   1,
+   11,
+   10,
+   13,
+   7,
+   8,
+   2,
+   3,
+   0,
+   3,
+   13,
+   1,
+   11,
+   14,
+   9,
+   8,
+   7,
+   10,
+   6,
+   13,
+   7,
+   3,
+   5,
+   4,
+   18,
+   13,
+   14,
+   0,
+   15,
+   9,
+   8,
+   22,
+   10,
+   9,
+   4,
+   21,
+   2,
+   11,
+   3,
+   3,
+   16,
+   12,
+   12,
+   36,
+   6,
+   9,
+   2,
+   36,
+   5,
+   4,
+   6,
+   6,
+   28,
+   13,
+   3,
+   13,
+   11,
+   41,
+   22,
+   13,
+   4,
+   6,
+   9,
+   16,
+   15,
+   6,
+   6,
+   1,
+   15,
+   10,
+   12,
+   8,
+   34,
+   21,
+   39,
+   5,
+   4,
+   19,
+   26,
+   4,
+   14,
+   13,
+   12,
+   11,
+   14,
+   29,
+   9,
+   11,
+   22,
+   8,
+   4,
+   18,
+   12,
+   17,
+   4,
+   14,
+   13,
+   28,
+   12,
+   11,
+   12,
+   8,
+   11,
+   24,
+   9,
+   7,
+   3,
+   6
+  ],
+  "who": {
+   "Jaffa": {
+    "dmg_out": 33,
+    "heal_out": 3,
+    "hits_in": 10,
+    "downs": 1.2
+   },
+   "Oatcake": {
+    "dmg_out": 34,
+    "heal_out": 3,
+    "hits_in": 32,
+    "downs": 5.1
+   },
+   "Figroll": {
+    "dmg_out": 0,
+    "heal_out": 91,
+    "hits_in": 41,
+    "downs": 1.5
+   },
+   "Snap": {
+    "dmg_out": 33,
+    "heal_out": 3,
+    "hits_in": 17,
+    "downs": 2.0
+   }
+  },
+  "lost": [
+   [
+    "Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden",
+    65
+   ],
+   [
+    "Bog Skirmisher+Brute+Brute+Brute",
+    18
+   ],
+   [
+    "Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute",
+    16
+   ]
+  ]
+ },
+ {
+  "character": {
+   "player": "Snap",
+   "charName": "Tally Fenwick",
+   "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+   "statPoints": {
+    "Agility": 4,
+    "Body": 2,
+    "Cunning": 5,
+    "Mind": 1,
+    "Essence": 1
+   },
+   "skillPoints": {
+    "Melee": 0,
+    "Acrobatics": 4,
+    "Stealth": 0,
+    "Archery": 5,
+    "Brawl": 0,
+    "Resilience": 3,
+    "Awareness": 0,
+    "Might": 1,
+    "Athletics": 0,
+    "Presence": 0,
+    "Persuasion": 0,
+    "Insight": 2,
+    "Streetwise": 0,
+    "Survival": 0,
+    "Masquerade": 0,
+    "Composure": 3,
+    "Craft": 0,
+    "Medicine": 0,
+    "Academics": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 0,
+    "Sorcery": 0,
+    "Theurgy": 0
+   },
+   "techniques": [
+    {
+     "id": "T177",
+     "name": "Doubleshot",
+     "level": 5
+    },
+    {
+     "id": "T014",
+     "name": "Toughened Body",
+     "level": 3
+    },
+    {
+     "id": "T014",
+     "name": "Toughened Body",
+     "level": 3
+    },
+    {
+     "id": "T078",
+     "name": "Perfect Strike",
+     "level": 3
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 4,
+     "features": [
+      {
+       "name": "Flurry",
+       "count": 1
+      },
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      },
+      {
+       "name": "Ascended Blade",
+       "count": 1
+      },
+      {
+       "name": "Harrying",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 4,
+     "features": [
+      {
+       "name": "Flurry",
+       "count": 1
+      },
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      },
+      {
+       "name": "Ascended Blade",
+       "count": 1
+      },
+      {
+       "name": "Wing Clip",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "gear": [
+    "Light Bow",
+    "Light Armor"
+   ],
+   "attack": "Light Bow",
+   "style": "Back-liner"
+  },
+  "party": {
+   "Jaffa": "Bristlecone Pim",
+   "Oatcake": "Oatcake Thimblequiver",
+   "Figroll": "Mother Crumble",
+   "Snap": "Tally Fenwick"
+  },
+  "others": {
+   "Jaffa": {
+    "player": "Jaffa",
+    "charName": "Bristlecone Pim",
+    "concept": "A retired oak monk who found that not being there to get hit beats refusing to fall over",
+    "statPoints": {
+     "Agility": 4,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 2,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 3,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 2,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Calculated",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   },
+   "Oatcake": {
+    "player": "Oatcake",
+    "charName": "Oatcake Thimblequiver",
+    "concept": "A tinker-archer with a pocket full of spare strings who simply refuses to fall down",
+    "statPoints": {
+     "Agility": 5,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 2,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 0,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Wing Clip",
+        "count": 2
+       },
+       {
+        "name": "Hamstring",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   },
+   "Figroll": {
+    "player": "Figroll",
+    "charName": "Mother Crumble",
+    "concept": "A retired hearth-priest who takes other peoples bruises and complains about it",
+    "statPoints": {
+     "Agility": 1,
+     "Body": 2,
+     "Cunning": 2,
+     "Mind": 4,
+     "Essence": 5
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 0,
+     "Stealth": 0,
+     "Archery": 0,
+     "Brawl": 0,
+     "Resilience": 0,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 0,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 5,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 5
+    },
+    "techniques": [
+     {
+      "id": "T110",
+      "name": "Lifeline",
+      "level": 3
+     },
+     {
+      "id": "T117",
+      "name": "Cloak of Command",
+      "level": 4
+     },
+     {
+      "id": "T105",
+      "name": "Healing Magic",
+      "level": 3,
+      "features": [
+       {
+        "name": "Reach",
+        "count": 1
+       },
+       {
+        "name": "Vitality",
+        "count": 1
+       },
+       {
+        "name": "Triage",
+        "count": 1
+       },
+       {
+        "name": "Deep Mending",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T021",
+      "name": "Mind and Body Unbroken",
+      "level": 5
+     },
+     {
+      "id": "T019",
+      "name": "Toughened Resolve",
+      "level": 5
+     },
+     {
+      "id": "T190",
+      "name": "Lifeward",
+      "level": 4
+     },
+     {
+      "id": "T106",
+      "name": "From the Brink of Death",
+      "level": 1
+     }
+    ],
+    "gear": [
+     "Light Armor",
+     "Shield"
+    ],
+    "attack": "Shield",
+    "style": "Back-liner"
+   },
+   "Snap": {
+    "player": "Snap",
+    "charName": "Tally Fenwick",
+    "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+    "statPoints": {
+     "Agility": 4,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 2,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 2,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 3,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Ascended Blade",
+        "count": 1
+       },
+       {
+        "name": "Harrying",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   }
+  },
+  "easy": [
+   100.0,
+   79.8
+  ],
+  "own": [
+   100.0,
+   100
+  ],
+  "median": 13.0,
+  "mean": 17.4,
+  "se": 1.2,
+  "cap": 0,
+  "days": [
+   9,
+   13,
+   8,
+   41,
+   32,
+   39,
+   14,
+   13,
+   27,
+   4,
+   15,
+   25,
+   6,
+   11,
+   15,
+   77,
+   23,
+   13,
+   50,
+   31,
+   1,
+   14,
+   13,
+   12,
+   27,
+   14,
+   10,
+   11,
+   7,
+   9,
+   6,
+   21,
+   12,
+   32,
+   2,
+   33,
+   8,
+   13,
+   16,
+   0,
+   20,
+   9,
+   11,
+   22,
+   10,
+   9,
+   9,
+   22,
+   2,
+   11,
+   3,
+   3,
+   13,
+   15,
+   12,
+   14,
+   13,
+   8,
+   6,
+   48,
+   8,
+   4,
+   29,
+   35,
+   12,
+   24,
+   20,
+   25,
+   27,
+   67,
+   54,
+   23,
+   23,
+   27,
+   18,
+   5,
+   18,
+   29,
+   5,
+   5,
+   11,
+   10,
+   12,
+   12,
+   8,
+   25,
+   61,
+   23,
+   4,
+   21,
+   22,
+   15,
+   19,
+   13,
+   11,
+   11,
+   14,
+   13,
+   27,
+   7,
+   20,
+   5,
+   4,
+   18,
+   20,
+   45,
+   2,
+   18,
+   14,
+   31,
+   14,
+   36,
+   12,
+   12,
+   11,
+   24,
+   6,
+   8,
+   4,
+   6
+  ],
+  "who": {
+   "Jaffa": {
+    "dmg_out": 32,
+    "heal_out": 2,
+    "hits_in": 9,
+    "downs": 0.8
+   },
+   "Oatcake": {
+    "dmg_out": 33,
+    "heal_out": 3,
+    "hits_in": 34,
+    "downs": 4.9
+   },
+   "Figroll": {
+    "dmg_out": 0,
+    "heal_out": 92,
+    "hits_in": 40,
+    "downs": 1.1
+   },
+   "Snap": {
+    "dmg_out": 35,
+    "heal_out": 2,
+    "hits_in": 16,
+    "downs": 1.8
+   }
+  },
+  "lost": [
+   [
+    "Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden",
+    57
+   ],
+   [
+    "Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute",
+    23
+   ],
+   [
+    "Bog Skirmisher+Brute+Brute+Brute",
+    19
+   ]
+  ]
+ },
+ {
+  "character": {
+   "player": "Snap",
+   "charName": "Tally Fenwick",
+   "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+   "statPoints": {
+    "Agility": 4,
+    "Body": 2,
+    "Cunning": 5,
+    "Mind": 1,
+    "Essence": 1
+   },
+   "skillPoints": {
+    "Melee": 0,
+    "Acrobatics": 4,
+    "Stealth": 0,
+    "Archery": 5,
+    "Brawl": 0,
+    "Resilience": 3,
+    "Awareness": 0,
+    "Might": 1,
+    "Athletics": 0,
+    "Presence": 0,
+    "Persuasion": 0,
+    "Insight": 2,
+    "Streetwise": 0,
+    "Survival": 0,
+    "Masquerade": 0,
+    "Composure": 3,
+    "Craft": 0,
+    "Medicine": 0,
+    "Academics": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 0,
+    "Sorcery": 0,
+    "Theurgy": 0
+   },
+   "techniques": [
+    {
+     "id": "T177",
+     "name": "Doubleshot",
+     "level": 5
+    },
+    {
+     "id": "T014",
+     "name": "Toughened Body",
+     "level": 3
+    },
+    {
+     "id": "T078",
+     "name": "Perfect Strike",
+     "level": 3
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 4,
+     "features": [
+      {
+       "name": "Flurry",
+       "count": 1
+      },
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      },
+      {
+       "name": "Ascended Blade",
+       "count": 1
+      },
+      {
+       "name": "Hamstring",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 4,
+     "features": [
+      {
+       "name": "Flurry",
+       "count": 1
+      },
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      },
+      {
+       "name": "Ascended Blade",
+       "count": 1
+      },
+      {
+       "name": "Hamstring",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 1,
+     "features": [
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 1,
+     "features": [
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "id": "T072",
+     "name": "Battle Maneuver",
+     "level": 1,
+     "features": [
+      {
+       "name": "Viper's Sting",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "gear": [
+    "Light Bow",
+    "Light Armor"
+   ],
+   "attack": "Light Bow",
+   "style": "Back-liner"
+  },
+  "party": {
+   "Jaffa": "Bristlecone Pim",
+   "Oatcake": "Oatcake Thimblequiver",
+   "Figroll": "Mother Crumble",
+   "Snap": "Tally Fenwick"
+  },
+  "others": {
+   "Jaffa": {
+    "player": "Jaffa",
+    "charName": "Bristlecone Pim",
+    "concept": "A retired oak monk who found that not being there to get hit beats refusing to fall over",
+    "statPoints": {
+     "Agility": 4,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 2,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 2,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 3,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Ascended Blade",
+        "count": 1
+       },
+       {
+        "name": "Hamstring",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Ascended Blade",
+        "count": 1
+       },
+       {
+        "name": "Hamstring",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   },
+   "Oatcake": {
+    "player": "Oatcake",
+    "charName": "Oatcake Thimblequiver",
+    "concept": "A tinker-archer with a pocket full of spare strings who simply refuses to fall down",
+    "statPoints": {
+     "Agility": 5,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 2,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 0,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Wing Clip",
+        "count": 2
+       },
+       {
+        "name": "Hamstring",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 3,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 1,
+      "features": [
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   },
+   "Figroll": {
+    "player": "Figroll",
+    "charName": "Mother Crumble",
+    "concept": "A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both",
+    "statPoints": {
+     "Agility": 1,
+     "Body": 2,
+     "Cunning": 2,
+     "Mind": 4,
+     "Essence": 5
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 0,
+     "Stealth": 0,
+     "Archery": 0,
+     "Brawl": 0,
+     "Resilience": 0,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 1,
+     "Streetwise": 0,
+     "Survival": 2,
+     "Masquerade": 0,
+     "Composure": 5,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 5
+    },
+    "techniques": [
+     {
+      "id": "T110",
+      "name": "Lifeline",
+      "level": 3
+     },
+     {
+      "id": "T105",
+      "name": "Healing Magic",
+      "level": 3,
+      "features": [
+       {
+        "name": "Reach",
+        "count": 1
+       },
+       {
+        "name": "Vitality",
+        "count": 1
+       },
+       {
+        "name": "Triage",
+        "count": 1
+       },
+       {
+        "name": "Deep Mending",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T113",
+      "name": "Spectral Spiderwebs",
+      "level": 3
+     },
+     {
+      "id": "T021",
+      "name": "Mind and Body Unbroken",
+      "level": 5
+     },
+     {
+      "id": "T019",
+      "name": "Toughened Resolve",
+      "level": 5
+     },
+     {
+      "id": "T190",
+      "name": "Lifeward",
+      "level": 4
+     }
+    ],
+    "gear": [
+     "Light Armor",
+     "Shield"
+    ],
+    "attack": "Shield",
+    "style": "Back-liner"
+   },
+   "Snap": {
+    "player": "Snap",
+    "charName": "Tally Fenwick",
+    "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+    "statPoints": {
+     "Agility": 4,
+     "Body": 2,
+     "Cunning": 5,
+     "Mind": 1,
+     "Essence": 1
+    },
+    "skillPoints": {
+     "Melee": 0,
+     "Acrobatics": 4,
+     "Stealth": 0,
+     "Archery": 5,
+     "Brawl": 0,
+     "Resilience": 3,
+     "Awareness": 0,
+     "Might": 1,
+     "Athletics": 0,
+     "Presence": 0,
+     "Persuasion": 0,
+     "Insight": 2,
+     "Streetwise": 0,
+     "Survival": 0,
+     "Masquerade": 0,
+     "Composure": 3,
+     "Craft": 0,
+     "Medicine": 0,
+     "Academics": 0,
+     "Mixology": 0,
+     "Meditation": 0,
+     "Performance": 0,
+     "Rapport": 0,
+     "Sorcery": 0,
+     "Theurgy": 0
+    },
+    "techniques": [
+     {
+      "id": "T177",
+      "name": "Doubleshot",
+      "level": 5
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T014",
+      "name": "Toughened Body",
+      "level": 3
+     },
+     {
+      "id": "T078",
+      "name": "Perfect Strike",
+      "level": 3
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Ascended Blade",
+        "count": 1
+       },
+       {
+        "name": "Harrying",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "level": 4,
+      "features": [
+       {
+        "name": "Flurry",
+        "count": 1
+       },
+       {
+        "name": "Viper's Sting",
+        "count": 1
+       },
+       {
+        "name": "Ascended Blade",
+        "count": 1
+       },
+       {
+        "name": "Wing Clip",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "gear": [
+     "Light Bow",
+     "Light Armor"
+    ],
+    "attack": "Light Bow",
+    "style": "Back-liner"
+   }
+  },
+  "easy": [
+   100.0,
+   92.7
+  ],
+  "own": [
+   100.0,
+   100
+  ],
+  "median": 24.0,
+  "mean": 27.8,
+  "se": 1.9,
+  "cap": 2,
+  "days": [
+   25,
+   14,
+   52,
+   6,
+   23,
+   61,
+   48,
+   43,
+   1,
+   3,
+   40,
+   58,
+   28,
+   22,
+   100,
+   21,
+   5,
+   5,
+   21,
+   5,
+   34,
+   64,
+   24,
+   37,
+   11,
+   15,
+   48,
+   9,
+   40,
+   25,
+   15,
+   24,
+   9,
+   58,
+   5,
+   19,
+   24,
+   31,
+   39,
+   26,
+   15,
+   9,
+   39,
+   41,
+   13,
+   25,
+   23,
+   71,
+   19,
+   11,
+   42,
+   3,
+   26,
+   26,
+   11,
+   10,
+   36,
+   9,
+   11,
+   15,
+   8,
+   91,
+   29,
+   47,
+   52,
+   29,
+   2,
+   25,
+   68,
+   100,
+   28,
+   24,
+   25,
+   22,
+   92,
+   6,
+   48,
+   47,
+   36,
+   3,
+   54,
+   28,
+   10,
+   39,
+   27,
+   25,
+   35,
+   29,
+   22,
+   17,
+   22,
+   1,
+   18,
+   8,
+   12,
+   53,
+   29,
+   28,
+   27,
+   25,
+   47,
+   9,
+   23,
+   18,
+   19,
+   49,
+   2,
+   15,
+   4,
+   3,
+   29,
+   45,
+   20,
+   21,
+   4,
+   73,
+   50,
+   8,
+   3,
+   6
+  ],
+  "who": {
+   "Jaffa": {
+    "dmg_out": 34,
+    "heal_out": 2,
+    "hits_in": 6,
+    "downs": 0.5
+   },
+   "Oatcake": {
+    "dmg_out": 31,
+    "heal_out": 2,
+    "hits_in": 37,
+    "downs": 5.2
+   },
+   "Figroll": {
+    "dmg_out": 0,
+    "heal_out": 95,
+    "hits_in": 43,
+    "downs": 0.7
+   },
+   "Snap": {
+    "dmg_out": 35,
+    "heal_out": 2,
+    "hits_in": 14,
+    "downs": 1.8
+   }
+  },
+  "lost": [
+   [
+    "Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden",
+    48
+   ],
+   [
+    "Bog Skirmisher+Brute+Brute+Brute",
+    24
+   ],
+   [
+    "Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute",
+    12
+   ]
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+- Took Flowing Hand, heavy armor and stacked toughness. Lost Lend Bulwark and Boughs because only one Style is allowed, which made the choice easy and a bit sad.
+- Jaffa: swapped the oak monk tank for a third Doubleshot archer. Typical days went 3.5 to 9, take damage beats soak damage. Monk had 4 percent of the damage.
+- Jaffa: kept Brilliant damage (ignores the Wardens armor) plus cheap 1 AP quick shots with Doubleshot. 12 days typical, up from 9. Quick cheap maneuvers feel very strong for 2 XP.
+- Jaffa: two Brilliant Level 4 double-arrow maneuvers took the party from 12 to 18 days. Armor-proof damage matters far more than a bigger health pool.

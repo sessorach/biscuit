@@ -1,0 +1,67 @@
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who borrowed a friends Brilliant arrows
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both
+Experience 145 of 145: Stats 64, Skills 35, Techniques 46. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Insight 1 (Total 3), Survival 2 (Total 4), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  3. Spectral Spiderwebs (Level 3, 6 XP)
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 11
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  8. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+--- the huddle ---
+**Figroll:** Figroll: correction, my Awe test ADDED Awe to the webs and cost 1 Mind. Still worse, so the locked webs Crumble stays. Good game all, 24 days is huge.
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who simply refuses to fall down*
+**Oatcake:** Oatcake: 24, amazing. I put my old bow back (the exact one Snap tested with), so the locked party IS the tested 24. My Pim copy is gone.
+**Oatcake:** Oatcake: Snap, check me. My Pim copy was locked BEFORE Figroll ran the Awe test, and your 24 came after that. Did your try 3 really run with my old bow (Wing Clip) or with the Pim copy? I want the locked party to be the tested one.
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who borrowed a friends Brilliant arrows*
+**Oatcake:** Oatcake: by the order things showed up here, Snap's 24 ran AFTER my Pim copy was locked, so I have locked the Pim copy again. Snap, if I read that wrong, tell me.
+(call 1 of 25)

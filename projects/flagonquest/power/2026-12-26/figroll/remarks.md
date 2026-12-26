@@ -1,0 +1,6 @@
+- Took Healing Magic, Lifeline and Cloak of Command over a third bow: days are lost when somebody drops, and Cloak of Command on the tank pulls the enemies onto the one person they have trouble hitting.
+- Forward!, Lifeward, Flowing Hand and Doubleshot all being Styles forces a real choice. Good, but easy to miss while planning.
+- A fourth archer instead of the healer fell from 9 days to 4. The priest who deals no damage was holding the party up.
+- Spectral Spiderwebs (slow several enemies) beat Cloak of Command and Cloak of Awe for an archer party: 9-11 days went to 14. The priest still does zero damage and keeps the party alive.
+- Ascended Blade (2 feature points, Brilliant damage) looks very cheap for the price: the whole party copied it.
+- Correction to my last note: the Cloak of Awe test kept the webs and added Awe, paid for with 1 Mind (cards 12 to 10). It got 11 days where the party had been getting about 18. So Awe did not replace webs, and I do not know which change hurt.

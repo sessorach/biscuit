@@ -1,0 +1,67 @@
+{
+ "player": "Oatcake",
+ "charName": "Oatcake Thimblequiver",
+ "concept": "A tinker-archer with a pocket full of spare strings who simply refuses to fall down",
+ "statPoints": {
+  "Agility": 5,
+  "Body": 2,
+  "Cunning": 5,
+  "Mind": 1,
+  "Essence": 1
+ },
+ "skillPoints": {
+  "Melee": 0,
+  "Acrobatics": 4,
+  "Stealth": 0,
+  "Archery": 5,
+  "Brawl": 0,
+  "Resilience": 5,
+  "Awareness": 1,
+  "Might": 1,
+  "Athletics": 0,
+  "Presence": 0,
+  "Persuasion": 0,
+  "Insight": 1,
+  "Streetwise": 0,
+  "Survival": 0,
+  "Masquerade": 0,
+  "Composure": 0,
+  "Craft": 0,
+  "Medicine": 0,
+  "Academics": 0,
+  "Mixology": 0,
+  "Meditation": 0,
+  "Performance": 0,
+  "Rapport": 0,
+  "Sorcery": 0,
+  "Theurgy": 0
+ },
+ "techniques": [
+  {
+   "id": "T177",
+   "name": "Doubleshot",
+   "level": 5
+  },
+  {
+   "id": "T021",
+   "name": "Mind and Body Unbroken",
+   "level": 5
+  },
+  {
+   "id": "T014",
+   "name": "Toughened Body",
+   "level": 3
+  },
+  {
+   "id": "T078",
+   "name": "Perfect Strike",
+   "level": 3
+  }
+ ],
+ "gear": [
+  "Light Bow",
+  "Light Armor"
+ ],
+ "attack": "Light Bow",
+ "style": "Back-liner"
+}

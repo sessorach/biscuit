@@ -1,0 +1,147 @@
+# Techniques the arena can play
+
+Name (Level; tags; needs): action. What it does, cut short. `card <name>` has all of it, and the Features.
+
+- **Admonishment** (1; Theurgy Spell, Encounter; Theurgy 1): 1 AP. Make a Theurgy spell attack against the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs] times.
+- **Aura of Death** (1; Style; (Meditation, Sorcery, or Theurgy) 1, Presence 1): Passive (Style). At the start of your turn, each enemy within 3 meters of you gains Necrotic.
+- **Battle Maneuver** (1-4; Martial, Buildable, Encounter; (Acrobatics, Archery, Brawl, or Melee) [Level + 1]): 2 AP. Make a weapon attack.
+- **Bladeslinging** (1; Martial; Might 1, Academics 1): Passive (change grip as 0 AP). You may change how you wield a close-range weapon (0 AP, like drawing/sheathing). Wielding a one-handed weapon with two hands makes it two-handed (+1 damage). Wielding a...
+- **Brace** (1; Encounter; Resilience 2): 1 AP. You gain 3 stacks of Protected.
+- **Challenge** (1; Encounter, Social; Presence 2): 1 AP. Make a Presence attack against the target's Mental Defense. If the attack hits, you Taunt the target 5 + [Hearts] times.
+- **Demon School - Firefly Dies in the Hand** (1; Discipline, Encounter; Meditation 2): 2 AP. Make a Meditation attack against the target's Vital Defense. If it hits, it deals 3 + [Mind] Shadow damage.
+- **Eagle Eyes** (1; Style; (Acrobatics or Archery) 2): Passive (Style) + reaction. Whenever you take an action involving one or more attacks with a ranged weapon, you may spend an extra 1 AP. If you do, those attacks have Good Luck twice.
+- **Earthen Fist Posture** (1; Style; (Acrobatics, Archery, Brawl, or Melee) 1, Might 1): Passive (Style). When one of your weapon attacks hits, you may Push the target 1 meter.
+- **Feint** (1; Martial, Encounter; Insight 2): 1 AP. Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+- **Field Medic** (1; Style; (Medicine, Performance, or Theurgy) 2): Passive (Style). When you heal a Exhausted creature, it heals 1 extra Health.
+- **Follow Through** (1; Style; (Brawl or Melee) 2): Passive (Style) + reaction. When one of your melee weapon attacks Downs a creature, you may immediately make an attack with the same weapon against another creature adjacent to it.
+- **Force Missiles** (1; Sorcery Spell, Encounter; Sorcery 2): 1 AP. Make a Sorcery spell attack against the target's Dodge or Parry Defense. The spell attack deals 3 + [Mind] Physical damage.
+- **Forward!** (1; Style; (Performance or Presence) 1, Rapport 1): Passive (Style). At the start of your turn, each ally within 3 meters of you is Hasted.
+- **From the Brink of Death** (1; Theurgy Spell; Theurgy 2): 2 AP. Your target heals 1 Deep Health.
+- **Gainsay** (1; Sorcery Spell, Encounter; Sorcery 1, Insight 1): 2 AP - Interrupt (A weapon attack is declared. Cast a Sorcery Spell against the target. The Spell cannot take more than 2 AP to cast.
+- **Gust of Wind** (1; Theurgy Spell, Encounter; Theurgy 1, Survival 1): 1 AP. Make a Theurgy spell attack against the Dodge Defense of each target. Each target hit is Pushed back [twice your Mind] + [Spades] meters.
+- **Healing Magic** (1-4; Theurgy Spell, Buildable; Theurgy [Level] + 1): 1 AP. The target heals 1 Shallow Health, plus an extra Shallow Health for each Heart discarded.
+- **Lie in Wait** (1; Style; (Awareness or Stealth) 1, Insight 1): Passive (Style). When your turn would start, you may first Stagger yourself up to three times. Your attacks on that turn have Good Luck once for each place you moved down.
+- **Magehunter** (1; Martial, Encounter; Academics 1, (Sorcery or Theurgy) 1): 1 AP - Interrupt (a creature within your weap. Make an Opportunity Attack against the target.
+- **Parting Shot** (1; Martial, Encounter; (Acrobatics or Insight) 2): 1 AP - Interrupt (a creature within range of . Make an Opportunity Attack against the target with a close-range weapon.
+- **Shadow Jaunt** (1; Encounter; (Sorcery or Theurgy) 2): 1 AP. You Teleport up to [Sorcery or Theurgy Skill Total] meters.
+- **Shugen School - Firefly Leaves the Hand** (1; Discipline, Encounter; Meditation 2): 2 AP. Make a Meditation attack against the target's Mental Defense. If it hits, it deals 2 + [Mind] Brilliant damage.
+- **Shugen School - Gaze of Pale Moonlight** (1; Discipline, Encounter; Meditation 1): 1 AP. Make a Meditation attack against the target's Mental Defense. If it hits, the target is Crippled 3 + [Clubs] times and Frightened of you 2 + [Hearts] times.
+- **Snake School - Striking Constrictor** (1; Martial, Encounter; Brawl 1, Insight 1): 1 AP - Interrupt (you hit with an Unarmed wea. Make an Unarmed weapon attack with Good Luck against the target's Dodge or Parry Defense. If it hits, you grapple the target, as the Grapple maneuver.
+- **Spirit Blessing** (1-4; Theurgy Spell, Buildable, Encounter; Theurgy [Level] + 1): 2 AP. 
+- **War Magic** (1-4; Sorcery Spell, Buildable, Encounter; Sorcery [Level + 1]): 2 AP. Make a Sorcery spell attack against the target's Defense (Dodge or Vital, chosen when you learn this). If it hits, it deals 2 + [your Mind] Fire damage.
+- **Suppressing Fire** (2; Style; (Acrobatics or Archery) 2, Awareness 1): Passive (Style). When one of your ranged weapon attacks hits, the target is Crippled once.
+- **Wall of Shadows** (2; Sorcery Spell, Encounter; Sorcery 2): 1 AP. You summon a wall of swirling shadows for the scene. Creatures cannot see through the wall or anything within it, but it is not solid. Attacks into or through the wall treat it as...
+- **Bear School - Shattering Slam** (3; Martial, Encounter; Brawl 3, Might 2): 2 AP. Make an Unarmed weapon attack against the target. If the attack is Parried, the target gains a stack of Bleeding. If it hits, it deals no damage; instead the target gains 2 stacks...
+- **Blinkstep** (3; Martial, Encounter; Acrobatics 3): 0 AP. Shift up to [half your Acrobatics Skill Total] meters.
+- **Blood-Powered Spirit** (3; Discipline, General Spell; Resilience 3): 0 AP - Interrupt (you declare a Spell or Disc. Choose one: (a) Any attack from the Technique deals extra X damage if it hits, or [twice X] if single-target; if damage type is Fire/Frost/Brilliant you may change it to Shadow....
+- **Cry of Victory** (3; None; Presence 3): 0 AP - Interrupt (you Down a hostile creature. Make a Presence attack against the Mental Defense of each target. You Frighten each target hit 2 + [Hearts] times.
+- **Deadeye's Shadow** (3; Style; (Acrobatics or Archery) 3, Awareness 2): Passive (Style). When one of your ranged weapon attacks hits, the target is Taunted by you.
+- **Demon School - Bell Tolls a Dirge** (3; Discipline, Encounter; Meditation 3): 2 AP. Make a Meditation attack against the target's Vital Defense. If it hits, the target gains 4 + [Diamonds] stacks each of Vulnerable and Necrotic.
+- **Demon School - Sickness Takes the Flock** (3; Discipline, Martial, Encounter; Brawl 3, Meditation 2): 2 AP. Make an Unarmed weapon attack against the target's Vital Defense. If it hits, it deals Shadow damage and the target gains [half your Meditation Skill Total] + [Diamonds] stacks...
+- **Demon School - Thief Empties the Vessel** (3; Discipline, Encounter; Meditation 3): 2 AP. Make a Meditation attack against the target's Vital Defense. If it hits, it deals 2 + [Mind] Shadow damage, and you may discard a card to heal 3 Health.
+- **Drunken Brawling** (3; Style; Acrobatics 3, Insight 2): Passive (Style). When you move or Shift, each enemy you're adjacent to at any point during that movement is Harried. An enemy can only be Harried by this once per turn.
+- **Furious Rage** (3; Style; Might 3, Resilience 2): Passive (Style). If one of your attacks hits or is Parried, the target gains Bleeding.
+- **Grasping Earth** (3; Style; Theurgy 3, Survival 2): Passive (Style). Enemies that start their turn in Difficult Terrain are Slowed once.
+- **Great Old Oak School - Bark Turns the Blade** (3; Discipline, Encounter; Meditation 3): 2 AP - Interrupt (you are hit by an attack, b. You gain [half your Meditation Skill Total] stacks of Protected.
+- **Great Old Oak School - Boughs Unbroken** (3; Style; Brawl 3, Meditation 2): Passive (Style). You aren't Harried from applying your Parry Defense with your Unarmed weapon. When one of your Unarmed attacks hits, choose Bleeding, Crippled, Frightened, Necrotic, Slowed,...
+- **Great Old Oak School - Seasons Pass the Forest** (3; Discipline, Martial, Encounter; Brawl 3, Meditation 2): 1 AP - Interrupt (a spell attack is made agai. You may apply your Parry Defense with your Unarmed weapon against the attack instead, and you aren't Harried from applying your Defense to it. Then you gain [half your Meditation...
+- **Great Old Oak School - Tree Withstands the Storm** (3; Discipline, Martial, Encounter; Brawl 3, Meditation 2): 2 AP. Make an Unarmed weapon attack against the target's Vigilant Defense. If it hits, you gain [half your Meditation Skill Total] + [Hearts] stacks of Protected.
+- **Grim Resolve** (3; None; Resilience 2, Composure 2): 0 AP - Interrupt (any time). You draw a card.
+- **Hand of Chaos** (3; Style; Insight 3): Passive (Style). When you make an attack, Sift 1 card and add its suit to that attack's suit pool.
+- **Hand of the Chirurgeon** (3; None; Medicine 3): 2 AP. Remove up to [half your Medicine Skill Total] stacks of Bleeding from the target.
+- **Heroic Inspiration** (3; Encounter; Performance 3): 2 AP. Choose one of the following, [half your Performance Skill Total] times: a target is Protected twice (plus once per extra time targeted); remove a stack of Taunted or Frightened...
+- **Indomitable Phalanx** (3; Style; (Melee or Brawl) 3, Might 2): Passive (Style). Ignore up to 2 of your stacks of Harried.
+- **Inexhaustible Guardian** (3; Style; (Brawl or Melee) 3, Might 2): Passive (Style) + reaction. Once per round, when you Parry an attack, you may gain Protected.
+- **Intimidating Presence** (3; Style; Presence 3, Might 2): Passive (Style). When one of your attacks hits, the target is Frightened of you.
+- **Land's Bounty** (3; Theurgy Spell, Encounter; Theurgy 3, Survival 2): 2 AP. All plant life in target spaces grows as though for an entire season. In most climates, affected terrain has up to [Mind] levels of Difficult Terrain and additional effects may apply.
+- **Lawman's Hand** (3; Style; Medicine 3): Passive (Style). When one of your damaging attacks hits, you may Slow the target once. Creatures you Down can be left incapacitated instead of killed.
+- **Lead by Example** (3; Style; (Archery, Brawl, or Melee) 3, Presence 2): Passive (Style). When one of your attacks hits, the next attack an ally makes against that creature this round has Good Luck.
+- **Lend Bulwark** (3; Style; (Brawl or Melee) 3, Might 2): Passive (Style) + reaction. When an ally adjacent to you is the target of an attack that could be Parried, before the flip, you may have the attack made against your Parry Defense instead.
+- **Lifeline** (3; Theurgy Spell, Encounter; Theurgy 3): 1 AP (may be used as an Interrupt when the ta. The target is linked to you for the rest of the encounter. While linked, if the target would lose Health, instead you lose that much Health (target still suffers other effects)....
+- **Lion School - Eternal Riposte** (3; Style; (Brawl or Melee) 3, Insight 2): Passive (Style) + Interrupt reaction. When you Parry an attack, you may make an Opportunity Attack against the attacker as a 0 AP Interrupt.
+- **Mighty Mixologist** (3; None; Mixology 3): Passive. When you attack with a damaging Grenade, it deals +1 damage, or +2 if your Mixology Skill Total is 8 or higher. Your Grenades' range increases by [half your Mixology Skill Total]...
+- **One Eye Behind You** (3; None; Insight 3): Passive. You have Good Luck on Reflex flips. At any time, you may discard a card to adjust your position in turn order by up to [half your Insight Skill Total] places.
+- **Overchanneling** (3; Style; (Sorcery or Meditation) 3): Passive (Style). Your damaging Spell attacks and non-weapon Discipline attacks deal +1 damage. You can't Parry.
+- **Patch Up** (3; None; Medicine 3): 10 minutes. All targets who get a full night's rest immediately after being treated heal an extra Health. A creature can only benefit from this Technique once per rest.
+- **Perfect Strike** (3; Martial; (Acrobatics, Archery, Brawl, or Melee) 3): 0 AP - Interrupt (you declare a weapon attack. You have Good Luck on the weapon attack, then choose one: have Good Luck a second time on the attack; or add the discarded card to the attack's suit pool.
+- **Placeholder's Alacritous Adaptation** (3; None; Academics 2, Meditation 2): 0 AP - Interrupt (any time). You regain the use of one Discipline, Martial, or Spell Encounter Technique. The regained Technique's Level must be lower than the total Levels of Techniques you expended as a cost.
+- **Placeholder's Lengthy Ley-weaving** (3; Style; (Sorcery, Meditation, or Theurgy) 3): Passive (Style). Your Spells and non-weapon-attack Disciplines have their Ranges increased by 3 meters.
+- **Second Wind** (3; None; (Resilience or Composure) 3): 0 AP. You heal 1 Shallow Health, or 2 if the discarded card was a Heart.
+- **Seize the Moment** (3; Style; Awareness 3, Insight 2): Passive (Style). At the end of each of your turns, you may Outflank once.
+- **Shugen School - Hand Rings the Bell** (3; Discipline, Martial, Encounter; Brawl 3, Meditation 2): 2 AP. Make an Unarmed weapon attack against the target's Mental Defense. If it hits, it deals Brilliant damage and the target is Slowed 2 + [Spades] times.
+- **Snake School - Chainbreaker** (3; Martial, Encounter; Brawl 3, Insight 2): 2 AP. If you are grappled, the grapple ends. Then remove up to [half your Brawl Skill Total] total stacks of Bleeding, Crippled, and/or Slowed from yourself, and make an Unarmed weapon...
+- **Snake School - Infinite Coiling** (3; Style; Brawl 3, Insight 2): Passive (Style). While you're grappling, the grapple doesn't give creatures Good Luck on attacks against your Dodge or Parry Defense.
+- **Solemn Pact** (3; Encounter; (Composure or Academics) 3): 0 AP - Interrupt (you make a flip of the chos. When you learn this, choose a Skill and either attack or non-attack flips (e.g. 'Melee attack flips'). You gain Good Luck twice on the flip. If you break your pact (GM's...
+- **Spectral Spiderwebs** (3; Theurgy Spell, Encounter; Theurgy 3, Survival 2): 1 AP. Make a Theurgy spell attack against each target's Dodge Defense. If the attack hits, the target is Slowed 4 + [Spades] times. Discarded cards are counted in the attack's suit pool.
+- **Spellblade** (3; Martial; (Acrobatics, Archery, or Melee) 3, (Sorcery or Theurgy) 3): 2 AP. Choose one option then make a weapon attack. General options: range +[7×X] meters; Push [7×X]+[Spades] meters; target gains [3×X]+[Clubs] Bleeding; you gain [3×X]+1+[Hearts]...
+- **Tiger School - Rending Claws** (3; Style; (Acrobatics, Brawl, or Melee) 3, Acrobatics 2): Passive (Style). When one of your weapon attacks hits or is Parried, the target gains 2 + [Diamonds] stacks of Harried.
+- **Toughened Body** (3; Duplicate; (Resilience or Composure) 3): Passive. Increase your maximum Deep Health by 3.
+- **Warmage's Reserves** (3; Sorcery Spell; Sorcery 3, Academics 2): 0 AP - Interrupt (any time). Regain the use of a Sorcery Spell Encounter Technique with Level [X + 1] or less. X is increased by 1 for each Club discarded to this Technique.
+- **Ambush Predator** (4; Style; (Awareness or Stealth) 4, Insight 3): Passive (Style). Your attacks against a creature that hasn't taken its turn yet this round have Good Luck.
+- **Analyze Stance** (4; None; Academics 3, (Acrobatics, Archery, Melee, or Meditation) 2): 1 AP - Interrupt (any time). The next attack against the target's Dodge or Parry Defense made by you or someone you choose has Good Luck. Then, make an Academics attack against the target's Vigilant Defense....
+- **Bear School - Furious Swipes** (4; Style; Brawl 4, Might 3): Passive (Style). When one of your Unarmed attacks hits, you may Push the target 1 meter, and it either gains Bleeding or is Slowed once.
+- **Bear School - Swatting Paw** (4; Martial, Encounter; Brawl 4, Might 3): 0 AP - Interrupt (a weapon attack flip is mad. Make an Unarmed weapon attack against the target. If it hits, you Parry the target's attack, and they are Frightened of you 1 + [Hearts] times.
+- **Bolstering Refrain** (4; None; Performance 4): 2 AP. Each target heals 1 Shallow Health.
+- **Cloak and Dagger** (4; Martial; Stealth 4): 0 AP - Interrupt (you declare a weapon attack. Make a Stealth attack against the Vigilant Defense of a target of the weapon attack (Good Luck if you discarded a Diamond). If it hits, that target is unaware of the attack.
+- **Cloak of Awe** (4; Theurgy Spell, Encounter; Theurgy 4): 1 AP. Make a Theurgy spell attack against the Mental Defense of each enemy in Burst 3 of the target. The target Frightens each creature hit 3 + [Hearts] times.
+- **Cloak of Command** (4; Theurgy Spell, Encounter; Theurgy 4): 1 AP. Make a Theurgy spell attack against the Mental Defense of each enemy in Burst 3 of the target. The target Taunts each creature hit 3 + [Hearts] times.
+- **Command the Tempo** (4; Style; (Performance or Presence) 4, Insight 3): Passive (Style). When one of your attacks hits, you may Stagger the target once, and an ally of your choice Outflanks once.
+- **Crashing Wave Approach** (4; Style; Melee 4, Athletics 3): Passive (Style). When one of your melee weapon attacks hits, you may Push the target 1 meter, and you gain Protected.
+- **Demon School - Blood Answers Blood** (4; Discipline, Encounter; Meditation 4): 1 AP - Interrupt (a creature's attack makes y. Make a Meditation attack against the target's Vital Defense. If it hits, it deals 2 + [Mind] Shadow damage and the target gains stacks of Bleeding equal to the Health you lost, up...
+- **Demon School - Dusk Wind Withers the Grass** (4; Discipline, Encounter; Meditation 4): 2 AP. Make a Meditation attack against each target's Vital Defense. If it hits, it deals 2 + [Mind] Shadow damage and the target gains 2 + [Clubs] stacks of Bleeding.
+- **Demon School - Hands of Defilement** (4; Style; Brawl 4, Meditation 3): Passive (Style). Your Unarmed weapon attacks deal Shadow damage and are made against the target's Vital Defense. If an attack would already do both, the target gains Bleeding if it hits.
+- **Demon School - Ripjaw Gambit** (4; Discipline, Martial, Encounter; Brawl 4, Meditation 3): 2 AP. Make an Unarmed weapon attack against the target's Vital Defense. If it hits, it deals Shadow damage plus an extra [half your Meditation Skill Total].
+- **Demon School - Shepherd Opens the Gate** (4; Discipline, Martial, Encounter; Brawl 4, Meditation 3): 2 AP. Make an Unarmed weapon attack against the target's Vital Defense. If it hits, it deals Shadow damage and the target gains [half your Meditation Skill Total] + [Diamonds] stacks...
+- **Disciple of the Flowing Hand** (4; Style; (Acrobatics or Brawl) 4): Passive (Style). Attacks against your Dodge or Parry Defense have Bad Luck.
+- **Dread Reputation** (4; Style; Presence 4, Insight 3): Passive (Style). At the start of your turn, each enemy within 3 meters of you that can see you is Frightened of you.
+- **Exert Pressure** (4; Encounter; Presence 4): 1 AP. Make a Presence attack against the Mental Defense of each target. You Taunt each target hit 3 + [Hearts] times.
+- **Exploit the Opening** (4; Style; (Brawl or Melee) 4, Insight 3): Passive (Style). Your attacks against the Dodge or Parry Defense of a Harried creature have Good Luck.
+- **Great Old Oak School - Oak Draws the Lightning** (4; Discipline, Martial, Encounter; Brawl 4, Meditation 3): 2 AP. Make an Unarmed weapon attack against the target's Vigilant Defense. If it hits, the target is Taunted by you [half your Meditation Skill Total] + [Hearts] times, and you ignore...
+- **Great Old Oak School - Willow Springs Back** (4; Discipline; Meditation 4): X AP (X must be [half your Meditation Skill T. Regain the use of an Encounter Technique with a Level of X or less.
+- **Lifeward** (4; Style; (Medicine, Performance, or Theurgy) 4, Composure 3): Passive (Style). When you heal a creature, it also gains Protected equal to the Health it healed.
+- **Optimize Blood** (4; None; Medicine 4): 10 minutes. For the next [half your Medicine Skill Total] Health the target would lose, instead they gain that many stacks of Bleeding. This effect lasts until the target gets a full night's rest.
+- **Shugen School - Arrow Finds Only Mist** (4; Discipline, Encounter; Meditation 4): 1 AP - Interrupt (an attack is declared again. Teleport up to [half your Meditation Skill Total] meters. The attack no longer targets you.
+- **Shugen School - Dawn Wind Bends the Grass** (4; Discipline, Encounter; Meditation 4): 2 AP. Make a Meditation attack against each target's Mental Defense. If it hits, it deals 2 + [Mind] Brilliant damage and the target is Slowed 2 + [Spades] times.
+- **Shugen School - Spirit Hands** (4; Style; Brawl 4, Meditation 3): Passive (Style). Your Unarmed weapon attacks deal Brilliant damage and are made against the target's Mental Defense. If an attack would already do both, it has Good Luck instead.
+- **Shugen School - Swallow Skims the Water** (4; Discipline, Martial, Encounter; Brawl 4, Meditation 3): 1 AP. Teleport to an empty space adjacent to the target, then make an Unarmed weapon attack against its Mental Defense. If it hits, it deals Brilliant damage.
+- **Shugen School - Tide Rolls Back the Shore** (4; Discipline, Martial, Encounter; Brawl 4, Meditation 3): 2 AP. Make an Unarmed weapon attack against the target's Mental Defense. If it hits, it deals Brilliant damage and Pushes the target [Meditation Skill Total] + [Spades] meters.
+- **Skin of Stone** (4; Encounter; Resilience 4): 1 AP. You gain 1 + [half your Resilience Skill Total] stacks of Protected.
+- **Solemn Perseverance** (4; None; Solemn Pact, (Resilience or Presence) 3): Passive. After the first time you lose Health each encounter, you gain: Protected three times; remove up to 2 total stacks of your choice of...
+- **Strength from the Slain** (4; None; Might 3, Resilience 3): 1 AP. You remove and eat the target's heart (usually killing them instantly if still alive). You gain: sustained as from a full meal; Hasted and Protected three times each; once this...
+- **Tiger School - Storm of Blades** (4; Style; (Acrobatics, Brawl, or Melee) 4, Acrobatics 3): Passive (Style) + reaction. Right after you make an attack with one of your weapons, you may spend 2 AP to Repeat it with your other weapon.
+- **Twin Spell** (4; Style; Sorcery 4, Resilience 3): Passive (Style). When you make a damaging Spell attack against a single target, you may expend another of your Encounter Spells of the same Level or higher to Repeat it.
+- **Bear School - The Grizzly Awakens** (5; Martial, Encounter; Brawl 5, Might 4): 2 AP. Make an Unarmed weapon attack against the Dodge Defense of each target creature. If it hits, it deals no damage; instead the target gains 3 stacks of Bleeding, plus 1 for each...
+- **Bottomless Bottles** (5; None; Mixology 3, (Streetwise, Academics, or Medicine) 3, Resilience 2): 10 minutes. You create items with a total Gold cost of no more than [three times X], requiring no materials. Items must have Mixology as their Relevant Skill and you must meet all creation...
+- **Commander's Gambit** (5; Style; (Performance or Presence) 5, Rapport 4): Passive (Style). Once per round, when one of your attacks hits, an ally within 5 meters of you may make a weapon attack against the target as a 0 AP Interrupt.
+- **Demon School - Circling Vulture** (5; Discipline, Martial, Encounter; Brawl 5, Meditation 4): 1 AP - Interrupt (you hit with an Unarmed wea. Make a Meditation attack against the target's Vital Defense. If it hits, remove all stacks of Bleeding, Necrotic, and Vulnerable from the target. It loses Health equal to twice...
+- **Demon School - Fawn Left to the Wolves** (5; Discipline, Encounter; Meditation 5): 2 AP. Make a Meditation attack against the target's Vital Defense. If it hits, the target gains 2 + [Clubs] stacks of Bleeding, then it deals 2 + [Mind] Shadow damage plus 1 per stack...
+- **Doubleshot** (5; Style; (Acrobatics or Archery) 5, Acrobatics 4): Passive (Style). When you make a ranged weapon attack, you may spend an extra 1 AP to Repeat it.
+- **Great Old Oak School - Old Growth Digs Deep** (5; Discipline, Martial, Encounter; Brawl 5, Meditation 4): 2 AP. For the encounter, you can't be moved, Pushed, Shifted, or Teleported against your will. Then make an Unarmed weapon attack against the target's Vigilant Defense. If it hits,...
+- **Great Old Oak School - Sap Seals the Wound** (5; Discipline; Meditation 5): 1 AP. At the start of each of your next X turns, you heal 1 Health. You also heal 1 Health immediately for each Heart discarded.
+- **Lay On Hands** (5; None; Composure 3, Presence 3): 1 AP. Do each in order: 1. Remove up to 2 poison stacks from the target. 2. Remove up to 2 stacks of Bleeding. 3. Target heals 1 Health, or 2 if the discarded card was a Heart.
+- **Mind and Body Unbroken** (5; None; (Resilience, Composure, or Meditation) 5): 0 AP - Interrupt (you would become Downed). You are not Downed. Instead you have 1 Shallow and 1 Deep Health remaining.
+- **Pressure Point Revitalization** (5; None; Medicine 5): 2 AP. Make a Medicine check against a difficulty of 11. If it succeeds, X is 1 plus its Extra Successes. Your target may discard up to X cards, then heals 1 Health for each card...
+- **Raise Spirits** (5; None; Performance 3, Presence 3): Passive (or 1 AP Interrupt). You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within [your Performance Skill Total] meters declares...
+- **Rally to Victory** (5; None; Performance 5): 1 AP. Each target Sifts X cards (X = [half your Performance Skill Total]), then discards up to X cards, then draws a card for each one discarded.
+- **Shugen School - Great Wind Scatters the Leaves** (5; Discipline, Encounter; Meditation 5): 1 AP. Choose a direction, then make a Meditation attack against each target's Mental Defense. If it hits, it deals 3 + [Mind] Brilliant damage and you may Push the target up to...
+- **Shugen School - Lantern Gutters in the Wind** (5; Discipline, Martial, Encounter; Brawl 5, Meditation 4): 2 AP. Make an Unarmed weapon attack against the target's Mental Defense. If it hits, it deals Brilliant damage and the target is Crippled [half your Meditation Skill Total] + [Clubs] times.
+- **Snake School - Slithering Hands** (5; Martial, Encounter; Brawl 5, Insight 4): 0 AP - Interrupt (a weapon attack flip is mad. Make an Unarmed weapon attack flip. Your Parry Defense against the attack is equal to its result. If you Parry the attack, it's redirected: it's made against the target instead,...
+- **Solemn Covenant** (5; None; Solemn Perseverance, (Any Skill) 5): Passive. At the start of each encounter, you gain 4 Vigor that lasts for the encounter. Breaking your pact removes these benefits until atonement.
+- **The Gatekeeper** (5; Encounter; Presence 5, (Composure or Meditation) 4): 1 AP. Make a Presence attack against the Mental Defense of each target. You Taunt each target hit an infinite number of times. These stacks are removed at the end of the encounter.
+- **Toughened Resolve** (5; Duplicate; (Resilience or Composure) 4): Passive. Increase your maximum Shallow and Deep Health each by 2.
+- **Toughened Spirit** (5; Duplicate; (Resilience or Composure) 5): Passive. Increase your maximum Shallow Health by 4.
+
+# Gear
+
+- Light One-Handed Melee Weapon: 3 Gold, Might Total 0. Melee, Accuracy 1, damage 3 + ('Body', 'Cunning'), Defense 1
+- Heavy One-Handed Melee Weapon: 3 Gold, Might Total 4. Melee, Accuracy 0, damage 4 + Body, Defense 0
+- Light Two-Handed Melee Weapon: 6 Gold, Might Total 0. ('Melee', 'Brawl'), Accuracy 1, damage 4 + ('Body', 'Cunning'), Defense 1
+- Heavy Two-Handed Melee Weapon: 6 Gold, Might Total 6. Melee, Accuracy 0, damage 5 + Body, Defense 0
+- Light Thrown Weapon: 5 Gold, Might Total 0. ('Acrobatics', 'Melee'), Accuracy 1, damage 2 + Cunning, Defense None
+- Heavy Thrown Weapon: 5 Gold, Might Total 4. ('Acrobatics', 'Melee'), Accuracy 0, damage 3 + Body, Defense None
+- Light Bow: 6 Gold, Might Total 0. Archery, Accuracy 1, damage 3 + Cunning, Defense None
+- Unarmed: free, Might Total 0. Brawl, Accuracy 2, damage 2 + ('Body', 'Cunning'), Defense 1
+- Shield: 3 Gold, Might Total 0. Melee, Accuracy 0, damage 2 + Body, Defense 2
+- Medium Armor: 6 Gold, Might Total 5
+- Light Armor: 4 Gold, Might Total 3
+- Heavy Armor: 8 Gold, Might Total 7

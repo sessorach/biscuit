@@ -1,0 +1,5 @@
+- Oatcake: took Doubleshot archer with Perfect Strike and Mind and Body Unbroken. Lost out: Forward!, because Styles do not stack and two shots beat a move.
+- Oatcake: Mind and Body Unbroken is not an Encounter power, so a card per would-be knockdown keeps you standing all day. Looks too good.
+- Oatcake: a party built around Mind and Body Unbroken (three of us took it) may never drop while cards last. That is the thing I would price or limit.
+- Battle Maneuvers with Viper Sting and Flurry beat spending 25 XP on Mind and Body Unbroken: about 1.5 days better for my archer.
+- Ascended Blade (Brilliant damage) on two Level 4 Flurry maneuvers got past heavy armor; 6 XP of Composure to unlock it looks very cheap for what it does.

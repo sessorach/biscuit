@@ -1,0 +1,105 @@
+{
+ "player": "Jaffa",
+ "charName": "Old Knuckles",
+ "concept": "A grumpy monk who trains under an oak and refuses to fall over",
+ "statPoints": {
+  "Agility": 2,
+  "Body": 4,
+  "Cunning": 2,
+  "Mind": 2,
+  "Essence": 3
+ },
+ "skillPoints": {
+  "Melee": 0,
+  "Acrobatics": 0,
+  "Stealth": 0,
+  "Archery": 0,
+  "Brawl": 4,
+  "Resilience": 5,
+  "Awareness": 0,
+  "Might": 3,
+  "Athletics": 0,
+  "Presence": 0,
+  "Persuasion": 0,
+  "Insight": 0,
+  "Streetwise": 0,
+  "Survival": 0,
+  "Masquerade": 0,
+  "Composure": 0,
+  "Craft": 0,
+  "Medicine": 0,
+  "Academics": 0,
+  "Mixology": 0,
+  "Meditation": 3,
+  "Performance": 0,
+  "Rapport": 0,
+  "Sorcery": 0,
+  "Theurgy": 0
+ },
+ "techniques": [
+  {
+   "id": "T129",
+   "name": "Disciple of the Flowing Hand",
+   "level": 4
+  },
+  {
+   "id": "T163",
+   "name": "Great Old Oak School - Tree Withstands the Storm",
+   "level": 3
+  },
+  {
+   "id": "T021",
+   "name": "Mind and Body Unbroken",
+   "level": 5
+  },
+  {
+   "id": "T019",
+   "name": "Toughened Resolve",
+   "level": 5
+  },
+  {
+   "id": "T014",
+   "name": "Toughened Body",
+   "level": 3
+  },
+  {
+   "id": "T014",
+   "name": "Toughened Body",
+   "level": 3
+  },
+  {
+   "id": "T012",
+   "name": "Second Wind",
+   "level": 3
+  },
+  {
+   "id": "T072",
+   "name": "Battle Maneuver",
+   "level": 3,
+   "features": [
+    {
+     "name": "Flurry",
+     "count": 1
+    },
+    {
+     "name": "Bare-Handed",
+     "count": 1
+    },
+    {
+     "name": "Half Guard",
+     "count": 2
+    },
+    {
+     "name": "Harrying",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "gear": [
+  "Heavy Armor",
+  "Unarmed"
+ ],
+ "attack": "Unarmed",
+ "style": "Diver"
+}

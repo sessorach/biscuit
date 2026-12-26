@@ -1,0 +1,28 @@
+enemies +2 Levels, hits +0
+Typical party lasts 3.5 days (average 4.2, give or take 0.4)
+  Jaffa: 4% of the damage, 14% of the healing in fights, takes 45% of the hits, Downed 2.1 times in ten days
+  Oatcake: 42% of the damage, 4% of the healing in fights, takes 19% of the hits, Downed 2.7 times in ten days
+  Figroll: 0% of the damage, 78% of the healing in fights, takes 26% of the hits, Downed 2.8 times in ten days
+  Snap: 54% of the damage, 4% of the healing in fights, takes 10% of the hits, Downed 3.0 times in ten days
+Lost most often to: Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden (124); Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute (44); Blast Mage+Deadbough Priest+Warleader+Warleader (26)
+enemies +2 Levels, hits +1
+Typical party lasts 2 days (average 3.0, give or take 0.2)
+  Jaffa: 4% of the damage, 15% of the healing in fights, takes 44% of the hits, Downed 3.0 times in ten days
+  Oatcake: 42% of the damage, 5% of the healing in fights, takes 19% of the hits, Downed 3.2 times in ten days
+  Figroll: 0% of the damage, 75% of the healing in fights, takes 26% of the hits, Downed 3.6 times in ten days
+  Snap: 54% of the damage, 4% of the healing in fights, takes 11% of the hits, Downed 3.8 times in ten days
+Lost most often to: Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden (124); Blast Mage+Deadbough Priest+Warleader+Warleader (41); Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute (28)
+enemies +1 Levels, hits +0
+Typical party lasts 18 days (average 22.5, give or take 2.2)
+  Jaffa: 4% of the damage, 8% of the healing in fights, takes 40% of the hits, Downed 0.5 times in ten days
+  Oatcake: 42% of the damage, 1% of the healing in fights, takes 23% of the hits, Downed 0.7 times in ten days
+  Figroll: 0% of the damage, 90% of the healing in fights, takes 27% of the hits, Downed 0.8 times in ten days
+  Snap: 54% of the damage, 1% of the healing in fights, takes 10% of the hits, Downed 1.4 times in ten days
+Lost most often to: Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden (124); Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute (34); Bog Skirmisher+Brute+Brute+Brute (32)
+enemies +0 Levels, hits +0
+Typical party lasts 100 days (average 99.7, give or take 0.4)
+  Jaffa: 4% of the damage, 0% of the healing in fights, takes 16% of the hits, Downed 0.0 times in ten days
+  Oatcake: 39% of the damage, 1% of the healing in fights, takes 43% of the hits, Downed 0.0 times in ten days
+  Figroll: 0% of the damage, 99% of the healing in fights, takes 26% of the hits, Downed 0.0 times in ten days
+  Snap: 57% of the damage, 0% of the healing in fights, takes 15% of the hits, Downed 0.0 times in ten days
+Lost most often to: Bog Skirmisher+Brute+Brute+Brute (1); Iron Sentinel+Marsh Archer+Marsh Archer+Marsh Archer (1)

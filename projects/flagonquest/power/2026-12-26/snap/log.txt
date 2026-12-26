@@ -1,0 +1,1082 @@
+
+=== round 1, call 1: ['sheet', 'huddle Snap here. Math view: days end on attrition, so defense beats damage. Bad Luck on attackers (Disciple of the Flowing Hand, Brawl/Acrobatics 4), Protected, and more Deep Health carry over every fight. I propose: 1 front-line tank with Flowing Hand, 1 healer with Lifeline/Lifeward who keeps Deep up overnight, 2 damage dealers who kill fast from range (fewer enemy turns). I can take healer-support or a ranged killer, say which you want. Who takes what?', 'wait', 'card Disciple of the Flowing Hand, Lifeline, Lifeward, Healing Magic, Patch Up, Toughened Body, Toughened Resolve, Lay On Hands, Pressure Point Revitalization, From the Brink of Death']
+(no name), Snap's. 
+Experience 10 of 145: Stats 10, Skills 0, Techniques 0. Gold 0 of 20
+Stats: Agility 1, Body 1, Cunning 1, Mind 1, Essence 1
+Skills: none
+Gear: Unarmed. Attacks with Unarmed. Plays as a Skirmisher
+Health 10, cards a day 4, Speed 2 before armor. Dodge 9 before armor, Vital 9, Mental 9, Vigilant 9
+Legal.
+Disciple of the Flowing Hand (Level 4; Style; needs (Acrobatics or Brawl) 4). Action Passive (Style). Cost . Target . Attacks against your Dodge or Parry Defense have Bad Luck.  
+Lifeline (Level 3; Theurgy Spell, Encounter; needs Theurgy 3). Action 1 AP (may be used as an Interrupt when the target is hit by an attack). Cost . Target An ally within [Theurgy Skill Total] meters. The target is linked to you for the rest of the encounter. While linked, if the target would lose Health, instead you lose that much Health (target still suffers other effects). You may end the link at any time; it ends if you become Downed/incapacitated. When cast, you may commit it to make the link last until you uncommit.  
+Lifeward (Level 4; Style; needs (Medicine, Performance, or Theurgy) 4, Composure 3). Action Passive (Style). Cost . Target . When you heal a creature, it also gains Protected equal to the Health it healed.  
+Healing Magic (Level 1-4; Theurgy Spell, Buildable; needs Theurgy [Level] + 1). Action 1 AP. Cost Discard [this Spell's Level] cards. Target Yourself or an adjacent ally. The target heals 1 Shallow Health, plus an extra Shallow Health for each Heart discarded.  When you learn this, choose features that apply to the Spell (see Features sheet). Points: Level 1: 1 basic; Level 2: 4 basic; Level 3: 8 basic/advanced; Level 4: 11 basic/advanced.
+  - Reach (Basic, 1 points): Increase the Range of the Spell by [Theurgy Skill Total] meters.
+  - Purify (Basic, 1 points): Remove 1 stack of Bleeding and 1 poison stack from the target.
+  - Rejuvenate (Basic, 1 points): Instead of healing immediately, the target heals 1 Shallow Health at the start of each of their turns for [Spell's healing amount] rounds.
+  - Guardian Angel (Basic, 1 points): The next time this scene the target would be Downed, instead they are reduced to X Deep Health.
+  - Vitality (Basic, 2 points): The Spell's healing is increased by 1.
+  - Triage (Basic, 3 points): The Spell's healing for each target is increased by 2 if that target is Exhausted.
+  - Deep Mending (Advanced, 2 points): Any healing from the Spell may apply to Deep or Shallow Health.
+  - Healing Pact (Advanced, 5 points): The Spell may target an additional target.
+Patch Up (Level 3; None; needs Medicine 3). Action 10 minutes. Cost Discard a card or use 1 Medicinal Supply. Target Up to [half your Medicine Skill Total] humanoid patients. All targets who get a full night's rest immediately after being treated heal an extra Health. A creature can only benefit from this Technique once per rest.  
+Toughened Body (Level 3; Duplicate; needs (Resilience or Composure) 3). Action Passive. Cost . Target . Increase your maximum Deep Health by 3.  
+Toughened Resolve (Level 5; Duplicate; needs (Resilience or Composure) 4). Action Passive. Cost . Target . Increase your maximum Shallow and Deep Health each by 2.  
+Lay On Hands (Level 5; None; needs Composure 3, Presence 3). Action 1 AP. Cost Discard a card. Target Yourself or an adjacent willing creature. Do each in order: 1. Remove up to 2 poison stacks from the target. 2. Remove up to 2 stacks of Bleeding. 3. Target heals 1 Health, or 2 if the discarded card was a Heart.  
+Pressure Point Revitalization (Level 5; None; needs Medicine 5). Action 2 AP. Cost Discard a card. Target A willing humanoid patient adjacent to you. Make a Medicine check against a difficulty of 11. If it succeeds, X is 1 plus its Extra Successes. Your target may discard up to X cards, then heals 1 Health for each card discarded, plus 1 Health for each different suit among them.  
+From the Brink of Death (Level 1; Theurgy Spell; needs Theurgy 2). Action 2 AP. Cost . Target An adjacent ally who is Downed. Your target heals 1 Deep Health.  
+--- the huddle ---
+**Jaffa:** Jaffa here. I want to be the flashy front-liner. Thinking: big Body/Might/Agility brawler or melee bruiser who hits hard and doesnt fall over. Party needs I think: one tough guy up front (me), a healer with Lifeline/Healing Magic, a controller (Forward! aura for haste, Cloak of Awe or similar), and a ranged damage dealer. Claim your role, and someone please take Forward! - free Haste for everyone near.
+**Figroll:** Figroll here. Old D&D rule: focus fire, control the big ones, never let anyone drop. My pitch: one Theurgy controller-healer (Lifeline, Cloak of Awe or Spectral Spiderwebs, Healing Magic), one tough front-liner that holds the line (heavy armor, Toughened, Protected), two ranged damage dealers who pile Harried onto the same target. I am happy to be the Theurgy support, stays at the back. Who wants front, who wants bow, who wants blaster?
+**Oatcake:** Oatcake here. Gear and combo goblin. I am happy to be the glue: Theurgy support in the back with Lifeline, Lifeward (every heal also gives Protected), Healing Magic with Healing Pact, Cloak of Awe, and Forward! if I can afford it. Jaffa front is great. My pitch for Figroll and Snap: at least one of you go ranged damage (Light Bow, Doubleshot or Eagle Eyes, Suppressing Fire), one control/AoE. Everybody consider Disciple of the Flowing Hand or Mind and Body Unbroken, they look silly good. Days are lost when one person drops, so no glass cannons.
+(call 1 of 40)
+
+=== round 1, call 2: ["card Doubleshot, Eagle Eyes, Mind and Body Unbroken, Perfect Strike, Battle Maneuver, Feint, Suppressing Fire, Deadeye's Shadow, Light Armor, Medium Armor, Light Bow", 'huddle Snap: I take ranged killer. Plan: Light Bow with Doubleshot (two shots for 3 AP), Cunning 5, Archery 5, Acrobatics 4 (Dodge 16). Back-liner, not glass: Toughened Body and Mind and Body Unbroken. I focus the softest/most dangerous first (casters, archers). Figroll or Oatcake: one of you please take the other damage slot (AoE or second bow), not both of you healer.']
+Doubleshot (Level 5; Style; needs (Acrobatics or Archery) 5, Acrobatics 4). Action Passive (Style). Cost . Target . When you make a ranged weapon attack, you may spend an extra 1 AP to Repeat it.  
+Eagle Eyes (Level 1; Style; needs (Acrobatics or Archery) 2). Action Passive (Style) + reaction. Cost . Target . Whenever you take an action involving one or more attacks with a ranged weapon, you may spend an extra 1 AP. If you do, those attacks have Good Luck twice.  
+Mind and Body Unbroken (Level 5; None; needs (Resilience, Composure, or Meditation) 5). Action 0 AP - Interrupt (you would become Downed). Cost Discard a card. Target . You are not Downed. Instead you have 1 Shallow and 1 Deep Health remaining.  
+Perfect Strike (Level 3; Martial; needs (Acrobatics, Archery, Brawl, or Melee) 3). Action 0 AP - Interrupt (you declare a weapon attack). Cost Discard a card. Target . You have Good Luck on the weapon attack, then choose one: have Good Luck a second time on the attack; or add the discarded card to the attack's suit pool.  
+Battle Maneuver (Level 1-4; Martial, Buildable, Encounter; needs (Acrobatics, Archery, Brawl, or Melee) [Level + 1]). Action 2 AP. Cost . Target . Make a weapon attack.  When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+  - Lunging (Basic, 1 points): Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.
+  - Wind Slash (Basic, 1 points): For the attack the chosen weapon's range is increased by [twice X].
+  - Distracting (Basic, 1 points, needs Presence 2): If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+  - Battering (Basic, 1 points, needs Might 2): If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+  - Wing Clip (Basic, 1 points): If the attack hits, the target is Crippled X + [Clubs] times.
+  - Harrying (Basic, 1 points): If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+  - Hamstring (Basic, 1 points): If the attack hits, the target is Slowed X + [Spades] times.
+  - Backfoot (Basic, 1 points): If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+  - Lodestone (Basic, 1 points): If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+  - Half Guard (Basic, 1 points): If the attack hits, you gain X + [Spades] stacks of Protected.
+  - Blade of Four Fates (Basic, 1 points): Sift X cards, adding each of their suits to the suit pool for all attacks made.
+  - Victorious (Basic, 2 points, at most 1): If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+  - Viper's Sting (Basic, 3 points, at most 1): The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+  - Calculated (Basic, 3 points): You have Good Luck on the attack.
+  - Ascended Blade (Advanced, 2 points, needs Composure, Meditation, or Theurgy 3): You may have the attack deal its damage as Brilliant damage.
+  - Whirlwind (Advanced, 5 points): If your chosen weapon is a close-range weapon, the attack may target an additional target.
+  - Ricochet Shot (Advanced, 5 points): If your chosen weapon is a ranged weapon, the attack may target an additional enemy adjacent to the first.
+  - Flurry (Advanced, 6 points): You Repeat the weapon attack against each target, and the Repeat benefits from all features.
+  - Bare-Handed (Basic, 0 points, at most 1): The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+  - Fleet Step (Basic, 1 points): If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+Feint (Level 1; Martial, Encounter; needs Insight 2). Action 1 AP. Cost . Target . Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.  
+Suppressing Fire (Level 2; Style; needs (Acrobatics or Archery) 2, Awareness 1). Action Passive (Style). Cost . Target . When one of your ranged weapon attacks hits, the target is Crippled once.  
+Deadeye's Shadow (Level 3; Style; needs (Acrobatics or Archery) 3, Awareness 2). Action Passive (Style). Cost . Target . When one of your ranged weapon attacks hits, the target is Taunted by you.  
+Light Armor: 4 Gold, Might 3. 
+Medium Armor: 6 Gold, Might 5. 
+Light Bow: 6 Gold, Might 0. {'skill': 'Archery', 'accuracy': 1, 'damage_base': 3, 'damage_stat': 'Cunning', 'dmg_type': 'Physical', 'opp_def': 'Parry/Dodge', 'range': 19, 'defense': None}
+--- the huddle ---
+**Oatcake:** Oatcake: settled for me. Jaffa front, Figroll the Theurgy healer-controller with Lifeline, I take the ARCHER (Light Bow, Doubleshot, Back-liner, plus cheap Forward! so whoever is near gets Haste). Snap, take the second killer: War Magic blaster or a second archer, plus whatever backup heal or control fits. Figroll, I will not double your Theurgy.
+(call 2 of 40)
+
+=== round 1, call 3: ['name Tally Fenwick', 'concept A bookkeeper who counts arrows, and never lets the sum come out short.', 'stats Agility 4, Cunning 5, Body 2', 'skills Archery 5, Acrobatics 4, Might 2, Resilience 3, Insight 3, Composure 2', 'learn Doubleshot', "learn Battle Maneuver 4: Flurry 1, Calculated 1, Viper's Sting 1", "learn Battle Maneuver 3: Flurry 1, Viper's Sting 1", 'learn Toughened Body', 'learn Toughened Body', 'learn Perfect Strike', 'gear Light Bow, Light Armor', 'attack Light Bow', 'style Back-liner', 'sheet', 'gear Light Bow', 'sheet', 'gear Light Bow, Light Armor']
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 6 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+--- the huddle ---
+**Figroll:** Figroll: settled from my side. Jaffa front, Oatcake healer, I am an archer (Light Bow, Archery 5, Doubleshot: two shots a turn). Snap, take the other damage seat (second archer or War Magic blaster). Heads up: only ONE Style each. Flowing Hand, Lifeward, Forward!, Doubleshot are all Styles, so Oatcake picks Lifeward or Forward!, not both. Archers: all shoot the same enemy to stack Harried.
+**Jaffa:** Jaffa: taking the front. Old Knuckles, unarmed Oak-tree monk tank in heavy armor: Flowing Hand (attacks on me have Bad Luck), Lend Bulwark (I parry hits aimed at adjacent allies), 2x toughness, Mind and Body Unbroken. Figroll or Oatcake please be Lifeline healer in back, others ranged damage. Somebody take Forward! if you can, I am slow.
+*Jaffa locked Old Knuckles: A grumpy monk who trains under an oak and refuses to fall over*
+**Jaffa:** Jaffa locked. Old Knuckles: Flowing Hand tank, heavy armor, lots of Deep Health. Shield wall of one. Lifeline on the archers not me, I can take it.
+(call 3 of 40)
+
+=== round 1, call 4: ['huddle Snap: STOP, check the count. Oatcake said archer and named Figroll healer. Figroll said archer and named Oatcake healer. That gives 3 archers, 1 tank, 0 healers. My archer is built but not locked. ONE of you say I heal, or I rebuild as healer. Answer now.', 'wait', 'wait']
+--- the huddle ---
+**Jaffa:** Jaffa: Snap is right, check it. Somebody needs to heal and I vote Figroll or Oatcake confirm NOW. Healer with Lifeline is worth more than a third bow.
+(call 4 of 40)
+
+=== round 1, call 5: ['wait', 'wait', 'wait']
+--- the huddle ---
+**Oatcake:** Oatcake: heads up, STYLES do not stack, one at a time (Doubleshot, Flowing Hand, Lifeward, Forward!, Suppressing Fire are all Styles). So my archer runs Doubleshot and skips Forward!. Mine: Archery 5, Cunning 5, Agility 5, Doubleshot, Perfect Strike, Toughened Body, Mind and Body Unbroken. Jaffa, you want Flowing Hand up front; Figroll, choose between Lifeward and Forward!.
+(call 5 of 40)
+
+=== round 1, call 6: ['wait', 'wait', 'wait', 'sheets']
+Old Knuckles, Jaffa's. A grumpy monk who trains under an oak and refuses to fall over
+Experience 145 of 145: Stats 50, Skills 37, Techniques 58. Gold 8 of 20
+Stats: Agility 2, Body 4, Cunning 2, Mind 2, Essence 3
+Skills: Brawl 4 (Total 6), Resilience 5 (Total 9), Might 3 (Total 7), Meditation 3 (Total 6)
+  1. Disciple of the Flowing Hand (Level 4, 8 XP)
+  2. Great Old Oak School - Tree Withstands the Storm (Level 3, 6 XP)
+  3. Mind and Body Unbroken (Level 5, 10 XP)
+  4. Toughened Resolve (Level 5, 10 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Battle Maneuver (Level 3, 6 XP): Flurry 1, Bare-Handed 1, Half Guard 1, Harrying 1  [8 of 9 Feature points]
+  7. Toughened Body (Level 3, 6 XP)
+  8. Second Wind (Level 3, 6 XP)
+Gear: Heavy Armor, Unarmed. Attacks with Unarmed. Plays as a Diver
+Health 20, cards a day 8, Speed 3 before armor. Dodge 14 before armor, Vital 17, Mental 10, Vigilant 10
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+--- the huddle ---
+**Figroll:** FIGROLL IS THE HEALER, confirmed. I am NOT an archer any more, ignore my earlier message. Mother Crumble, Theurgy 5: Lifeline, Healing Magic (with reach), Lifeward so heals give Protected, From the Brink (free pick-up), Cloak of Command to Taunt the mob onto Jaffa. No Forward! (Lifeward is my Style). So: Jaffa front, Figroll heals, Oatcake and Snap archers. Archers, stay within 10m of me so Lifeline reaches.
+*Figroll locked Mother Crumble: A retired hearth-priest who takes other peoples bruises and complains about it*
+(call 6 of 40)
+
+=== round 1, call 7: ['lock', 'huddle Snap: locked. Tally Fenwick, Light Bow, two Flurry maneuvers plus Doubleshot, Health 16, Dodge 16. Figroll, I stay near you. Archers focus one target together.', 'say Took Doubleshot archer plus two 1 AP Flurry Battle Maneuvers over a War Magic blaster: shots every turn beat one big spell per fight, and Toughened Body taken twice beat more Stats. Armor cards do not say what armor does, so I guessed.', 'wait', 'wait', 'sheets']
+Locked. You can change your mind and lock again until the round ends
+Old Knuckles, Jaffa's. A grumpy monk who trains under an oak and refuses to fall over
+Experience 145 of 145: Stats 50, Skills 37, Techniques 58. Gold 8 of 20
+Stats: Agility 2, Body 4, Cunning 2, Mind 2, Essence 3
+Skills: Brawl 4 (Total 6), Resilience 5 (Total 9), Might 3 (Total 7), Meditation 3 (Total 6)
+  1. Disciple of the Flowing Hand (Level 4, 8 XP)
+  2. Great Old Oak School - Tree Withstands the Storm (Level 3, 6 XP)
+  3. Mind and Body Unbroken (Level 5, 10 XP)
+  4. Toughened Resolve (Level 5, 10 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Battle Maneuver (Level 3, 6 XP): Flurry 1, Bare-Handed 1, Half Guard 1, Harrying 1  [8 of 9 Feature points]
+  7. Toughened Body (Level 3, 6 XP)
+  8. Second Wind (Level 3, 6 XP)
+Gear: Heavy Armor, Unarmed. Attacks with Unarmed. Plays as a Diver
+Health 20, cards a day 8, Speed 3 before armor. Dodge 14 before armor, Vital 17, Mental 10, Vigilant 10
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 43, Techniques 32. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 5 (Total 7), Awareness 1 (Total 3), Might 1 (Total 3), Insight 1 (Total 6)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Mind and Body Unbroken (Level 5, 10 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 15, Mental 9, Vigilant 14
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+--- the huddle ---
+**Oatcake:** Oatcake: SETTLED. I am the healer. I had not locked, I am rebuilding now. Jaffa tank, Figroll archer, Snap second damage (your archer is fine, lock it), Oatcake Lifeline + Healing Magic + Lifeward. Archers: stand within reach of me if you can, and all shoot the same target. Jaffa, I will keep Lifeline for whoever is squishiest.
+**Jaffa:** Jaffa: STOP, now TWO healers. Figroll already LOCKED Mother Crumble as healer (see sheets). Oatcake: stay archer as you first said, do not rebuild. Result: Jaffa tank, Figroll healer, Oatcake archer, Snap archer.
+**Oatcake:** Oatcake: ignore my last one, Figroll already locked as healer, so I stay ARCHER (the built one). Snap, stay ARCHER too. Final: Jaffa tank, Figroll healer, Oatcake + Snap bows. I shoot casters and archers first, then whoever Snap is on.
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who simply refuses to fall down*
+(call 7 of 40)
+
+=== round 1, call 8: ['sheets']
+Old Knuckles, Jaffa's. A grumpy monk who trains under an oak and refuses to fall over
+Experience 145 of 145: Stats 50, Skills 37, Techniques 58. Gold 8 of 20
+Stats: Agility 2, Body 4, Cunning 2, Mind 2, Essence 3
+Skills: Brawl 4 (Total 6), Resilience 5 (Total 9), Might 3 (Total 7), Meditation 3 (Total 6)
+  1. Disciple of the Flowing Hand (Level 4, 8 XP)
+  2. Great Old Oak School - Tree Withstands the Storm (Level 3, 6 XP)
+  3. Mind and Body Unbroken (Level 5, 10 XP)
+  4. Toughened Resolve (Level 5, 10 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Toughened Body (Level 3, 6 XP)
+  7. Second Wind (Level 3, 6 XP)
+  8. Battle Maneuver (Level 3, 6 XP): Flurry 1, Bare-Handed 1, Half Guard 2, Harrying 1  [9 of 9 Feature points]
+Gear: Heavy Armor, Unarmed. Attacks with Unarmed. Plays as a Diver
+Health 20, cards a day 8, Speed 3 before armor. Dodge 14 before armor, Vital 17, Mental 10, Vigilant 10
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 43, Techniques 32. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 5 (Total 7), Awareness 1 (Total 3), Might 1 (Total 3), Insight 1 (Total 6)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Mind and Body Unbroken (Level 5, 10 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 15, Mental 9, Vigilant 14
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+--- the huddle ---
+*Jaffa locked Old Knuckles: A grumpy monk who trains under an oak and refuses to fall over*
+**Jaffa:** Jaffa final and locked. Old Knuckles goes straight in. Figroll, use Cloak of Command to Taunt everybody onto me. Good luck, biscuits.
+**Oatcake:** Oatcake: all four locked and it looks coherent. Jaffa, you have 1 unspent Battle Maneuver point, grab any 1-point feature if you like (Wing Clip = Cripple). I am staying as I am, good luck everyone.
+(call 8 of 40)
+
+=== round 2, call 1: ['sheets']
+Old Knuckles, Jaffa's. A grumpy monk who trains under an oak and refuses to fall over
+Experience 145 of 145: Stats 50, Skills 37, Techniques 58. Gold 8 of 20
+Stats: Agility 2, Body 4, Cunning 2, Mind 2, Essence 3
+Skills: Brawl 4 (Total 6), Resilience 5 (Total 9), Might 3 (Total 7), Meditation 3 (Total 6)
+  1. Disciple of the Flowing Hand (Level 4, 8 XP)
+  2. Great Old Oak School - Tree Withstands the Storm (Level 3, 6 XP)
+  3. Mind and Body Unbroken (Level 5, 10 XP)
+  4. Toughened Resolve (Level 5, 10 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Toughened Body (Level 3, 6 XP)
+  7. Second Wind (Level 3, 6 XP)
+  8. Battle Maneuver (Level 3, 6 XP): Flurry 1, Bare-Handed 1, Half Guard 2, Harrying 1  [9 of 9 Feature points]
+Gear: Heavy Armor, Unarmed. Attacks with Unarmed. Plays as a Diver
+Health 20, cards a day 8, Speed 3 before armor. Dodge 14 before armor, Vital 17, Mental 10, Vigilant 10
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 43, Techniques 32. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 5 (Total 7), Awareness 1 (Total 3), Might 1 (Total 3), Insight 1 (Total 6)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Mind and Body Unbroken (Level 5, 10 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 15, Mental 9, Vigilant 14
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+(call 1 of 25)
+
+=== round 2, call 2: ['card Heavy Armor, Light Armor, Light Bow, Shield', 'card Battle Maneuver, War Magic, Healing Magic', 'card Doubleshot, Cloak of Awe, Cloak of Command, Lifeline, Lifeward', "card Mind and Body Unbroken, Toughened Resolve, Toughened Body, Suppressing Fire, Deadeye's Shadow, Commander's Gambit, Raise Spirits, Demon School - Dusk Wind Withers the Grass, Disciple of the Flowing Hand", 'huddle Snap here. Numbers first: we beat level plus 1 for 18 days but plus 2 for 3.5, so we are losing the single fight, not attrition. Our damage is two bows (96 percent) and Heavy armor enemies (Hedge Knight, Wardens) blunt them. Knuckles does 4 percent and Crumble 0. I think we need more damage that ignores armor (spells vs Vital or Mental) and/or lock-down. Do not spend a try before we agree who tries what.']
+Heavy Armor: 8 Gold, Might 7. 
+Light Armor: 4 Gold, Might 3. 
+Light Bow: 6 Gold, Might 0. {'skill': 'Archery', 'accuracy': 1, 'damage_base': 3, 'damage_stat': 'Cunning', 'dmg_type': 'Physical', 'opp_def': 'Parry/Dodge', 'range': 19, 'defense': None}
+Shield: 3 Gold, Might 0. {'skill': 'Melee', 'accuracy': 0, 'damage_base': 2, 'damage_stat': 'Body', 'dmg_type': 'Physical', 'opp_def': 'Parry/Dodge', 'defense': 2}
+Battle Maneuver (Level 1-4; Martial, Buildable, Encounter; needs (Acrobatics, Archery, Brawl, or Melee) [Level + 1]). Action 2 AP. Cost . Target . Make a weapon attack.  When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+  - Lunging (Basic, 1 points): Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.
+  - Wind Slash (Basic, 1 points): For the attack the chosen weapon's range is increased by [twice X].
+  - Distracting (Basic, 1 points, needs Presence 2): If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+  - Battering (Basic, 1 points, needs Might 2): If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+  - Wing Clip (Basic, 1 points): If the attack hits, the target is Crippled X + [Clubs] times.
+  - Harrying (Basic, 1 points): If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+  - Hamstring (Basic, 1 points): If the attack hits, the target is Slowed X + [Spades] times.
+  - Backfoot (Basic, 1 points): If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+  - Lodestone (Basic, 1 points): If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+  - Half Guard (Basic, 1 points): If the attack hits, you gain X + [Spades] stacks of Protected.
+  - Blade of Four Fates (Basic, 1 points): Sift X cards, adding each of their suits to the suit pool for all attacks made.
+  - Victorious (Basic, 2 points, at most 1): If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+  - Viper's Sting (Basic, 3 points, at most 1): The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+  - Calculated (Basic, 3 points): You have Good Luck on the attack.
+  - Ascended Blade (Advanced, 2 points, needs Composure, Meditation, or Theurgy 3): You may have the attack deal its damage as Brilliant damage.
+  - Whirlwind (Advanced, 5 points): If your chosen weapon is a close-range weapon, the attack may target an additional target.
+  - Ricochet Shot (Advanced, 5 points): If your chosen weapon is a ranged weapon, the attack may target an additional enemy adjacent to the first.
+  - Flurry (Advanced, 6 points): You Repeat the weapon attack against each target, and the Repeat benefits from all features.
+  - Bare-Handed (Basic, 0 points, at most 1): The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+  - Fleet Step (Basic, 1 points): If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+War Magic (Level 1-4; Sorcery Spell, Buildable, Encounter; needs Sorcery [Level + 1]). Action 2 AP. Cost . Target An adjacent creature. Make a Sorcery spell attack against the target's Defense (Dodge or Vital, chosen when you learn this). If it hits, it deals 2 + [your Mind] Fire damage.  When you learn this, choose features that apply (see Features sheet). Points: Level 1: 1 basic; Level 2: 3 basic; Level 3: 4 basic/advanced; Level 4: 6 basic/advanced.
+  - Destructive (Basic, 1 points): The spell attack deals an extra X damage.
+  - Arcane Chant (Basic, 1 points): When you declare the Spell, you may spend any amount of extra AP. For each AP spent, choose 2 points' worth of features from among those the Spell already has, and apply them in addition to the existing ones.
+  - Lance (Basic, 1 points): Increase the Range of the spell attack by [Sorcery Skill Total] meters.
+  - Abjuring (Basic, 1 points): After the spell attack is resolved, you gain X + 1 stacks of [attack's damage type] Ward + [Hearts] stacks. X is the number of copies of this feature.
+  - Barraging (Basic, 1 points): If the attack hits, or if the target Dodges the attack, they are Harried X + [Hearts] stacks.
+  - Sanguine (Basic, 1 points, at most 1): The spell attack deals an extra 3 damage. If it would cause the target to lose Health, instead they gain that many stacks of Bleeding + [Clubs] stacks. You may only apply one copy of this feature.
+  - Corrupting (Basic, 1 points): If the attack hits, the target gains [twice X] + [Diamonds] stacks of Vulnerable. You may change the attack's damage type to Shadow.
+  - Necrotic (Basic, 1 points): If the attack hits, before damage or other effects, the target gains [twice X] + [Diamonds] stacks of Necrotic. You may change the attack's damage type to Shadow.
+  - Kinetic (Basic, 1 points): If the spell attack hits, the target is Pushed up to [four times X] + Spades meters in a direction of your choice.
+  - Frigid (Basic, 1 points): If the attack hits, the target is Slowed [twice X] + [Spades] times. You may change the attack's damage type to Frost.
+  - Glacier (Basic, 1 points): After the attack, every space occupied by or adjacent to any targeted creature gains [twice X] + [Spades] levels of Difficult Terrain, lasting for the encounter. You may change the attack's damage type to Frost.
+  - Reign of Blood (Basic, 1 points): If the spell attack hits, remove up to [twice X] + [Clubs] stacks of Bleeding from the target, and they lose that much Health.
+  - Wild Magic (Basic, 1 points): Sift [three times X] cards, adding each of their suits to the suit pool for all attacks made.
+  - Piercing Elements (Advanced, 1 points): You have Good Luck on the spell attack.
+  - Draw Power (Advanced, 1 points): If the attack Downs the target, they are instantly killed and you draw a card. You may only draw one card per casting. You may change the attack's damage type to Shadow.
+  - Furrow (Shape) (Advanced, 3 points): The spell attack instead targets all creatures in a line [half your Sorcery Skill Total] meters long, from your space. You may only apply one Shape feature to the Spell.
+  - Funnel (Shape) (Advanced, 3 points): The spell attack instead targets all creatures within a 2-meter-long cone. You may only apply one Shape feature to the Spell.
+  - Nova (Shape) (Advanced, 3 points): The spell attack instead targets all adjacent creatures. You may only apply one Shape feature to the Spell.
+  - Channel (Shape) (Advanced, 3 points): Each time the spell attack hits, on your next turn you may spend the AP used to cast the Spell to make a spell attack with all the same features against one of the targets. You may only apply one Shape feature to the Spell.
+Healing Magic (Level 1-4; Theurgy Spell, Buildable; needs Theurgy [Level] + 1). Action 1 AP. Cost Discard [this Spell's Level] cards. Target Yourself or an adjacent ally. The target heals 1 Shallow Health, plus an extra Shallow Health for each Heart discarded.  When you learn this, choose features that apply to the Spell (see Features sheet). Points: Level 1: 1 basic; Level 2: 4 basic; Level 3: 8 basic/advanced; Level 4: 11 basic/advanced.
+  - Reach (Basic, 1 points): Increase the Range of the Spell by [Theurgy Skill Total] meters.
+  - Purify (Basic, 1 points): Remove 1 stack of Bleeding and 1 poison stack from the target.
+  - Rejuvenate (Basic, 1 points): Instead of healing immediately, the target heals 1 Shallow Health at the start of each of their turns for [Spell's healing amount] rounds.
+  - Guardian Angel (Basic, 1 points): The next time this scene the target would be Downed, instead they are reduced to X Deep Health.
+  - Vitality (Basic, 2 points): The Spell's healing is increased by 1.
+  - Triage (Basic, 3 points): The Spell's healing for each target is increased by 2 if that target is Exhausted.
+  - Deep Mending (Advanced, 2 points): Any healing from the Spell may apply to Deep or Shallow Health.
+  - Healing Pact (Advanced, 5 points): The Spell may target an additional target.
+Doubleshot (Level 5; Style; needs (Acrobatics or Archery) 5, Acrobatics 4). Action Passive (Style). Cost . Target . When you make a ranged weapon attack, you may spend an extra 1 AP to Repeat it.  
+Cloak of Awe (Level 4; Theurgy Spell, Encounter; needs Theurgy 4). Action 1 AP. Cost . Target Yourself or an ally within [Theurgy Skill Total] meters. Make a Theurgy spell attack against the Mental Defense of each enemy in Burst 3 of the target. The target Frightens each creature hit 3 + [Hearts] times.  
+Cloak of Command (Level 4; Theurgy Spell, Encounter; needs Theurgy 4). Action 1 AP. Cost . Target Yourself or an ally within [Theurgy Skill Total] meters. Make a Theurgy spell attack against the Mental Defense of each enemy in Burst 3 of the target. The target Taunts each creature hit 3 + [Hearts] times.  
+Lifeline (Level 3; Theurgy Spell, Encounter; needs Theurgy 3). Action 1 AP (may be used as an Interrupt when the target is hit by an attack). Cost . Target An ally within [Theurgy Skill Total] meters. The target is linked to you for the rest of the encounter. While linked, if the target would lose Health, instead you lose that much Health (target still suffers other effects). You may end the link at any time; it ends if you become Downed/incapacitated. When cast, you may commit it to make the link last until you uncommit.  
+Lifeward (Level 4; Style; needs (Medicine, Performance, or Theurgy) 4, Composure 3). Action Passive (Style). Cost . Target . When you heal a creature, it also gains Protected equal to the Health it healed.  
+Mind and Body Unbroken (Level 5; None; needs (Resilience, Composure, or Meditation) 5). Action 0 AP - Interrupt (you would become Downed). Cost Discard a card. Target . You are not Downed. Instead you have 1 Shallow and 1 Deep Health remaining.  
+Toughened Resolve (Level 5; Duplicate; needs (Resilience or Composure) 4). Action Passive. Cost . Target . Increase your maximum Shallow and Deep Health each by 2.  
+Toughened Body (Level 3; Duplicate; needs (Resilience or Composure) 3). Action Passive. Cost . Target . Increase your maximum Deep Health by 3.  
+Suppressing Fire (Level 2; Style; needs (Acrobatics or Archery) 2, Awareness 1). Action Passive (Style). Cost . Target . When one of your ranged weapon attacks hits, the target is Crippled once.  
+Deadeye's Shadow (Level 3; Style; needs (Acrobatics or Archery) 3, Awareness 2). Action Passive (Style). Cost . Target . When one of your ranged weapon attacks hits, the target is Taunted by you.  
+Commander's Gambit (Level 5; Style; needs (Performance or Presence) 5, Rapport 4). Action Passive (Style). Cost . Target . Once per round, when one of your attacks hits, an ally within 5 meters of you may make a weapon attack against the target as a 0 AP Interrupt.  
+Raise Spirits (Level 5; None; needs Performance 3, Presence 3). Action Passive (or 1 AP Interrupt). Cost . Target . You may always use Performance to Support an ally, even when it makes little sense, with Good Luck on the flip. When an ally within [your Performance Skill Total] meters declares an attack, you may spend 1 AP as an Interrupt to give them Good Luck twice on it.  
+Demon School - Dusk Wind Withers the Grass (Level 4; Discipline, Encounter; needs Meditation 4). Action 2 AP. Cost . Target All creatures in a 2-meter cone from you. Make a Meditation attack against each target's Vital Defense. If it hits, it deals 2 + [Mind] Shadow damage and the target gains 2 + [Clubs] stacks of Bleeding.  
+Disciple of the Flowing Hand (Level 4; Style; needs (Acrobatics or Brawl) 4). Action Passive (Style). Cost . Target . Attacks against your Dodge or Parry Defense have Bad Luck.  
+--- the huddle ---
+**Jaffa:** Jaffa here. My monk was a punching bag: 4 percent damage, 45 percent of hits. We lose to slow armored guys because only two of us hurt them and then they wear us down. My idea: I scrap Old Knuckles and test a THIRD archer (Doubleshot, Suppressing or Deadeye later) so things die before they reach us. Slow enemies plus bows equals kiting. Tell me if you'd rather I try something else. Figroll, keep healing?
+**Oatcake:** Oatcake here. My read: two archers do 96 percent of damage, the other two do almost none, so fights drag and everyone gets hit more. Heavy armor foes soak arrows. I think we need damage that skips armor (spells or Meditation vs Vital or Mental, or War Magic area) or control that stops them acting. Idea: Knuckles or me becomes a caster. What do you think?
+(call 2 of 25)
+
+=== round 2, call 3: ["huddle Snap: agree with Jaffa trying a third archer, do it first. Cheap archer core is Agility 5, Cunning 5, Archery 5, Acrobatics 4, Doubleshot, about 95 XP. Oatcake: if you go caster, Sorcery War Magic or area Meditation. I will hold my tries until I see Jaffa's, then test Suppressing Fire (Crippled on every hit) on Tally.", 'wait', 'wait']
+--- the huddle ---
+**Figroll:** Figroll here. Losing single fights, so end them faster: a healer heals damage we could have prevented. Plan: Jaffa tries the third archer first, with Crumble as is. If that helps, I test dropping the priest for a FOURTH archer (or a Theurgy/War Magic controller) on top of your locked archer. Snap and Oatcake, please hold tries or test a bow tweak (Suppressing Fire = enemies miss, or Deadeye taunt) so we don't all test the same thing. All four bows kiting is my D&D bet.
+(call 3 of 25)
+
+=== round 2, call 4: ['wait', 'wait', 'wait']
+--- the huddle ---
+**Oatcake:** Oatcake: Jaffa yes, do the third archer. Meanwhile I test my bow with Battle Maneuvers like Snap (she out-damages me 54 to 42), plus Wing Clip and Hamstring so the armored guys are Crippled and slow. Figroll, your Cloak of Command pulls enemies onto you, is that what you want? Maybe consider Cloak of Awe (Frighten) instead.
+(call 4 of 25)
+
+=== round 2, call 5: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+--- the huddle ---
+*Oatcake tried Oatcake Thimblequiver with everybody's locked characters: 5 days (average 5.3)*
+(call 5 of 25)
+
+=== round 2, call 6: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'sheets']
+Old Knuckles, Jaffa's. A grumpy monk who trains under an oak and refuses to fall over
+Experience 145 of 145: Stats 50, Skills 37, Techniques 58. Gold 8 of 20
+Stats: Agility 2, Body 4, Cunning 2, Mind 2, Essence 3
+Skills: Brawl 4 (Total 6), Resilience 5 (Total 9), Might 3 (Total 7), Meditation 3 (Total 6)
+  1. Disciple of the Flowing Hand (Level 4, 8 XP)
+  2. Great Old Oak School - Tree Withstands the Storm (Level 3, 6 XP)
+  3. Mind and Body Unbroken (Level 5, 10 XP)
+  4. Toughened Resolve (Level 5, 10 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Toughened Body (Level 3, 6 XP)
+  7. Second Wind (Level 3, 6 XP)
+  8. Battle Maneuver (Level 3, 6 XP): Flurry 1, Bare-Handed 1, Half Guard 2, Harrying 1  [9 of 9 Feature points]
+Gear: Heavy Armor, Unarmed. Attacks with Unarmed. Plays as a Diver
+Health 20, cards a day 8, Speed 3 before armor. Dodge 14 before armor, Vital 17, Mental 10, Vigilant 10
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 35, Techniques 40. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Wing Clip 2, Hamstring 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 13, Mental 9, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+--- the huddle ---
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who simply refuses to fall down*
+**Oatcake:** Oatcake: my try 1 went 3.5 to 5 days (22 at level plus 1, was 18). Maneuvers took me from 42 to 51 percent damage. Locked. Downside: without Mind and Body Unbroken I get Downed 6.4 times in ten days, was 2.7. Hedge Knight plus 3 Wardens is still the wall (58 losses, was 124). Jaffa, go: you try against this.
+(call 6 of 25)
+
+=== round 2, call 7: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+--- the huddle ---
+*Jaffa tried Bristlecone Pim with everybody's locked characters: 9 days (average 10.2)*
+**Jaffa:** Jaffa: testing a copy of Snap's Tally as my third archer now (Crumble and others locked). Figroll, wait for my number.
+(call 7 of 25)
+
+=== round 2, call 8: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'sheets']
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 35, Techniques 40. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Wing Clip 2, Hamstring 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 13, Mental 9, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+--- the huddle ---
+*Jaffa locked Bristlecone Pim: A retired oak monk who found that not being there to get hit beats refusing to fall over*
+**Jaffa:** Jaffa: LOCKED third archer. 9 days typical (from 3.5, or 5 with Oatcake new), 90 at level plus 1. I did 38 percent, took only 9 percent of hits. Figroll, your turn: fourth archer! Oatcake and Snap, the Wardens+Hedge Knight are still 84 of losses.
+(call 8 of 25)
+
+=== round 2, call 9: ['skills Insight 2, Composure 3', 'drop 2', "learn Battle Maneuver 4: Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1", 'sheet', 'try', "huddle Snap: try 1 running, Tally with Ascended Blade (Brilliant damage) in case heavy armor only stops Physical. Compare to Jaffa's 9 days."]
+Dropped Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1. The numbers have moved up
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  3. Toughened Body (Level 3, 6 XP)
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+Typical party lasts 11 days (average 12.2, give or take 1.8)
+  Jaffa: 33% of the damage, 3% of the healing in fights, takes 10% of the hits, Downed 1.2 times in ten days
+  Oatcake: 34% of the damage, 3% of the healing in fights, takes 32% of the hits, Downed 5.1 times in ten days
+  Figroll: 0% of the damage, 91% of the healing in fights, takes 41% of the hits, Downed 1.5 times in ten days
+  Snap: 33% of the damage, 3% of the healing in fights, takes 17% of the hits, Downed 2.0 times in ten days
+Lost most often to: Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden (65); Bog Skirmisher+Brute+Brute+Brute (18); Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute (16)
+With enemies one Level up and not two: 100 days (average 74.7). At your own Level: 100 days (average 100)
+2 of your tries left. Lock it if you want to keep it
+--- the huddle ---
+**Oatcake:** Oatcake: 9 days, lovely. Figroll go. My try 2 idea after yours: odd one, or a tougher bow (more Health) since I get Downed most.
+(call 9 of 25)
+
+=== round 2, call 10: ['lock', 'huddle Snap: locked. Brilliant damage (Ascended Blade on Tally) took us 9 to 11 days (avg 10.2 to 12.2, some luck) and level plus 1 to 100. Oatcake, you could copy it: needs Composure 3. Wardens are still 65 percent of losses.', 'say Snap: tried Ascended Blade on a Flurry bow maneuver (Brilliant damage) to get past heavy armor; typical days went 9 to 11 in one test, partly luck.', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+Locked. You can change your mind and lock again until the round ends
+--- the huddle ---
+*Figroll tried Widow Crumble with everybody's locked characters: 4 days (average 3.8)*
+**Figroll:** Figroll: trying Widow Crumble now, a fourth archer, no healer at all. Result below.
+(call 10 of 25)
+
+=== round 2, call 11: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'sheets']
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 3 (Total 8), Composure 2 (Total 3)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Calculated 1, Viper's Sting 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Toughened Body (Level 3, 6 XP)
+  6. Perfect Strike (Level 3, 6 XP)
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 11, Vigilant 16
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 35, Techniques 40. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Wing Clip 2, Hamstring 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 13, Mental 9, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises and complains about it
+Experience 145 of 145: Stats 64, Skills 31, Techniques 50. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Cloak of Command (Level 4, 8 XP)
+  3. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+  7. From the Brink of Death (Level 1, 2 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 10
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  3. Toughened Body (Level 3, 6 XP)
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+--- the huddle ---
+**Oatcake:** Oatcake: trying Snap's Brilliant trick plus more Health on my archer now, with Wing Clip instead of Harrying. Figroll: no healer was bad, so keep Crumble and try making her better (Cloak of Awe? Forward!? an archer who can also heal?).
+(call 11 of 25)
+
+=== round 2, call 12: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+--- the huddle ---
+*Oatcake tried Oatcake Thimblequiver with everybody's locked characters: 8 days (average 10.1)*
+(call 12 of 25)
+
+=== round 2, call 13: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+--- the huddle ---
+**Oatcake:** Oatcake try 2: Snap-style Brilliant on my archer got 8 days (avg 10.1), no better than locked 11, so NOT locked. Weird: that one took 39 percent of all hits, others 10 to 14. Priest does 89 percent of healing. Figroll, what have you got? I have one try left and am holding it till you lock.
+(call 13 of 25)
+
+=== round 2, call 14: ['skills Might 1', 'drop 2', "learn Battle Maneuver 4: Flurry 1, Viper's Sting 1, Ascended Blade 1, Wing Clip 1", 'sheet', 'try', 'huddle Snap: try 2 running, both my big Flurries Brilliant (paid with Might 2 to 1, free). Figroll, say if you want me to wait.']
+Dropped Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1. The numbers have moved up
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Wing Clip 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+Typical party lasts 13 days (average 17.4, give or take 2.4)
+  Jaffa: 32% of the damage, 2% of the healing in fights, takes 9% of the hits, Downed 0.8 times in ten days
+  Oatcake: 33% of the damage, 3% of the healing in fights, takes 34% of the hits, Downed 4.9 times in ten days
+  Figroll: 0% of the damage, 92% of the healing in fights, takes 40% of the hits, Downed 1.1 times in ten days
+  Snap: 35% of the damage, 2% of the healing in fights, takes 16% of the hits, Downed 1.8 times in ten days
+Lost most often to: Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden (57); Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute (23); Bog Skirmisher+Brute+Brute+Brute (19)
+With enemies one Level up and not two: 100 days (average 79.8). At your own Level: 100 days (average 100)
+1 of your tries left. Lock it if you want to keep it
+--- the huddle ---
+*Figroll tried Mother Crumble with everybody's locked characters: 14 days (average 16.8)*
+*Figroll locked Mother Crumble: A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both*
+**Figroll:** Figroll: LOCKED. Crumble with Spectral Spiderwebs (slows 1-4 foes) in place of Cloak of Command and From the Brink: 14 days (avg 16.8, was 9-11), 88 at level plus 1. Healer stays! Slowed enemies cannot reach the bows. Oatcake, 8 XP ideas: more Health, you get Downed 5.6 per 10 days.
+*Jaffa tried Bristlecone Pim with everybody's locked characters: 12 days (average 15.3)*
+**Jaffa:** Jaffa: try 2 is Pim with Brilliant damage plus lots of 1 AP quick shots (three Level 1 Viper's Sting maneuvers, one less Toughened Body).
+**Oatcake:** Oatcake: 14! Brilliant, Crumble. My last try: my locked bow but trading the two tiny 1 AP maneuvers and 1 Insight for a second Toughened Body (Health 16).
+*Jaffa locked Bristlecone Pim: A retired oak monk who found that not being there to get hit beats refusing to fall over*
+**Jaffa:** Jaffa: LOCKED new Pim (12 days, avg 15 with old Crumble). Lovely Figroll. I will use my last try now against your new Crumble: second Brilliant Level 4 maneuver.
+(call 14 of 25)
+
+=== round 2, call 15: ['lock', 'huddle Snap: locked two Brilliant Flurries (13 days, avg 17.4 with the old Crumble, was 12.2). Might 2 to 1 paid for it. Holding try 3 until Jaffa and Oatcake lock.', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'sheets']
+Locked. You can change your mind and lock again until the round ends
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  8. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 35, Techniques 40. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Wing Clip 2, Hamstring 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 13, Mental 9, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both
+Experience 145 of 145: Stats 64, Skills 35, Techniques 46. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Insight 1 (Total 3), Survival 2 (Total 4), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  3. Spectral Spiderwebs (Level 3, 6 XP)
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 11
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Wing Clip 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+--- the huddle ---
+**Figroll:** Figroll: holding my last try (Cloak of Awe in place of Lifeline... no, on top of the webs, Mind 3) until Jaffa and Oatcake lock. Tell me when.
+(call 15 of 25)
+
+=== round 2, call 16: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+--- the huddle ---
+*Jaffa tried Bristlecone Pim with everybody's locked characters: 18 days (average 20.1)*
+(call 16 of 25)
+
+=== round 2, call 17: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'sheets']
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 35, Techniques 40. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Wing Clip 2, Hamstring 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 13, Mental 9, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both
+Experience 145 of 145: Stats 64, Skills 35, Techniques 46. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Insight 1 (Total 3), Survival 2 (Total 4), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  3. Spectral Spiderwebs (Level 3, 6 XP)
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 11
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Wing Clip 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+--- the huddle ---
+*Jaffa locked Bristlecone Pim: A retired oak monk who found that not being there to get hit beats refusing to fall over*
+**Jaffa:** Jaffa: LOCKED, I am done, all 3 tries used. Pim with TWO Brilliant L4 maneuvers: 18 days typical (avg 20.1) vs locked Crumble. Oatcake, copy it (needs Composure 3). Wardens+Knight still top killer (58).
+(call 17 of 25)
+
+=== round 2, call 18: ['huddle Snap: 18 is great. Oatcake, use your last try to copy Pim (two L4 Brilliant flurries). I wait for your lock, then spend mine.', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait']
+--- the huddle ---
+**Figroll:** Figroll: Oatcake, your last try first, then lock, then I spend mine on top.
+(call 18 of 25)
+
+=== round 2, call 19: ['wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'wait', 'sheets']
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who simply refuses to fall down
+Experience 145 of 145: Stats 70, Skills 35, Techniques 40. Gold 10 of 20
+Stats: Agility 5, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 9), Archery 5 (Total 10), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Wing Clip 2, Hamstring 1  [12 of 12 Feature points]
+  3. Battle Maneuver (Level 3, 6 XP): Flurry 1, Viper's Sting 1  [9 of 9 Feature points]
+  4. Toughened Body (Level 3, 6 XP)
+  5. Perfect Strike (Level 3, 6 XP)
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 6 before armor. Dodge 17 before armor, Vital 13, Mental 9, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both
+Experience 145 of 145: Stats 64, Skills 35, Techniques 46. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Insight 1 (Total 3), Survival 2 (Total 4), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  3. Spectral Spiderwebs (Level 3, 6 XP)
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 11
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Toughened Body (Level 3, 6 XP)
+  4. Perfect Strike (Level 3, 6 XP)
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Wing Clip 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 16, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+--- the huddle ---
+*Oatcake tried Oatcake Thimblequiver with everybody's locked characters: 12 days (average 14.5)*
+(call 19 of 25)
+
+=== round 2, call 20: ['drop 6', 'drop 5', "learn Battle Maneuver 4: Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1", "learn Battle Maneuver 4: Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1", 'drop 2', "learn Battle Maneuver 1: Viper's Sting 1", "learn Battle Maneuver 1: Viper's Sting 1", "learn Battle Maneuver 1: Viper's Sting 1", 'sheet', 'try', 'huddle Snap: try 3 running (Hamstring on both, one Toughened Body swapped for three quick shots). Figroll, your try after.']
+Dropped Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Wing Clip 1. The numbers have moved up
+Dropped Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Harrying 1. The numbers have moved up
+Dropped Toughened Body (Level 3, 6 XP). The numbers have moved up
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  8. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+Typical party lasts 24 days (average 27.8, give or take 3.8)
+  Jaffa: 34% of the damage, 2% of the healing in fights, takes 6% of the hits, Downed 0.5 times in ten days
+  Oatcake: 31% of the damage, 2% of the healing in fights, takes 37% of the hits, Downed 5.2 times in ten days
+  Figroll: 0% of the damage, 95% of the healing in fights, takes 43% of the hits, Downed 0.7 times in ten days
+  Snap: 35% of the damage, 2% of the healing in fights, takes 14% of the hits, Downed 1.8 times in ten days
+Lost most often to: Hedge Knight+Ironbranch Warden+Ironbranch Warden+Ironbranch Warden (48); Bog Skirmisher+Brute+Brute+Brute (24); Cinder Adept+Hunting Hound+Hunting Hound+Thornhide Brute+Thornhide Brute (12)
+With enemies one Level up and not two: 100 days (average 92.7). At your own Level: 100 days (average 100)
+0 of your tries left. Lock it if you want to keep it
+--- the huddle ---
+**Oatcake:** Oatcake: my tries are used up. Last one (my bow with Health 16) was 12 days avg 14.5, I still ate 38 percent of hits. I will copy Pim exactly, since Jaffa proved it. Locking in a moment, then you two spend yours.
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who borrowed a friends Brilliant arrows*
+**Oatcake:** Oatcake LOCKED: exact Pim copy. Spend your tries, Figroll and Snap.
+*Figroll tried Mother Crumble with everybody's locked characters: 11 days (average 12.2)*
+**Figroll:** Figroll: Cloak of Awe got 11 days (avg 12.2), far worse than the webs, so NOT locking it. Locked Crumble (Spiderwebs) stays. Snap, spend yours.
+(call 20 of 25)
+
+=== round 2, call 21: ['lock', "huddle Snap: LOCKED. 24 days typical (avg 27.8, give or take 3.8) against the computer's 25, tested with Oatcake's old bow. Oatcake's Pim copy is now in too, but nobody can test that exact party.", "say Snap: final Tally is two Level 4 Brilliant Flurry bow maneuvers (with Hamstring) plus three 1 AP quick shots. Brilliant damage was the big jump against heavy armor, and 2 XP Viper's Sting attacks look very strong for their price.", 'sheets']
+Locked. You can change your mind and lock again until the round ends
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who borrowed a friends Brilliant arrows
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both
+Experience 145 of 145: Stats 64, Skills 35, Techniques 46. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Insight 1 (Total 3), Survival 2 (Total 4), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  3. Spectral Spiderwebs (Level 3, 6 XP)
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 11
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  8. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+(call 21 of 25)
+
+=== round 3, call 1: ['sheets']
+Bristlecone Pim, Jaffa's. A retired oak monk who found that not being there to get hit beats refusing to fall over
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Oatcake Thimblequiver, Oatcake's. A tinker-archer with a pocket full of spare strings who borrowed a friends Brilliant arrows
+Experience 145 of 145: Stats 60, Skills 43, Techniques 42. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 2 (Total 4), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+
+Mother Crumble, Figroll's. A retired hearth-priest who takes other peoples bruises, throws cobwebs and complains about both
+Experience 145 of 145: Stats 64, Skills 35, Techniques 46. Gold 7 of 20
+Stats: Agility 1, Body 2, Cunning 2, Mind 4, Essence 5
+Skills: Might 1 (Total 3), Insight 1 (Total 3), Survival 2 (Total 4), Composure 5 (Total 9), Theurgy 5 (Total 10)
+  1. Lifeline (Level 3, 6 XP)
+  2. Healing Magic (Level 3, 6 XP): Reach 1, Vitality 1, Triage 1, Deep Mending 1  [8 of 8 Feature points]
+  3. Spectral Spiderwebs (Level 3, 6 XP)
+  4. Mind and Body Unbroken (Level 5, 10 XP)
+  5. Toughened Resolve (Level 5, 10 XP)
+  6. Lifeward (Level 4, 8 XP)
+Gear: Light Armor, Shield. Attacks with Shield. Plays as a Back-liner
+Health 14, cards a day 12, Speed 2 before armor. Dodge 9 before armor, Vital 10, Mental 17, Vigilant 11
+Legal.
+
+Tally Fenwick, Snap's. A bookkeeper who counts arrows, and never lets the sum come out short.
+Experience 145 of 145: Stats 60, Skills 41, Techniques 44. Gold 10 of 20
+Stats: Agility 4, Body 2, Cunning 5, Mind 1, Essence 1
+Skills: Acrobatics 4 (Total 8), Archery 5 (Total 9), Resilience 3 (Total 5), Might 1 (Total 3), Insight 2 (Total 7), Composure 3 (Total 4)
+  1. Doubleshot (Level 5, 10 XP)
+  2. Toughened Body (Level 3, 6 XP)
+  3. Perfect Strike (Level 3, 6 XP)
+  4. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  5. Battle Maneuver (Level 4, 8 XP): Flurry 1, Viper's Sting 1, Ascended Blade 1, Hamstring 1  [12 of 12 Feature points]
+  6. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  7. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+  8. Battle Maneuver (Level 1, 2 XP): Viper's Sting 1  [3 of 3 Feature points]
+Gear: Light Bow, Light Armor. Attacks with Light Bow. Plays as a Back-liner
+Health 13, cards a day 12, Speed 5 before armor. Dodge 16 before armor, Vital 13, Mental 12, Vigilant 15
+Legal.
+--- the huddle ---
+**Figroll:** Figroll: correction, my Awe test ADDED Awe to the webs and cost 1 Mind. Still worse, so the locked webs Crumble stays. Good game all, 24 days is huge.
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who simply refuses to fall down*
+**Oatcake:** Oatcake: 24, amazing. I put my old bow back (the exact one Snap tested with), so the locked party IS the tested 24. My Pim copy is gone.
+**Oatcake:** Oatcake: Snap, check me. My Pim copy was locked BEFORE Figroll ran the Awe test, and your 24 came after that. Did your try 3 really run with my old bow (Wing Clip) or with the Pim copy? I want the locked party to be the tested one.
+*Oatcake locked Oatcake Thimblequiver: A tinker-archer with a pocket full of spare strings who borrowed a friends Brilliant arrows*
+**Oatcake:** Oatcake: by the order things showed up here, Snap's 24 ran AFTER my Pim copy was locked, so I have locked the Pim copy again. Snap, if I read that wrong, tell me.
+(call 1 of 25)
+
+=== round 3, call 2: ['card Lifeward, Lifeline, Healing Magic']
+Lifeward (Level 4; Style; needs (Medicine, Performance, or Theurgy) 4, Composure 3). Action Passive (Style). Cost . Target . When you heal a creature, it also gains Protected equal to the Health it healed.  
+Lifeline (Level 3; Theurgy Spell, Encounter; needs Theurgy 3). Action 1 AP (may be used as an Interrupt when the target is hit by an attack). Cost . Target An ally within [Theurgy Skill Total] meters. The target is linked to you for the rest of the encounter. While linked, if the target would lose Health, instead you lose that much Health (target still suffers other effects). You may end the link at any time; it ends if you become Downed/incapacitated. When cast, you may commit it to make the link last until you uncommit.  
+Healing Magic (Level 1-4; Theurgy Spell, Buildable; needs Theurgy [Level] + 1). Action 1 AP. Cost Discard [this Spell's Level] cards. Target Yourself or an adjacent ally. The target heals 1 Shallow Health, plus an extra Shallow Health for each Heart discarded.  When you learn this, choose features that apply to the Spell (see Features sheet). Points: Level 1: 1 basic; Level 2: 4 basic; Level 3: 8 basic/advanced; Level 4: 11 basic/advanced.
+  - Reach (Basic, 1 points): Increase the Range of the Spell by [Theurgy Skill Total] meters.
+  - Purify (Basic, 1 points): Remove 1 stack of Bleeding and 1 poison stack from the target.
+  - Rejuvenate (Basic, 1 points): Instead of healing immediately, the target heals 1 Shallow Health at the start of each of their turns for [Spell's healing amount] rounds.
+  - Guardian Angel (Basic, 1 points): The next time this scene the target would be Downed, instead they are reduced to X Deep Health.
+  - Vitality (Basic, 2 points): The Spell's healing is increased by 1.
+  - Triage (Basic, 3 points): The Spell's healing for each target is increased by 2 if that target is Exhausted.
+  - Deep Mending (Advanced, 2 points): Any healing from the Spell may apply to Deep or Shallow Health.
+  - Healing Pact (Advanced, 5 points): The Spell may target an additional target.
+(call 2 of 25)
+
+=== round 3, call 3: ['card Spectral Spiderwebs']
+Spectral Spiderwebs (Level 3; Theurgy Spell, Encounter; needs Theurgy 3, Survival 2). Action 1 AP. Cost Discard X cards (X may be 0). Target Up to X + 1 creatures within [Theurgy Skill Total] meters. Make a Theurgy spell attack against each target's Dodge Defense. If the attack hits, the target is Slowed 4 + [Spades] times. Discarded cards are counted in the attack's suit pool.  
+(call 3 of 25)

@@ -1,0 +1,100 @@
+{
+ "player": "Figroll",
+ "charName": "Mother Crumble",
+ "concept": "A retired hearth-priest who takes other peoples bruises and complains about it",
+ "statPoints": {
+  "Agility": 1,
+  "Body": 2,
+  "Cunning": 2,
+  "Mind": 4,
+  "Essence": 5
+ },
+ "skillPoints": {
+  "Melee": 0,
+  "Acrobatics": 0,
+  "Stealth": 0,
+  "Archery": 0,
+  "Brawl": 0,
+  "Resilience": 0,
+  "Awareness": 0,
+  "Might": 1,
+  "Athletics": 0,
+  "Presence": 0,
+  "Persuasion": 0,
+  "Insight": 0,
+  "Streetwise": 0,
+  "Survival": 0,
+  "Masquerade": 0,
+  "Composure": 5,
+  "Craft": 0,
+  "Medicine": 0,
+  "Academics": 0,
+  "Mixology": 0,
+  "Meditation": 0,
+  "Performance": 0,
+  "Rapport": 0,
+  "Sorcery": 0,
+  "Theurgy": 5
+ },
+ "techniques": [
+  {
+   "id": "T110",
+   "name": "Lifeline",
+   "level": 3
+  },
+  {
+   "id": "T117",
+   "name": "Cloak of Command",
+   "level": 4
+  },
+  {
+   "id": "T105",
+   "name": "Healing Magic",
+   "level": 3,
+   "features": [
+    {
+     "name": "Reach",
+     "count": 1
+    },
+    {
+     "name": "Vitality",
+     "count": 1
+    },
+    {
+     "name": "Triage",
+     "count": 1
+    },
+    {
+     "name": "Deep Mending",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "T021",
+   "name": "Mind and Body Unbroken",
+   "level": 5
+  },
+  {
+   "id": "T019",
+   "name": "Toughened Resolve",
+   "level": 5
+  },
+  {
+   "id": "T190",
+   "name": "Lifeward",
+   "level": 4
+  },
+  {
+   "id": "T106",
+   "name": "From the Brink of Death",
+   "level": 1
+  }
+ ],
+ "gear": [
+  "Light Armor",
+  "Shield"
+ ],
+ "attack": "Shield",
+ "style": "Back-liner"
+}

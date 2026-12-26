@@ -15,6 +15,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 26, 2026** | [Do Goblins Actually Force-Feed Giants in Caves?](adventures/2026-12-26-goblins-giants/STORY.md), a badly run workplace, two rows of chutes and a giant with wax in his ears, also converted | The first fight was easy. The second was a puzzle with a bell in it, and the favorite of three of them. They got everybody paid |
 | **December 26, 2026** | [Fairy Train](adventures/2026-12-26-fairy-train/STORY.md), sixty nervous passengers, a fight that had to be quiet and one on a bridge, also converted | The longest fights in an adventure so far, and every flip the party made in them came good. Panic hardly came up, which was the thing being tested |
 | **December 26, 2026** | [Two new parties](characters/2026-12-26/README.md), a travelling show and a night shift, with ideas borrowed from films and games | Eight legal characters, and [how they compare with the designer's](characters/2026-12-26/COMPARISON.md) |
+| **December 26, 2026** | [The strongest party they can build](power/README.md), against the best one a computer search found | 3.5 days blind, 18 after testing, 25 for the computer. Then we tried every way of standing, and the Biscuits came out well ahead |
 
 ## Read these first
 

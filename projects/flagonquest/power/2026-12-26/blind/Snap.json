@@ -1,0 +1,101 @@
+{
+ "player": "Snap",
+ "charName": "Tally Fenwick",
+ "concept": "A bookkeeper who counts arrows, and never lets the sum come out short.",
+ "statPoints": {
+  "Agility": 4,
+  "Body": 2,
+  "Cunning": 5,
+  "Mind": 1,
+  "Essence": 1
+ },
+ "skillPoints": {
+  "Melee": 0,
+  "Acrobatics": 4,
+  "Stealth": 0,
+  "Archery": 5,
+  "Brawl": 0,
+  "Resilience": 3,
+  "Awareness": 0,
+  "Might": 2,
+  "Athletics": 0,
+  "Presence": 0,
+  "Persuasion": 0,
+  "Insight": 3,
+  "Streetwise": 0,
+  "Survival": 0,
+  "Masquerade": 0,
+  "Composure": 2,
+  "Craft": 0,
+  "Medicine": 0,
+  "Academics": 0,
+  "Mixology": 0,
+  "Meditation": 0,
+  "Performance": 0,
+  "Rapport": 0,
+  "Sorcery": 0,
+  "Theurgy": 0
+ },
+ "techniques": [
+  {
+   "id": "T177",
+   "name": "Doubleshot",
+   "level": 5
+  },
+  {
+   "id": "T072",
+   "name": "Battle Maneuver",
+   "level": 4,
+   "features": [
+    {
+     "name": "Flurry",
+     "count": 1
+    },
+    {
+     "name": "Calculated",
+     "count": 1
+    },
+    {
+     "name": "Viper's Sting",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "T072",
+   "name": "Battle Maneuver",
+   "level": 3,
+   "features": [
+    {
+     "name": "Flurry",
+     "count": 1
+    },
+    {
+     "name": "Viper's Sting",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "T014",
+   "name": "Toughened Body",
+   "level": 3
+  },
+  {
+   "id": "T014",
+   "name": "Toughened Body",
+   "level": 3
+  },
+  {
+   "id": "T078",
+   "name": "Perfect Strike",
+   "level": 3
+  }
+ ],
+ "gear": [
+  "Light Bow",
+  "Light Armor"
+ ],
+ "attack": "Light Bow",
+ "style": "Back-liner"
+}
