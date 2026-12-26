@@ -53,7 +53,7 @@
    "health": 25,
    "speed": 3,
    "defend": "dodge",
-   "sheet": "The director, in a top hat. Stays by the winch. Goes for whoever's got the mirror, and if nobody has, whoever looks softest. Can't Parry. Worth two of anybody else.\nAttack (2 AP): a look, a Mental Spell, +8 vs Mental, range 4. If it hits, it deals 4 Shadow damage, and the target is Vulnerable twice and Frightened of her twice.\nShe can move, but she hates leaving the winch. Three successes talk her down (page 9)."
+   "sheet": "The director, in a top hat. Stays by the winch. Goes for whoever's got the mirror, and if nobody has, whoever looks softest. Can't Parry. Worth two of anybody else.\nAttack (2 AP): a look, a Mental Spell, +8 vs Mental, range 4. If it hits, it deals 4 Shadow damage, and the target is Vulnerable twice and Frightened of her twice.\nShe can move, but she hates leaving the winch. Three successes talk her down, and the third has to wait till he's looked in the mirror (page 9)."
   },
   "Inferna": {
    "mark": "I",

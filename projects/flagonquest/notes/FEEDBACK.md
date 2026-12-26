@@ -89,7 +89,7 @@ Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checke
 - **A move into somebody or something solid still cost 1 AP.** Bramble lost 2 AP that way. Jaffa thought her Support had cost it. Wren probably lost one last time, too.
 - Also, W was both Wren and the squares by the winch. Those are = now.
 
-**Not decided:** make Odile's last success wait till somebody's shown the devil the mirror, so the best part of the page happens in the fight. That's the host's idea. The GM's were 4 successes, or waking Roz or Tobias first, and names against 13.
+**Changed since, and not played yet:** Odile's third success waits till somebody's made the devil look in the mirror, so the best part of the page happens in the fight. That was the host's idea and the user said yes. The damage and the numbers are the same. The GM's ideas, not used: 4 successes, waking Roz or Tobias first, and names against 13.
 
 ## December 25, 2026: The Lennox Family Amazing Circus
 
