@@ -149,7 +149,7 @@ def token(n, x, y, cls='', sub=''): return f'<g class="tok {"pc" if n in PCS els
 
 def picture():
     """Every attack a Taunted enemy made, drawn from where it stood to who it hit."""
-    x0 = min(min(c['frm'][0], c['to'][0], c['tpos'][0] - (c['tpos'][0] >= 4)) for c in choices); x1 = max(max(c['frm'][0], c['to'][0]) for c in choices); o = []; seen = {}
+    x0 = min(min(c['frm'][0], c['to'][0], c['tpos'][0] - 2 * (c['tpos'][0] >= 4)) for c in choices); x1 = max(max(c['frm'][0], c['to'][0]) for c in choices); o = []; seen = {}
     for c in choices:
         (a, b), (u, v) = c['frm'], c['to']; k = seen.setdefault((a, b, u, v), 0); seen[a, b, u, v] += 1; d = ((u - a) ** 2 + (v - b) ** 2) ** .5 or 1; f = (d - .62) / d; bend = .35 + .5 * k + .12 * (c['n'] % 3)
         mx, my = (a + u) / 2 + .5 + bend * (v - b) / d, (b + v) / 2 + .5 - bend * (u - a) / d
