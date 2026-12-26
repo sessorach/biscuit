@@ -1,0 +1,171 @@
+{
+  "charName": "Hob Deal",
+  "charConcept": "Coffin-maker who traps what won't stay buried",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 3,
+    "Body": 1,
+    "Cunning": 2,
+    "Mind": 2,
+    "Essence": 1
+  },
+  "skillPoints": {
+    "Acrobatics": 1,
+    "Archery": 0,
+    "Brawl": 0,
+    "Melee": 2,
+    "Stealth": 3,
+    "Athletics": 0,
+    "Awareness": 2,
+    "Might": 2,
+    "Presence": 0,
+    "Resilience": 0,
+    "Insight": 2,
+    "Masquerade": 0,
+    "Persuasion": 0,
+    "Streetwise": 0,
+    "Survival": 2,
+    "Academics": 0,
+    "Composure": 1,
+    "Craft": 3,
+    "Medicine": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 0,
+    "Sorcery": 0,
+    "Theurgy": 0
+  },
+  "charNotes": "",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B001",
+    "B004"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "0",
+  "gearTaken": [],
+  "history": [],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I274",
+      "qty": 2,
+      "level": 1
+    },
+    {
+      "id": "I238",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I275",
+      "qty": 1,
+      "level": 2
+    },
+    {
+      "id": "I007",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I117",
+      "qty": 1
+    },
+    {
+      "id": "I128",
+      "qty": 1
+    },
+    {
+      "id": "I140",
+      "qty": 2,
+      "level": 1
+    },
+    {
+      "id": "I126",
+      "qty": 1
+    },
+    {
+      "id": "I237",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I236",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I231",
+      "qty": 1,
+      "level": 1
+    }
+  ],
+  "customItems": [
+    {
+      "name": "Crafting Toolset (Journeyman)",
+      "text": "",
+      "qty": 1,
+      "slot": "",
+      "stats": {},
+      "powers": []
+    }
+  ],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:06.756Z",
+  "techniques": [
+    {
+      "id": "T229",
+      "name": "Saboteur",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T041",
+      "name": "Scrapcraft",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T236",
+      "name": "Scraptrops",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T180",
+      "name": "Earthen Fist Posture",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T144",
+      "name": "Distraction",
+      "xp": 2,
+      "level": "Lv 1"
+    }
+  ]
+}

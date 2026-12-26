@@ -1,0 +1,22 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:8130",
+      "localStorage": [
+        {
+          "name": "flagonquest-characters",
+          "value": "[{\"id\":\"my3wwzmq-6qlq25\",\"name\":\"El Ganso Dorado\"}]"
+        },
+        {
+          "name": "flagonquest-active-character",
+          "value": "my3wwzmq-6qlq25"
+        },
+        {
+          "name": "flagonquest-char-my3wwzmq-6qlq25",
+          "value": "{\"build\":[{\"uid\":\"my3xx5cv-dpv1qq\",\"id\":\"T081\"},{\"uid\":\"my3xx733-ei26vs\",\"id\":\"T081\"},{\"uid\":\"my3xxaql-9fcqa3\",\"id\":\"T145\"},{\"uid\":\"my3xxco0-3bri5c\",\"id\":\"T058\"},{\"uid\":\"my3xxfc4-inwczs\",\"id\":\"T183\"}],\"notes\":{},\"configs\":{},\"renames\":{},\"expended\":{},\"statPoints\":{\"Agility\":2,\"Body\":3,\"Cunning\":2,\"Mind\":1,\"Essence\":1},\"skillPoints\":{\"Acrobatics\":2,\"Archery\":0,\"Brawl\":3,\"Melee\":0,\"Stealth\":0,\"Athletics\":2,\"Awareness\":0,\"Might\":2,\"Presence\":3,\"Resilience\":2,\"Insight\":1,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":0,\"Survival\":0,\"Academics\":0,\"Composure\":0,\"Craft\":0,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":2,\"Rapport\":1,\"Sorcery\":0,\"Theurgy\":0},\"xpBudget\":\"75\",\"charName\":\"El Ganso Dorado\",\"charConcept\":\"Masked wrestler who throws villains into other villains and honks about it\",\"charNotes\":\"\",\"noteRows\":[],\"customTechniques\":[],\"selectedBackgrounds\":[\"B006\",\"B012\"],\"backgroundType\":\"Settler\",\"inventory\":[{\"uid\":\"my3wwzmr-oed4y9\",\"itemId\":\"I228\",\"qty\":1,\"level\":1},{\"uid\":\"my3wwzmr-ood57j\",\"itemId\":\"I229\",\"qty\":1,\"level\":1},{\"uid\":\"my3wwzmr-wkz0dc\",\"itemId\":\"I230\",\"qty\":1,\"level\":1},{\"uid\":\"my3xxq0q-72jtjw\",\"itemId\":\"I013\",\"qty\":1,\"level\":1},{\"uid\":\"my3xxq0r-64v0lx\",\"itemId\":\"I195\",\"qty\":2,\"level\":1},{\"uid\":\"my3xxzf4-av2sxi\",\"itemId\":\"I002\",\"qty\":1,\"level\":1},{\"uid\":\"my3xy1gn-23w15f\",\"itemId\":\"I003\",\"qty\":1,\"level\":1},{\"uid\":\"my3xy3ii-3n573t\",\"itemId\":\"I001\",\"qty\":1,\"level\":1},{\"uid\":\"my3xy5k6-yferjp\",\"itemId\":\"I046\",\"qty\":1,\"level\":3},{\"uid\":\"my3xy81h-rw2w2u\",\"itemId\":\"I043\",\"qty\":1,\"level\":2}],\"gold\":\"6\",\"gearTaken\":[\"B006\"],\"customItems\":[],\"customMaterials\":[],\"customAttacks\":[],\"sheetSectionOrder\":[\"backgrounds\",\"techniques\"],\"enabledSupplements\":[\"Base Game\"],\"currentHealth\":{\"shallow\":null,\"deep\":null},\"currentFullness\":null,\"activeStyle\":null,\"history\":[{\"id\":\"my3xx4rz-eh5hhq\",\"at\":\"2026-12-26T04:49:41.231Z\",\"spent\":57,\"budget\":\"75\",\"changes\":[{\"text\":\"Agility 0 → 2\",\"xp\":6},{\"text\":\"Body 0 → 3\",\"xp\":12},{\"text\":\"Cunning 0 → 2\",\"xp\":6},{\"text\":\"Mind 0 → 1\",\"xp\":2},{\"text\":\"Essence 0 → 1\",\"xp\":2},{\"text\":\"Acrobatics 0 → 2\",\"xp\":3},{\"text\":\"Brawl 0 → 3\",\"xp\":6},{\"text\":\"Athletics 0 → 2\",\"xp\":3},{\"text\":\"Might 0 → 2\",\"xp\":3},{\"text\":\"Presence 0 → 3\",\"xp\":6},{\"text\":\"Resilience 0 → 2\",\"xp\":3},{\"text\":\"Insight 0 → 1\",\"xp\":1},{\"text\":\"Performance 0 → 2\",\"xp\":3},{\"text\":\"Rapport 0 → 1\",\"xp\":1}]}],\"historyBase\":{\"stats\":{\"Agility\":2,\"Body\":3,\"Cunning\":2,\"Mind\":1,\"Essence\":1},\"skills\":{\"Acrobatics\":2,\"Archery\":0,\"Brawl\":3,\"Melee\":0,\"Stealth\":0,\"Athletics\":2,\"Awareness\":0,\"Might\":2,\"Presence\":3,\"Resilience\":2,\"Insight\":1,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":0,\"Survival\":0,\"Academics\":0,\"Composure\":0,\"Craft\":0,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":2,\"Rapport\":1,\"Sorcery\":0,\"Theurgy\":0},\"budget\":\"75\",\"gold\":\"20\",\"techs\":{},\"bgs\":[],\"items\":{\"my3wwzmr-oed4y9\":{\"itemId\":\"I228\",\"qty\":1,\"level\":1},\"my3wwzmr-ood57j\":{\"itemId\":\"I229\",\"qty\":1,\"level\":1},\"my3wwzmr-wkz0dc\":{\"itemId\":\"I230\",\"qty\":1,\"level\":1}}}}"
+        }
+      ]
+    }
+  ]
+}

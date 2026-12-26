@@ -1,0 +1,22 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:8130",
+      "localStorage": [
+        {
+          "name": "flagonquest-active-character",
+          "value": "my3xzur3-osuesz"
+        },
+        {
+          "name": "flagonquest-char-my3xzur3-osuesz",
+          "value": "{\"build\":[{\"uid\":\"my3y34az-byr3rx\",\"id\":\"T072\"},{\"uid\":\"my3y36q4-whonx8\",\"id\":\"T178\"},{\"uid\":\"my3y38d2-7sap0d\",\"id\":\"T013\"},{\"uid\":\"my3y3a28-i2o56l\",\"id\":\"T001\"}],\"notes\":{},\"configs\":{\"my3y34az-byr3rx\":{\"level\":2,\"picks\":{\"F004\":1,\"F007\":1,\"F015\":1,\"F001\":1}}},\"renames\":{\"my3y34az-byr3rx\":\"Without Prejudice\"},\"expended\":{},\"statPoints\":{\"Agility\":2,\"Body\":3,\"Cunning\":1,\"Mind\":2,\"Essence\":1},\"skillPoints\":{\"Acrobatics\":0,\"Archery\":0,\"Brawl\":0,\"Melee\":3,\"Stealth\":0,\"Athletics\":1,\"Awareness\":2,\"Might\":2,\"Presence\":2,\"Resilience\":2,\"Insight\":2,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":0,\"Survival\":0,\"Academics\":3,\"Composure\":1,\"Craft\":0,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":0,\"Rapport\":0,\"Sorcery\":0,\"Theurgy\":0},\"xpBudget\":\"75\",\"charName\":\"Verity Quill\",\"charConcept\":\"Travelling notary-bodyguard who sees the dead's last wishes carried out\",\"charNotes\":\"Verity's oath (Solemn Pact): MELEE ATTACK flips. Kept: the dead's last wishes get carried out, exactly as written.\",\"noteRows\":[],\"customTechniques\":[],\"selectedBackgrounds\":[\"B013\",\"B014\"],\"backgroundType\":\"Settler\",\"inventory\":[{\"uid\":\"my3xzur4-elr2pe\",\"itemId\":\"I228\",\"qty\":1,\"level\":1},{\"uid\":\"my3xzur4-v1506p\",\"itemId\":\"I229\",\"qty\":1,\"level\":1},{\"uid\":\"my3xzur4-hclcws\",\"itemId\":\"I230\",\"qty\":1,\"level\":1},{\"uid\":\"my3y3nlh-jobzjj\",\"itemId\":\"I126\",\"qty\":1,\"equipped\":true},{\"uid\":\"my3y3pgo-kv08wl\",\"itemId\":\"I117\",\"qty\":1,\"equipped\":true},{\"uid\":\"my3y3rch-aort1l\",\"itemId\":\"I127\",\"qty\":1,\"equipped\":true},{\"uid\":\"my3y3tcl-6s4g8y\",\"itemId\":\"I043\",\"qty\":1,\"level\":2},{\"uid\":\"my3y3vof-yg0ktz\",\"itemId\":\"I007\",\"qty\":1,\"level\":1},{\"uid\":\"my3y3xmm-suncv9\",\"itemId\":\"I241\",\"qty\":1,\"level\":1}],\"gold\":\"0\",\"gearTaken\":[],\"customItems\":[],\"customMaterials\":[],\"customAttacks\":[],\"sheetSectionOrder\":[\"backgrounds\",\"techniques\"],\"enabledSupplements\":[\"Base Game\"],\"currentHealth\":{\"shallow\":null,\"deep\":null},\"currentFullness\":null,\"activeStyle\":null,\"history\":[],\"historyBase\":{\"stats\":{\"Agility\":0,\"Body\":0,\"Cunning\":0,\"Mind\":0,\"Essence\":0},\"skills\":{\"Acrobatics\":0,\"Archery\":0,\"Brawl\":0,\"Melee\":0,\"Stealth\":0,\"Athletics\":0,\"Awareness\":0,\"Might\":0,\"Presence\":0,\"Resilience\":0,\"Insight\":0,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":0,\"Survival\":0,\"Academics\":0,\"Composure\":0,\"Craft\":0,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":0,\"Rapport\":0,\"Sorcery\":0,\"Theurgy\":0},\"budget\":\"75\",\"gold\":\"20\",\"techs\":{},\"bgs\":[],\"items\":{\"my3xzur4-elr2pe\":{\"itemId\":\"I228\",\"qty\":1,\"level\":1},\"my3xzur4-v1506p\":{\"itemId\":\"I229\",\"qty\":1,\"level\":1},\"my3xzur4-hclcws\":{\"itemId\":\"I230\",\"qty\":1,\"level\":1}}}}"
+        },
+        {
+          "name": "flagonquest-characters",
+          "value": "[{\"id\":\"my3xzur3-osuesz\",\"name\":\"Verity Quill\"}]"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "charName": "Inspector Ambrose Tuck",
+  "charConcept": "Night-shift coroner's detective with always just one more question, for the living and the dead.",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 2,
+    "Body": 1,
+    "Cunning": 3,
+    "Mind": 2,
+    "Essence": 1
+  },
+  "skillPoints": {
+    "Acrobatics": 1,
+    "Archery": 0,
+    "Brawl": 0,
+    "Melee": 2,
+    "Stealth": 0,
+    "Athletics": 0,
+    "Awareness": 1,
+    "Might": 0,
+    "Presence": 0,
+    "Resilience": 0,
+    "Insight": 3,
+    "Masquerade": 0,
+    "Persuasion": 3,
+    "Streetwise": 1,
+    "Survival": 0,
+    "Academics": 1,
+    "Composure": 1,
+    "Craft": 0,
+    "Medicine": 3,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 1,
+    "Sorcery": 0,
+    "Theurgy": 0
+  },
+  "charNotes": "",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B012",
+    "B013"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "0",
+  "gearTaken": [],
+  "history": [
+    {
+      "id": "my3y55fc-tytnk5",
+      "at": "2026-12-26T04:55:55.320Z",
+      "spent": 75,
+      "budget": "75",
+      "changes": [
+        {
+          "text": "Agility 0 → 2",
+          "xp": 6
+        },
+        {
+          "text": "Body 0 → 1",
+          "xp": 2
+        },
+        {
+          "text": "Cunning 0 → 3",
+          "xp": 12
+        },
+        {
+          "text": "Mind 0 → 2",
+          "xp": 6
+        },
+        {
+          "text": "Essence 0 → 1",
+          "xp": 2
+        },
+        {
+          "text": "Acrobatics 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Melee 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Awareness 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Insight 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Persuasion 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Streetwise 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Academics 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Composure 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Medicine 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Rapport 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Learned Practiced Physician",
+          "xp": 6
+        },
+        {
+          "text": "Learned A Perfectly Good Explanation",
+          "xp": 6
+        },
+        {
+          "text": "Learned Stall",
+          "xp": 2
+        },
+        {
+          "text": "Learned Feint",
+          "xp": 2
+        },
+        {
+          "text": "Learned Straight Face",
+          "xp": 2
+        },
+        {
+          "text": "Learned Battle Maneuver (Level 1)",
+          "xp": 2
+        },
+        {
+          "text": "Took Background: Storied",
+          "xp": null
+        },
+        {
+          "text": "Took Background: Rank and Title",
+          "xp": null
+        },
+        {
+          "text": "Added Light One-Handed Melee Weapon",
+          "xp": null
+        },
+        {
+          "text": "Added Medicinal Supply ×2",
+          "xp": null
+        },
+        {
+          "text": "Added Manacles",
+          "xp": null
+        },
+        {
+          "text": "Added Lantern",
+          "xp": null
+        },
+        {
+          "text": "Added Small Mirror",
+          "xp": null
+        },
+        {
+          "text": "Added Basic Clothing",
+          "xp": null
+        },
+        {
+          "text": "Added Oil",
+          "xp": null
+        },
+        {
+          "text": "Added Charcoal",
+          "xp": null
+        },
+        {
+          "text": "Added Basic Travel Ration ×2",
+          "xp": null
+        },
+        {
+          "text": "Gold 20 → 0 (-20)",
+          "xp": null
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I117",
+      "qty": 1
+    },
+    {
+      "id": "I005",
+      "qty": 2,
+      "level": 1
+    },
+    {
+      "id": "I244",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I237",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I235",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I002",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I194",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I191",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I006",
+      "qty": 2,
+      "level": 1
+    }
+  ],
+  "customItems": [],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:06.661Z",
+  "techniques": [
+    {
+      "id": "T239",
+      "name": "Practiced Physician",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T061",
+      "name": "A Perfectly Good Explanation",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T216",
+      "name": "Stall",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T074",
+      "name": "Feint",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T215",
+      "name": "Straight Face",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "xp": 2,
+      "level": 1,
+      "features": [
+        {
+          "name": "Hamstring",
+          "count": 2
+        },
+        {
+          "name": "Wing Clip",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

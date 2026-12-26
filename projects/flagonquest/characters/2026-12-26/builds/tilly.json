@@ -1,0 +1,143 @@
+{
+  "charName": "Tilly Stubbs",
+  "charConcept": "Ticket-seller who has read every face in the queue, talks the troupe out of trouble and never misses the hat with a coin",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 2,
+    "Body": 2,
+    "Cunning": 3,
+    "Mind": 1,
+    "Essence": 1
+  },
+  "skillPoints": {
+    "Acrobatics": 3,
+    "Archery": 0,
+    "Brawl": 0,
+    "Melee": 0,
+    "Stealth": 2,
+    "Athletics": 0,
+    "Awareness": 1,
+    "Might": 1,
+    "Presence": 0,
+    "Resilience": 0,
+    "Insight": 3,
+    "Masquerade": 0,
+    "Persuasion": 3,
+    "Streetwise": 2,
+    "Survival": 0,
+    "Academics": 0,
+    "Composure": 0,
+    "Craft": 0,
+    "Medicine": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 2,
+    "Sorcery": 0,
+    "Theurgy": 0
+  },
+  "charNotes": "",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B012",
+    "B017"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "0",
+  "gearTaken": [],
+  "history": [],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I121",
+      "qty": 2
+    },
+    {
+      "id": "I121",
+      "qty": 1
+    },
+    {
+      "id": "I128",
+      "qty": 1
+    },
+    {
+      "id": "I235",
+      "qty": 1,
+      "level": 1
+    }
+  ],
+  "customItems": [],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:08.078Z",
+  "techniques": [
+    {
+      "id": "T074",
+      "name": "Feint",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T216",
+      "name": "Stall",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T061",
+      "name": "A Perfectly Good Explanation",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "xp": 4,
+      "level": 2,
+      "features": [
+        {
+          "name": "Calculated",
+          "count": 1
+        },
+        {
+          "name": "Viper's Sting",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "T215",
+      "name": "Straight Face",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T221",
+      "name": "Read the Room",
+      "xp": 2,
+      "level": "Lv 1"
+    }
+  ]
+}

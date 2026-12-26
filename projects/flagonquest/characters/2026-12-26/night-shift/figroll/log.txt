@@ -1,0 +1,1806 @@
+
+===== card Stall || card Straight Face || card Practiced Physician || card Minor Oracle || card Lawman's Hand || card Feint || card Read the Room || card Profession || card Follower || card Thread Between Us || card Ever Watchful || card Challenge || card Walking Library || card A Perfectly Good Explanation || go builder
+Call 1 of 60
+> card Stall
+Stall: level min: 1 | tags: Social | action: Passive | effects: You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene. | prereqs: Persuasion 2
+
+> card Straight Face
+Straight Face: level min: 1 | tags: Social | action: Passive | effects: When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying. | prereqs: Persuasion 2
+
+> card Practiced Physician
+Practiced Physician: level min: 3 | action: Passive | effects: Treating a Poison takes you 2 AP instead of ten minutes. Your Medicine checks to treat a Poison, or to examine a body or a wound, have Good Luck, and an examination takes you only a minute. With a look at a creature, you know which Poison it's suffering, if any, and that Poison's Level. When you examine a body or a wound, even if the check fails, you learn what caused the death or injury (a blade, a fall, a Poison, a Spell) and roughly how long ago. | prereqs: Medicine 3
+
+> card Minor Oracle
+Minor Oracle: level min: 1 | tags: General Spell | action: 1 minute | target: A willing creature adjacent to you | effects: Choose a divining tool and something in the target's near future to read, then make a Meditation, Sorcery, or Theurgy flip in secret. The difficulty depends on how much is riding on it: 7 for everyday fortunes, 11 for current events, 15 for events that shape kingdoms, and 19 for the end of the world. On a success you learn something true about it, and each Extra Success adds more detail. On a failure the fortune is vague and generic. The first time each day you tell a creature's fortune, it may Sift 2 cards. | prereqs: Insight 1, (Survival or Academics) 1, (Meditation, Sorcery, or Theurgy) 1
+
+> card Lawman's Hand
+Lawman's Hand: level min: 3 | tags: Style | action: Passive (Style) | effects: When one of your damaging attacks hits, you may Slow the target once. Creatures you Down can be left incapacitated instead of killed. | prereqs: Medicine 3
+
+> card Feint
+Feint: level min: 1 | tags: Martial, Encounter | action: 1 AP | effects: Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times. | prereqs: Insight 2
+
+> card Read the Room
+Read the Room: level min: 1 | tags: Social | action: Passive | effects: When you enter a gathering place such as a tavern, a court, or a guildhall, you may make a Streetwise check against a difficulty of 11. On a success you learn who holds the most sway there, plus one person who answers to them for each Extra Success. | prereqs: Streetwise 2
+
+> card Profession
+Profession: level min: 1 | tags: Duplicate | action: Passive | builder notes: Each time you learn this Technique, choose one of the following. Picking a profession below narrows this card down to just that profession's benefit and prereq; the full list stays visible until a pick is made, for comparing options. | prereqs: (Based on option chosen) | free text: Profession
+
+> card Follower
+Follower: level min: 1 | action: Passive | effects: You gain a follower (GM-controlled but loyal). They: are trustworthy and communicate with you; have Skill Total 0 for all actions but can carry a small pack; cannot participate in combat and will flee from danger. If you part ways, you may gain a similar or new follower. | prereqs: (Presence or Rapport) 2
+
+> card Thread Between Us
+Thread Between Us: level min: 1 | tags: Discipline | action: 10 minutes | target: A willing creature you are touching | effects: Until your next full night's rest, you and the target each feel it when the other loses Health or is Downed, at any distance. Each of you also has a vague sense of which way the other is and how far, to the nearest step of 1, 10, 100, or 1,000 meters: "that way, somewhere between 100 and 1,000 meters". You may only have one such bond at a time. | prereqs: Meditation 1, Rapport 1
+
+> card Ever Watchful
+Ever Watchful: level min: 1 | action: Passive | effects: Your Awareness checks to notice hidden creatures, Traps, or anything out of place have Good Luck, and you can make them while asleep or busy with something else, like talking, crafting or keeping watch over a fire. When you notice an ambush before it's sprung, you can call a warning, and nobody who hears you starts the fight unaware. | prereqs: Awareness 2
+
+> card Challenge
+Challenge: level min: 1 | tags: Encounter, Social | action: 1 AP | target: A hostile creature within [Presence Skill Total] meters | effects: Make a Presence attack against the target's Mental Defense. If the attack hits, you Taunt the target 5 + [Hearts] times. | special: Outside a fight, you can call out someone who can hear you, in front of others: make a Presence attack against their Mental Defense. If it hits, they have to answer you then and there: take up the challenge, back down, or lose face in front of everyone watching. | prereqs: Presence 2
+
+> card Walking Library
+Walking Library: level min: 3 | action: Passive | effects: Your Academics checks to recall general knowledge have Good Luck. Anything you've read or looked over closely during the game, like a letter, a map, a face or a crest, you remember in perfect detail and can describe or redraw later, without a check. Once per day, you can ask the GM one question about history, a place, a people, a creature or a text, and get a true answer in a sentence or two, without a check. If it's something nobody ever wrote down, the GM tells you that instead. | prereqs: Academics 3
+
+> card A Perfectly Good Explanation
+A Perfectly Good Explanation: level min: 3 | tags: Social | action: Passive | effects: When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart. | prereqs: (Persuasion or Rapport) 3
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… ""]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… ""]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total [17: box — "75"] 75 remaining
+Agility [18 greyed out] − 0 [19] +
+◆ Acrobatics [20 greyed out] − 0 [21] + 0
+♠ Archery [22 greyed out] − 0 [23] + 0
+♣ Brawl [24 greyed out] − 0 [25] + 0
+♠ Melee [26 greyed out] − 0 [27] + 0
+◆ Stealth [28 greyed out] − 0 [29] + 0
+Body [30 greyed out] − 0 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 0
+♠ Awareness [34 greyed out] − 0 [35] + 0
+♣ Might [36 greyed out] − 0 [37] + 0
+♥ Presence [38 greyed out] − 0 [39] + 0
+♣ Resilience [40 greyed out] − 0 [41] + 0
+Cunning [42 greyed out] − 0 [43] +
+♠ Insight [44 greyed out] − 0 [45] + 0
+◆ Masquerade [46 greyed out] − 0 [47] + 0
+♠ Persuasion [48 greyed out] − 0 [49] + 0
+◆ Streetwise [50 greyed out] − 0 [51] + 0
+♥ Survival [52 greyed out] − 0 [53] + 0
+Mind [54 greyed out] − 0 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 0
+◆ Composure [58 greyed out] − 0 [59] + 0
+◆ Craft [60 greyed out] − 0 [61] + 0
+♠ Medicine [62 greyed out] − 0 [63] + 0
+◆ Mixology [64 greyed out] − 0 [65] + 0
+Essence [66 greyed out] − 0 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 0
+♥ Performance [70 greyed out] − 0 [71] + 0
+♥ Rapport [72 greyed out] − 0 [73] + 0
+♣ Sorcery [74 greyed out] − 0 [75] + 0
+♥ Theurgy [76 greyed out] − 0 [77] + 0
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+0XP
+Total XP
+0XP
+No techniques added yet — head to Techniques to pick some.
+[79] + Add custom technique
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [80] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Oatcake** (04:52): Oatcake here. I'm making Mortimer-or-similar, a coffin-maker who hunts what won't stay buried: builds snares and box traps out of whatever's lying around, part Witcher prep-work, part Bloodborne workshop, part Kevin McCallister. Came to the night shift because his coffins kept coming back with scratches on the INSIDE of the lid. I bring: traps, crafting/repairs, sneaking, holding a thing still while you deal with it. I need from you: somebody who talks to people and the dead, somebody who knows dead-lore/medicine, somebody who can stand in front of a thing while I set up.
+
+**Snap** (04:52): Snap here. I'm keeping the notary-bodyguard: a travelling executor of wills who makes sure the dead's last wishes get carried out, and stands between the heirs and whatever turns up. Think the Adjudicator from John Wick crossed with a paladin's oath. I plan to be your front line (shield, Parry, protecting whoever's next to me, sealed-oath Technique Solemn Pact) and your paperwork and Law person (Academics). Need from you: someone for healing/Medicine, someone for talking, and tell me if anyone else is melee so we can stand together.
+
+===== huddle Figroll here. Inspector Ambrose Tuck: rumpled coroner's detective, Columbo plus Disco Elysium plus a bit of Phoenix Wright. Old raincoat, always one more question. Got moved to nights because he kept asking the living awkward things about the dead. I bring: talking (Persuasion, questions, stalling people while you sneak past), reading bodies (Medicine: cause and time of death, poisons), spotting lies, and non-lethal takedowns with a stick. So Snap and Oatcake, I'm your talker and medic-lite (I can patch bleeding and treat poison, but no healing magic - Jaffa, do you have any?). Need from you: a front line, someone sneaky, and someone who can deal with a ghost when talking fails. || wait || say Idea: a rumpled coroner's detective (Columbo, Disco Elysium). Also in the running: an Obra Dinn-style insurance investigator and a Dylan Dog ghost hunter; picked the coroner because the party needs someone who talks to the living AND reads the dead, and Persuasion was missing from the first party. || go techniques
+Call 2 of 60
+> huddle Figroll here. Inspector Ambrose Tuck: rumpled coroner
+(posted)
+
+> wait
+(waited)
+
+> say Idea: a rumpled coroner's detective (Columbo, Disco Elys
+(said)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… ""] [11] ▼ Filters
+236 techniques total
+Admonishment Updated Encounter Lv 1
+Theurgy Spell
+Action: 1 AP
+Target: A creature within [Theurgy Skill Total] meters
+Make a Theurgy spell attack against the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs] times.
+Prereqs: Theurgy 1✗ Not met
+Theurgy
+[12] + Add to build
+Animal Companion: Trick Lv 1
+Duplicate
+"You know, I really wish your wolf would stop slobbering into our mugs." "Well boy, you got two choices. You can either put up with a little drool in your mug, or you can pour your own damn beer. Either way, you could at least be a bit more supportive of her learning how to bartend."
+Action: Passive
+Your companion learns one trick: Civilized (manipulate objects like a small child), Determination (+1 max Shallow and Deep Health each), Trained (one Skill Total = [your Survival ST] - 2), Quick (+2 Speed, once only), Martial Training (learn a Level 1 Battle Maneuver), or Beast Feast [Encounter] (eat heart of downed enemy, heal 2 Health). Apply to whichever animal is your companion.
+Prereqs: Animal Companion✗ Not met
+[13] + Add to build
+Artisanal Training Lv 1
+Duplicate
+Through a formal apprenticeship or independent study, you have refined your craft enough to produce finished goods.
+Action: Passive
+Each time you learn this, choose a creation School: Smithing, Carving, Tailoring, Jewelrymaking, Alchemy, or Cooking. You are trained in crafting using the chosen School.
+The Prereq badge below reflects whichever School is picked; a different School may need a different Skill to meet it.
+School
+Add this to your build, then choose a school for each copy you learn.
+Prereqs: Craft 2 (if Smithing/Carving/Tailoring/Jewelrymaking) or Mixology 2 (if Alchemy/Cooking) or Survival 2 (if Cooking)
+Craft Mixology Survival
+[14] + Add to build
+Aura of Death Updated Lv 1
+Style
+Something cold hangs around you. Wounds near you close slowly, and wards thin out as if something were feeding on them.
+Action: Passive (Style)
+At the start of your turn, each enemy within 3 meters of you gains Necrotic.
+Prereqs: (Meditation, Sorcery, or Theurgy) 1, Presence 1✗ Not met
+Meditation Sorcery Theurgy Presence
+[15] + Add to build
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+[16] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Bladeslinging Updated Lv 1
+Martial
+By adopting an unorthodox grip on your weapon, you can balance it in a way that allows you to leverage a greatsword with only one arm or throw the entire weight of your body behind a small blade.
+Action: Passive (change grip as 0 AP)
+You may change how you wield a close-range weapon (0 AP, like drawing/sheathing). Wielding a one-handed weapon with two hands makes it two-handed (+1 damage). Wielding a two-handed weapon one-handed makes it one-handed (-1 damage).
+Prereqs: Might 1, Academics 1✗ Not met
+Might Academics
+[17] + Add to build
+Brace Encounter Lv 1
+You draw a deep breath, steeling yourself for the struggle ahead.
+Action: 1 AP
+You gain 3 stacks of Protected.
+Prereqs: Resilience 2✗ Not met
+Resilience
+[18] + Add to build
+Campfire Forge Updated Lv 1
+... (3% down the page. "more" scrolls on)
+
+--- The huddle ---
+**Jaffa** (04:52): Jaffa here. Making MAB TURNSOD, village gravedigger with a big shovel. Her old boss Mr Pettifer the undertaker died, didn't notice much, and still follows her round giving orders (only she hears him... mostly). Think Dampe from Zelda plus Ghost Trick. She'll be the sturdy front-liner who digs, hauls and isn't scared of anything dead; Mr P is the ghost scout/nag. Need from you: someone who talks to the living, someone who reads clues, some healing would be lovely.
+
+**Figroll** (04:52): Figroll here. Inspector Ambrose Tuck: rumpled coroner's detective, Columbo plus Disco Elysium plus a bit of Phoenix Wright. Old raincoat, always one more question. Got moved to nights because he kept asking the living awkward things about the dead. I bring: talking (Persuasion, questions, stalling people while you sneak past), reading bodies (Medicine: cause and time of death, poisons), spotting lies, and non-lethal takedowns with a stick. So Snap and Oatcake, I'm your talker and medic-lite (I can patch bleeding and treat poison, but no healing magic - Jaffa, do you have any?). Need from you: a front line, someone sneaky, and someone who can deal with a ghost when talking fails.
+
+**Oatcake** (04:53): Oatcake: name is Hob Deal. I set snares and bear traps in fights, shove things into them, and sneak second-best to nobody. Light melee only, Parry 14, not a tank. Snap you take front, Jaffa beside you, I work the flank. Figroll: I can Support your checks, not talk. I have no healing and no dead-lore, so that's yours.
+
+===== card Downed || card Lawman || card Rank and Title || card Storied || card Professional || card Well-Read || card Harried || card Slowed || go glossary || find Downed || go builder
+Call 3 of 60
+> card Downed
+Downed: description: When you run out of Deep Health you have become Downed. While Downed, you cannot take any actions or do anything, and cannot lose any further Health.
+
+> card Lawman
+Lawman's Hand: level min: 3 | tags: Style | action: Passive (Style) | effects: When one of your damaging attacks hits, you may Slow the target once. Creatures you Down can be left incapacitated instead of killed. | prereqs: Medicine 3
+
+> card Rank and Title
+Rank and Title: category: Settler | effects: As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+
+> card Storied
+Storied: category: Settler | effects: Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+
+> card Professional
+Professional: category: Settler | effects: You learn the Profession Technique. You must meet its prerequisites.
+
+> card Well-Read
+Well-Read: category: Settler | effects: When you play a card for any Academics flip, you may treat its suit as being a Spade instead of its normal suit.
+
+> card Harried
+Harried: description: Attacks against your Dodge and Parry Defenses have Good Luck once for each stack of this you have. At the end of your turn, remove all stacks of Harried you have, including any you gained that turn.
+
+> card Slowed
+Slowed: description: For each stack of this, you suffer a -1 penalty to Speed, which can reduce it to 0. Difficult Terrain can’t stop you moving entirely, but Slowed can.
+
+> find Downed
+Anyone can try to treat a Poison. Spend ten minutes and use up a Medicinal Supply to make a Medicine check against 8 + twice the Poison’s Level. On a success, remove 1 of its poison stacks from the creature, plus 1 more for each Extra Success.
+[Potion]: A Potion can be consumed to provide the imbiber with an effect. It takes 1 AP to use a Potion, and it must be in your hand to use. Instead of drinking it yourself, you may feed it to a willing or Downed creature adjacent to you, and it gets the Potion’s effect.
+[Mutagen]: A Mutagen is a Potion that only a creature who knows Mutagenesis can make, and only the creature who made it can drink. Its effects last for 1 hour. You can only be under on
+(match 1 of 2)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… ""]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… ""]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total [17: box — "75"] 75 remaining
+Agility [18 greyed out] − 0 [19] +
+◆ Acrobatics [20 greyed out] − 0 [21] + 0
+♠ Archery [22 greyed out] − 0 [23] + 0
+♣ Brawl [24 greyed out] − 0 [25] + 0
+♠ Melee [26 greyed out] − 0 [27] + 0
+◆ Stealth [28 greyed out] − 0 [29] + 0
+Body [30 greyed out] − 0 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 0
+♠ Awareness [34 greyed out] − 0 [35] + 0
+♣ Might [36 greyed out] − 0 [37] + 0
+♥ Presence [38 greyed out] − 0 [39] + 0
+♣ Resilience [40 greyed out] − 0 [41] + 0
+Cunning [42 greyed out] − 0 [43] +
+♠ Insight [44 greyed out] − 0 [45] + 0
+◆ Masquerade [46 greyed out] − 0 [47] + 0
+♠ Persuasion [48 greyed out] − 0 [49] + 0
+◆ Streetwise [50 greyed out] − 0 [51] + 0
+♥ Survival [52 greyed out] − 0 [53] + 0
+Mind [54 greyed out] − 0 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 0
+◆ Composure [58 greyed out] − 0 [59] + 0
+◆ Craft [60 greyed out] − 0 [61] + 0
+♠ Medicine [62 greyed out] − 0 [63] + 0
+◆ Mixology [64 greyed out] − 0 [65] + 0
+Essence [66 greyed out] − 0 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 0
+♥ Performance [70 greyed out] − 0 [71] + 0
+♥ Rapport [72 greyed out] − 0 [73] + 0
+♣ Sorcery [74 greyed out] − 0 [75] + 0
+♥ Theurgy [76 greyed out] − 0 [77] + 0
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+0XP
+Total XP
+0XP
+No techniques added yet — head to Techniques to pick some.
+[79] + Add custom technique
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [80] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Snap** (04:53): Snap: noted. Figroll keeps Medicine and talking, so I drop Medicine. I am Verity Quill (working name), notary: shield, sword, Lend Bulwark (attacks on an ally next to me can hit my Parry instead) and a Taunt attack. Jaffa, stand beside me and dig; Hob, shove things into traps while they are busy with me. I cover Academics (wills, law, old records). WARNING all: none of us has healing magic unless Jaffa does, and I cannot fit it in.
+
+===== go glossary || find incapacitat || find non-lethal || go rulebook || find incapacitat
+Call 4 of 60
+> find incapacitat
+If you are already Taunted by another creature, remove those stacks of Taunted. If you are already Frightened of the creature who Taunted you, remove those stacks of Frightened.
+If the creature who Taunted you is incapacitated or otherwise removed from combat, remove all stacks of Taunted from yourself.
+Vulnerable [Fleeting]: While you have any stacks of this, attacks against your Vital, Mental, and Vigilant Defenses have Good Luck.
+(Fire/Frost/Brilliant/Shadow) Ward [Fleeting]: While you have any stacks of this, you have +2 Resist against the specified type of damage. If you would lose Health to that type of damage from something other than a cost, remove a stack for each point you would lo
+(match 1 of 1)
+
+> find non-lethal
+"non-lethal" isn't on this page.
+
+> find incapacitat
+While most special methods of fighting are the result of Techniques, there are a few maneuvers that are simple enough anyone can employ them.
+Non-Lethal Attacks: If you want to attack a creature but avoid the risk of killing it, you can opt to make your attack non-lethal. You have Bad Luck on such an attack, but if the attack Downs that creature then they are merely incapacitated if they would be killed.
+Shove: Make a Might attack against your target’s Dodge or Parry Defense. If the attack hits, you may Push them up to 2 meters away from you.
+Grapple: Make an Unarmed weapon attack against your target’s Dodge or Parry Defense. If the attack hits, then you successfully grapple the creature and
+(match 1 of 1)
+
+While most special methods of fighting are the result of Techniques, there are a few maneuvers that are simple enough anyone can employ them.
+Non-Lethal Attacks: If you want to attack a creature but avoid the risk of killing it, you can opt to make your attack non-lethal. You have Bad Luck on such an attack, but if the attack Downs that creature then they are merely incapacitated if they would be killed.
+Shove: Make a Might attack against your target’s Dodge or Parry Defense. If the attack hits, you may Push them up to 2 meters away from you.
+Grapple: Make an Unarmed weapon attack against your target’s Dodge or Parry Defense. If the attack hits, then you successfully grapple the creature and both you and that creature are grappling with each other.
+While grappling, the following apply to both you and your target:
+You may not move normally; your Speed is reduced to 0, and it cannot be raised above 0 by any means.
+If an effect would Push you, instead you and the creature are both Pushed half the distance.
+If an effect Teleports you away, the grapple ends automatically.
+Creatures have Good Luck on any attacks against your Dodge or Parry Defense.
+You may not take any actions that require two hands, including weapon attacks or Parrying with two-handed weapons.
+You may spend 2 AP and attempt to end the grapple. The other creature may allow the grapple to end, or contest it. If they contest it, they make an Unarmed weapon attack against your Parry or Dodge Defense, and if it hits the grapple doesn’t end.
+Traveling and Exploration
+In settled, familiar territory, travel can usually be skipped over. The party gets where they’re going, and only stops for something worth stopping for. In uncharted territory, the party breaks the journey into legs and scouts as they go, using the rules below.
+Legs of a Journey
+The GM breaks travel into legs. A leg covers anywhere from a couple of hours in hostile territory to a full day somewhere calmer, depending on the terrain and the danger. At the start of each leg, every character picks one of the actions below and makes a single check for it. That check stands for the whole leg, for better or worse, and you can’t retry it until the next one.
+When a check fails, the GM decides what that looks like. Usually nothing happens. You come away without whatever the action was for. Sometimes the party fails to avoid a complication that was already brewing, like a random encounter, lost time, spent supplies, or something particular to the region.
+Example: The party pushes into unmapped forest, and the GM sets a leg covering the next half-day. Hanforth Scouts. His Survival check beats the difficulty of 11. The GM warns him about a washed-out ravine on the stretch they’re crossing and hints at what’s waiting on the next leg. Beornhard chooses to Search for food and comes up short. The GM decides nothing comes of it this time, and he has no meal to show for the effort.
+While exploring, each character can take one of these actions:
+Scout
+Make a Survival check outdoors, or a Streetwise check in a settlement, against a difficulty of 11. For each success, the GM warns the party about something worth noticing on the stretch they’re traveling and gives a clue about what’s coming next.
+Search
+Choose what you’re looking for: food or water, raw materials, tracks, or a specific object or landmark. Make a check the same way as Scouting, against a difficulty the GM sets for the circumstances. If you succeed, food or materials yield a single unit, and water is usually a source you can drink from and refill containers at. Anything else depends on the situation, up to a Level equal to your successes.
+Stealth
+If the party wants to avoid drawing attention while exploring, use the group Stealth check under Stealth and Being Aware. Anyone who isn’t trying to stay quiet automatically fails their part of it.
+... (78% down the page. "more" scrolls on)
+
+===== type 10 Inspector Ambrose Tuck || type 11 Rumpled night-shift coroner's detective who always has just one more question, for the living and the dead. || press 19 x2 || press 31 || press 43 x3 || press 55 x2 || press 67 || press 49 x3 || press 45 x3 || press 63 x3 || press 27 x2 || press 57 || press 51 || press 35 || press 59 || press 73 || press 21 || say Stats: Cunning 3, Mind 2, Agility 2, Body 1, Essence 1. Cunning does Persuasion, Insight, cards and the damage of a light stick all at once; Body is the loser, so he is a bit frail. || say Skills: Persuasion, Insight, Medicine at 3, a stick (Melee 2), and a spread of 1s. Weighed Academics 3 for Walking Library, but Snap has Academics covered. || press 78 || huddle Figroll: confirmed NO healing from me, only body examination and poison treatment. Do any of you want Healing Magic or should we buy potions? Snap, I leave Academics to you.
+Call 5 of 60
+> press 55 x2
+There's no [55] on the screen now.
+
+> press 67
+There's no [67] on the screen now.
+
+> press 49 x3
+There's no [49] on the screen now.
+
+> press 63 x3
+There's no [63] on the screen now.
+
+> press 57
+There's no [57] on the screen now.
+
+> press 51
+There's no [51] on the screen now.
+
+> press 59
+There's no [59] on the screen now.
+
+> press 73
+There's no [73] on the screen now.
+
+> say Stats: Cunning 3, Mind 2, Agility 2, Body 1, Essence 1. 
+(said)
+
+> say Skills: Persuasion, Insight, Medicine at 3, a stick (Mel
+(said)
+
+> press 78
+There's no [78] on the screen now.
+
+> huddle Figroll: confirmed NO healing from me, only body exam
+(posted)
+
+Your Character
+A character is mainly composed of two halves: statistics, derived from your Stats and Skills, and abilities such as Techniques.
+Stats and Skills
+Stats are traits which represent inherent parts of a character, such as Body making them tougher or Cunning making them more clever. Skills are specific knowledges and arts that one practices and trains; swordplay, schools of magic, and diplomacy are just some of the Skills that characters can develop to best the challenges they face.
+Your Stats increase some of your capabilities on their own. Your Skills are almost always used in the form of your Skill Total, which is the sum of points in that Skill and its corresponding Stat.
+Below is a list of the 5 Stats, and the 5 Skills that each corresponds to.
+Agility
+Agility measures a character’s flexibility, quickness, and manual dexterity.
+It impacts a character’s ability to dodge and strike, balance and move nimbly, act silently and undetected.
+Agility determines your Speed, and governs the Skills that determine your Dodge and Parry Defenses, as well as ability to hit with weapon attacks.
+Acrobatics: Balancing, gymnastics, and other finesse-based exercises. It can be used to determine Dodge Defense and attack with thrown weapons.
+Acrobatics is governed by Diamonds.
+Archery: Marksmanship with bows and similar ranged weaponry. It can be used to attack with these weapons.
+Archery is governed by Spades.
+Brawl: All forms of unarmed combat, including grappling and wrestling, as well as the use of some special weapons. It can be used to determine Dodge and Parry Defense, and to attack with unarmed attacks and some other weapons.
+Brawl is governed by Clubs.
+Melee: Close-quarters combat with melee weapons. It can be used to determine Parry Defense, and to attack with melee weapons.
+Melee is governed by Spades.
+Stealth: Sneaking, hiding, sleight of hand, and generally avoiding notice. Whenever you are trying to keep silent, stay out of sight, palm a coin or lift a purse, or do something without someone seeing or hearing you, Stealth comes into play.
+Stealth is governed by Diamonds.
+Body
+Body represents the quality of your physical self, in many ways.
+Anything that involves raw brawn or resilience will be impacted by a character’s Body, as well as your physical senses and stature.
+Body determines your damage with heavier weapons, how fast you heal when resting, and governs the Skills that determine your Vital Defense and ability to use heavier equipment.
+Athletics: Climbing, jumping, swimming, and other athletic exercises. Whenever you are engaged in a physical feat that relies on your training and conditioning, Athletics is what you use.
+Athletics is governed by Clubs.
+Awareness: Sensing details and objects that might not be immediately apparent, using vision, hearing, and other senses. Whenever you are trying to spot someone who is hiding from you, you are searching through a room for clues, or otherwise trying to find or notice something physical, Awareness determines how well you do.
+Awareness is governed by Spades.
+Might: Being very strong and carrying a lot of weight. It is required to use certain armaments and determines how much you can carry.
+Might is governed by Clubs.
+Presence: Impressing others with your bearing, stature, and conviction, for both intimidating them and commanding them. It can be used in both polite and impolite situations, social and otherwise, making it rather flexible.
+Presence is governed by Hearts.
+Resilience: Resisting the adverse effects of poison, exhaustion, and many other harmful bodily threats. It is used to determine Vital Defense.
+Resilience is governed by Clubs.
+Cunning
+Cunning is the sum of a character’s subconscious senses and mental reaction time.
+It affects a character’s gut feeling, interactions with others that involve reading their reactions, and knowledge that requires a feeling for the situation.
+... (43% down the page. "more" scrolls on)
+
+===== go builder
+Call 6 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… ""]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… ""]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total [17: box — "75"] 75 remaining
+Agility [18 greyed out] − 0 [19] +
+◆ Acrobatics [20 greyed out] − 0 [21] + 0
+♠ Archery [22 greyed out] − 0 [23] + 0
+♣ Brawl [24 greyed out] − 0 [25] + 0
+♠ Melee [26 greyed out] − 0 [27] + 0
+◆ Stealth [28 greyed out] − 0 [29] + 0
+Body [30 greyed out] − 0 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 0
+♠ Awareness [34 greyed out] − 0 [35] + 0
+♣ Might [36 greyed out] − 0 [37] + 0
+♥ Presence [38 greyed out] − 0 [39] + 0
+♣ Resilience [40 greyed out] − 0 [41] + 0
+Cunning [42 greyed out] − 0 [43] +
+♠ Insight [44 greyed out] − 0 [45] + 0
+◆ Masquerade [46 greyed out] − 0 [47] + 0
+♠ Persuasion [48 greyed out] − 0 [49] + 0
+◆ Streetwise [50 greyed out] − 0 [51] + 0
+♥ Survival [52 greyed out] − 0 [53] + 0
+Mind [54 greyed out] − 0 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 0
+◆ Composure [58 greyed out] − 0 [59] + 0
+◆ Craft [60 greyed out] − 0 [61] + 0
+♠ Medicine [62 greyed out] − 0 [63] + 0
+◆ Mixology [64 greyed out] − 0 [65] + 0
+Essence [66 greyed out] − 0 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 0
+♥ Performance [70 greyed out] − 0 [71] + 0
+♥ Rapport [72 greyed out] − 0 [73] + 0
+♣ Sorcery [74 greyed out] − 0 [75] + 0
+♥ Theurgy [76 greyed out] − 0 [77] + 0
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+0XP
+Total XP
+0XP
+No techniques added yet — head to Techniques to pick some.
+[79] + Add custom technique
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [80] contact@flagonquest.com.
+(end of the page)
+
+===== type 10 Inspector Ambrose Tuck || type 11 Night-shift coroner's detective with always just one more question, for the living and the dead. || press 19 x2 || press 31 || press 43 x3 || press 55 x2 || press 67 || press 49 x3 || press 45 x3 || press 63 x3 || press 27 x2 || press 57 || press 51 || press 35 || press 59 || press 73 || press 21 || press 78
+Call 7 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… "Inspector Ambrose Tuck"]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… "Night-shift coroner's detective with always just one more question, for the living and the dead."]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+55
+Total XP Spent
+55
+Experience Total [17: box — "75"] 20 remaining
+Agility [18] − 2 [19] +
+◆ Acrobatics [20] − 1 [21] + 3
+♠ Archery [22 greyed out] − 0 [23] + 2
+♣ Brawl [24 greyed out] − 0 [25] + 2
+♠ Melee [26] − 2 [27] + 4
+◆ Stealth [28 greyed out] − 0 [29] + 2
+Body [30] − 1 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 1
+♠ Awareness [34] − 1 [35] + 2
+♣ Might [36 greyed out] − 0 [37] + 1
+♥ Presence [38 greyed out] − 0 [39] + 1
+♣ Resilience [40 greyed out] − 0 [41] + 1
+Cunning [42] − 3 [43] +
+♠ Insight [44] − 3 [45] + 6
+◆ Masquerade [46 greyed out] − 0 [47] + 3
+♠ Persuasion [48] − 3 [49] + 6
+◆ Streetwise [50] − 1 [51] + 4
+♥ Survival [52 greyed out] − 0 [53] + 3
+Mind [54] − 2 [55] +
+♠ Academics [56] − 1 [57] + 3
+◆ Composure [58] − 1 [59] + 3
+◆ Craft [60 greyed out] − 0 [61] + 2
+♠ Medicine [62] − 3 [63] + 5
+◆ Mixology [64 greyed out] − 0 [65] + 2
+Essence [66] − 1 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 1
+♥ Performance [70 greyed out] − 0 [71] + 1
+♥ Rapport [72] − 1 [73] + 2
+♣ Sorcery [74 greyed out] − 0 [75] + 1
+♥ Theurgy [76 greyed out] − 0 [77] + 1
+Background
+[81] Settler [82] Wildfolk [78] Hide
+Creator General
+You learn the Artisanal Training Technique. You must meet its prerequisites.
+[83] + Select
+Discoverer General
+You start the game with a Climber’s Kit, Adventurer’s Belt, and 2 Medicinal Supplies.
+[84] + Select
+Dilettante General
+You start the game with a Disguise Kit, Tinker’s Kit, and two sets of Basic Clothing in a style or outfit of your choice.
+[85] + Select
+Journeyman General
+You start the game with a Crafting Toolset and a total of 9 Level 1 Wood, Leather, Cloth, and/or Metal raw materials.
+[86] + Select
+Herbalist General
+You start the game with a Mixology Set and 9 Level 1 Medicinal raw materials.
+[87] + Select
+Entertainer General
+You start the game with a Musical Instrument of your choice, 2 bottles of Level 1 Alcohol, and 5 Gold.
+[88] + Select
+Fisher General
+You start the game with a Fishing Kit, 2 bottles of Level 1 Alcohol, and 3 large fish.
+[89] + Select
+Traveler General
+You start the game with a Small Cart and 2 Gold.
+[90] + Select
+Wanderer General
+You start the game with 2 bottles of Level 1 Alcohol and 8 Gold.
+[91] + Select
+Heirloom General
+You start the game with an heirloom weapon or suit of armor of a type of your choice. The heirloom may be used as a base item for a Masterwork Enhancement, and requires 1 fewer raw material to enhance in this way. The heirloom has no value to anyone else but you, and any Masterwork Enhancements on it only function when wielded or worn by you. If you don’t meet its Might Requirement yet, it’s something to grow into.
+[92] + Select
+Professional Settler
+You learn the Profession Technique. You must meet its prerequisites.
+[93] + Select
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+[94] + Select
+Rank and Title Settler
+As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+[95] + Select
+Well-Read Settler
+When you play a card for any Academics flip, you may treat its suit as being a Spade instead of its normal suit.
+... (84% down the page. "more" scrolls on)
+
+===== press 94 || press 95 || go techniques || type 10 Practiced Physician || look
+Call 8 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Practiced Physician"] [11] ▼ Filters
+1 technique matching filters
+Practiced Physician Updated Lv 3
+Smell the breath, check the eyes, read the wound, and reach for the right vial.
+Action: Passive
+Treating a Poison takes you 2 AP instead of ten minutes. Your Medicine checks to treat a Poison, or to examine a body or a wound, have Good Luck, and an examination takes you only a minute. With a look at a creature, you know which Poison it's suffering, if any, and that Poison's Level. When you examine a body or a wound, even if the check fails, you learn what caused the death or injury (a blade, a fall, a Poison, a Spell) and roughly how long ago.
+Prereqs: Medicine 3✓ Met
+Medicine
+[134] + Add to build
+Technique XP
+0XP
+Total XP
+55XP
+No techniques added yet — head to Techniques to pick some.
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Jaffa** (04:54): Jaffa: Mab HAS healing: Healing Magic 1 plus From the Brink of Death to get a Downed friend up. Only 4 cards a day though, so maybe one of you buys a potion too. She stands front with Verity, big shovel, and summons Mr P as a Spectre in fights.
+
+===== press 134 || type 10 A Perfectly Good Explanation || look
+Call 9 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "A Perfectly Good Explanation"] [11] ▼ Filters
+1 technique matching filters
+A Perfectly Good Explanation Updated Lv 3
+Social
+"You understand that taking anything without permission is thievery, and punishable by law, yes?" "This? I bought this." "So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?" "Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time."
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Prereqs: (Persuasion or Rapport) 3✓ Met
+Persuasion Rapport
+[250] + Add to build
+Technique XP
+6XP
+Total XP
+61XP
+Practiced Physician
+Lv 3 6 XP [249] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 250 || type 10 Stall || find + Add to build
+Call 10 of 60
+> find + Add to build
+Persuasion
+[252] + Add to build
+Technique XP
+12XP
+(match 1 of 1)
+
+Persuasion
+[252] + Add to build
+Technique XP
+12XP
+Total XP
+67XP
+Practiced Physician
+Lv 3 6 XP [249] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [251] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Snap** (04:54): Snap: thanks Jaffa, Healing Magic on Mab solves it. I will carry one Healing Potion as the spare. Verity is built: Lend Bulwark, a 1 AP Taunt attack, Brace, sealed oath. Stand next to me and attacks on you can hit my Parry instead.
+
+===== press 252 || say Level 3s: Practiced Physician (read any body, know the death even on a failed check) and A Perfectly Good Explanation (he asks rude questions and bumbles out of it). Weighed Lawman's Hand, but anyone can already hit non-lethally at Bad Luck, so it lost. || type 10 Feint || find + Add to build
+Call 11 of 60
+> say Level 3s: Practiced Physician (read any body, know the d
+(said)
+
+> find + Add to build
+Insight
+[254] + Add to build
+Technique XP
+14XP
+(match 1 of 1)
+
+Insight
+[254] + Add to build
+Technique XP
+14XP
+Total XP
+69XP
+Practiced Physician
+Lv 3 6 XP [249] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 254 || type 10 Straight Face || find + Add to build
+Call 12 of 60
+> find + Add to build
+Persuasion
+[258] + Add to build
+Technique XP
+16XP
+(match 1 of 1)
+
+Persuasion
+[258] + Add to build
+Technique XP
+16XP
+Total XP
+71XP
+Practiced Physician
+Lv 3 6 XP [249] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+Feint
+Lv 1 2 XP [256] + [257] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 258 || type 10 Battle Maneuver || find Build this
+Call 13 of 60
+> find Build this
+Built from Features
+[261] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+(match 1 of 1)
+
+Built from Features
+[261] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Technique XP
+18XP
+Total XP
+73XP
+Practiced Physician
+Lv 3 6 XP [249] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+Feint
+Lv 1 2 XP [256] + [257] ✕
+Straight Face
+Lv 1 2 XP [259] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 261
+Call 14 of 60
+What changed on the screen:
+Level [262] 1 [263] 2 [264] 3 [265] 4 0 / 3 pts
+Level [262] 1 [263] 2 [264] 3 [265] 4 0 / 3 pts: Basic
+[266 greyed out] − 0 [267] +
+Lunging (1 pt each)
+Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.
+[268 greyed out] − 0 [269] +
+Wind Slash (1 pt each)
+For the attack the chosen weapon's range is increased by [twice X].
+[270 greyed out] − 0 [271] +
+Turn Elements (1 pt each)
+When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. If the attack hits, you gain X + [Hearts] stacks of [chosen Element] Ward.
+Requires: (Academics, Sorcery, or Theurgy) 2
+[272 greyed out] − 0 [273] +
+Distracting (1 pt each)
+If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+Requires: Presence 2
+[274 greyed out] − 0 [275] +
+Battering (1 pt each)
+If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+Requires: Might 2
+[276 greyed out] − 0 [277] +
+Wing Clip (1 pt each)
+If the attack hits, the target is Crippled X + [Clubs] times.
+[278 greyed out] − 0 [279] +
+Harrying (1 pt each)
+If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+[280 greyed out] − 0 [281] +
+Hamstring (1 pt each)
+If the attack hits, the target is Slowed X + [Spades] times.
+[282 greyed out] − 0 [283] +
+Backfoot (1 pt each)
+If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+[284 greyed out] − 0 [285] +
+Lodestone (1 pt each)
+If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+[286 greyed out] − 0 [287] +
+Half Guard (1 pt each)
+If the attack hits, you gain X + [Spades] stacks of Protected.
+[288 greyed out] − 0 [289] +
+Blade of Four Fates (1 pt each)
+Sift X cards, adding each of their suits to the suit pool for all attacks made.
+[290 greyed out] − 0 [291] +
+Victorious (2 pts, once only)
+If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+[292 greyed out] − 0 [293] +
+Elemental (2 pts each)
+When you choose this feature, choose Fire, Frost, or Shadow — the attack deals that type of damage.
+Requires: Sorcery 2
+[294 greyed out] − 0 [295] +
+Viper's Sting (3 pts, once only)
+The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+[296 greyed out] − 0 [297] +
+Calculated (3 pts each)
+You have Good Luck on the attack.
+[298 greyed out] − 0 [299] +
+Bare-Handed (0 pts, +2 pts to spend, once only)
+The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+[300 greyed out] − 0 [301] +
+Fleet Step (1 pt each)
+If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+Advanced features unlock at a higher level.
+[302] Add to build [303] Cancel
+
+===== press 281 x2 || press 277
+Call 15 of 60
+What changed on the screen:
+Level [262] 1 [263] 2 [264] 3 [265] 4 3 / 3 pts
+[266 greyed out] − 0 [267 greyed out] +
+[268 greyed out] − 0 [269 greyed out] +
+[270 greyed out] − 0 [271 greyed out] +
+[272 greyed out] − 0 [273 greyed out] +
+[274 greyed out] − 0 [275 greyed out] +
+[276] − 1 [277 greyed out] +
+If the attack hits, the target is Crippled 1 + [Clubs] times.
+[278 greyed out] − 0 [279 greyed out] +
+[280] − 2 [281 greyed out] +
+If the attack hits, the target is Slowed 2 + [Spades] times.
+[282 greyed out] − 0 [283 greyed out] +
+[284 greyed out] − 0 [285 greyed out] +
+[286 greyed out] − 0 [287 greyed out] +
+[288 greyed out] − 0 [289 greyed out] +
+[290 greyed out] − 0 [291 greyed out] +
+[292 greyed out] − 0 [293 greyed out] +
+[294 greyed out] − 0 [295 greyed out] +
+[296 greyed out] − 0 [297 greyed out] +
+[300 greyed out] − 0 [301 greyed out] +
+
+===== press 302 || go builder || look
+Call 16 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… "Inspector Ambrose Tuck"]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… "Night-shift coroner's detective with always just one more question, for the living and the dead."]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+55
+Total XP Spent
+75
+Experience Total [17: box — "75"] 0 remaining
+Prereq Checker
+Medicine 3 ✓ Met Persuasion or Rapport 3 ✓ Met Persuasion 2 ✓ Met Insight 2 ✓ Met Acrobatics or Archery or Brawl or Melee 2 ✓ Met
+Agility [18] − 2 [19] +
+◆ Acrobatics [20] − 1 [21] + 3
+♠ Archery [22 greyed out] − 0 [23] + 2
+♣ Brawl [24 greyed out] − 0 [25] + 2
+♠ Melee [26] − 2 [27] + 4
+◆ Stealth [28 greyed out] − 0 [29] + 2
+Body [30] − 1 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 1
+♠ Awareness [34] − 1 [35] + 2
+♣ Might [36 greyed out] − 0 [37] + 1
+♥ Presence [38 greyed out] − 0 [39] + 1
+♣ Resilience [40 greyed out] − 0 [41] + 1
+Cunning [42] − 3 [43] +
+♠ Insight [44] − 3 [45] + 6
+◆ Masquerade [46 greyed out] − 0 [47] + 3
+♠ Persuasion [48] − 3 [49] + 6
+◆ Streetwise [50] − 1 [51] + 4
+♥ Survival [52 greyed out] − 0 [53] + 3
+Mind [54] − 2 [55] +
+♠ Academics [56] − 1 [57] + 3
+◆ Composure [58] − 1 [59] + 3
+◆ Craft [60 greyed out] − 0 [61] + 2
+♠ Medicine [62] − 3 [63] + 5
+◆ Mixology [64 greyed out] − 0 [65] + 2
+Essence [66] − 1 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 1
+♥ Performance [70 greyed out] − 0 [71] + 1
+♥ Rapport [72] − 1 [73] + 2
+♣ Sorcery [74 greyed out] − 0 [75] + 1
+♥ Theurgy [76 greyed out] − 0 [77] + 1
+Background
+Storied, Rank and Title [78] Show
+Techniques
+Technique XP
+20XP
+Total XP
+75XP
+⠿
+Practiced Physician Updated Lv 3
+Smell the breath, check the eyes, read the wound, and reach for the right vial.
+Action: Passive
+Treating a Poison takes you 2 AP instead of ten minutes. Your Medicine checks to treat a Poison, or to examine a body or a wound, have Good Luck, and an examination takes you only a minute. With a look at a creature, you know which Poison it's suffering, if any, and that Poison's Level. When you examine a body or a wound, even if the check fails, you learn what caused the death or injury (a blade, a fall, a Poison, a Spell) and roughly how long ago.
+Prereqs: Medicine 3✓ Met
+Medicine
+[79] Remove
+⠿
+A Perfectly Good Explanation Updated Lv 3
+Social
+"You understand that taking anything without permission is thievery, and punishable by law, yes?" "This? I bought this." "So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?" "Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time."
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Prereqs: (Persuasion or Rapport) 3✓ Met
+Persuasion Rapport
+[80] Remove
+⠿
+Stall Updated Lv 1
+Social
+It doesn't matter what you're saying, as long as you haven't quite finished saying it.
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+... (69% down the page. "more" scrolls on)
+
+===== say Small stuff: Stall (one more thing...), Straight Face (honest mistake), Feint (1 AP stick tap, Harried 3+ for the others to pile on), one Battle Maneuver to trip runners (Hamstring x2 + Wing Clip). No healing: Mab has it. || go items || type 10 Light One-Handed Melee || look
+Call 17 of 60
+> say Small stuff: Stall (one more thing...), Straight Face (h
+(said)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 ""]
+[11: box Search items to add… ""] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== type 10 20 || type 11 Light One-Handed Melee || look
+Call 18 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 "20"]
+[11: box Search items to add… "Light One-Handed Melee"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light One-Handed Melee Weapon (Weapon · Held) 3 Gold · Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee [27] Buy (3) [28] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 27 || type 11 Medicinal Supply || look
+Call 19 of 60
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 "17"]
+[11: box Search items to add… "Medicinal Supply"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Medicinal Supply (Pack/Gear) 2 Gold [32] Buy (2) [33] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 32 x2 || type 11 Manacles || find Buy (
+Call 20 of 60
+> find Buy (
+[11: box Search items to add… "Manacles"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Manacles (Tool/Kit) 3 Gold [37] Buy (3) [38] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Manacles"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Manacles (Tool/Kit) 3 Gold [37] Buy (3) [38] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 37 || type 11 Lantern || find Buy (
+Call 21 of 60
+> find Buy (
+[11: box Search items to add… "Lantern"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Lantern (Pack/Gear) 2 Gold [42] Buy (2) [43] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Lantern"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Lantern (Pack/Gear) 2 Gold [42] Buy (2) [43] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+⠿ Manacles [39] ✕
+Tool/Kit 3 Gold
+A pair of iron cuffs joined by a short length of chain, meant to keep a captive's hands and mobility firmly restricted.
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty [40] − 1 [41] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 42 || type 11 Small Mirror || find Buy (
+Call 22 of 60
+> find Buy (
+[11: box Search items to add… "Small Mirror"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Small Mirror (Pack/Gear) 1 Gold [47] Buy (1) [48] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Small Mirror"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Small Mirror (Pack/Gear) 1 Gold [47] Buy (1) [48] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+⠿ Manacles [39] ✕
+Tool/Kit 3 Gold
+A pair of iron cuffs joined by a short length of chain, meant to keep a captive's hands and mobility firmly restricted.
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty [40] − 1 [41] +
+⠿ Lantern [44] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [45] − 1 [46] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 47 || type 11 Basic Clothing || find Buy (
+Call 23 of 60
+> find Buy (
+[11: box Search items to add… "Basic Clothing"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Basic Clothing (Equipment) 3 Gold [52] Buy (3) [53] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Basic Clothing"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Basic Clothing (Equipment) 3 Gold [52] Buy (3) [53] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+⠿ Manacles [39] ✕
+Tool/Kit 3 Gold
+A pair of iron cuffs joined by a short length of chain, meant to keep a captive's hands and mobility firmly restricted.
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty [40] − 1 [41] +
+⠿ Lantern [44] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [45] − 1 [46] +
+⠿ Small Mirror [49] ✕
+Pack/Gear 1 Gold
+A polished metal disc small enough to fit in a pocket - for checking around a corner, signaling with reflected light, or just checking your own reflection.
+Qty [50] − 1 [51] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 52 || type 11 Oil || find Oil (Pack || find Buy (
+Call 24 of 60
+> find Oil (Pack
+[11: box Search items to add… "Oil"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Oil (Pack/Gear) 1 Gold [57] Buy (1) [58] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+> find Buy (
+[11: box Search items to add… "Oil"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Oil (Pack/Gear) 1 Gold [57] Buy (1) [58] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Oil"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Oil (Pack/Gear) 1 Gold [57] Buy (1) [58] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+⠿ Manacles [39] ✕
+Tool/Kit 3 Gold
+A pair of iron cuffs joined by a short length of chain, meant to keep a captive's hands and mobility firmly restricted.
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty [40] − 1 [41] +
+⠿ Lantern [44] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [45] − 1 [46] +
+⠿ Small Mirror [49] ✕
+Pack/Gear 1 Gold
+A polished metal disc small enough to fit in a pocket - for checking around a corner, signaling with reflected light, or just checking your own reflection.
+Qty [50] − 1 [51] +
+⠿ Basic Clothing [54] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [55] − 1 [56] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Oatcake** (04:55): Oatcake: Hob has bear trap, 2 snares, tripwire bells, coffin-lid shield and a lantern. No healing from me. I also carry a camp's worth of nothing to eat, so someone bring food.
+
+===== press 57 || type 11 Charcoal || find Buy (
+Call 25 of 60
+> find Buy (
+[11: box Search items to add… "Charcoal"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Charcoal (Pack/Gear) Updated 1 Gold [62] Buy (1) [63] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Charcoal"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Charcoal (Pack/Gear) Updated 1 Gold [62] Buy (1) [63] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+⠿ Manacles [39] ✕
+Tool/Kit 3 Gold
+A pair of iron cuffs joined by a short length of chain, meant to keep a captive's hands and mobility firmly restricted.
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty [40] − 1 [41] +
+⠿ Lantern [44] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [45] − 1 [46] +
+⠿ Small Mirror [49] ✕
+Pack/Gear 1 Gold
+A polished metal disc small enough to fit in a pocket - for checking around a corner, signaling with reflected light, or just checking your own reflection.
+Qty [50] − 1 [51] +
+⠿ Basic Clothing [54] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [55] − 1 [56] +
+⠿ Oil [59] ✕
+Pack/Gear 1 Gold
+A basic good burned in lamps and used for a variety of other things, sold in a small flask. Rendering it pure enough to burn properly takes some basic alchemical skill, though not much.
+Qty [60] − 1 [61] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 62 || type 11 Basic Travel Ration || find Buy (
+Call 26 of 60
+> find Buy (
+[11: box Search items to add… "Basic Travel Ration"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Basic Travel Ration (Pack/Gear) 1 Gold [67] Buy (1) [68] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+(match 1 of 1)
+
+[11: box Search items to add… "Basic Travel Ration"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Basic Travel Ration (Pack/Gear) 1 Gold [67] Buy (1) [68] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light One-Handed Melee Weapon [29] ✕
+Weapon · Held 3 Gold
+A light, one-handed melee weapon — a dagger, hand axe, rapier, or similar; pick whatever fits your character.
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty [30] − 1 [31] +
+⠿ Medicinal Supply [34] ✕
+Pack/Gear 2 Gold
+A bandage, salve, or other simple yet critical supply that aids in various types of first aid.
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty [35] − 2 [36] +
+⠿ Manacles [39] ✕
+Tool/Kit 3 Gold
+A pair of iron cuffs joined by a short length of chain, meant to keep a captive's hands and mobility firmly restricted.
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty [40] − 1 [41] +
+⠿ Lantern [44] ✕
+Pack/Gear 2 Gold
+A hooded metal lantern that burns Oil, giving steadier and more controllable light than an open flame.
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty [45] − 1 [46] +
+⠿ Small Mirror [49] ✕
+Pack/Gear 1 Gold
+A polished metal disc small enough to fit in a pocket - for checking around a corner, signaling with reflected light, or just checking your own reflection.
+Qty [50] − 1 [51] +
+⠿ Basic Clothing [54] ✕
+Equipment 3 Gold
+Clothing includes items that might cover the Head, Neck, Torso, Hands, Belt, or Feet slots. This can be in any form, including cloaks, hats, gloves, boots, sashes, etc.
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty [55] − 1 [56] +
+⠿ Oil [59] ✕
+Pack/Gear 1 Gold
+A basic good burned in lamps and used for a variety of other things, sold in a small flask. Rendering it pure enough to burn properly takes some basic alchemical skill, though not much.
+Qty [60] − 1 [61] +
+⠿ Charcoal [64] ✕
+Pack/Gear Updated 1 Gold
+Charcoal from a woodfire, filtered and purified with some special preparation, kept in small pieces in a pouch or other container.
+If a creature eats a mouthful of charcoal within 1 minute of an ingested Poison hitting it, the Poison makes its attack again, with Bad Luck. If that attack misses, the creature is no longer suffering the Poison's effects.
+Qty [65] − 1 [66] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 67 x2 || say Gear: a stick, supplies, manacles, lantern, mirror, charcoal, oil, two rations, plain raincoat. The raincoat cannot be armor: Light Armor needs Might total 3 and he has 1. Buying that takes Body 2 plus Might 1 (5 XP), so I went without. Fine for him, but note it. || go sheet || look
+Call 27 of 60
+> say Gear: a stick, supplies, manacles, lantern, mirror, char
+(said)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inspector Ambrose Tuck
+Night-shift coroner's detective with always just one more question, for the living and the dead.
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+55
+Total XP Spent
+75
+Experience Total 75 0 remaining
+Agility 2
+◆ Acrobatics 1 3
+♠ Archery 0 2
+♣ Brawl 0 2
+♠ Melee 2 4
+◆ Stealth 0 2
+Body 1
+♣ Athletics 0 1
+♠ Awareness 1 2
+♣ Might 0 1
+♥ Presence 0 1
+♣ Resilience 0 1
+Cunning 3
+♠ Insight 3 6
+◆ Masquerade 0 3
+♠ Persuasion 3 6
+◆ Streetwise 1 4
+♥ Survival 0 3
+Mind 2
+♠ Academics 1 3
+◆ Composure 1 3
+◆ Craft 0 2
+♠ Medicine 3 5
+◆ Mixology 0 2
+Essence 1
+♣ Meditation 0 1
+♥ Performance 0 1
+♥ Rapport 1 2
+♣ Sorcery 0 1
+♥ Theurgy 0 1
+Vitals
+Speed
+= 1 + Agility
+3
+Resting Health
+= Body
+1
+Reflex
+= Insight
+6
+Cards Per Day
+= 2 × (Cunning + Mind)
+10
+Defenses
+Parry Defense
+= 8 + Melee or Brawl
+12
+Dodge Defense
+= 8 + Acrobatics or Brawl
+11
+Vital Defense
+= 8 + Resilience
+9
+Mental Defense
+= 8 + Composure
+11
+Vigilant Defense
+= 8 + Insight
+14
+Resists
+Physical Resist
+= Essence
+1
+Fire Resist
+= Essence
+1
+Frost Resist
+= Essence
+1
+Brilliant Resist
+= Essence
+1
+Shadow Resist
+= Essence
+1
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+Name
+Accuracy
+Damage
+Range
+Notes
+Stall
++6
+See card
+—
+Persuasion, against Vigilant Defense
+No weapons equipped yet. Tick Equipped on one in your inventory below.
+[27] + Add custom row
+⠿
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+Rank and Title Settler
+As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+⠿
+Practiced Physician Updated Lv 3
+Action: Passive
+Treating a Poison takes you 2 AP instead of ten minutes. Your Medicine checks to treat a Poison, or to examine a body or a wound, have Good Luck, and an examination takes you only a minute. With a look at a creature, you know which Poison it's suffering, if any, and that Poison's Level. When you examine a body or a wound, even if the check fails, you learn what caused the death or injury (a blade, a fall, a Poison, a Spell) and roughly how long ago.
+A Perfectly Good Explanation Updated Lv 3
+Social
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Stall Updated Lv 1
+Social
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to 6 [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+Feint Encounter Lv 1
+Martial [28: tickbox not ticked] Expended
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Straight Face Updated Lv 1
+Social
+Action: Passive
+When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.
+Battle Maneuver Encounter Lv 1
+Martial Buildable [29: tickbox not ticked] Expended
+Action: 2 AP
+Make a weapon attack.
+Hamstring ×2 — If the attack hits, the target is Slowed 2 + [Spades] times.
+Wing Clip — If the attack hits, the target is Crippled 1 + [Clubs] times.
+... (70% down the page. "more" scrolls on)
+
+--- The huddle ---
+**Snap** (04:55): Snap: Verity is done. No food from me, I spent every coin. Hob, she brings a potion and a torch.
+
+===== more
+Call 28 of 60
+Gold 0
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held —
+Belt —
+Feet —
+Other —
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+Light One-Handed Melee Weapon
+Weapon · Held
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty 1
+[30: tickbox not ticked] Equipped
+Medicinal Supply
+Pack/Gear
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty 2
+Manacles
+Tool/Kit
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty 1
+Lantern
+Pack/Gear
+Can be shuttered or angled to hide or focus its light, unlike a bare torch or Quicktorch.
+Qty 1
+Small Mirror
+Pack/Gear
+Qty 1
+Basic Clothing
+Equipment
+Clothing does not count as Armor of any kind. Plain Clothing works as ordinary wear on its own - a hat, cloak, or pair of gloves for any mundane need - or as the base item that a Masterwork enchantment for one of its slots gets built onto.
+Qty 1
+Oil
+Pack/Gear
+Qty 1
+Charcoal
+Pack/Gear Updated
+If a creature eats a mouthful of charcoal within 1 minute of an ingested Poison hitting it, the Poison makes its attack again, with Bad Luck. If that attack misses, the creature is no longer suffering the Poison's effects.
+Qty 1
+Basic Travel Ration
+Pack/Gear
+Per the rules, eating 1 Food item each day is required to avoid exhaustion. These rations are preserved and won’t spoil, so you can keep them until you need them.
+Qty 2
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [31] contact@flagonquest.com.
+(end of the page)
+
+===== press 30 || find Parry Defense || find No weapons || find Light One-Handed || find Equipped || huddle Figroll: Tuck is done. He has 2 rations (share with Hob), 2 medicinal supplies, manacles, charcoal for swallowed poison. Parry 13, Speed 3, so he stands behind Verity and Mab, Feints first in the turn so you all get Good Luck, and trips runners. 10 cards, happy to Support.
+Call 29 of 60
+> find Parry Defense
+Defenses
+Parry Defense
+= 8 + Melee or Brawl (+1 equipped)
+13
+(match 1 of 1)
+
+> find No weapons
+"No weapons" isn't on this page.
+
+> find Light One-Handed
+Notes
+Light One-Handed Melee Weapon
++5
+6 Physical
+(match 1 of 3)
+
+> find Equipped
+Parry Defense
+= 8 + Melee or Brawl (+1 equipped)
+13
+Dodge Defense
+(match 1 of 3)
+
+> huddle Figroll: Tuck is done. He has 2 rations (share with H
+(posted)
+
+Parry Defense
+= 8 + Melee or Brawl (+1 equipped)
+13
+Dodge Defense
+= 8 + Acrobatics or Brawl
+11
+Vital Defense
+= 8 + Resilience
+9
+Mental Defense
+= 8 + Composure
+11
+Vigilant Defense
+= 8 + Insight
+14
+Resists
+Physical Resist
+= Essence
+1
+Fire Resist
+= Essence
+1
+Frost Resist
+= Essence
+1
+Brilliant Resist
+= Essence
+1
+Shadow Resist
+= Essence
+1
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+Name
+Accuracy
+Damage
+Range
+Notes
+Light One-Handed Melee Weapon
++5
+6 Physical
+Close
+[32: box Reminder… ""]
+Stall
++6
+See card
+—
+Persuasion, against Vigilant Defense
+[27] + Add custom row
+⠿
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+Rank and Title Settler
+As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+⠿
+Practiced Physician Updated Lv 3
+Action: Passive
+Treating a Poison takes you 2 AP instead of ten minutes. Your Medicine checks to treat a Poison, or to examine a body or a wound, have Good Luck, and an examination takes you only a minute. With a look at a creature, you know which Poison it's suffering, if any, and that Poison's Level. When you examine a body or a wound, even if the check fails, you learn what caused the death or injury (a blade, a fall, a Poison, a Spell) and roughly how long ago.
+A Perfectly Good Explanation Updated Lv 3
+Social
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Stall Updated Lv 1
+Social
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to 6 [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+Feint Encounter Lv 1
+Martial [28: tickbox not ticked] Expended
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Straight Face Updated Lv 1
+Social
+Action: Passive
+When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.
+Battle Maneuver Encounter Lv 1
+Martial Buildable [29: tickbox not ticked] Expended
+Action: 2 AP
+Make a weapon attack.
+Hamstring ×2 — If the attack hits, the target is Slowed 2 + [Spades] times.
+Wing Clip — If the attack hits, the target is Crippled 1 + [Clubs] times.
+Gold 0
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held Light One-Handed Melee Weapon
+Belt —
+Feet —
+Other —
+Light One-Handed Melee Weapon
+Weapon · Held
+Accuracy +1 · Damage 3 + [Body or Cunning] · Range Close · Skill Melee · Parry +1
+Qty 1
+[30: tickbox ticked] Equipped
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+Medicinal Supply
+Pack/Gear
+Medicinal supplies may be used in place of cards for certain Techniques.
+Qty 2
+Manacles
+Tool/Kit
+A bound creature can't use their hands, and can't get free without a key short of forcing the chain apart or picking the lock - at the GM's discretion, typically a genuinely difficult Might or Craft check.
+Qty 1
+Lantern
+... (89% down the page. "more" scrolls on)
+
+===== say Gap: nothing I found lets a detective question a dead person (no Speak with Dead). Summon Spectre wants Theurgy 3 + Academics 2 and reads as a summon, Minor Oracle reads the future. Practiced Physician is great and carries the idea, but I would buy a small question-the-corpse Technique at once. || say Good: making him was fun, Stall and A Perfectly Good Explanation are the character in two Techniques. Murky: Lawman's Hand costs 6 and its non-lethal part is something anyone can already do at Bad Luck. || wait
+Call 30 of 60
+> say Gap: nothing I found lets a detective question a dead pe
+(said)
+
+> say Good: making him was fun, Stall and A Perfectly Good Exp
+(said)
+
+> wait
+(waited)
+
+--- The huddle ---
+**Jaffa** (04:55): Jaffa: Mab is done. Sheet: Parry 13, Speed 3, shovel 8 damage, medium armour, heals (adjacent only, 4 cards a day), lantern, crowbar, handcart, 3 rations, 1 potion. Carry your stuff in the cart.

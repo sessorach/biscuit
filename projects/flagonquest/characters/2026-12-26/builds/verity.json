@@ -1,0 +1,150 @@
+{
+  "charName": "Verity Quill",
+  "charConcept": "Travelling notary-bodyguard who sees the dead's last wishes carried out",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 2,
+    "Body": 3,
+    "Cunning": 1,
+    "Mind": 2,
+    "Essence": 1
+  },
+  "skillPoints": {
+    "Acrobatics": 0,
+    "Archery": 0,
+    "Brawl": 0,
+    "Melee": 3,
+    "Stealth": 0,
+    "Athletics": 1,
+    "Awareness": 2,
+    "Might": 2,
+    "Presence": 2,
+    "Resilience": 2,
+    "Insight": 2,
+    "Masquerade": 0,
+    "Persuasion": 0,
+    "Streetwise": 0,
+    "Survival": 0,
+    "Academics": 3,
+    "Composure": 1,
+    "Craft": 0,
+    "Medicine": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 0,
+    "Sorcery": 0,
+    "Theurgy": 0
+  },
+  "charNotes": "Verity's oath (Solemn Pact): MELEE ATTACK flips. Kept: the dead's last wishes get carried out, exactly as written.",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B013",
+    "B014"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "0",
+  "gearTaken": [],
+  "history": [],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I126",
+      "qty": 1
+    },
+    {
+      "id": "I117",
+      "qty": 1
+    },
+    {
+      "id": "I127",
+      "qty": 1
+    },
+    {
+      "id": "I043",
+      "qty": 1,
+      "level": 2
+    },
+    {
+      "id": "I007",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I241",
+      "qty": 1,
+      "level": 1
+    }
+  ],
+  "customItems": [],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:06.112Z",
+  "techniques": [
+    {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "xp": 4,
+      "level": 2,
+      "features": [
+        {
+          "name": "Distracting",
+          "count": 1
+        },
+        {
+          "name": "Harrying",
+          "count": 1
+        },
+        {
+          "name": "Viper's Sting",
+          "count": 1
+        },
+        {
+          "name": "Lunging",
+          "count": 1
+        }
+      ],
+      "customName": "Without Prejudice"
+    },
+    {
+      "id": "T178",
+      "name": "Lend Bulwark",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T013",
+      "name": "Solemn Pact",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T001",
+      "name": "Brace",
+      "xp": 2,
+      "level": "Lv 1"
+    }
+  ]
+}

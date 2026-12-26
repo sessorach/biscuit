@@ -1,0 +1,22 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:8130",
+      "localStorage": [
+        {
+          "name": "flagonquest-active-character",
+          "value": "my3xzo8u-feo3k5"
+        },
+        {
+          "name": "flagonquest-char-my3xzo8u-feo3k5",
+          "value": "{\"build\":[{\"uid\":\"my3y2l90-kk7l3p\",\"id\":\"T229\"},{\"uid\":\"my3y4zb8-mtvqo9\",\"id\":\"T041\"},{\"uid\":\"my3y51mw-dbon8g\",\"id\":\"T236\"},{\"uid\":\"my3y53sy-7a3eh5\",\"id\":\"T180\"},{\"uid\":\"my3y56gv-fqx7ip\",\"id\":\"T144\"},{\"uid\":\"granted-B001\",\"id\":\"T024\",\"granted\":true}],\"notes\":{\"granted-B001\":\"Carving\"},\"configs\":{},\"renames\":{},\"expended\":{},\"statPoints\":{\"Agility\":3,\"Body\":1,\"Cunning\":2,\"Mind\":2,\"Essence\":1},\"skillPoints\":{\"Acrobatics\":1,\"Archery\":0,\"Brawl\":0,\"Melee\":2,\"Stealth\":3,\"Athletics\":0,\"Awareness\":2,\"Might\":2,\"Presence\":0,\"Resilience\":0,\"Insight\":2,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":0,\"Survival\":2,\"Academics\":0,\"Composure\":1,\"Craft\":3,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":0,\"Rapport\":0,\"Sorcery\":0,\"Theurgy\":0},\"xpBudget\":\"75\",\"charName\":\"Hob Deal\",\"charConcept\":\"Coffin-maker who traps what won't stay buried\",\"charNotes\":\"\",\"noteRows\":[],\"customTechniques\":[],\"selectedBackgrounds\":[\"B001\",\"B004\"],\"backgroundType\":\"Settler\",\"inventory\":[{\"uid\":\"my3xzo8v-o0xboo\",\"itemId\":\"I228\",\"qty\":1,\"level\":1},{\"uid\":\"my3xzo8v-91cjxr\",\"itemId\":\"I229\",\"qty\":1,\"level\":1},{\"uid\":\"my3xzo8v-l2hcf2\",\"itemId\":\"I230\",\"qty\":1,\"level\":1},{\"uid\":\"my3y2z67-a9cet3\",\"itemId\":\"I274\",\"qty\":2,\"level\":1},{\"uid\":\"my3y337q-mvc2ow\",\"itemId\":\"I238\",\"qty\":1,\"level\":1},{\"uid\":\"my3y35ic-zcfrbh\",\"itemId\":\"I275\",\"qty\":1,\"level\":2},{\"uid\":\"my3y37sm-clt84p\",\"itemId\":\"I007\",\"qty\":1,\"level\":1},{\"uid\":\"my3y39xx-6a7hsf\",\"itemId\":\"I117\",\"qty\":1,\"equipped\":true},{\"uid\":\"my3y3c9z-si38t0\",\"itemId\":\"I128\",\"qty\":1,\"equipped\":true},{\"uid\":\"my3y3ht5-jlwp1h\",\"itemId\":\"I140\",\"qty\":2,\"level\":1},{\"uid\":\"my3y43q6-kccvs6\",\"itemId\":\"I126\",\"qty\":1,\"equipped\":true},{\"uid\":\"my3y45sb-ewsmqa\",\"itemId\":\"I237\",\"qty\":1,\"level\":1},{\"uid\":\"my3y47uh-q50g1k\",\"itemId\":\"I236\",\"qty\":1,\"level\":1},{\"uid\":\"my3y4a5m-gxjdns\",\"itemId\":\"I231\",\"qty\":1,\"level\":1}],\"gold\":\"0\",\"gearTaken\":[],\"customItems\":[{\"id\":\"my3y3iqh-561tcu\",\"name\":\"Crafting Toolset (Journeyman)\",\"text\":\"\",\"qty\":1,\"slot\":\"\",\"equipped\":false,\"stats\":{},\"powers\":[]}],\"customMaterials\":[],\"customAttacks\":[],\"sheetSectionOrder\":[\"backgrounds\",\"techniques\"],\"enabledSupplements\":[\"Base Game\"],\"currentHealth\":{\"shallow\":null,\"deep\":null},\"currentFullness\":null,\"activeStyle\":\"T180\",\"history\":[],\"historyBase\":{\"stats\":{\"Agility\":0,\"Body\":0,\"Cunning\":0,\"Mind\":0,\"Essence\":0},\"skills\":{\"Acrobatics\":0,\"Archery\":0,\"Brawl\":0,\"Melee\":0,\"Stealth\":0,\"Athletics\":0,\"Awareness\":0,\"Might\":0,\"Presence\":0,\"Resilience\":0,\"Insight\":0,\"Masquerade\":0,\"Persuasion\":0,\"Streetwise\":0,\"Survival\":0,\"Academics\":0,\"Composure\":0,\"Craft\":0,\"Medicine\":0,\"Mixology\":0,\"Meditation\":0,\"Performance\":0,\"Rapport\":0,\"Sorcery\":0,\"Theurgy\":0},\"budget\":\"75\",\"gold\":\"20\",\"techs\":{},\"bgs\":[],\"items\":{\"my3xzo8v-o0xboo\":{\"itemId\":\"I228\",\"qty\":1,\"level\":1},\"my3xzo8v-91cjxr\":{\"itemId\":\"I229\",\"qty\":1,\"level\":1},\"my3xzo8v-l2hcf2\":{\"itemId\":\"I230\",\"qty\":1,\"level\":1}}}}"
+        },
+        {
+          "name": "flagonquest-characters",
+          "value": "[{\"id\":\"my3xzo8u-feo3k5\",\"name\":\"Hob Deal\"}]"
+        }
+      ]
+    }
+  ]
+}

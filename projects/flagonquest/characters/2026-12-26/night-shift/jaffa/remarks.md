@@ -1,0 +1,7 @@
+- 04:53, call 6, index: Mab idea: a gravedigger whose dead boss, Mr Pettifer the undertaker, never stopped giving orders (Zelda's Dampe plus Ghost Trick). The ghost has to be on the sheet, not just in the backstory.
+- 04:53, call 6, index: Stats: Body 3 for the big shovel and hauling, Essence 3 because Mr Pettifer runs on Theurgy; Agility 2 over Cunning/Mind 2 so she can actually hit. Cunning and Mind at 1 means only 4 cards a day, which stings.
+- 04:54, call 21, index: Techniques: Summon Spectre so Mr Pettifer turns up in fights, Follower so he nags her all day, and a little healing because nobody else has any. I wanted Spectre alone to BE him, but it is one fight at a time, so I pay for him twice.
+- 04:54, call 21, index: Pain point: I could not find the Spectre's numbers anywhere (card, glossary, rulebook find), so I am buying my ghost blind.
+- 04:55, call 40, index: Backgrounds: Heirloom (Mr Pettifer's best shovel, a two-handed heavy weapon) and Traveler (the handcart). Body 3 plus Might 3 lands exactly on the Might 6 it needs, which felt great, though Might is mostly there to unlock the shovel.
+- 04:55, call 40, index: Gear: medium armour, lantern and oil, crowbar, a real shovel, one potion, sherry for Mr P, three rations. Fun part; dropped a funeral coat so the party eats.
+- 04:55, call 40, index: Nice: the sheet showed +5 to hit and 8 damage as soon as I ticked Equipped. Not nice: Add buttons sit under their card but find shows the one above first, so I bought a Summon Slime by mistake.

@@ -32,3 +32,9 @@
 
 **Oatcake** (04:43): Oatcake done: Bodo Ladle, camp cook. Melee 3, Survival 3, skillet + pot lid, Parry 14. Lend Bulwark: stand NEXT to me and I take your parryable hits on my lid. Speed is only 2, so end your turns near me. Tenderize (once a fight) makes a baddie Harried and Bleeding, luchador goes after. I cook Hearty Meals. No talking, no sneaking.
 
+**Snap** (04:49): Snap here, sorry, late. Taking the ticket-seller: Tilly Stubbs (Moist von Lipwig's talking + Gambit's flicked cards). Persuasion + Insight 3, throws sharpened tin tickets (range 6 m), Feint makes a baddie Harried 3+ so our luchador goes right after me. A Perfectly Good Explanation soaks our Pressure. I will drop the notary-or-keep question for next time.
+
+**Jaffa** (04:50): Jaffa done: El Ganso Dorado. Punch, Snake grab, then throw them 2 m into a mate or a wall (2x per fight, 3x with a potion). Set up: Tilly Feint them first, Dot keep me near, Bodo stand by me. Grabbing makes me easier to hit, so lid please!
+
+**Snap** (04:51): Snap done: Tilly Stubbs, ticket-seller. Persuasion and Insight 6, thrown tin tickets 6 m. Feint (1 AP) makes a baddie Harried 3+ so luchador, go right after me; I act early-ish (Reflex 6). A Perfectly Good Explanation eats Pressure, Stall keeps guards chatting while someone sneaks. No healing, no Parry, low Mental Defense.
+

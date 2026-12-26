@@ -1,0 +1,212 @@
+{
+  "charName": "El Ganso Dorado",
+  "charConcept": "Masked wrestler who throws villains into other villains and honks about it",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 2,
+    "Body": 3,
+    "Cunning": 2,
+    "Mind": 1,
+    "Essence": 1
+  },
+  "skillPoints": {
+    "Acrobatics": 2,
+    "Archery": 0,
+    "Brawl": 3,
+    "Melee": 0,
+    "Stealth": 0,
+    "Athletics": 2,
+    "Awareness": 0,
+    "Might": 2,
+    "Presence": 3,
+    "Resilience": 2,
+    "Insight": 1,
+    "Masquerade": 0,
+    "Persuasion": 0,
+    "Streetwise": 0,
+    "Survival": 0,
+    "Academics": 0,
+    "Composure": 0,
+    "Craft": 0,
+    "Medicine": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 2,
+    "Rapport": 1,
+    "Sorcery": 0,
+    "Theurgy": 0
+  },
+  "charNotes": "",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B006",
+    "B012"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "6",
+  "gearTaken": [
+    "B006"
+  ],
+  "history": [
+    {
+      "id": "my3xx4rz-eh5hhq",
+      "at": "2026-12-26T04:49:41.231Z",
+      "spent": 57,
+      "budget": "75",
+      "changes": [
+        {
+          "text": "Agility 0 → 2",
+          "xp": 6
+        },
+        {
+          "text": "Body 0 → 3",
+          "xp": 12
+        },
+        {
+          "text": "Cunning 0 → 2",
+          "xp": 6
+        },
+        {
+          "text": "Mind 0 → 1",
+          "xp": 2
+        },
+        {
+          "text": "Essence 0 → 1",
+          "xp": 2
+        },
+        {
+          "text": "Acrobatics 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Brawl 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Athletics 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Might 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Presence 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Resilience 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Insight 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Performance 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Rapport 0 → 1",
+          "xp": 1
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I013",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I195",
+      "qty": 2,
+      "level": 1
+    },
+    {
+      "id": "I002",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I003",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I001",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I046",
+      "qty": 1,
+      "level": 3
+    },
+    {
+      "id": "I043",
+      "qty": 1,
+      "level": 2
+    }
+  ],
+  "customItems": [],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:08.730Z",
+  "techniques": [
+    {
+      "id": "T081",
+      "name": "Bear School - Boulder Toss",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T081",
+      "name": "Bear School - Boulder Toss",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T145",
+      "name": "Snake School - Striking Constrictor",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T058",
+      "name": "Challenge",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T183",
+      "name": "Duelist's Dance",
+      "xp": 2,
+      "level": "Lv 1"
+    }
+  ]
+}

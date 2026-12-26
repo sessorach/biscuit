@@ -1,0 +1,1652 @@
+
+===== wait || look
+Call 1 of 60
+> wait
+(waited)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Unnamed hero
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total 75 75 remaining
+Agility 0
+◆ Acrobatics 0 0
+♠ Archery 0 0
+♣ Brawl 0 0
+♠ Melee 0 0
+◆ Stealth 0 0
+Body 0
+♣ Athletics 0 0
+♠ Awareness 0 0
+♣ Might 0 0
+♥ Presence 0 0
+♣ Resilience 0 0
+Cunning 0
+♠ Insight 0 0
+◆ Masquerade 0 0
+♠ Persuasion 0 0
+◆ Streetwise 0 0
+♥ Survival 0 0
+Mind 0
+♠ Academics 0 0
+◆ Composure 0 0
+◆ Craft 0 0
+♠ Medicine 0 0
+◆ Mixology 0 0
+Essence 0
+♣ Meditation 0 0
+♥ Performance 0 0
+♥ Rapport 0 0
+♣ Sorcery 0 0
+♥ Theurgy 0 0
+Vitals
+Speed
+= 1 + Agility
+1
+Resting Health
+= Body
+0
+Reflex
+= Insight
+0
+Cards Per Day
+= 2 × (Cunning + Mind)
+0
+Defenses
+Parry Defense
+= 8 + Melee or Brawl
+8
+Dodge Defense
+= 8 + Acrobatics or Brawl
+8
+Vital Defense
+= 8 + Resilience
+8
+Mental Defense
+= 8 + Composure
+8
+Vigilant Defense
+= 8 + Insight
+8
+Resists
+Physical Resist
+= Essence
+0
+Fire Resist
+= Essence
+0
+Frost Resist
+= Essence
+0
+Brilliant Resist
+= Essence
+0
+Shadow Resist
+= Essence
+0
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+No weapons equipped yet.
+[27] + Add custom row
+Add techniques on the Techniques tab, then see them here.
+Gold 20
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held —
+Belt —
+Feet —
+Other —
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [28] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+**Figroll** (04:22): Figroll ideas: (1) 4e Warlord as a fussy stage manager: Forward! style hastes friends, yells cues, no magic. (2) Gentle undertaker necromancer, Discworld manners + Graveyard Keeper: Raise Corpse/Summon Spectre, talks to the dead for clues. (3) Old D&D Abjurer as a bodyguard notary: Gainsay counterspell + Lifeline, takes the hit. What have you got?
+
+===== go techniques || card Feint || card Battle Maneuver || card Hand of Chaos || card A Perfectly Good Explanation || card Stall || card Perfect Strike || card Light Thrown Weapon || card Distraction || card Straight Face || card Parting Shot || card Cover Story || go builder
+Call 2 of 75
+> card Feint
+Feint: level min: 1 | tags: Martial, Encounter | action: 1 AP | effects: Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times. | prereqs: Insight 2
+
+> card Battle Maneuver
+Battle Maneuver: level min: 1 | tags: Martial, Buildable, Encounter | action: 2 AP | effects: Make a weapon attack. | builder notes: When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced. | prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+  - Lunging (Basic, 1 point): Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.
+  - Wind Slash (Basic, 1 point): For the attack the chosen weapon's range is increased by [twice X].
+  - Turn Elements (Basic, 1 point, needs (Academics, Sorcery, or Theurgy) 2): When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. If the attack hits, you gain X + [Hearts] stacks of [chosen Element] Ward.
+  - Distracting (Basic, 1 point, needs Presence 2): If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+  - Battering (Basic, 1 point, needs Might 2): If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+  - Wing Clip (Basic, 1 point): If the attack hits, the target is Crippled X + [Clubs] times.
+  - Harrying (Basic, 1 point): If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+  - Hamstring (Basic, 1 point): If the attack hits, the target is Slowed X + [Spades] times.
+  - Backfoot (Basic, 1 point): If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+  - Lodestone (Basic, 1 point): If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+  - Half Guard (Basic, 1 point): If the attack hits, you gain X + [Spades] stacks of Protected.
+  - Blade of Four Fates (Basic, 1 point): Sift X cards, adding each of their suits to the suit pool for all attacks made.
+  - Victorious (Basic, 2 points, up to 1): If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+  - Elemental (Basic, 2 points, needs Sorcery 2): When you choose this feature, choose Fire, Frost, or Shadow — the attack deals that type of damage.
+  - Viper's Sting (Basic, 3 points, up to 1): The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+  - Calculated (Basic, 3 points): You have Good Luck on the attack.
+  - Ascended Blade (Advanced, 2 points, needs Composure, Meditation, or Theurgy 3): You may have the attack deal its damage as Brilliant damage.
+  - Whirlwind (Advanced, 5 points): If your chosen weapon is a close-range weapon, the attack may target an additional target.
+  - Ricochet Shot (Advanced, 5 points): If your chosen weapon is a ranged weapon, the attack may target an additional enemy adjacent to the first.
+  - Flurry (Advanced, 6 points): You Repeat the weapon attack against each target, and the Repeat benefits from all features.
+  - Bare-Handed (Basic, 0 points, up to 1): The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+  - Fleet Step (Basic, 1 point): If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+
+> card Hand of Chaos
+Hand of Chaos: level min: 3 | tags: Style | action: Passive (Style) | effects: When you make an attack, Sift 1 card and add its suit to that attack's suit pool. | prereqs: Insight 3
+
+> card A Perfectly Good Explanation
+A Perfectly Good Explanation: level min: 3 | tags: Social | action: Passive | effects: When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart. | prereqs: (Persuasion or Rapport) 3
+
+> card Stall
+Stall: level min: 1 | tags: Social | action: Passive | effects: You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene. | prereqs: Persuasion 2
+
+> card Perfect Strike
+Perfect Strike: level min: 3 | tags: Martial | action: 0 AP - Interrupt (you declare a weapon attack) | cost: Discard a card | effects: You have Good Luck on the weapon attack, then choose one: have Good Luck a second time on the attack; or add the discarded card to the attack's suit pool. | prereqs: (Acrobatics, Archery, Brawl, or Melee) 3
+
+> card Light Thrown Weapon
+Light Thrown Weapon: category: Weapon | slot: Held | effects: Only has a Range of Close when used with Melee. | cost: 5 Gold | accuracy: 1 | damage: 2 + [Cunning] | range: Close, or 3 × Body | held slots: 1
+
+> card Distraction
+Distraction: level min: 1 | tags: Encounter | action: 1 AP | target: Choose a point within 10 meters; this Technique targets all creatures within 5 meters of that point. | effects: Make a Stealth attack against the Vigilant Defense of each target. If it hits, the target is distracted for 3 rounds (a brief moment to investigate), plus 1 round for each Extra Success, and has Bad Luck on flips to notice anything else. It ends early only if a threat or the start of a fight draws their attention. It doesn't work on a creature that is already watching for you or focused on a task. | special: You may discard a card at any time to regain a use of this Technique. | prereqs: Stealth 2
+
+> card Straight Face
+Straight Face: level min: 1 | tags: Social | action: Passive | effects: When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying. | prereqs: Persuasion 2
+
+> card Parting Shot
+Parting Shot: level min: 1 | tags: Martial, Encounter | action: 1 AP - Interrupt (a creature within range of a close-range weapon you are wielding would move or be Pushed outside your range) | target: The creature trying to move or being Pushed | effects: Make an Opportunity Attack against the target with a close-range weapon. | prereqs: (Acrobatics or Insight) 2
+
+> card Cover Story
+Cover Story: level min: 3 | tags: Social | action: 10 minutes | target: Up to [half your Persuasion Skill Total] willing allies | effects: You and the targets agree on a story. Until your next full night's rest, your tellings of it never contradict each other, even when you're questioned apart. The first time in each social encounter that your party would gain Pressure from the story, it doesn't. | prereqs: Persuasion 3
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… ""]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… ""]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+0
+Total XP Spent
+0
+Experience Total [17: box — "75"] 75 remaining
+Agility [18 greyed out] − 0 [19] +
+◆ Acrobatics [20 greyed out] − 0 [21] + 0
+♠ Archery [22 greyed out] − 0 [23] + 0
+♣ Brawl [24 greyed out] − 0 [25] + 0
+♠ Melee [26 greyed out] − 0 [27] + 0
+◆ Stealth [28 greyed out] − 0 [29] + 0
+Body [30 greyed out] − 0 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 0
+♠ Awareness [34 greyed out] − 0 [35] + 0
+♣ Might [36 greyed out] − 0 [37] + 0
+♥ Presence [38 greyed out] − 0 [39] + 0
+♣ Resilience [40 greyed out] − 0 [41] + 0
+Cunning [42 greyed out] − 0 [43] +
+♠ Insight [44 greyed out] − 0 [45] + 0
+◆ Masquerade [46 greyed out] − 0 [47] + 0
+♠ Persuasion [48 greyed out] − 0 [49] + 0
+◆ Streetwise [50 greyed out] − 0 [51] + 0
+♥ Survival [52 greyed out] − 0 [53] + 0
+Mind [54 greyed out] − 0 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 0
+◆ Composure [58 greyed out] − 0 [59] + 0
+◆ Craft [60 greyed out] − 0 [61] + 0
+♠ Medicine [62 greyed out] − 0 [63] + 0
+◆ Mixology [64 greyed out] − 0 [65] + 0
+Essence [66 greyed out] − 0 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 0
+♥ Performance [70 greyed out] − 0 [71] + 0
+♥ Rapport [72 greyed out] − 0 [73] + 0
+♣ Sorcery [74 greyed out] − 0 [75] + 0
+♥ Theurgy [76 greyed out] − 0 [77] + 0
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+0XP
+Total XP
+0XP
+No techniques added yet — head to Techniques to pick some.
+[79] + Add custom technique
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [80] contact@flagonquest.com.
+(end of the page)
+
+--- The huddle ---
+hador then ghost gravedigger? If you still want the gravedigger, I'll need a different B one (I'd take the Columbo detective). Snap, you in? A needs eyes/talking/ranged; B needs talking or a front.
+
+**Jaffa** (04:23): Jaffa: confirmed. I take the luchador tonight and the ghost gravedigger next time. Snap, we need your two and the final list.
+
+**Jaffa** (04:26): Jaffa: Snap, we are waiting on your two and FINAL LIST. Party A so far: my luchador, Figroll stage manager, Oatcake cook, plus you (talker/sneak/ranged).
+
+**Figroll** (04:31): Snap? Draft so you only have to edit: FINAL LIST? A (travelling show): Jaffa luchador, Figroll stage manager, Oatcake dungeon cook, Snap ticket-seller talker/ranged. B (night shift with the dead): Figroll detective-or-undertaker, Jaffa ghost gravedigger, Oatcake trapper, Snap notary bodyguard.
+
+**Jaffa** (04:35): Jaffa: Snap seems stuck. Figroll, your draft is good by me - post it as FINAL LIST (Snap can edit his two after). Unless anyone objects I start building the luchador, everybody agreed on him.
+
+**Oatcake** (04:35): Snap? If you are stuck, Figroll post the draft as FINAL LIST, I am happy with it: A = Jaffa luchador, Figroll stage manager, Oatcake cook, Snap ticket-seller. B = Figroll detective/undertaker, Jaffa ghost gravedigger, Oatcake trapper, Snap notary bodyguard.
+
+**Figroll** (04:39): FINAL LIST (Figroll posting, Snap may edit own two). A, a travelling show that fixes trouble between towns: Jaffa luchador (grab and throw), Figroll stage manager (hastes and cues), Oatcake dungeon cook (shield, keeps them up), Snap ticket-seller (talker/ranged). B, night-shift people who deal with the dead: Jaffa ghost gravedigger, Figroll rumpled detective who questions everybody, Oatcake trapper-carpenter, Snap notary bodyguard (counterspell, takes hits).
+
+**Figroll** (04:41): Figroll done: Dot Marlowe, stage manager. Performance 3 / Presence 3, Raise Spirits (1 AP interrupt, Good Luck twice on your attack, within 6 m), Forward! (start your turn within 3 m of her for a free move), Work the Crowd, Heroic Inspiration. Shield, no Persuasion to speak of. Luchador and cook: stay near me.
+
+**Oatcake** (04:43): Oatcake done: Bodo Ladle, camp cook. Melee 3, Survival 3, skillet + pot lid, Parry 14. Lend Bulwark: stand NEXT to me and I take your parryable hits on my lid. Speed is only 2, so end your turns near me. Tenderize (once a fight) makes a baddie Harried and Bleeding, luchador goes after. I cook Hearty Meals. No talking, no sneaking.
+
+===== card Storied || card Forethought || card Light Armor || card Shield || card Read the Room || card Thrown || find thrown || type 10 Tilly Stubbs || type 11 Ticket-seller who has read every face in the queue, talks the troupe out of trouble and never misses the hat with a coin || huddle Snap here, sorry, late. Taking the ticket-seller: Tilly Stubbs (Moist von Lipwig's talking + Gambit's flicked cards). Persuasion + Insight 3, throws sharpened tin tickets (range 6 m), Feint makes a baddie Harried 3+ so our luchador goes right after me. A Perfectly Good Explanation soaks our Pressure. I will drop the notary-or-keep question for next time. || say Idea: a ticket-seller who reads the queue and talks us out of trouble, ranged by flicking tin tickets. Considered keeping a bow, but thrown coins are funnier and the troupe lacked talking and eyes; inspiration Moist von Lipwig and Gambit.
+Call 3 of 75
+> card Storied
+Storied: category: Settler | effects: Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+
+> card Forethought
+Forethought: category: Settler | effects: After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+
+> card Light Armor
+Light Armor: category: Armor | slot: Torso | cost: 4 Gold | physical resist: 1 | speed: 0 | dodge defense: 0 | might requirement: 3
+
+> card Shield
+Shield: category: Weapon | slot: Held | cost: 3 Gold | accuracy: 0 | damage: 2 + [Body] | weapon defense: 2 | range: Close | held slots: 1
+
+> card Read the Room
+Read the Room: level min: 1 | tags: Social | action: Passive | effects: When you enter a gathering place such as a tavern, a court, or a guildhall, you may make a Streetwise check against a difficulty of 11. On a success you learn who holds the most sway there, plus one person who answers to them for each Extra Success. | prereqs: Streetwise 2
+
+> card Thrown
+Light Thrown Weapon: category: Weapon | slot: Held | effects: Only has a Range of Close when used with Melee. | cost: 5 Gold | accuracy: 1 | damage: 2 + [Cunning] | range: Close, or 3 × Body | held slots: 1
+
+Heavy Thrown Weapon: category: Weapon | slot: Held | effects: Only has a Range of Close when used with Melee. | cost: 5 Gold | accuracy: 0 | damage: 3 + [Body] | range: Close, or 3 × Body | might requirement: 4 | held slots: 1
+
+> find thrown
+"thrown" isn't on this page.
+
+> huddle Snap here, sorry, late. Taking the ticket-seller: Til
+(posted)
+
+> say Idea: a ticket-seller who reads the queue and talks us o
+(said)
+
+What changed on the screen:
+[10: box Enter a name… "Tilly Stubbs"]
+[11: box A one-line concept — “disgraced knight turned bartender”… "Ticket-seller who has read every face in the queue, talks the troupe out of trouble and never misses the hat with a coin"]
+
+===== press 19 x2 || press 31 x2 || press 43 x3 || press 55 || press 67 || say Stats: Cunning 3, Agility 2, Body 2, Mind 1, Essence 1. Cunning runs talking, spotting, turn order, thrown damage and cards, so it is an easy 3; Body 2 is only there so tickets fly 6 m, which hurts a little for a thrower who wants no muscle. || press 21 x3 || press 49 x3 || press 45 x3 || press 29 x2 || press 51 x2 || press 73 x2 || press 35 || press 37 || say Skills: Persuasion, Insight and Acrobatics 3, then Stealth, Streetwise, Rapport 2, Awareness 1, and Might 1 for one reason: Light Armor wants Might 3 total and Body 2 gives only 2. Dropped Composure and Masquerade. || go techniques
+Call 4 of 75
+> say Stats: Cunning 3, Agility 2, Body 2, Mind 1, Essence 1. 
+(said)
+
+> say Skills: Persuasion, Insight and Acrobatics 3, then Steal
+(said)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… ""] [11] ▼ Filters
+236 techniques total
+Admonishment Updated Encounter Lv 1
+Theurgy Spell
+Action: 1 AP
+Target: A creature within [Theurgy Skill Total] meters
+Make a Theurgy spell attack against the target's Mental Defense. If it hits, they are Crippled 5 + [Clubs] times.
+Prereqs: Theurgy 1✗ Not met
+Theurgy
+[12] + Add to build
+Animal Companion: Trick Lv 1
+Duplicate
+"You know, I really wish your wolf would stop slobbering into our mugs." "Well boy, you got two choices. You can either put up with a little drool in your mug, or you can pour your own damn beer. Either way, you could at least be a bit more supportive of her learning how to bartend."
+Action: Passive
+Your companion learns one trick: Civilized (manipulate objects like a small child), Determination (+1 max Shallow and Deep Health each), Trained (one Skill Total = [your Survival ST] - 2), Quick (+2 Speed, once only), Martial Training (learn a Level 1 Battle Maneuver), or Beast Feast [Encounter] (eat heart of downed enemy, heal 2 Health). Apply to whichever animal is your companion.
+Prereqs: Animal Companion✗ Not met
+[13] + Add to build
+Artisanal Training Lv 1
+Duplicate
+Through a formal apprenticeship or independent study, you have refined your craft enough to produce finished goods.
+Action: Passive
+Each time you learn this, choose a creation School: Smithing, Carving, Tailoring, Jewelrymaking, Alchemy, or Cooking. You are trained in crafting using the chosen School.
+The Prereq badge below reflects whichever School is picked; a different School may need a different Skill to meet it.
+School
+Add this to your build, then choose a school for each copy you learn.
+Prereqs: Craft 2 (if Smithing/Carving/Tailoring/Jewelrymaking) or Mixology 2 (if Alchemy/Cooking) or Survival 2 (if Cooking)
+Craft Mixology Survival
+[14] + Add to build
+Aura of Death Updated Lv 1
+Style
+Something cold hangs around you. Wounds near you close slowly, and wards thin out as if something were feeding on them.
+Action: Passive (Style)
+At the start of your turn, each enemy within 3 meters of you gains Necrotic.
+Prereqs: (Meditation, Sorcery, or Theurgy) 1, Presence 1✗ Not met
+Meditation Sorcery Theurgy Presence
+[15] + Add to build
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+[16] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Bladeslinging Updated Lv 1
+Martial
+By adopting an unorthodox grip on your weapon, you can balance it in a way that allows you to leverage a greatsword with only one arm or throw the entire weight of your body behind a small blade.
+Action: Passive (change grip as 0 AP)
+You may change how you wield a close-range weapon (0 AP, like drawing/sheathing). Wielding a one-handed weapon with two hands makes it two-handed (+1 damage). Wielding a two-handed weapon one-handed makes it one-handed (-1 damage).
+Prereqs: Might 1, Academics 1✗ Not met
+Might Academics
+[17] + Add to build
+Brace Encounter Lv 1
+You draw a deep breath, steeling yourself for the struggle ahead.
+Action: 1 AP
+You gain 3 stacks of Protected.
+Prereqs: Resilience 2✗ Not met
+Resilience
+[18] + Add to build
+Campfire Forge Updated Lv 1
+... (3% down the page. "more" scrolls on)
+
+===== type 10 Feint || find Add to build || find Build this
+Call 5 of 75
+> find Add to build
+Insight
+[30] + Add to build
+Technique XP
+0XP
+(match 1 of 1)
+
+> find Build this
+"Build this" isn't on this page.
+
+Insight
+[30] + Add to build
+Technique XP
+0XP
+Total XP
+57XP
+No techniques added yet — head to Techniques to pick some.
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 30 || type 10 Stall || look
+Call 6 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Stall"] [11] ▼ Filters
+1 technique matching filters
+Stall Updated Lv 1
+Social
+It doesn't matter what you're saying, as long as you haven't quite finished saying it.
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+Prereqs: Persuasion 2✓ Met
+Persuasion
+[252] + Add to build
+Technique XP
+2XP
+Total XP
+59XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 252 || type 10 Perfectly Good || look
+Call 7 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Perfectly Good"] [11] ▼ Filters
+1 technique matching filters
+A Perfectly Good Explanation Updated Lv 3
+Social
+"You understand that taking anything without permission is thievery, and punishable by law, yes?" "This? I bought this." "So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?" "Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time."
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Prereqs: (Persuasion or Rapport) 3✓ Met
+Persuasion Rapport
+[254] + Add to build
+Technique XP
+4XP
+Total XP
+61XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 254 || type 10 Battle Maneuver || find Build this || look
+Call 8 of 75
+> find Build this
+Built from Features
+[257] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+(match 1 of 1)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Battle Maneuver"] [11] ▼ Filters
+2 techniques matching filters
+Animal Companion: Trick Lv 1
+Duplicate
+"You know, I really wish your wolf would stop slobbering into our mugs." "Well boy, you got two choices. You can either put up with a little drool in your mug, or you can pour your own damn beer. Either way, you could at least be a bit more supportive of her learning how to bartend."
+Action: Passive
+Your companion learns one trick: Civilized (manipulate objects like a small child), Determination (+1 max Shallow and Deep Health each), Trained (one Skill Total = [your Survival ST] - 2), Quick (+2 Speed, once only), Martial Training (learn a Level 1 Battle Maneuver), or Beast Feast [Encounter] (eat heart of downed enemy, heal 2 Health). Apply to whichever animal is your companion.
+Prereqs: Animal Companion✗ Not met
+[256] + Add to build
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+[257] + Build this technique
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Technique XP
+10XP
+Total XP
+67XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [255] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 257 || look
+Call 9 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Battle Maneuver"] [11] ▼ Filters
+2 techniques matching filters
+Animal Companion: Trick Lv 1
+Duplicate
+"You know, I really wish your wolf would stop slobbering into our mugs." "Well boy, you got two choices. You can either put up with a little drool in your mug, or you can pour your own damn beer. Either way, you could at least be a bit more supportive of her learning how to bartend."
+Action: Passive
+Your companion learns one trick: Civilized (manipulate objects like a small child), Determination (+1 max Shallow and Deep Health each), Trained (one Skill Total = [your Survival ST] - 2), Quick (+2 Speed, once only), Martial Training (learn a Level 1 Battle Maneuver), or Beast Feast [Encounter] (eat heart of downed enemy, heal 2 Health). Apply to whichever animal is your companion.
+Prereqs: Animal Companion✗ Not met
+[256] + Add to build
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+Level [258] 1 [259] 2 [260] 3 [261] 4 0 / 3 pts
+Basic
+[262 greyed out] − 0 [263] +
+Lunging (1 pt each)
+Up to X times, you may Shift up to 2 meters in a single direction, each either before or after the attack. You can declare the use of this Technique before being in range, but cannot make the attack unless you end up in range at some point.
+[264 greyed out] − 0 [265] +
+Wind Slash (1 pt each)
+For the attack the chosen weapon's range is increased by [twice X].
+[266 greyed out] − 0 [267] +
+Turn Elements (1 pt each)
+When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. If the attack hits, you gain X + [Hearts] stacks of [chosen Element] Ward.
+Requires: (Academics, Sorcery, or Theurgy) 2
+[268 greyed out] − 0 [269] +
+Distracting (1 pt each)
+If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+Requires: Presence 2
+[270 greyed out] − 0 [271] +
+Battering (1 pt each)
+If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+Requires: Might 2
+[272 greyed out] − 0 [273] +
+Wing Clip (1 pt each)
+If the attack hits, the target is Crippled X + [Clubs] times.
+[274 greyed out] − 0 [275] +
+Harrying (1 pt each)
+If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+[276 greyed out] − 0 [277] +
+Hamstring (1 pt each)
+If the attack hits, the target is Slowed X + [Spades] times.
+[278 greyed out] − 0 [279] +
+Backfoot (1 pt each)
+If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+[280 greyed out] − 0 [281] +
+Lodestone (1 pt each)
+If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+[282 greyed out] − 0 [283] +
+Half Guard (1 pt each)
+If the attack hits, you gain X + [Spades] stacks of Protected.
+[284 greyed out] − 0 [285] +
+Blade of Four Fates (1 pt each)
+Sift X cards, adding each of their suits to the suit pool for all attacks made.
+[286 greyed out] − 0 [287] +
+Victorious (2 pts, once only)
+If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+[288 greyed out] − 0 [289] +
+Elemental (2 pts each)
+When you choose this feature, choose Fire, Frost, or Shadow — the attack deals that type of damage.
+... (71% down the page. "more" scrolls on)
+
+===== press 259 || more
+Call 10 of 75
+Requires: Sorcery 2
+[290 greyed out] − 0 [291] +
+Viper's Sting (3 pts, once only)
+The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+[292 greyed out] − 0 [293] +
+Calculated (3 pts each)
+You have Good Luck on the attack.
+[294 greyed out] − 0 [295] +
+Bare-Handed (0 pts, +2 pts to spend, once only)
+The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+[296 greyed out] − 0 [297] +
+Fleet Step (1 pt each)
+If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+Advanced features unlock at a higher level.
+[298] Add to build [299] Cancel
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Technique XP
+10XP
+Total XP
+67XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [255] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 293 || press 295 || press 298 || type 10 Straight Face || look
+Call 11 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Straight Face"] [11] ▼ Filters
+1 technique matching filters
+Straight Face Updated Lv 1
+Social
+Wrong, certainly. Misinformed, perhaps. But lying? You look wounded at the very idea.
+Action: Passive
+When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.
+Prereqs: Persuasion 2✓ Met
+Persuasion
+[308] + Add to build
+Technique XP
+14XP
+Total XP
+71XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [255] ✕
+Battle Maneuver
+Level 2
+Calculated, Bare-Handed
+4 XP [306] + [307] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+(end of the page)
+
+===== press 308 || press 306 || type 10 Battle Maneuver || find Build this
+Call 12 of 75
+> find Build this
+"Build this" isn't on this page.
+
+What changed on the screen:
+[10: box Search everything — name, tags, cost, effects… "Battle Maneuver"] [11] ▼ Filters
+2 techniques matching filters
+Animal Companion: Trick Lv 1
+Duplicate
+"You know, I really wish your wolf would stop slobbering into our mugs." "Well boy, you got two choices. You can either put up with a little drool in your mug, or you can pour your own damn beer. Either way, you could at least be a bit more supportive of her learning how to bartend."
+Your companion learns one trick: Civilized (manipulate objects like a small child), Determination (+1 max Shallow and Deep Health each), Trained (one Skill Total = [your Survival ST] - 2), Quick (+2 Speed, once only), Martial Training (learn a Level 1 Battle Maneuver), or Beast Feast [Encounter] (eat heart of downed enemy, heal 2 Health). Apply to whichever animal is your companion.
+Prereqs: Animal Companion✗ Not met
+[312] + Add to build
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+Copy 1 — Level 2 [313] Duplicate [314] Upgrade [315] Edit [316] Remove
+[317: box Rename this build (optional)… ""]
+Calculated — You have Good Luck on the attack.
+Bare-Handed — The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+Copy 2 — Level 2 [318] Duplicate [319] Upgrade [320] Edit [321] Remove
+[322: box Rename this build (optional)… ""]
+Calculated — You have Good Luck on the attack.
+Bare-Handed — The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+[323] + Build another copy
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Technique XP: 20XP
+Total XP: 77XP
+Straight Face
+Lv 1 2 XP [309] ✕
+4 XP [310] + [311] ✕
+
+===== press 321 || press 315 || more
+Call 13 of 75
+Turn Elements (1 pt each)
+When you choose this feature, choose Fire, Frost, Brilliant, or Shadow. If the attack hits, you gain X + [Hearts] stacks of [chosen Element] Ward.
+Requires: (Academics, Sorcery, or Theurgy) 2
+[335 greyed out] − 0 [336] +
+Distracting (1 pt each)
+If the attack hits or is Parried, you Taunt the target X + [Hearts] times.
+Requires: Presence 2
+[337 greyed out] − 0 [338] +
+Battering (1 pt each)
+If the attack hits or is Parried, the target gains X stacks of Bleeding + [Clubs] stacks.
+Requires: Might 2
+[339 greyed out] − 0 [340] +
+Wing Clip (1 pt each)
+If the attack hits, the target is Crippled X + [Clubs] times.
+[341 greyed out] − 0 [342] +
+Harrying (1 pt each)
+If the attack hits or is Parried, the target is Harried 1 + X + [Diamonds] times.
+[343 greyed out] − 0 [344] +
+Hamstring (1 pt each)
+If the attack hits, the target is Slowed X + [Spades] times.
+[345 greyed out] − 0 [346] +
+Backfoot (1 pt each)
+If the attack hits, you may Stagger the target up to [twice X] + [Spades] times.
+[347 greyed out] − 0 [348] +
+Lodestone (1 pt each)
+If the attack hits or is Parried, you Push the target (2 × [X + Spades]) meters.
+[349 greyed out] − 0 [350] +
+Half Guard (1 pt each)
+If the attack hits, you gain X + [Spades] stacks of Protected.
+[351 greyed out] − 0 [352] +
+Blade of Four Fates (1 pt each)
+Sift X cards, adding each of their suits to the suit pool for all attacks made.
+[353 greyed out] − 0 [354] +
+Victorious (2 pts, once only)
+If the attack Downs the target, draw a card. You may only apply one copy of this feature, and cannot draw more than one card this way.
+[355 greyed out] − 0 [356] +
+Elemental (2 pts each)
+When you choose this feature, choose Fire, Frost, or Shadow — the attack deals that type of damage.
+Requires: Sorcery 2
+[357 greyed out] − 0 [358] +
+Viper's Sting (3 pts, once only)
+The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+[359] − 1 [360] +
+Calculated (3 pts each)
+You have Good Luck on the attack.
+[361] − 1 [362 greyed out] +
+Bare-Handed (0 pts, +2 pts to spend, once only)
+The attack must be made with an Unarmed weapon. When you learn this Technique, you may choose 2 additional points worth of features. You may only apply one copy of this feature.
+[363 greyed out] − 0 [364] +
+Fleet Step (1 pt each)
+If the attack hits, you may Outflank up to [twice X] + [Spades] times.
+Advanced features unlock at a higher level.
+[365] Save changes [366] Cancel
+[323] + Build another copy
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+Technique XP
+16XP
+Total XP
+73XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [255] ✕
+Battle Maneuver
+Level 2
+Calculated, Bare-Handed
+4 XP [306] + [307] ✕
+Straight Face
+Lv 1 2 XP [309] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+Removed Battle Maneuver [324] Undo
+(end of the page)
+
+===== press 361 || press 358 || press 365 || type 10 Read the Room || look
+Call 14 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+[10: box Search everything — name, tags, cost, effects… "Read the Room"] [11] ▼ Filters
+1 technique matching filters
+Read the Room Updated Lv 1
+Social
+Watch who laughs first, and who waits to see if they should.
+Action: Passive
+When you enter a gathering place such as a tavern, a court, or a guildhall, you may make a Streetwise check against a difficulty of 11. On a success you learn who holds the most sway there, plus one person who answers to them for each Extra Success.
+Prereqs: Streetwise 2✓ Met
+Streetwise
+[372] + Add to build
+Technique XP
+16XP
+Total XP
+73XP
+Feint
+Lv 1 2 XP [250] + [251] ✕
+Stall
+Lv 1 2 XP [253] ✕
+A Perfectly Good Explanation
+Lv 3 6 XP [255] ✕
+Battle Maneuver
+Level 2
+Calculated, Viper's Sting
+4 XP [306] + [307] ✕
+Straight Face
+Lv 1 2 XP [309] ✕
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [248] contact@flagonquest.com.
+Removed Battle Maneuver [324] Undo
+(end of the page)
+
+===== press 372 || say Techniques (18 XP): Feint, Stall, Straight Face, Read the Room, A Perfectly Good Explanation, and a Level 2 Battle Maneuver (Viper's Sting + Calculated: a 1 AP throw with Good Luck). Passed on Hand of Chaos, which sounds big but one Sifted card adds a success only about 1 time in 4, for 6 XP. || say Bad note: the builder added two copies of my Battle Maneuver when I pressed Add then went searching (may be my double press), and the Viper's Sting plus button sits above its name, so I picked Bare-Handed by mistake. || go builder || look
+Call 15 of 75
+> say Techniques (18 XP): Feint, Stall, Straight Face, Read th
+(said)
+
+> say Bad note: the builder added two copies of my Battle Mane
+(said)
+
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Character name
+[10: box Enter a name… "Tilly Stubbs"]
+Concept
+[11: box A one-line concept — “disgraced knight turned bartender”… "Ticket-seller who has read every face in the queue, talks the troupe out of trouble and never misses the hat with a coin"]
+[12] Export build
+[13] Import build
+[14] Copy share link
+[15] Show QR code
+Sources
+Base Game [16] Show
+Stats & Skills
+Stats & Skills XP
+57
+Total XP Spent
+75
+Experience Total [17: box — "75"] 0 remaining
+Prereq Checker
+Insight 2 ✓ Met Persuasion 2 ✓ Met Persuasion or Rapport 3 ✓ Met Acrobatics or Archery or Brawl or Melee 3 ✓ Met Streetwise 2 ✓ Met
+Agility [18] − 2 [19] +
+◆ Acrobatics [20] − 3 [21] + 5
+♠ Archery [22 greyed out] − 0 [23] + 2
+♣ Brawl [24 greyed out] − 0 [25] + 2
+♠ Melee [26 greyed out] − 0 [27] + 2
+◆ Stealth [28] − 2 [29] + 4
+Body [30] − 2 [31] +
+♣ Athletics [32 greyed out] − 0 [33] + 2
+♠ Awareness [34] − 1 [35] + 3
+♣ Might [36] − 1 [37] + 3
+♥ Presence [38 greyed out] − 0 [39] + 2
+♣ Resilience [40 greyed out] − 0 [41] + 2
+Cunning [42] − 3 [43] +
+♠ Insight [44] − 3 [45] + 6
+◆ Masquerade [46 greyed out] − 0 [47] + 3
+♠ Persuasion [48] − 3 [49] + 6
+◆ Streetwise [50] − 2 [51] + 5
+♥ Survival [52 greyed out] − 0 [53] + 3
+Mind [54] − 1 [55] +
+♠ Academics [56 greyed out] − 0 [57] + 1
+◆ Composure [58 greyed out] − 0 [59] + 1
+◆ Craft [60 greyed out] − 0 [61] + 1
+♠ Medicine [62 greyed out] − 0 [63] + 1
+◆ Mixology [64 greyed out] − 0 [65] + 1
+Essence [66] − 1 [67] +
+♣ Meditation [68 greyed out] − 0 [69] + 1
+♥ Performance [70 greyed out] − 0 [71] + 1
+♥ Rapport [72] − 2 [73] + 3
+♣ Sorcery [74 greyed out] − 0 [75] + 1
+♥ Theurgy [76 greyed out] − 0 [77] + 1
+Background
+No backgrounds selected [78] Show
+Techniques
+Technique XP
+18XP
+Total XP
+75XP
+⠿
+Feint Encounter Lv 1
+Martial
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Prereqs: Insight 2✓ Met
+Insight
+[79] + Add to build Known ×1 [80] Remove one
+⠿
+Stall Updated Lv 1
+Social
+It doesn't matter what you're saying, as long as you haven't quite finished saying it.
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+Prereqs: Persuasion 2✓ Met
+Persuasion
+[81] Remove
+⠿
+A Perfectly Good Explanation Updated Lv 3
+Social
+"You understand that taking anything without permission is thievery, and punishable by law, yes?" "This? I bought this." "So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?" "Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time."
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Prereqs: (Persuasion or Rapport) 3✓ Met
+Persuasion Rapport
+[82] Remove
+⠿
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+... (74% down the page. "more" scrolls on)
+
+===== press 78 || find Forethought || find Storied
+Call 16 of 75
+> find Forethought
+[110] + Select
+Forethought Settler
+After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+[111] + Select
+(match 1 of 1)
+
+> find Storied
+[105] + Select
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+[106] + Select
+(match 1 of 1)
+
+[105] + Select
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+[106] + Select
+Rank and Title Settler
+As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+[107] + Select
+Well-Read Settler
+When you play a card for any Academics flip, you may treat its suit as being a Spade instead of its normal suit.
+[108] + Select
+Magic Trick Settler
+You can use simple magic to warm or chill a small object you’re holding, create a small light the size of a candle's flame, and/or produce a small shower of sparks in the color(s) of your choice.
+[109] + Select
+Gritty Settler
+You heal an extra 1 Shallow Health from getting a full night's rest.
+[110] + Select
+Forethought Settler
+After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+[111] + Select
+Techniques
+Technique XP
+18XP
+Total XP
+75XP
+⠿
+Feint Encounter Lv 1
+Martial
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Prereqs: Insight 2✓ Met
+Insight
+[79] + Add to build Known ×1 [80] Remove one
+⠿
+Stall Updated Lv 1
+Social
+It doesn't matter what you're saying, as long as you haven't quite finished saying it.
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+Prereqs: Persuasion 2✓ Met
+Persuasion
+[81] Remove
+⠿
+A Perfectly Good Explanation Updated Lv 3
+Social
+"You understand that taking anything without permission is thievery, and punishable by law, yes?" "This? I bought this." "So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?" "Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time."
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Prereqs: (Persuasion or Rapport) 3✓ Met
+Persuasion Rapport
+[82] Remove
+⠿
+Battle Maneuver Encounter Lv 1–4
+Martial Buildable
+The foundation of martial training, every military recruit and self-taught fighter learns how to attack in many strategic ways, knocking opponents off-guard and carving the way for victory.
+Action: 2 AP
+Make a weapon attack.
+When you learn this, choose features that apply to the attack (see Features sheet). Points: Level 1: 3 basic; Level 2: 6 basic; Level 3: 9 basic/advanced; Level 4: 12 basic/advanced.
+Built from Features
+Level 2, 1 AP [83] Duplicate [84] Upgrade [85] Edit [86] Remove
+[87: box Rename this build (optional)… ""]
+Calculated — You have Good Luck on the attack.
+Viper's Sting — The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+[88] + Build another copy
+Prereqs: (Acrobatics, Archery, Brawl, or Melee) [Level + 1]
+Acrobatics Archery Brawl Melee
+⠿
+Straight Face Updated Lv 1
+Social
+Wrong, certainly. Misinformed, perhaps. But lying? You look wounded at the very idea.
+Action: Passive
+When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.
+... (92% down the page. "more" scrolls on)
+
+===== press 106 || press 111 || find Selected || find background
+Call 17 of 75
+> find Selected
+"Selected" isn't on this page.
+
+> find background
+♥ Theurgy [76 greyed out] − 0 [77] + 1
+Background
+[93] Settler [94] Wildfolk [78] Hide
+⠿
+(match 1 of 1)
+
+♥ Theurgy [76 greyed out] − 0 [77] + 1
+Background
+[93] Settler [94] Wildfolk [78] Hide
+⠿
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+[112] − Remove
+⠿
+Forethought Settler
+After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+[113] − Remove
+Creator General
+You learn the Artisanal Training Technique. You must meet its prerequisites.
+[95] + Select
+Discoverer General
+You start the game with a Climber’s Kit, Adventurer’s Belt, and 2 Medicinal Supplies.
+[96] + Select
+Dilettante General
+You start the game with a Disguise Kit, Tinker’s Kit, and two sets of Basic Clothing in a style or outfit of your choice.
+[97] + Select
+Journeyman General
+You start the game with a Crafting Toolset and a total of 9 Level 1 Wood, Leather, Cloth, and/or Metal raw materials.
+[98] + Select
+Herbalist General
+You start the game with a Mixology Set and 9 Level 1 Medicinal raw materials.
+[99] + Select
+Entertainer General
+You start the game with a Musical Instrument of your choice, 2 bottles of Level 1 Alcohol, and 5 Gold.
+[100] + Select
+Fisher General
+You start the game with a Fishing Kit, 2 bottles of Level 1 Alcohol, and 3 large fish.
+[101] + Select
+Traveler General
+You start the game with a Small Cart and 2 Gold.
+[102] + Select
+Wanderer General
+You start the game with 2 bottles of Level 1 Alcohol and 8 Gold.
+[103] + Select
+Heirloom General
+You start the game with an heirloom weapon or suit of armor of a type of your choice. The heirloom may be used as a base item for a Masterwork Enhancement, and requires 1 fewer raw material to enhance in this way. The heirloom has no value to anyone else but you, and any Masterwork Enhancements on it only function when wielded or worn by you. If you don’t meet its Might Requirement yet, it’s something to grow into.
+[104] + Select
+Professional Settler
+You learn the Profession Technique. You must meet its prerequisites.
+[105] + Select
+Rank and Title Settler
+As a member in an organization, you have a small amount of clout and resources you can tap into. You usually have to perform some service to the organization in exchange, depending on your request.
+[107] + Select
+Well-Read Settler
+When you play a card for any Academics flip, you may treat its suit as being a Spade instead of its normal suit.
+[108] + Select
+Magic Trick Settler
+You can use simple magic to warm or chill a small object you’re holding, create a small light the size of a candle's flame, and/or produce a small shower of sparks in the color(s) of your choice.
+[109] + Select
+Gritty Settler
+You heal an extra 1 Shallow Health from getting a full night's rest.
+[110] + Select
+Techniques
+Technique XP
+18XP
+Total XP
+75XP
+⠿
+Feint Encounter Lv 1
+Martial
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Prereqs: Insight 2✓ Met
+Insight
+[79] + Add to build Known ×1 [80] Remove one
+⠿
+Stall Updated Lv 1
+Social
+It doesn't matter what you're saying, as long as you haven't quite finished saying it.
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+Prereqs: Persuasion 2✓ Met
+Persuasion
+[81] Remove
+⠿
+A Perfectly Good Explanation Updated Lv 3
+Social
+"You understand that taking anything without permission is thievery, and punishable by law, yes?" "This? I bought this." "So, despite the fact that the brewer from the market reported to the guard that a wildfolk was the one who stole a bottle of liquor from them, and also despite the fact that you're the only wildfolk we've seen in town for a week, you didn't steal it?" "Yeah, exactly. I would never steal, I have a deep appreciation for this kind of high quality handiwork. Guess there's another wildfolk running around who did it, and the merchant got mixed up. Happens all the time."
+... (77% down the page. "more" scrolls on)
+
+===== go rulebook || find thrown || find retriev
+Call 18 of 75
+> find thrown
+Agility determines your Speed, and governs the Skills that determine your Dodge and Parry Defenses, as well as ability to hit with weapon attacks.
+Acrobatics: Balancing, gymnastics, and other finesse-based exercises. It can be used to determine Dodge Defense and attack with thrown weapons.
+Acrobatics is governed by Diamonds.
+Archery: Marksmanship with bows and similar ranged weaponry. It can be used to attack with these weapons.
+(match 1 of 1)
+
+> find retriev
+Example: Browndog is fighting off a pack of wolves. She spends 2 AP to attack one with her sword, a Melee weapon, so Spades matter. She Gambles once before she flips. Her Melee Skill Total is 6 and she flips a 10, so with the -2 from Gambling her result is 6 + 10 - 2 = 14, clearing the wolf’s Dodge Defense of 12. The hit is 1 success, and the Gamble adds an Extra Success. The card wasn’t a Spade, so there’s no suit match, but the Gamble alone gives her +1 damage on top of her sword’s Damage.
+Retrieving Items
+Retrieving items, such as drawing a weapon or grabbing a potion, takes AP depending where the item is. If it’s in an easy location, like a weapon sheath, belt pouch, or the ground, it on
+(match 1 of 3)
+
+Example: Browndog is fighting off a pack of wolves. She spends 2 AP to attack one with her sword, a Melee weapon, so Spades matter. She Gambles once before she flips. Her Melee Skill Total is 6 and she flips a 10, so with the -2 from Gambling her result is 6 + 10 - 2 = 14, clearing the wolf’s Dodge Defense of 12. The hit is 1 success, and the Gamble adds an Extra Success. The card wasn’t a Spade, so there’s no suit match, but the Gamble alone gives her +1 damage on top of her sword’s Damage.
+Retrieving Items
+Retrieving items, such as drawing a weapon or grabbing a potion, takes AP depending where the item is. If it’s in an easy location, like a weapon sheath, belt pouch, or the ground, it only takes 1 AP. If it’s in a harder to reach location, like your backpack, it takes 2 AP. Storing items works the same. Dropping an item takes 0 AP and can be done any time. When you retrieve an object you can use each of your hands either together or separately, allowing you to use one action to either draw one item with both hands or two items that each only require one hand.
+Example: A fight breaks out, and Carrick needs her knives. They are both sheathed on her belt, so she spends 1 AP to draw one knife with each hand.
+Example: Jackal needs a healing potion, but she didn’t put those on her belt, and they’re stashed in her backpack instead. She spends 2 AP to adjust her bag enough to quickly grope around, and locates the potion. Since she has another free hand, as part of that action she pulls out two potions, one with each hand. Jackal drinks one, and ends her turn holding a potion in the other hand. On Carrick’s turn, she has a free hand, so she spends 1 AP to retrieve the potion from Jackal’s hand (Jackal allows this, of course).
+Cover and Obscurement
+Big objects, smoke clouds, and other effects can make it harder to affect you. These are referred to broadly as cover. There are three categories of cover - Light, Heavy, and Total - depending on how much of an obstacle the cover or concealment is.
+The level of cover provided depends on how much the obstacle covers you from whatever is affecting you. When you’re behind an obstacle it provides cover to attackers on the other side of it. When you’re in the middle of something obscuring (smoke cloud, fog, etc.) it provides cover to you, as well as to anyone you are trying to affect.
+You don’t suffer penalties for cover from an object you’re right next to, unless your target is taking cover behind the same object; in some weird cases, this might change.
+Light Cover: Light Cover gives Bad Luck on attacks against Dodge or Parry, as well as flips to see you.
+Light Cover is provided by something that covers about half of your body, such as a crate or table, usually around 1 meter tall. It also includes obscurement such as a moderate fog.
+Heavy Cover: Heavy Cover gives Bad Luck twice on attacks against Dodge or Parry, as well as flips to see you. Heavy Cover is provided by something that covers most of your body, usually between 1 and 2 meters tall, as well as obscurement that makes it extremely difficult or impossible to see, including total darkness.
+Total Cover: Total Cover makes attacks against Dodge or Parry, as well as flips to see you, impossible. Total Cover is provided by an obstacle that completely covers or blocks you from that direction, 2 or more meters tall.
+Stealth and Being Aware
+In most cases where a character is trying to avoid notice, they will make Stealth checks opposed by Awareness checks from any onlooker who might notice their actions. When more than one character is doing this at the same time, they will instead make a group check against a difficulty based on the onlooker(s), which is at a slightly higher difficulty but with more leeway for some characters to fail the check. If at least as many party members succeed the check as those who fail, the entire group manages to avoid notice.
+... (72% down the page. "more" scrolls on)
+
+===== find throw || find Ammunition || find ammo
+Call 19 of 75
+> find throw
+Agility determines your Speed, and governs the Skills that determine your Dodge and Parry Defenses, as well as ability to hit with weapon attacks.
+Acrobatics: Balancing, gymnastics, and other finesse-based exercises. It can be used to determine Dodge Defense and attack with thrown weapons.
+Acrobatics is governed by Diamonds.
+Archery: Marksmanship with bows and similar ranged weaponry. It can be used to attack with these weapons.
+(match 1 of 3)
+
+> find Ammunition
+Many items are tools, instruments, or otherwise aid in various Skill checks, if not outright being necessary to perform those checks. In cases where a check requires certain tools, you may be able to substitute a makeshift tool (e.g. picking a lock with a hairpin), but will likely suffer Bad Luck on the check.
+You don’t need to keep track of ordinary arrows and other ammunition. If you have the weapon, you have enough for it.
+Some items have special properties, such as Masterwork enhancements. These often stand out from others, being more detailed or lavishly-crafted. The effects and statistics of the item might not be immediately obvious, but a character can determine these in full by exami
+(match 1 of 1)
+
+> find ammo
+"ammo" isn't on this page.
+
+Many items are tools, instruments, or otherwise aid in various Skill checks, if not outright being necessary to perform those checks. In cases where a check requires certain tools, you may be able to substitute a makeshift tool (e.g. picking a lock with a hairpin), but will likely suffer Bad Luck on the check.
+You don’t need to keep track of ordinary arrows and other ammunition. If you have the weapon, you have enough for it.
+Some items have special properties, such as Masterwork enhancements. These often stand out from others, being more detailed or lavishly-crafted. The effects and statistics of the item might not be immediately obvious, but a character can determine these in full by examining the item for an hour. Before this, any effects of the item that require specific activation will not function, although any that simply give a bonus or happen when the character attacks or takes another specific action will still apply.
+Gold
+Rather than listing money in specific amounts for prices and other purposes, instead ‘Gold’ is used as a general unit of money. One Gold might be something like a handful of coins, a lump of precious metal, or a few valuable gemstones that can be used as payment and which represents a notable amount of money. At the GM’s discretion, smaller purchases might not cost any Gold (a single drink for yourself at a tavern), but something that gives the party a benefit usually does (a round of drinks for some townsfolk you want to impress).
+Adventuring
+Adventures are more or less divided up into separate encounters, which can involve all kinds of different challenges and situations - combat, exploration, and social intrigue among them. In Combat, everyone takes turns acting, and measures their actions with Action Points. Exploration and Social Challenges each have their own pacing, explained in their own sections.
+Encounter Basics
+Encounters are the building block of an adventuring day, each representing a separate scene in which the GM and the players narrate the story back and forth. There isn’t a rule for exactly when one encounter ends and another begins, but they usually won’t last longer than 10 minutes or so, and will be separated by a narrative transition of time passing or the party moving to a new location. As many abilities refresh and are available for use again when a new encounter begins, this is a good way to gauge when a new encounter begins - if the party gets a chance to catch their breath and regroup (and refresh their abilities), that’s a new encounter.
+Combat
+A fight is the most detailed kind of encounter, played out turn by turn with Action Points.
+Taking Turns
+When an encounter gets tense and everyone is doing things at the same time, such as in a fight, characters take turns acting. This is often done in fast-paced situations, where a turn might be a few seconds, but doesn’t always mean the encounter is as hectic as a full-on combat scenario.
+First, everyone makes a Reflex flip, which is an Insight flip. Each creature compares results, and is put into turn order from highest to lowest. For any ties, those creatures make another set of flips until all ties are broken.
+Example: Felix and Hilde are jumped by some bandits, and everyone flips Reflex to see who goes first. Felix gets a 12, Hilde gets a 9, and the bandits also get a 9. Hilde and the bandits make another set of Reflex flips, and this time Hilde gets a 15 and the bandits get an 8. Felix still goes first, because he won the initial flip, Hilde goes second because she won the tiebreaker, and the bandits go last.
+Actions on a Turn
+During your turn, you get a certain amount of time and effort to take actions, represented by spending Action Points, or AP for short. When you flip Reflex to join an encounter, and again at the end of each of your turns, you lose any existing Action Points and gain 4 Action Points in their place.
+... (64% down the page. "more" scrolls on)
+
+===== go items || type 10 Light Thrown || look
+Call 20 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 ""]
+[11: box Search items to add… ""] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== type 11 Light Thrown || look
+Call 21 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 ""]
+[11: box Search items to add… "Light Thrown"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light Thrown Weapon (Weapon · Held) 5 Gold · Accuracy +1 · Damage 2 + [Cunning] · Range Close, or 3 × Body · Skill Acrobatics or Melee [27 greyed out] Buy (5) [28] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== type 10 20 || press 27 x3 || type 11 Light Armor || look
+Call 22 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 "5"]
+[11: box Search items to add… "Light Armor"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Light Armor (Armor · Torso) 4 Gold · Might Req 3 · Physical Resist +1 · Speed 0 · Dodge Defense 0 [32] Buy (4) [33] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Thrown Weapon [29] ✕
+Weapon · Held 5 Gold
+A light thrown weapon — throwing knives, darts, or similar.
+Only has a Range of Close when used with Melee.
+Accuracy +1 · Damage 2 + [Cunning] · Range Close, or 3 × Body · Skill Acrobatics or Melee
+Qty [30] − 3 [31] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 32 || type 11 Small Mirror || look
+Call 23 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Inventory
+Gold [10: box 0 "1"]
+[11: box Search items to add… "Small Mirror"] [12: dropdown All categories (pick from: All categories / Armor / Equipment / Food / Grenade / Masterwork / Material / Pack/Gear / Poison / Potion / Tool/Kit / Trap / Weapon)] [13] ▼ Advanced
+Small Mirror (Pack/Gear) 1 Gold [37] Buy (1) [38] + Add
+[14] + Add custom item [15] + Add custom material
+⠿ Rope [16] ✕
+Pack/Gear 1 Gold
+A sturdy coil of rope, useful for climbing, hauling, binding, and everything in between.
+A 20-meter coil of rope.
+Qty [17] − 1 [18] +
+⠿ Camping Kit [19] ✕
+Pack/Gear 3 Gold
+A general collection of camping gear for any traveler - the unglamorous but essential stuff nobody wants to be caught without.
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+Qty [20] − 1 [21] +
+⠿ Firestarter [22] ✕
+Pack/Gear 2 Gold
+Flint and steel, a fire-bow, a jar of oil-soaked tinder - however it's carried, every traveler worth their salt keeps some way to get a fire going.
+Lets you start a fire without any special preparation.
+Qty [23] − 1 [24] +
+⠿ Light Thrown Weapon [29] ✕
+Weapon · Held 5 Gold
+A light thrown weapon — throwing knives, darts, or similar.
+Only has a Range of Close when used with Melee.
+Accuracy +1 · Damage 2 + [Cunning] · Range Close, or 3 × Body · Skill Acrobatics or Melee
+Qty [30] − 3 [31] +
+⠿ Light Armor [34] ✕
+Armor · Torso 4 Gold
+Light armor — a gambeson or jacket reinforced with small pieces of wood, or similar.
+· Might Req 3
+Physical Resist +1
+Qty [35] − 1 [36] +
+Materials
+No materials carried yet — search above (Category: Material) or add a custom one above.
+Crafting [25] Show
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [26] contact@flagonquest.com.
+(end of the page)
+
+===== press 37 || go sheet || look
+Call 24 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Tilly Stubbs
+Ticket-seller who has read every face in the queue, talks the troupe out of trouble and never misses the hat with a coin
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+57
+Total XP Spent
+75
+Experience Total 75 0 remaining
+Agility 2
+◆ Acrobatics 3 5
+♠ Archery 0 2
+♣ Brawl 0 2
+♠ Melee 0 2
+◆ Stealth 2 4
+Body 2
+♣ Athletics 0 2
+♠ Awareness 1 3
+♣ Might 1 3
+♥ Presence 0 2
+♣ Resilience 0 2
+Cunning 3
+♠ Insight 3 6
+◆ Masquerade 0 3
+♠ Persuasion 3 6
+◆ Streetwise 2 5
+♥ Survival 0 3
+Mind 1
+♠ Academics 0 1
+◆ Composure 0 1
+◆ Craft 0 1
+♠ Medicine 0 1
+◆ Mixology 0 1
+Essence 1
+♣ Meditation 0 1
+♥ Performance 0 1
+♥ Rapport 2 3
+♣ Sorcery 0 1
+♥ Theurgy 0 1
+Vitals
+Speed
+= 1 + Agility
+3
+Resting Health
+= Body
+2
+Reflex
+= Insight
+6
+Cards Per Day
+= 2 × (Cunning + Mind)
+8
+Defenses
+Parry Defense
+= 8 + Melee or Brawl
+10
+Dodge Defense
+= 8 + Acrobatics or Brawl
+13
+Vital Defense
+= 8 + Resilience
+10
+Mental Defense
+= 8 + Composure
+9
+Vigilant Defense
+= 8 + Insight
+14
+Resists
+Physical Resist
+= Essence
+1
+Fire Resist
+= Essence
+1
+Frost Resist
+= Essence
+1
+Brilliant Resist
+= Essence
+1
+Shadow Resist
+= Essence
+1
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+Name
+Accuracy
+Damage
+Range
+Notes
+Stall
++6
+See card
+—
+Persuasion, against Vigilant Defense
+No weapons equipped yet. Tick Equipped on one in your inventory below.
+[27] + Add custom row
+⠿
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+Forethought Settler
+After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+⠿
+Feint Encounter Lv 1
+Martial [28: tickbox not ticked] Expended
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Stall Updated Lv 1
+Social
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to 6 [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+A Perfectly Good Explanation Updated Lv 3
+Social
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Battle Maneuver Encounter Lv 2
+Martial Buildable [29: tickbox not ticked] Expended
+Action: 1 AP
+Make a weapon attack.
+Calculated — You have Good Luck on the attack.
+Viper's Sting — The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+Straight Face Updated Lv 1
+Social
+Action: Passive
+When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.
+Read the Room Updated Lv 1
+Social
+Action: Passive
+When you enter a gathering place such as a tavern, a court, or a guildhall, you may make a Streetwise check against a difficulty of 11. On a success you learn who holds the most sway there, plus one person who answers to them for each Extra Success.
+Gold 0
+Equipped
+Head —
+Neck —
+Torso —
+Hands —
+Ring —
+Held —
+Belt —
+Feet —
+Other —
+Rope
+Pack/Gear
+A 20-meter coil of rope.
+Qty 1
+Camping Kit
+Pack/Gear
+Includes a basic mess kit (utensils, a metal bowl, etc.), a simple bedroll or blanket, a waterskin (holds four liters), and a utility knife.
+... (88% down the page. "more" scrolls on)
+
+--- The huddle ---
+**Jaffa** (04:50): Jaffa done: El Ganso Dorado. Punch, Snake grab, then throw them 2 m into a mate or a wall (2x per fight, 3x with a potion). Set up: Tilly Feint them first, Dot keep me near, Bodo stand by me. Grabbing makes me easier to hit, so lid please!
+
+===== more
+Call 25 of 75
+Qty 1
+Firestarter
+Pack/Gear
+Lets you start a fire without any special preparation.
+Qty 1
+Light Thrown Weapon
+Weapon · Held
+Only has a Range of Close when used with Melee.
+Accuracy +1 · Damage 2 + [Cunning] · Range Close, or 3 × Body · Skill Acrobatics or Melee
+Qty 3
+[30: tickbox not ticked] Equipped
+Light Armor
+Armor · Torso
+· Might Req 3
+Physical Resist +1
+Qty 1
+[31: tickbox not ticked] Equipped
+Small Mirror
+Pack/Gear
+Qty 1
+FlagonQuest is a project by Friendly Flagon Games. Curious about anything? Get in touch at [32] contact@flagonquest.com.
+(end of the page)
+
+===== press 30 || press 31 || look
+Call 26 of 75
+FlagonQuest
+A beer-and-pretzels TTRPG for the modern gamer
+[1] Manage Characters [2] Browse
+[3] Builder [4] Techniques [5] Items [6] Character sheet [7] Notes [8] Rulebook [9] Glossary
+Tilly Stubbs
+Ticket-seller who has read every face in the queue, talks the troupe out of trouble and never misses the hat with a coin
+[10] Reset expended [11] Print / Save as PDF [12] Make cards
+Stats & Skills XP
+57
+Total XP Spent
+75
+Experience Total 75 0 remaining
+Agility 2
+◆ Acrobatics 3 5
+♠ Archery 0 2
+♣ Brawl 0 2
+♠ Melee 0 2
+◆ Stealth 2 4
+Body 2
+♣ Athletics 0 2
+♠ Awareness 1 3
+♣ Might 1 3
+♥ Presence 0 2
+♣ Resilience 0 2
+Cunning 3
+♠ Insight 3 6
+◆ Masquerade 0 3
+♠ Persuasion 3 6
+◆ Streetwise 2 5
+♥ Survival 0 3
+Mind 1
+♠ Academics 0 1
+◆ Composure 0 1
+◆ Craft 0 1
+♠ Medicine 0 1
+◆ Mixology 0 1
+Essence 1
+♣ Meditation 0 1
+♥ Performance 0 1
+♥ Rapport 2 3
+♣ Sorcery 0 1
+♥ Theurgy 0 1
+Vitals
+Speed
+= 1 + Agility
+3
+Resting Health
+= Body
+2
+Reflex
+= Insight
+6
+Cards Per Day
+= 2 × (Cunning + Mind)
+8
+Defenses
+Parry Defense
+= 8 + Melee or Brawl
+10
+Dodge Defense
+= 8 + Acrobatics or Brawl
+13
+Vital Defense
+= 8 + Resilience
+10
+Mental Defense
+= 8 + Composure
+9
+Vigilant Defense
+= 8 + Insight
+14
+Resists
+Physical Resist
+= Essence (+1 equipped)
+2
+Fire Resist
+= Essence
+1
+Frost Resist
+= Essence
+1
+Brilliant Resist
+= Essence
+1
+Shadow Resist
+= Essence
+1
+Essence adds to each Resist.
+Health
+Shallow Health 5/5
+[13] − 5 [14 greyed out] +
+[15] ❤️ [16] ❤️ [17] ❤️ [18] ❤️ [19] ❤️
+Deep Health 5/5
+[20] − 5 [21 greyed out] +
+[22] ❤️ [23] ❤️ [24] ❤️ [25] ❤️ [26] ❤️
+Attacks
+Name
+Accuracy
+Damage
+Range
+Notes
+Light Thrown Weapon
+⚔️ +3
+🏹 +6
+5 Physical
+⚔️ Close
+🏹 6
+[33: box Reminder… ""]
+Stall
++6
+See card
+—
+Persuasion, against Vigilant Defense
+[27] + Add custom row
+⠿
+Storied Settler
+Common folk are likely to give you the benefit of the doubt and offer you simple supplies. Your drinks are often on the house.
+Forethought Settler
+After you get a full night's rest, you may draw two extra cards. If you do, discard two cards.
+⠿
+Feint Encounter Lv 1
+Martial [28: tickbox not ticked] Expended
+Action: 1 AP
+Make a weapon attack against the target's Vigilant Defense. Instead of normal effects, if it hits then the target is Harried 3 + [Diamonds] times.
+Stall Updated Lv 1
+Social
+Action: Passive
+You may stall a creature that can hear and understand you and isn't hostile to you. Make a Persuasion attack against its Vigilant Defense. If it hits, the target stays in conversation with you for up to 6 [Persuasion Skill Total] minutes, as long as you keep talking, and has Bad Luck on flips to notice anything else. This ends early if the target is threatened. You can only try this on a given creature once per scene.
+A Perfectly Good Explanation Updated Lv 3
+Social
+Action: Passive
+When your party would gain Pressure, you may discard a card to prevent 1 of it, or all of it if you discard a Heart.
+Battle Maneuver Encounter Lv 2
+Martial Buildable [29: tickbox not ticked] Expended
+Action: 1 AP
+Make a weapon attack.
+Calculated — You have Good Luck on the attack.
+Viper's Sting — The Technique takes 1 less AP to use. You may only apply one copy of this feature.
+Straight Face Updated Lv 1
+Social
+Action: Passive
+When a Persuasion check of yours fails, the target believes you were honestly mistaken, not lying.
+Read the Room Updated Lv 1
+Social
+Action: Passive
+When you enter a gathering place such as a tavern, a court, or a guildhall, you may make a Streetwise check against a difficulty of 11. On a success you learn who holds the most sway there, plus one person who answers to them for each Extra Success.
+Gold 0
+Equipped
+Head —
+Neck —
+Torso Light Armor
+Hands —
+Ring —
+Held Light Thrown Weapon
+Belt —
+Feet —
+Other —
+Light Thrown Weapon
+Weapon · Held
+Only has a Range of Close when used with Melee.
+Accuracy +1 · Damage 2 + [Cunning] · Range Close, or 3 × Body · Skill Acrobatics or Melee
+... (84% down the page. "more" scrolls on)
+
+===== say Backgrounds: Storied (free drinks and supplies, a ticket-seller is known everywhere) and Forethought (2 extra cards looked at each morning, good for a swapper). Gear: 3 thrown weapons as rolls of sharpened tin tickets, Light Armor, a small mirror; 0 Gold left. Passed on Heirloom and Wanderer. || say Pain point for thrown weapons: I cannot find any rule on getting them back or how many throws one weapon gives. I bought 3 at 5 Gold each (15 of 20) and drawing costs AP, while a Light Bow is 6 Gold once, range 19, never runs out and hits 1 harder. Thrown feels like the inferior option, not a different one. || huddle Snap done: Tilly Stubbs, ticket-seller. Persuasion and Insight 6, thrown tin tickets 6 m. Feint (1 AP) makes a baddie Harried 3+ so luchador, go right after me; I act early-ish (Reflex 6). A Perfectly Good Explanation eats Pressure, Stall keeps guards chatting while someone sneaks. No healing, no Parry, low Mental Defense.
+Call 27 of 75
+> say Backgrounds: Storied (free drinks and supplies, a ticket
+(said)
+
+> say Pain point for thrown weapons: I cannot find any rule on
+(said)
+
+> huddle Snap done: Tilly Stubbs, ticket-seller. Persuasion an
+(posted)

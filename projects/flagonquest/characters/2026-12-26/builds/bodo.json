@@ -1,0 +1,251 @@
+{
+  "charName": "Bodo Ladle",
+  "charConcept": "Unflappable camp cook who stands in front of the troupe with a pot lid and keeps everyone fed",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 1,
+    "Body": 3,
+    "Cunning": 2,
+    "Mind": 2,
+    "Essence": 1
+  },
+  "skillPoints": {
+    "Acrobatics": 0,
+    "Archery": 0,
+    "Brawl": 0,
+    "Melee": 3,
+    "Stealth": 0,
+    "Athletics": 0,
+    "Awareness": 2,
+    "Might": 2,
+    "Presence": 2,
+    "Resilience": 2,
+    "Insight": 0,
+    "Masquerade": 0,
+    "Persuasion": 0,
+    "Streetwise": 0,
+    "Survival": 3,
+    "Academics": 0,
+    "Composure": 1,
+    "Craft": 0,
+    "Medicine": 2,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 1,
+    "Sorcery": 0,
+    "Theurgy": 0
+  },
+  "charNotes": "",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B001",
+    "B007"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "2",
+  "gearTaken": [],
+  "history": [
+    {
+      "id": "my3xovvi-q17yzo",
+      "at": "2026-12-26T04:43:16.447Z",
+      "spent": 75,
+      "budget": "75",
+      "changes": [
+        {
+          "text": "Agility 0 → 1",
+          "xp": 2
+        },
+        {
+          "text": "Body 0 → 3",
+          "xp": 12
+        },
+        {
+          "text": "Cunning 0 → 2",
+          "xp": 6
+        },
+        {
+          "text": "Mind 0 → 2",
+          "xp": 6
+        },
+        {
+          "text": "Essence 0 → 1",
+          "xp": 2
+        },
+        {
+          "text": "Melee 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Awareness 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Might 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Presence 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Resilience 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Survival 0 → 3",
+          "xp": 6
+        },
+        {
+          "text": "Composure 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Medicine 0 → 2",
+          "xp": 3
+        },
+        {
+          "text": "Rapport 0 → 1",
+          "xp": 1
+        },
+        {
+          "text": "Learned Lend Bulwark",
+          "xp": 6
+        },
+        {
+          "text": "Learned Challenge",
+          "xp": 2
+        },
+        {
+          "text": "Learned Wisdom of the Woods",
+          "xp": 6
+        },
+        {
+          "text": "Learned Battle Maneuver (Level 2)",
+          "xp": 4
+        },
+        {
+          "text": "Learned Artisanal Training (free, from a Background)",
+          "xp": 0
+        },
+        {
+          "text": "Took Background: Creator",
+          "xp": null
+        },
+        {
+          "text": "Took Background: Fisher",
+          "xp": null
+        },
+        {
+          "text": "Added Heavy One-Handed Melee Weapon",
+          "xp": null
+        },
+        {
+          "text": "Added Shield",
+          "xp": null
+        },
+        {
+          "text": "Added Medium Armor",
+          "xp": null
+        },
+        {
+          "text": "Added Backpack",
+          "xp": null
+        },
+        {
+          "text": "Gold 20 → 2 (-18)",
+          "xp": null
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I118",
+      "qty": 1,
+      "attackNote": "The skillet"
+    },
+    {
+      "id": "I126",
+      "qty": 1,
+      "attackNote": "The pot lid"
+    },
+    {
+      "id": "I127",
+      "qty": 1
+    },
+    {
+      "id": "I008",
+      "qty": 1,
+      "level": 1
+    }
+  ],
+  "customItems": [],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:06.986Z",
+  "techniques": [
+    {
+      "id": "T178",
+      "name": "Lend Bulwark",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T058",
+      "name": "Challenge",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T044",
+      "name": "Wisdom of the Woods",
+      "xp": 6,
+      "level": "Lv 3"
+    },
+    {
+      "id": "T072",
+      "name": "Battle Maneuver",
+      "xp": 4,
+      "level": 2,
+      "features": [
+        {
+          "name": "Harrying",
+          "count": 2
+        },
+        {
+          "name": "Battering",
+          "count": 2
+        },
+        {
+          "name": "Half Guard",
+          "count": 2
+        }
+      ],
+      "customName": "Tenderize"
+    }
+  ]
+}

@@ -1,3 +1,0 @@
-- 04:22, call 2, index: Picking ideas by what I would tell a friend about. Luchador is the one I want most: the joke and the move and the background can all be one thing. Gravedigger second. Glowing sword is cool but everyone has thought of it.
-- 04:37, call 17, index: Party draft agreed by Figroll, Oatcake and me; Snap went quiet so no official FINAL LIST from Snap. I am building the luchador everybody said yes to.
-- 04:37, call 17, index: Idea: El Ganso Dorado, the Golden Goose. Taken from luchadores and Zangief. What I want to keep: the crowd, the mask, the big throw, being a good sport. Stats: Body 3 (throw damage, Might, Presence) over Agility 3, because the throw hurts by Body. Agility 2, Cunning 2 for cards, Mind 1, Essence 1.

@@ -1,0 +1,160 @@
+{
+  "charName": "Mab Turnsod",
+  "charConcept": "Village gravedigger whose late employer still follows her round giving orders",
+  "xpBudget": "75",
+  "statPoints": {
+    "Agility": 2,
+    "Body": 3,
+    "Cunning": 1,
+    "Mind": 1,
+    "Essence": 3
+  },
+  "skillPoints": {
+    "Acrobatics": 0,
+    "Archery": 0,
+    "Brawl": 0,
+    "Melee": 3,
+    "Stealth": 0,
+    "Athletics": 1,
+    "Awareness": 1,
+    "Might": 3,
+    "Presence": 0,
+    "Resilience": 2,
+    "Insight": 0,
+    "Masquerade": 0,
+    "Persuasion": 0,
+    "Streetwise": 0,
+    "Survival": 0,
+    "Academics": 2,
+    "Composure": 0,
+    "Craft": 0,
+    "Medicine": 0,
+    "Mixology": 0,
+    "Meditation": 0,
+    "Performance": 0,
+    "Rapport": 2,
+    "Sorcery": 0,
+    "Theurgy": 3
+  },
+  "charNotes": "",
+  "noteRows": [],
+  "customTechniques": [],
+  "backgroundType": "Settler",
+  "backgrounds": [
+    "B010",
+    "B008"
+  ],
+  "sheetSectionOrder": [
+    "backgrounds",
+    "techniques"
+  ],
+  "enabledSupplements": [
+    "Base Game"
+  ],
+  "gold": "0",
+  "gearTaken": [
+    "B008"
+  ],
+  "history": [],
+  "inventory": [
+    {
+      "id": "I228",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I229",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I230",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I120",
+      "qty": 1
+    },
+    {
+      "id": "I127",
+      "qty": 1
+    },
+    {
+      "id": "I232",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I237",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I243",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I043",
+      "qty": 1,
+      "level": 2
+    },
+    {
+      "id": "I194",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I196",
+      "qty": 1,
+      "level": 2
+    },
+    {
+      "id": "I012",
+      "qty": 1,
+      "level": 1
+    },
+    {
+      "id": "I006",
+      "qty": 3,
+      "level": 1
+    }
+  ],
+  "customItems": [],
+  "customMaterials": [],
+  "customAttacks": [],
+  "exportedAt": "2026-12-26T05:00:05.812Z",
+  "techniques": [
+    {
+      "id": "T105",
+      "name": "Healing Magic",
+      "xp": 2,
+      "level": 1,
+      "features": [
+        {
+          "name": "Guardian Angel",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "T059",
+      "name": "Follower",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T106",
+      "name": "From the Brink of Death",
+      "xp": 2,
+      "level": "Lv 1"
+    },
+    {
+      "id": "T114",
+      "name": "Summon Spectre",
+      "xp": 6,
+      "level": "Lv 3"
+    }
+  ]
+}

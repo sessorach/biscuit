@@ -31,6 +31,7 @@ For a Biscuit who's played a few evenings and is making somebody new. It's every
 - **An Encounter Technique is one use a fight for each copy you buy.** The rest work all the time. You're in one Style at a time.
 - **A spell attack** flips the Spell's own Skill. You can't Gamble on a Spell or a Grenade that does damage.
 - **Grenades** go 3 meters for each point of Body and use Acrobatics.
+- **Buy a thrown weapon once.** It's enough knives for a fight, and you pick them up after. Bows don't need arrows bought either.
 - **Harried** gives everybody Good Luck on that enemy, so setting up and piling on is strong. Crippled, Taunted and Protected keep people standing.
 - **Fights are three or four rounds,** and a lot of them ended by talking, tricking or grabbing the thing in the room.
 - **An evening is mostly not fighting.** There's talking, sneaking, finding things out, traveling and odd ideas. Nobody in the first party had Persuasion.
@@ -41,5 +42,6 @@ For a Biscuit who's played a few evenings and is making somebody new. It's every
 
 - `go techniques` has a "Meet prereqs" filter. A Battle Maneuver, Healing Magic, War Magic, Spirit Blessing or Temper Soulblade is built from Features, and you spend its points as you like.
 - Tick **Equipped** or your weapons and armor don't count.
-- Backgrounds' Select buttons are under their cards.
-- Check your Gold and your free gear yourself, and check the sheet at the end.
+- Buttons are under their cards: a background's Select, a Technique's Add. Once you've picked a background, its free gear has an "+ Add to inventory" button under it.
+- Type your Gold in yourself, and check the sheet at the end.
+- In a Battle Maneuver's Features, each plus button is above its Feature's name. Check what got added.

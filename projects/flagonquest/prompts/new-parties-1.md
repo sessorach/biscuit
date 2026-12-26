@@ -34,7 +34,7 @@ Don't use dollar signs, backticks or double quotes inside an action.
 
 **This is what we want most.** After each finished step (the idea, Stats, Skills, Techniques, backgrounds, gear), `say` one or two sentences for the game's designer: what you picked, what else was in the running, and the main reason. Write it like a note on a character sheet.
 
-Say when a choice felt good or bad, too. **Wanting more than you can afford is meant to happen,** and it's part of the fun: there should always be a next cool thing. What we want to hear about is anything past that. It could be something your idea needed that you could only have by bending the character out of shape, a choice that wasn't really one, something that sounded great and then wasn't, or a point where it stopped being fun. Don't go hunting for problems. If it all went well, that's an answer.
+Put in the good and the bad, too. **Wanting more than you can afford is meant to happen,** and it's part of the fun: there should always be a next cool thing. What we want to hear about is anything past that. It could be something your idea needed that you could only have by bending the character out of shape, a choice that wasn't really one, something that sounded great and then wasn't, or a point where it stopped being fun. Don't go hunting for problems. If it all went well, that's an answer.
 
 ## One character, ready to play
 
