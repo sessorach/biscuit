@@ -113,7 +113,7 @@ The dark's on the other side of it. If they bring a light, there's one enormous 
 - **The planks** (7,4 and 13,4) are the only dry way over. Mallet and Dent are on the strip between them.
 - **The pay chest** (E). From an = square, 2 AP and Craft or Might 11 opens it (8 if Nib told them how). Then **Nub and Scrape put down their knives, take their wages and go.** The hobgoblins' envelopes are in there too. Each has a note in it that says *Soon.*
 - **Talking doesn't stop hobgoblins.** They're professionals, and they've heard it. A good speech or a song still costs them AP (`rules Performing in a fight`), but nobody sits down for it. Showing Pike the bill, or reading it out where she can hear, or showing her her own envelope, is 2 AP and no flip, and **she loses her next turn,** once.
-- **They're only at work.** When Pike's out of it, or both of her shields are, the rest put their weapons down. Pike won't say sorry, but she'll say where the Overseer is.
+- **They're only at work.** **When three of the four hobgoblins are out of it** (Pike, Mallet, Dent and Quarrel), whoever's left puts their weapons down. The goblins don't count towards it. Pike won't say sorry, but she'll say where the Overseer is.
 - **Anybody Downed by an ordinary attack is really hurt.** A non-lethal attack has Bad Luck, and only puts them out.
 
 Then ten quiet minutes: `breather`. They've time for one more place.
@@ -136,7 +136,7 @@ Then ten quiet minutes: `breather`. They've time for one more place.
 - **Ringing it** is 1 AP, once a turn. **If one of the party rings it, he comes to them.** That's good for the doors and bad for whoever's holding it. Make sure they know that.
 - **Getting it off her:** next to her, 2 AP, Stealth or Craft against her Vigilant. Or any weapon attack that hits her can knock it out of her hand and do no damage. It lands on a free square beside her, and it's 1 AP to pick up.
 - **Passing it on** is 1 AP, up to 6 meters, no flip. **She'll take it back the same ways,** at +5, so somebody who keeps it wants to be a long way from her.
-- **No bell?** Somebody banging a pan or stamping in time can do it for a moment: 2 AP, Performance against 12, once a round. It counts as ringing it.
+- **No bell?** Somebody banging a pan or stamping in time can do it for a moment: 2 AP, Performance against 12, once a round. It counts as ringing it, **but the bell beats a pan:** if anybody's rung the bell since Ollie's last turn, banging does nothing. Say so before they spend the AP. Grudge's ring as the fight starts doesn't count.
 
 ### The doors
 

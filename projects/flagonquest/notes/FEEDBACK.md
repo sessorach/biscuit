@@ -42,10 +42,10 @@ Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checke
 - **`ask Aldric`** goes to Figroll.
 - **The page didn't say** how close you have to be to show Pike the bill, or that a chute's worse for them than for you. It does now.
 
-**Not decided, both the host's ideas**
+**Changed since, and not played yet**
 
-- Make the first fight go on till three of the four hobgoblins are out.
-- Make the bell beat a pan: banging something doesn't work if the bell's been rung since Ollie's last turn.
+- The first fight goes on till three of the four hobgoblins are out.
+- The bell beats a pan: banging something doesn't work if the bell's been rung since Ollie's last turn. Bramble's first bowl would still have worked, and her second wouldn't.
 
 ## December 26, 2026: The circus again, with harder fights
 
