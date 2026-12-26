@@ -1,0 +1,27 @@
+gaps.py, 50 runs a seat, 2026-12-26 (days until the first lost fight, enemies two Levels up)
+whole: 55.2 days; healer's seat 1-4: [26.6, 98.3, 24.1, 72.0]; Unbroken 0.23 saves a fight
+no Ascended Blade: 26.6 days; healer's seat 1-4: [9.5, 74.5, 8.6, 13.7]; Unbroken 0.34 saves a fight
+Half Guard 2 for Ascended Blade: 35.6 days; healer's seat 1-4: [13.9, 94.6, 11.7, 22.3]; Unbroken 0.31 saves a fight
+no Flurry: 49.9 days; healer's seat 1-4: [17.2, 98.4, 20.3, 63.6]; Unbroken 0.26 saves a fight
+no Viper's Sting on Level 4: 27.9 days; healer's seat 1-4: [6.7, 81.7, 6.1, 17.0]; Unbroken 0.62 saves a fight
+Half Guard 3 for Viper's Sting on Level 4: 36.4 days; healer's seat 1-4: [12.1, 91.4, 14.0, 28.2]; Unbroken 0.54 saves a fight
+no Flurry or Viper's Sting on Level 4: 25.3 days; healer's seat 1-4: [6.6, 74.6, 5.9, 14.2]; Unbroken 0.67 saves a fight
+no Level 1 Maneuvers: 55.1 days; healer's seat 1-4: [28.4, 98.3, 24.3, 69.5]; Unbroken 0.22 saves a fight
+Unbroken once an encounter: 27.4 days; healer's seat 1-4: [19.0, 55.5, 18.3, 16.8]; Unbroken 0.14 saves a fight
+no Unbroken: 10.8 days; healer's seat 1-4: [10.8, 14.4, 10.0, 7.8]; Unbroken 0.00 saves a fight
+no Lifeline: 47.6 days; healer's seat 1-4: [17.2, 95.6, 14.0, 63.8]; Unbroken 0.16 saves a fight
+no Toughened Resolve: 50.1 days; healer's seat 1-4: [20.9, 95.5, 18.6, 65.5]; Unbroken 0.32 saves a fight
+no Lifeline or Toughened Resolve: 45.9 days; healer's seat 1-4: [14.6, 97.4, 13.2, 58.5]; Unbroken 0.27 saves a fight
+no Doubleshot: 57.0 days; healer's seat 1-4: [29.9, 97.1, 31.2, 69.7]; Unbroken 0.14 saves a fight
+
+real	3m24.650s
+user	12m5.046s
+sys	0m11.663s
+no Viper's Sting anywhere: 17.8 days; healer's seat 1-4: [4.7, 52.1, 5.3, 9.2]; Unbroken 0.75 saves a fight
+Toughened Resolve for Unbroken: 14.4 days; healer's seat 1-4: [11.8, 23.7, 13.0, 9]; Unbroken 0.00 saves a fight
+no Flurry or Doubleshot: 43.2 days; healer's seat 1-4: [20.3, 97.6, 19.4, 35.4]; Unbroken 0.14 saves a fight
+no Viper's Sting on Level 4 or Doubleshot: 25.2 days; healer's seat 1-4: [6.5, 70.9, 6.3, 17.0]; Unbroken 0.58 saves a fight
+old best: 33.0 days; rotations: [32.3, 24.3, 29.6, 46.0]; 0.00 saves a fight
+old best Beornhard: 34.9 days; rotations: [32.4, 28.7, 32.0, 46.4]; 0.01 saves a fight
+old best Felix: 42.3 days; rotations: [42.3, 31.2, 38.4, 57.4]; 0.05 saves a fight
+old best Sable: 34.6 days; rotations: [32.5, 24.3, 32.2, 49.6]; 0.04 saves a fight

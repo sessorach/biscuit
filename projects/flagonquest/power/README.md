@@ -41,7 +41,7 @@ So three things they were proud of weren't doing much, and two of the ones that 
 ## Worth a look in the game
 
 - **Ascended Blade.** 2 Feature points to go round heavy armor.
-- **Flurry with Viper's Sting.** Two shots for 1 AP, twice a fight for each archer.
+- **Viper's Sting** on the Level 4 Maneuvers. Taking it off halves their days. Flurry was suspected with it and isn't the problem: they keep 50 of 55 days without it. ([Every part, one at a time](2026-12-26/gaps.txt), from `gaps.py`. The balance write-up is `design/BISCUIT_BUILD_TEST.md` in the FlagonQuest repo.)
 - **Mind and Body Unbroken.** All four picked it out as too good while building blind. It isn't once a fight, so it's a card for each time you'd have dropped.
 - **Would it be fun?** No, said all four. Three of the same archer and a priest who never hits anybody. Jaffa misses the oak.
 
