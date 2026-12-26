@@ -166,7 +166,7 @@ class Table:
         out, cur = [], None
         def add(who, what):
             nonlocal cur
-            if cur != who: out.append([who, []]); cur = who
+            if not out or cur != who: out.append([who, []]); cur = who
             out[-1][1].append(what)
         for l in self.s['log'][self.s['heard'][self.who]:]:
             t = l['text']
@@ -175,7 +175,7 @@ class Table:
             elif m := re.match(r"(.+?) plays \w+.* on (.+?)'s flip: .*?= -?\d+, (\w+)", t): add(m[2], f'{m[3]} after a card')
             elif m := re.match(r'(.+?) takes \d+ \w+ damage, loses (\d+) Health', t): add(cur, f"{m[1]} loses {m[2]} Health{' and IS DOWN' if 'IS DOWN' in t else ''}")
             elif m := re.match(r'(.+?) gets (\w+(?: \w+)?) \d+', t): add(cur, f'{m[1]} {m[2]}')
-            elif m := re.match(r'(.+?) heals ', t): add(cur, t.split(':')[0])
+            elif m := re.match(r'(.+?) heals ', t): add(cur, f'{m[1]} heals' if self.veiled() else t.split(':')[0])
             elif m := re.match(r'(.+?) (uses|enters|leaves) ', t): add(m[1], t[len(m[1]) + 1:])
             elif 'IS DOWN' in t: add(cur, re.split(r"'s turn ends", t)[0] + ' IS DOWN')
             elif re.match(r'.+ on the map at |.+ is off the map', t): add(cur, t)
@@ -203,6 +203,7 @@ class Table:
                 if c['down']: down.append(n); continue
                 far = ', ' + ', '.join(f'{self.dist(m, n)} m from {m}' for m in near if m != n) if [m for m in near if m != n] else ''
                 t = f"  [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}{far}: {self.state_of(n)}"
+                if (c.get('lent') or {}).get('n'): t += f". {c['lent']['what']} lent, {c['lent']['n']} left"
                 if side == 'foe':
                     d = self.s.get('tally', {}).get(n, {}); lost = c['max'] - c['health']; w = self.about(n)
                     if lost and self.who != 'GM': t += f' (lost {lost} Health so far)'
@@ -222,7 +223,9 @@ class Table:
         return '\n'.join(o)
 
     def board(self):
-        if self.s.get('brief') and self.s.get('map'): return self.brief()
+        if self.s.get('brief') and self.s.get('map'):
+            try: return self.brief()
+            except Exception as e: self.audit(kind='brief broke', error=repr(e))  # the whole table is better than nothing
         if not self.s.get('map'):
             o = [f"== {self.s.get('scene') or 'Between scenes'} =="] + ([', '.join(f'{k} {v}' for k, v in self.s['track'].items())] if self.s.get('track') else [])
             for n, c in self.c.items():
@@ -252,6 +255,7 @@ class Table:
         n = self.now(); new = self.s['log'][self.s['heard'][self.who]:]
         if self.s.get('brief') and not n and not self.s['over'] and self.who == 'GM': return all(w in self.s.get('notes', {}) for w in self.s['calls'] if w != 'GM')
         if not n and self.s.get('adventure') and any(l['text'].startswith('"') and l['who'] != self.who and (self.who == 'GM' or l['who'] == 'GM') for l in new): return True
+        if self.s.get('brief') and n and self.who == 'GM' and not self.s.get('adventure') and any(all(c['down'] for c in self.c.values() if c['side'] == x) for x in ('foe', 'pc')): return True  # one side's all Down, so it's time to finish
         return self.s['over'] or (n and self.c[n]['owner'] == self.who) or any(self.who in (l['ping'] or []) for l in self.s['log'][self.s['heard'][self.who]:])
 
     def news(self):
@@ -390,6 +394,7 @@ class Table:
             if not dfn: raise Oops('Against which Defense? parry, dodge, vital, mental, vigilant or none. For parry or dodge, the defender picks, so either word will do.')
             dfn = dfn.lower()
             if dfn in ('parry', 'dodge') and not only: dfn = self.c[target]['defend']
+            if self.c[target]['down'] and self.c[target]['side'] != self.c[n]['side']: raise Oops(f'{target} is already Down.')
             need = 8 if dfn == 'none' else self.c[target][dfn]
         if opt.get('ap'): self.pay(n, opt['ap'])
         if target: self.check(n, target, dfn, opt, why)

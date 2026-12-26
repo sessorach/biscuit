@@ -1,0 +1,66 @@
+- **Snap**, call 2, round 0: Plan: stay back with Doubleshot and pile onto whoever the party is already on, Vesper first.
+- **Jaffa**, call 2, round 0: I am after making Sable and Beornhard hit harder while staying behind Browndog.
+- **Oatcake**, call 2, round 0: Beornhard: after some Harried stacks, lancing whoever's easiest to kill; saving the line for two in a row.
+- **GM**, call 5, round 1: Mudge goes for Browndog, because Browndog is the nearest of the four.
+- **GM**, call 9, round 1: Vesper goes for Beornhard, because nobody is hurt and Beornhard looks like an unarmored spellcaster, and is within range.
+- **GM**, call 10, round 1: Hatch goes for Browndog, because Browndog is the nearest of the four.
+- **Snap**, call 4, round 1: Using the Level 3 Battle Maneuver now: Ricochet hits both axes, who are side by side and on Browndog. Cripple protects the party. Also Perfect Strike, discarding 6C for an extra club (longer Cripple). Doubleshot repeats it on Hatch.
+- **Snap**, call 6, round 1: Surprise: 6 physical did zero to Hatch and Mudge, so my bow only matters on them with lots of Extra Successes. Ricochet was still worth it for the Crippled.
+- **Jaffa**, call 3, round 1: Heroic Inspiration now: it strips all 4 Frightened off Beornhard so he can burn Vesper, plus Protected on him at 1 Shallow. Worth 2 AP over a second knife.
+- **GM**, call 11, round 1: Fen goes for Beornhard, because he is one of two hurt and he wears the lighter armor.
+- **GM**, call 12, round 1: Reed goes for Beornhard, because he is the worst hurt of the four, badly hurt and Exhausted.
+- **Oatcake**, call 3, round 1: Beornhard: ow, nearly dead before my first turn. Burn Vesper from here, then jaunt out and hide behind a shadow wall.
+- **Oatcake**, call 5, round 1: Beornhard: Jaunt and Wall spent purely to not die; without them I'd have drunk a potion and stood there for both axes. Gainsay held for now, no AP worth spending on it at 1 Health.
+- **Figroll**, call 5, round 1: Gatekeeper on all five now: Beornhard is nearly down and this pulls the archers and Vesper off him. Crippled gives me Bad Luck on it, but waiting a turn is worse
+- **GM**, call 13, round 2: Mudge goes for Browndog, because Browndog Taunted him and is right next to him (and is nearest anyway).
+- **GM**, call 15, round 2: Vesper goes for Browndog, because the only one worse hurt, Beornhard, is out of sight behind the shadow wall, so Browndog is the worst hurt she can see. She isn't Taunted. With no wall she would go for Beornhard.
+- **GM**, call 16, round 2: Hatch goes for Browndog, because Browndog Taunted her and is right next to her (and is nearest anyway).
+- **Snap**, call 7, round 2: Vesper is badly hurt and the mind-meddler, so finish her: Level 2 Battle Maneuver (Calculated, Wing Clip x3), Perfect Strike discarding 3S for +1 damage, Gamble 2 with JS ready in hand, then Doubleshot. Beornhard wants a potion but killing her helps more right now.
+- **Snap**, call 8, round 2: That damage is 6 base + 1 for the discarded spade (Perfect Strike) + 2 Gamble.
+- **Snap**, call 11, round 2: Vesper down in one turn: Battle Maneuver, Perfect Strike, Gamble 2, Doubleshot, AS for suit. Great fun.
+- **Jaffa**, call 5, round 2: Sable is on the potion and my 2 AP cannot reach Beornhard and feed him, so I am throwing at Hatch just to stack Harried for Browndog.
+- **GM**, call 17, round 2: Fen goes for Browndog, because Browndog Taunted her. Without the Taunt she would still pick Browndog, the only hurt one she can see since Beornhard is behind the shadow wall.
+- **GM**, call 18, round 2: Reed goes for Browndog, because Browndog Taunted him. Without the Taunt he would still pick Browndog, the only hurt one he can see.
+- **Oatcake**, call 6, round 2: Beornhard: they're all taunted by Browndog, so stepping out to burn Hatch while Harried. No potion from me; Sable is bringing one.
+- **Figroll**, call 9, round 2: Finish Hatch now while she is Harried, then Mudge. Using Second Wind with a Heart since Crippled and Frightened are piling on me
+- **Figroll**, call 10, round 2: The note says Ashleigh lent Raise Spirits twice but the table says she has not; carrying on without it
+- **Figroll**, call 12, round 2: Hatch is down. Last 2 AP swinging at Mudge to make him Harried for the others
+- **GM**, call 19, round 3: Mudge goes for Browndog, because Browndog Taunted him and is right next to him (and is nearest anyway).
+- **Snap**, call 13, round 3: Potion for Beornhard over another shot: he is Exhausted and one hit from down, the archers have him marked.
+- **Jaffa**, call 7, round 3: Mudge is the last axe: a knife mostly just to give him Harried for the others, then Raise Spirits lent for Browndog who is badly Crippled.
+- **GM**, call 20, round 3: Fen goes for Browndog, because Browndog Taunted her. Without the Taunt she would still pick Browndog, hurt and in the open; Beornhard is hidden behind the shadow.
+- **GM**, call 21, round 3: Reed goes for Browndog, because Browndog Taunted him. Without the Taunt he would still pick Browndog, hurt and in the open; Beornhard is hidden behind the shadow.
+- **GM**, call 22, round 3: Bug: Oatcake says look crashes for Beornhard, since() trips on a heals line. I answered with the board by hand.
+- **Oatcake**, call 15, round 3: Beornhard: the brief crashes on my turn so I am playing blind: potion, then end.
+- **Figroll**, call 14, round 3: Holding Mudge and hitting him twice so he goes down fast; Raise Spirits to cancel my Crippled
+- **GM**, call 23, round 4: Mudge goes for Browndog, because Browndog Taunted him and is right next to him (and is nearest anyway).
+- **Snap**, call 15, round 4: Switching to Reed: my bow did 0 through the axes armor, and Reed is the one hurting Beornhard. Perfect Strike (discard AD, double Good Luck), Gamble 2, Doubleshot.
+- **Snap**, call 17, round 4: Spent JS to turn the repeat miss into a hit. Reed seems to soak 6, so only Extra Successes get through.
+- **Jaffa**, call 9, round 4: Reed is badly hurt and Harried twice, and that wears off on his turn right after mine, so I step up into range and gamble at him. Armor means I need extra successes to do anything.
+- **Jaffa**, call 10, round 4: Missed Reed. I could buy it with my King plus diamonds, but four cards for about 3 Health is too dear with another fight today, so I am keeping them.
+- **GM**, call 24, round 4: Fen goes for Browndog, because Browndog Taunted her. Without the Taunt she would still pick Browndog, hurt and visible; Beornhard is hidden behind the shadow.
+- **GM**, call 25, round 4: Reed goes for Browndog, because Browndog Taunted him. Ashleigh at 6,6 is the same distance in armor terms softer, but Browndog is the worst hurt he can see, so without the Taunt he would still pick Browndog.
+- **Oatcake**, call 26, round 4: Beornhard: still blind. Using Warmage Reserves (discard AD) to get a Lance back and burn Hatch if she is still up; keeping level 4 for Gainsay.
+- **Figroll**, call 19, round 4: Same job: two mace swings at Mudge. Not using Second Wind yet, cards have to last to the next fight
+- **GM**, call 28, round 5: Mudge goes for Browndog, because Browndog Taunted him and is right next to him. Without the Taunt he would still pick Browndog, adjacent, though Ashleigh is only 2 m off.
+- **Snap**, call 20, round 5: Finishing Reed with Gamble 2 and Doubleshot, taking one of Ashleigh lent Raise Spirits. No Encounter Techniques left, so just plain shooting.
+- **Snap**, call 21, round 5: The table says Ashleigh had not lent Raise Spirits after all, so Perfect Strike instead, discarding the 5D.
+- **Snap**, call 24, round 5: Reed is down, 12 Health worth of arrows over two turns.
+- **Jaffa**, call 13, round 5: Mudge is badly hurt; my knife is for Harried, but if the flip is good I will spend diamonds to try to finish him and set off Cry of Victory.
+- **GM**, call 29, round 5: Fen goes for Browndog, because Browndog Taunted her. Without the Taunt she would still pick Browndog, the only hurt one she can see; an unhurt Ashleigh in light armor would be second.
+- **Oatcake**, call 32, round 5: Beornhard: blind still. Guessing Hatch is done by now; lancing her brother Mudge, then last potion.
+- **Figroll**, call 23, round 5: Only Fen left, 10 m off. Walking 4 m then using the Lunging Battle Maneuver (three 2 m shifts) to reach her this turn instead of next
+- **Figroll**, call 24, round 5: Missed with an Ace; keeping the King for later
+- **Snap**, call 25, round 6: Last one standing is Fen. All my cards and luck on her: Raise Spirits, Perfect Strike, Gamble 2, Doubleshot.
+- **Jaffa**, call 15, round 6: Fen is Harried 3, so four cards: a free-feeling moment to Gamble twice and see if the knife can finally get through armor.
+- **Jaffa**, call 16, round 6: Missed by a little even with four cards. Keeping the King for the next fight, friends can finish Fen.
+- **GM**, call 30, round 6: Fen goes for Browndog, because Browndog Taunted her and is right next to her. Without the Taunt she would rather back off and shoot Beornhard or Ashleigh, but Beornhard is still out of sight.
+- **Figroll**, call 25, round 6: Two swings to finish Fen
+- **Snap**, call 29, round 7: Fen is the last one. Two Raise Spirits, Gamble 2, no card needed with this much luck.
+- **Snap**, call 33, round 7: Missed both on Fen despite heaps of Luck; my cards are all gone.
+- **Jaffa**, call 17, round 7: Last enemy, badly hurt, Harried 4. Now I will spend cards to finish her.
+- **Jaffa**, call 19, round 7: A 16 with a King still misses Fen, which surprised me. Her Dodge is higher than I guessed.
+- **GM**, call 31, round 7: Fen goes for Browndog, because Browndog Taunted her and is right next to her. Without the Taunt she would still have to deal with the tank beside her; Beornhard is hidden.
+- **Figroll**, call 28, round 7: Fen is nearly down; if I miss I spend the King now
+- **Figroll**, call 30, round 7: Fight won. King still in hand, 7 cards left, Shallow 2/7, Deep untouched
+- **Jaffa**, call 25, round 8: Good fight. My knife never took a single Health off anyone, and Raise Spirits plus clearing Beornhard fright were what I actually did.

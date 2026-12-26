@@ -15,6 +15,11 @@ for enc in (args[1:] if count and args[1:] else args if args and not count else 
         go('P', 'talk stay behind me'); go('Q', 'talk PRIVATE JOKE'); assert 'stay behind me' in go('GM', 'wait')
     go('GM', 'start')
     BOW = {'Wren': (7, 5, 19, 'spades'), 'Fenn': (6, 6, 10, 'hearts')}; HIT = {'Aldric': (6, 7), 'Bramble': (2, 5), 'Tansy': (4, 4), 'Hodge': (5, 8), 'Quill': (7, 5), 'Nettle': (6, 6), 'Spit': (6, 6)}
+    if '--brief' in sys.argv:  # nothing before a heal, a gift or a Down since they last looked: this used to crash
+        first = S()['order'][0]; w = S()['creatures'][first]['owner']; other = next(x for x in ('P', 'Q', 'GM') if x != w)
+        for act in ('heal Wren 1 shallow', 'give Wren protected 1', 'damage Wren 1 physical', 'take Wren protected all'):
+            go(other, 'look'); go(w, act); assert 'THE PARTY' in go(other, 'look'), act
+        assert 'brief broke' not in open(f'{T}/audit.jsonl').read() if __import__('os').path.exists(f'{T}/audit.jsonl') else True
     for turn in range(150):
         s = S(); n = s['order'][s['turn']]; c = s['creatures']; me = c[n]; who = me['owner']
         if '--brief' in sys.argv:
@@ -36,6 +41,8 @@ for enc in (args[1:] if count and args[1:] else args if args and not count else 
         if '!!' in o: go(who, f'end {n}')
     if '--brief' in sys.argv:
         assert len(sizes) > 4 and max(sizes) < 4500, sizes; print(f'   briefs: {len(sizes)}, {sum(sizes) // len(sizes)} characters on average, {max(sizes)} at most')
+    if '--brief' in sys.argv and any(all(c['down'] for c in S()['creatures'].values() if c['side'] == x) for x in ('foe', 'pc')):
+        assert 'ENEMIES' in go('GM', 'wait'), 'the GM should hear that one side is all Down'
     s = S(); up = [k for k, v in s['creatures'].items() if not v['down']]; cards = [len(v['hand']) + len(v['deck']) + len(v['discard']) for v in s['creatures'].values() if v['side'] == 'pc']
     assert set(cards) == {52}, cards; assert len(s['gm']['deck']) + len(s['gm']['discard']) == 52
     print(f"{enc}: round {s['round']}, still up: {', '.join(up)}")

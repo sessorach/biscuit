@@ -31,7 +31,7 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 
 - For a Technique you'd use on a friend's attack, `lend Ashleigh Raise Spirits 2` at the end of your turn says how many times you'll pay for it before your next one. Then a friend writes `spend Ashleigh 1 Raise Spirits for Sable` just before their flip and adds the Luck. Lend as many or as few as you think it's worth, and put it in your note if you'd like it kept for somebody
 - For an attack you give a friend, `ask Snap <what they can do>` and `wait`. They flip it with no `ap`. `ask` is the only thing that interrupts somebody, so save it for that
-- For an Interrupt on an enemy's turn, put it in your note before you `end`: "Gainsay the first spell at me". The GM does it for you
+- For an Interrupt on an enemy's turn, put it in your note before you `end`: "Gainsay the first weapon attack on me with the level 2 War Magic: +9 against dodge only, 12 Fire". Say what to flip and what it does, because the GM can't see your sheet and does it for you
 - Drinking a Healing Potion takes 2 AP in all, 1 to take it out and 1 to drink. You can feed one to a friend next to you
 
 Don't use dollar signs, backticks or double quotes inside an action.

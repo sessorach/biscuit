@@ -102,6 +102,8 @@ for i, l in enumerate(log):
         now[m[1]]['fx'][m[2]] = int(m[4] or m[3]); now[m[1]]['by'][m[2]] = last['by'] if last else l['who']; w = f'{m[1]} is {m[2]}' + (' for the rest of the fight.' if int(m[3]) > 900 else f' {m[3]} more, {m[4]} in all.' if m[4] and m[4] != m[3] else f' {m[3]}.')
         (last['then'].append(w) if last else add('note', text=w)); continue
     if m := re.match(r'(\w+) heals .*Shallow (\d+), Deep (\d+)', t): now[m[1]].update(hp=int(m[2]) + int(m[3]), sh=int(m[2]), down=False); add('note', text=t.split(':')[0] + f' ({now[m[1]]["hp"]} of {top[m[1]]}).'); continue
+    if m := re.match(r'(\w+) loses (\w+) (all|\d+)$', t):
+        fx = now[m[1]]['fx']; fx[m[2]] = 0 if m[3] == 'all' else fx.get(m[2], 0) - int(m[3]); now[m[1]]['fx'] = {k: v for k, v in fx.items() if v > 0}; add('note', text=t); continue
     if m := re.match(r'(.+) on the map at (\d+),(\d+)(?: to (\d+),(\d+))?$', t): x, y = int(m[2]), int(m[3]); marks[m[1]] = [x, y, int(m[4] or x), int(m[5] or y)]; add('note', text=t); continue
     if m := re.match(r'(.+) is off the map$', t): marks.pop(m[1], None); add('note', text=t); continue
     if m := re.match(r'(\w+) spends (\d+) AP', t):
@@ -147,7 +149,7 @@ def token(n, x, y, cls='', sub=''): return f'<g class="tok {"pc" if n in PCS els
 
 def picture():
     """Every attack a Taunted enemy made, drawn from where it stood to who it hit."""
-    x0 = min(min(c['frm'][0], c['to'][0], c['tpos'][0]) for c in choices); x1 = max(max(c['frm'][0], c['to'][0]) for c in choices); o = []; seen = {}
+    x0 = min(min(c['frm'][0], c['to'][0], c['tpos'][0] - (c['tpos'][0] >= 4)) for c in choices); x1 = max(max(c['frm'][0], c['to'][0]) for c in choices); o = []; seen = {}
     for c in choices:
         (a, b), (u, v) = c['frm'], c['to']; k = seen.setdefault((a, b, u, v), 0); seen[a, b, u, v] += 1; d = ((u - a) ** 2 + (v - b) ** 2) ** .5 or 1; f = (d - .62) / d; bend = .35 + .5 * k + .12 * (c['n'] % 3)
         mx, my = (a + u) / 2 + .5 + bend * (v - b) / d, (b + v) / 2 + .5 - bend * (u - a) / d
@@ -158,7 +160,7 @@ def picture():
     for n, ps in spots.items():
         for j, p in enumerate(list(dict.fromkeys(ps))[:1 if n == choices[0]['taunter'] else None]): o.append(token(n, *p, '' if j == 0 else 'ghost', f'<text class="nm" style="text-anchor:{"start" if n in FOES else "middle" if p[0] < 4 else "end"}" x="{.56 if n in FOES else 0 if p[0] < 4 else -.56}" y="{.17 if n in FOES or p[0] >= 4 else .98}">{n}</text>' if j == 0 else ''))
     defs = ''.join(f'<marker id="{i}" viewBox="0 0 6 6" refX="4" refY="3" markerWidth="4.2" markerHeight="4.2" orient="auto"><path class="{c}" d="M0 0L6 3L0 6z"/></marker>' for i, c in (('h1', 'm1'), ('h2', 'm2')))
-    return field(f'{max(0, x0 - 1)} 0 {min(W, x1 + 2) - max(0, x0 - 1)} {H}', f'<defs>{defs}</defs>' + ''.join(o))
+    return field(f'{max(0, x0 - 1)} 0 {min(W, x1 + 3) - max(0, x0 - 1)} {H}', f'<defs>{defs}</defs>' + ''.join(o))
 
 SUIT = {'S': '♠', 'H': '♥', 'D': '♦', 'C': '♣'}; cards = lambda t: re.sub(r'\b(10|[2-9AJQK])([SHDC])\b', lambda m: f'<span class="{"red" if m[2] in "HD" else ""}">{m[1]}{SUIT[m[2]]}</span>', t)
 plural = lambda n, w: f'{n} {w}' + ('' if n == 1 else 'es' if w.endswith('s') else 's')
@@ -190,7 +192,7 @@ for i, T in enumerate(turns): rounds.setdefault(T['round'], []).append(block(i, 
 play = ''.join((f'<h3 id="round-{r}">Round {r}</h3>' if r else '') + ''.join(b) for r, b in rounds.items())
 
 past = [c for c in choices if c['at'] != c['taunter']]; pct = lambda x: f'{x * 100:.0f}%'
-rows = ''.join(f'<tr class="{"" if c in past else "obey"}"><td>{c["round"]}</td><td><a href="#t{c["turn"]}">{c["foe"]}</a> at {c["at"]}</td><td class="bar"><i style="width:{c["without"][0] * 100:.0f}%"></i><b style="width:{c["with"][0] * 100:.0f}%"></b><span>{pct(c["with"][0]) + (", from " + pct(c["without"][0]) if c in past else "")}</span></td><td>{c["with"][1]:.1f}</td><td>{f'{c["obey"][1]:.1f}' if c in past else "Did"}</td><td>{"Missed" if not c["hit"] else "Hit, " + str(c["lost"]) + " Health"}</td></tr>' for c in choices)
+rows = ''.join(f'<tr class="{"" if c in past else "obey"}"><td>{c["round"]}</td><td><a href="#t{c["turn"]}">{c["foe"]}</a> at {c["at"]}</td><td class="bar"><i style="width:{c["without"][0] * 100:.0f}%"></i><b style="width:{c["with"][0] * 100:.0f}%"></b><span>{pct(c["with"][0]) + (", from " + pct(c["without"][0]) if c in past else "")}</span></td><td>{c["with"][1]:.1f}</td>{f'<td>{c["obey"][1]:.1f}</td>' if c in past else "<td>Did</td>" if past else ""}<td>{"Missed" if not c["hit"] else "Hit, " + str(c["lost"]) + " Health"}</td></tr>' for c in choices)
 def fill(t):
     v = {'attacks': len(choices), 'past': len(past), 'saved': f'{sum(c["without"][1] - c["with"][1] for c in past):.1f}', 'worst': sum(c['worst'] for c in past), 'better': sum(c['with'][1] > c['obey'][1] for c in past), 'flips': checks['flips'], 'foeflips': checks['foe'], 'obeyhp': f'{sum(c["obey"][1] for c in past):.1f}', 'pasthp': f'{sum(c["with"][1] for c in past):.1f}'}
     return re.sub(r'\{(\w+)\}', lambda m: str(v[m[1]]), t)
@@ -202,5 +204,6 @@ first = turns[0]['before']
 page = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'replay.html')).read()
 for k, v in {'TITLE': esc(notes['title']), 'SEARCH': esc(notes['about']), 'LEAD': fill(notes['lead']), 'WARN': fill(notes['warning']), 'PICTURE': picture() if choices else '', 'CAPTION': fill(notes['caption']), 'ROWS': rows, 'HIDE': '' if choices else 'hidden', 'TAUNTER': choices[0]['taunter'] if choices else '', 'FOUND': sec('found'), 'CHECKED': sec('checked'), 'MISSING': sec('missing'), 'BOARD': field(f'0 0 {W} {H}', '<g id="marks"></g><g id="shots"></g>' + ''.join(token(n, first[n][0], first[n][1]) for n in end)),
              'ROSTER': ''.join(f'<li data-r="{n}" class="{"pc" if n in PCS else "foe"}"><i>{mark[n]}</i><b>{n}</b><span class="hp"><u></u></span><em></em><small></small></li>' for n in end), 'PLAY': play, 'JUMPS': ''.join(f'<a href="#round-{r}">Round {r}</a>' for r in rounds if r), 'DATA': json.dumps(data, separators=(',', ':')).replace('</', '<\\/')}.items(): page = page.replace(f'[[{k}]]', v)
+if not past: page = re.sub(r"<th>If they'd gone for .*?</th>", '', page).replace('The bar is the chance to hit, and the paler part is what it would\'ve been without the Taunt. Average damage is the Health each choice takes off', 'The bar is the chance to hit. Average damage is the Health each attack takes off').replace('What the Taunt did to each attack', 'Every attack by a Taunted enemy')  # nobody ignored a Taunt, so there's nothing to compare
 assert not re.findall(r'\[\[[A-Z]+\]\]', page)
 open(OUT, 'w').write(page)

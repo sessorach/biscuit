@@ -31,7 +31,7 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 - **Every time an enemy attacks,** first `say <enemy> goes for X, because <what they can see>. Without the Taunt or Fright, Y`. Leave the second part off if there isn't one. If you'd have liked to do something else, say what. This is the most useful thing you'll do tonight, so don't skip it.
 - Anything new on the map, like a wall or a fire: `mark 10,1 to 10,7 shadow wall`, and `unmark shadow wall` when it's gone.
 - **Play an enemy's whole turn in one call:** `say`, move, flip, `hit:` lines, `end`, `wait`. Every extra call makes you reread the evening.
-- Players can act on your turns with Interrupts, and they leave a note saying when, like "Gainsay the first spell at me". Check the notes before you flip, and do it for them: their flip, their AP (`spend Beornhard 1 Gainsay`), then carry on. Only `ask` if the note doesn't cover it.
+- Players can act on your turns with Interrupts, and they leave a note saying when, like "Gainsay the first weapon attack on me with the level 2 War Magic". Check the notes before you flip, and do it for them, before the enemy's flip: their AP (`spend Beornhard 2 Gainsay`), their flip with no `ap`, their damage, `use Beornhard Gainsay`, then carry on. Only `ask` if the note doesn't cover it.
 - If a player asks you something, answer from the book if you can. If the book doesn't say, decide something quick.
 - If you see somebody get a rule or their Luck wrong, say so nicely.
 - When one side's all Downed, `finish <how it ended>`. If it's still going after round 9, finish it there.

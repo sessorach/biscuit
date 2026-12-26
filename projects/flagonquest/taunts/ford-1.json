@@ -1,0 +1,36 @@
+{
+ "title": "The ford again: everybody hits the tank",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. A trial of a new way to run test fights and of how Taunted enemies pick targets. A combat log, battle report or fight viewer.",
+ "lead": "<p>Browndog Taunted four of the five enemies, and all {attacks} attacks they made afterwards went at her. They took 4 Health off her between them. The party won in round 7 with nobody Down.</p><p><b>But the Taunt probably wasn't the reason.</b> For 12 of the {attacks}, the GM said the enemy would have picked Browndog anyway.</p>",
+ "warning": "<p><b>One player was playing blind from round 3.</b> The new one-page brief crashed on every one of Beornhard's turns. He threw three Lances at Hatch, who was already Down, so the fight ran longer than it should have. That's fixed now.</p><p>Don't read anything into how long it took or what Beornhard did after round 2. The enemies' choices weren't affected.</p>",
+ "caption": "The {attacks} attacks by Taunted enemies, from where each one stood. Every one went at Browndog. Faded markers are the same person in a later round.",
+ "scenery": [],
+ "found": [
+  "<b>The Taunt had nothing to pull against.</b> Beornhard was the one they'd have chased. He nearly dropped before Browndog's first turn, then hid behind Wall of Shadows for most of the fight. That left Browndog as the worst hurt they could see, which is who your archers go for anyway.",
+  "<b>One clear exception.</b> In round 6 Browndog reached Fen. The GM said she'd rather have backed off and shot somebody else, and stayed because of the Taunt.",
+  "<b>Browndog going last cost the most.</b> All five enemies acted before the Taunt landed. Vesper, Fen and Reed took Beornhard from 10 Health to 1.",
+  "<b>By the odds, ignoring it would still have paid.</b> Setting distance aside, attacking Ashleigh with the Bad Luck was worth more than attacking Browndog in 13 of the {attacks}. With Bad Luck twice it's still 9. So what holds a Taunt together is your rule that enemies go for the Taunter, and not the size of the penalty.",
+  "<b>Warmage's Reserves again.</b> Beornhard bought back four Lances for one card each.",
+  "<b>Heroic Inspiration earned its place.</b> It took 4 Frightened off Beornhard and gave him 2 Protected in round 1, and he hit Vesper for 7 on his next turn."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "All {foeflips} enemy attacks had the Luck their effects called for, were in range, and did the damage on their page.",
+  "<b>Beornhard shot through his own wall</b> in rounds 4 to 6. That should be Heavy Cover, which is Bad Luck twice, and nobody took it. Only one of those shots mattered: the one that Downed Mudge.",
+  "<b>He also undercounted Raise Spirits</b> in rounds 1 and 2. It's Good Luck twice for each AP, and he took it once. Both attacks hit anyway.",
+  "A few Luck claims from Sable's Techniques in rounds 6 and 7 couldn't be checked against the table.",
+  "Not checked: Light Cover from the boulders, and the range on the party's own attacks."
+ ],
+ "missing": [
+  "<b>Whether an enemy resists a real temptation.</b> Nobody softer was in plain sight and easier to reach. The next fight needs that.",
+  "<b>The route of each move.</b> Only where it ended.",
+  "<b>Gainsay.</b> Beornhard asked the GM to use it for him, but nobody attacked him with a weapon after round 1, so we don't know if that way of doing Interrupts works."
+ ],
+ "turns": {
+  "3 Beornhard": "The brief crashed here for the first time. The GM described the board to him in words.",
+  "4 Beornhard": "Both Lances were wasted: Hatch went Down in round 2, and the table didn't say so. Now it does. They also went through his own wall without the Bad Luck.",
+  "5 Beornhard": "This went through his own wall, so it should have had Bad Luck twice.",
+  "6 Beornhard": "Wasted on Hatch again.",
+  "7 Beornhard": "Still blind, so he passed."
+ }
+}

@@ -8,6 +8,7 @@ It takes the calls they really made and works out what each person's chat would 
   briefs       no log, one brief in place of each full table, and no calls that only waited
   one call     the same, and the GM plays each enemy's whole turn in one call
   new chats    the same again, with five new Biscuits every round, who read their instructions and sheet again
+The first trial (../taunts) showed that 10,000 to start is too low: it's 21,000 to 27,000. So the totals here are too low and the saving too big.
 Guesses: 3.3 characters a token, 10,000 tokens before the first call (the slim agent, its instructions and notebook),
 400 written a call, 2,000 characters a brief, and 60,000 for the host each time it starts a round's worth of new Biscuits.
 """
