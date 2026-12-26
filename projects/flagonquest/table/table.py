@@ -204,6 +204,7 @@ class Table:
                 far = ', ' + ', '.join(f'{self.dist(m, n)} m from {m}' for m in near if m != n) if [m for m in near if m != n] else ''
                 t = f"  [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}{far}: {self.state_of(n)}"
                 if (c.get('lent') or {}).get('n'): t += f". {c['lent']['what']} lent, {c['lent']['n']} left"
+                if side == 'pc' and self.who == 'GM' and c.get('looks'): t += f". {c['looks']}"
                 if side == 'foe':
                     d = self.s.get('tally', {}).get(n, {}); lost = c['max'] - c['health']; w = self.about(n)
                     if lost and self.who != 'GM': t += f' (lost {lost} Health so far)'
@@ -460,7 +461,7 @@ class Table:
         self.drama(n, k, gone); t = f'loses {k} Health' + (f" ({', '.join(note)})" if note else '')
         if gone and not c['down']:
             c['down'] = True; t += f". {n} IS DOWN"
-            for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e in ('taunted', 'grappled') and v['by'] == n)}
+            for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e in ('taunted', 'frightened', 'grappled') and v['by'] == n)}
             c['fx'].pop('grappled', None)
         elif c['side'] == 'pc': t += f": Shallow {c['shallow']}, Deep {c['deep']}" + (', EXHAUSTED' if c['shallow'] <= 0 else '')
         return t
@@ -591,7 +592,7 @@ class Table:
         self.gm(); n, r = self.find(a); c = self.c[n]
         if c['side'] != 'foe': raise Oops(f"{n} isn't one of yours.")
         c['down'] = True; c['fx'] = {}
-        for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e in ('taunted', 'grappled') and v['by'] == n)}
+        for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e in ('taunted', 'frightened', 'grappled') and v['by'] == n)}
         return self.tell(f"{n} is out of the fight{', ' + r if r else ''}, and not hurt")
     def ready(self):
         for n in [n for n, c in self.c.items() if c['side'] == 'foe']: del self.c[n]

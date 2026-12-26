@@ -1,0 +1,64 @@
+{
+ "name": "The emperor and the hole",
+ "level": 3,
+ "slots": 4.0,
+ "read_aloud": "The statue on the throne opens its eyes. It doesn't look angry. It looks disappointed. It stands up, and the floor by the big hole loses a few more tiles.",
+ "asks": "What's a Taunt worth against one boss?",
+ "from": "Alicarnassus' Mausoleum, by BarakielTheArchangel, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The emperor and the hole",
+  "key": "One square is 1 m. # walls. ~ pillars. X the hole. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. A Push that would put the emperor in the hole ends the fight. The emperor only goes half as far when it's Pushed. Anybody else who's Pushed in is out till the end of their next turn and loses 3 Health.",
+  "rows": [
+   "####################",
+   "#..................#",
+   "#...~....~....~....#",
+   "#.......XXX........#",
+   "#.......XXX........#",
+   "#.......XXX........#",
+   "#...~....~....~....#",
+   "#..................#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   5,
+   4
+  ],
+  "Ashleigh": [
+   2,
+   5
+  ],
+  "Sable": [
+   2,
+   3
+  ],
+  "Beornhard": [
+   2,
+   4
+  ]
+ },
+ "foes": {
+  "Emperor": {
+   "reflex": 5,
+   "mark": "G",
+   "pos": [
+    15,
+    4
+   ],
+   "parry": 17,
+   "dodge": 14,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 8,
+   "other": 5,
+   "health": 60,
+   "speed": 3,
+   "defend": "parry",
+   "manual": "Brute Warlord",
+   "slots": 4.0,
+   "sheet": "A stone emperor twice your height. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 2 times and Frightened 4 times.\nThe attack also hits one other creature next to the target.\nParting Shot (once a round, free): when a creature moves out of Emperor's reach, make the attack against them.\nOnce a turn, free: Frighten the nearest creature within 8 meters once. No flip."
+  }
+ }
+}

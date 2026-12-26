@@ -1,0 +1,190 @@
+{
+ "name": "Dogs in the snow castle",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "The table legs are as thick as trees and the crumbs are as big as your head. Something growls under the chair. Then something behind it growls much lower.",
+ "asks": "Can a Taunt pull a pack off people it's already holding?",
+ "from": "Vacant Snow Castle, by Petter Fornes, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "Dogs in the snow castle",
+  "key": "One square is 1 m. # walls. ~ the legs of a giant table and chairs. , slippery ice: 1 degree of Difficult Terrain. Nobody can stand on ~, and it's Total Cover if one is right between you and the attacker. The dogs and the bear are used to the ice and ignore it.",
+  "rows": [
+   "######################",
+   "#........,,,.........#",
+   "#....~..,,,,,..~.....#",
+   "#......,,,,,,,.......#",
+   "#........,,,,,.......#",
+   "#......,,,,,,,.......#",
+   "#....~..,,,,,..~.....#",
+   "#........,,,.........#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   10,
+   4
+  ],
+  "Ashleigh": [
+   8,
+   5
+  ],
+  "Sable": [
+   6,
+   4
+  ],
+  "Beornhard": [
+   8,
+   4
+  ]
+ },
+ "foes": {
+  "Winter": {
+   "reflex": 5,
+   "mark": "W",
+   "pos": [
+    17,
+    4
+   ],
+   "parry": 17,
+   "dodge": 14,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 42,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Gravel Ogre",
+   "slots": 2.0,
+   "sheet": "A white bear, bigger than it should be. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 10 Physical damage, and the target is Crippled 4 times.\nIf it hits, Winter is also grappling them (rules Grapple).\nSturdy: anybody trying to grapple Winter has Bad Luck, and Pushes only move it half as far."
+  },
+  "Dab": {
+   "reflex": 5,
+   "mark": "D",
+   "pos": [
+    2,
+    1
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 4,
+   "speed": 7,
+   "defend": "parry",
+   "manual": "Hunting Hound",
+   "slots": 0.5,
+   "sheet": "A white dog. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nIf it hits, Dab is also grappling them (rules Grapple)."
+  },
+  "Clod": {
+   "reflex": 5,
+   "mark": "C",
+   "pos": [
+    2,
+    4
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 4,
+   "speed": 7,
+   "defend": "parry",
+   "manual": "Hunting Hound",
+   "slots": 0.5,
+   "sheet": "A white dog with one ear. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nIf it hits, Clod is also grappling them (rules Grapple)."
+  },
+  "Gus": {
+   "reflex": 5,
+   "mark": "G",
+   "pos": [
+    2,
+    7
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 4,
+   "speed": 7,
+   "defend": "parry",
+   "manual": "Hunting Hound",
+   "slots": 0.5,
+   "sheet": "A white dog with a spoon stuck in its collar. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nIf it hits, Gus is also grappling them (rules Grapple)."
+  },
+  "Fleck": {
+   "reflex": 5,
+   "mark": "F",
+   "pos": [
+    18,
+    3
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 4,
+   "speed": 7,
+   "defend": "parry",
+   "manual": "Hunting Hound",
+   "slots": 0.5,
+   "sheet": "A spotted dog. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nIf it hits, Fleck is also grappling them (rules Grapple)."
+  },
+  "Huff": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    18,
+    5
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 4,
+   "speed": 7,
+   "defend": "parry",
+   "manual": "Hunting Hound",
+   "slots": 0.5,
+   "sheet": "An old dog, still quick. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nIf it hits, Huff is also grappling them (rules Grapple)."
+  },
+  "Kip": {
+   "reflex": 5,
+   "mark": "K",
+   "pos": [
+    18,
+    7
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 4,
+   "speed": 7,
+   "defend": "parry",
+   "manual": "Hunting Hound",
+   "slots": 0.5,
+   "sheet": "A very young dog. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nIf it hits, Kip is also grappling them (rules Grapple)."
+  }
+ }
+}

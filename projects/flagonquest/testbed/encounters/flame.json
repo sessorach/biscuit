@@ -1,0 +1,152 @@
+{
+ "name": "The yellow light",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "It's bright in here, and it's the wrong yellow. Four people are standing around a flame with their backs to you, laughing quietly. A fifth one turns round.",
+ "asks": "Do Frights and Taunts get in each other's way?",
+ "from": "The Vault of the Three Fingered Flame, by Scott Jarvis, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The yellow light",
+  "key": "One square is 1 m. # walls. ~ broken pillars. l the light. X the flame. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn in the light is attacked by it: +6 against Mental. If it hits, they're Vulnerable twice. The five of them don't mind it.",
+  "rows": [
+   "####################",
+   "#......lllll.......#",
+   "#..~..lllllll..~...#",
+   "#.....lllllll......#",
+   "#.....lllXlll......#",
+   "#.....lllllll......#",
+   "#..~..lllllll..~...#",
+   "#......lllll.......#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   4,
+   4
+  ],
+  "Ashleigh": [
+   2,
+   5
+  ],
+  "Sable": [
+   2,
+   3
+  ],
+  "Beornhard": [
+   2,
+   4
+  ]
+ },
+ "foes": {
+  "Wideawake": {
+   "reflex": 5,
+   "mark": "W",
+   "pos": [
+    13,
+    4
+   ],
+   "parry": 18,
+   "dodge": 15,
+   "vital": 15,
+   "mental": 18,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Warleader",
+   "slots": 1.0,
+   "sheet": "A bandit captain who has stopped blinking. Goes for whoever's nearest.\nAttack (2 AP): +11 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Frightened 2 times.\nThe target's Harried 2 more, whether it hits or is Parried.\nParting Shot (once a round, free): when a creature moves out of Wideawake's reach, make the attack against them.\nOnce a turn, free: Frighten the nearest creature within 8 meters once. No flip."
+  },
+  "Murmur": {
+   "reflex": 5,
+   "mark": "M",
+   "pos": [
+    8,
+    3
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 14,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Mind Lash Adept",
+   "slots": 1.0,
+   "sheet": "Laughs without moving. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +8 vs Mental, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 7 Shadow damage, and the target is Vulnerable 2 times and Frightened 4 times.\nCan't Parry."
+  },
+  "Lull": {
+   "reflex": 5,
+   "mark": "L",
+   "pos": [
+    8,
+    5
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 14,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Mind Lash Adept",
+   "slots": 1.0,
+   "sheet": "Whispers your name, nearly right. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +8 vs Mental, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 7 Shadow damage, and the target is Vulnerable 2 times and Frightened 4 times.\nCan't Parry."
+  },
+  "Crook": {
+   "reflex": 5,
+   "mark": "C",
+   "pos": [
+    16,
+    5
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 13,
+   "mental": 18,
+   "vigilant": 17,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 4,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Curse Weaver",
+   "slots": 1.0,
+   "sheet": "Counts on three fingers. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Mental, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Vulnerable 4 times and Frightened 4 times.\nCan't Parry."
+  },
+  "Glimmer": {
+   "reflex": 5,
+   "mark": "G",
+   "pos": [
+    16,
+    3
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 14,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Grave Caller",
+   "slots": 1.0,
+   "sheet": "Has been in here the longest. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +8 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 7 Shadow damage, and the target is Vulnerable 2 times and Necrotic 4 times.\nCan't Parry."
+  }
+ }
+}

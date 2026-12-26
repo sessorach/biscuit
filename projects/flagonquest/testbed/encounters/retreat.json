@@ -1,0 +1,211 @@
+{
+ "name": "Get to the ford",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "The line's broken and everybody's running. The ford's just ahead. So are you, nearly. \"There's four more!\" says a voice behind you, and it isn't one of yours.",
+ "asks": "Can the tank hold a crowd while everybody else runs?",
+ "from": "A Battle Lost, by Matt Unsworth, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "Get to the ford",
+  "key": "One square is 1 m. # walls. ~ carts and wreckage. , mud: 1 degree of Difficult Terrain. o the way out. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn on the way out can leave. The party wins if everybody still standing has left by the end of round 6. A Downed friend can be carried by somebody next to them, at half Speed.",
+  "rows": [
+   "########################",
+   "#...~......,,,....~....o",
+   "#..........,,,.........o",
+   "#.......~..,,,...~.....o",
+   "#..........,,,.........o",
+   "#..........,,,.........o",
+   "#.......~..,,,...~.....o",
+   "#..........,,,.........o",
+   "########################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   6,
+   4
+  ],
+  "Ashleigh": [
+   5,
+   5
+  ],
+  "Sable": [
+   4,
+   4
+  ],
+  "Beornhard": [
+   5,
+   3
+  ]
+ },
+ "foes": {
+  "Warden": {
+   "reflex": 5,
+   "mark": "W",
+   "pos": [
+    1,
+    4
+   ],
+   "parry": 18,
+   "dodge": 15,
+   "vital": 15,
+   "mental": 18,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Warleader",
+   "slots": 1.0,
+   "sheet": "An officer with a whistle. Goes for whoever's nearest.\nAttack (2 AP): +11 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Frightened 2 times.\nThe target's Harried 2 more, whether it hits or is Parried.\nParting Shot (once a round, free): when a creature moves out of Warden's reach, make the attack against them.\nOnce a turn, free: Frighten the nearest creature within 8 meters once. No flip."
+  },
+  "Yarrow": {
+   "reflex": 5,
+   "mark": "Y",
+   "pos": [
+    1,
+    7
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Executioner",
+   "slots": 1.0,
+   "sheet": "A soldier with a long axe, in no hurry. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 11 Physical damage.\nThe Health it would take off becomes that much Bleeding instead."
+  },
+  "Gib": {
+   "reflex": 5,
+   "mark": "G",
+   "pos": [
+    2,
+    2
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 6,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Goblin Cutthroat",
+   "slots": 0.5,
+   "sheet": "A goblin with a hooked knife. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 7 Physical damage, and the target is Slowed 2 times and Bleeding 2 times."
+  },
+  "Jot": {
+   "reflex": 5,
+   "mark": "J",
+   "pos": [
+    2,
+    3
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 6,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Goblin Cutthroat",
+   "slots": 0.5,
+   "sheet": "A goblin with two knives. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 7 Physical damage, and the target is Slowed 2 times and Bleeding 2 times."
+  },
+  "Nub": {
+   "reflex": 5,
+   "mark": "N",
+   "pos": [
+    2,
+    5
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 6,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Goblin Cutthroat",
+   "slots": 0.5,
+   "sheet": "A goblin with a borrowed helmet. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 7 Physical damage, and the target is Slowed 2 times and Bleeding 2 times."
+  },
+  "Quib": {
+   "reflex": 5,
+   "mark": "Q",
+   "pos": [
+    2,
+    6
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 6,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Goblin Cutthroat",
+   "slots": 0.5,
+   "sheet": "A goblin who bites. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 7 Physical damage, and the target is Slowed 2 times and Bleeding 2 times."
+  },
+  "Vim": {
+   "reflex": 5,
+   "mark": "V",
+   "pos": [
+    4,
+    7
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 6,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Goblin Cutthroat",
+   "slots": 0.5,
+   "sheet": "A goblin who got ahead of the others. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 7 Physical damage, and the target is Slowed 2 times and Bleeding 2 times."
+  },
+  "Hob": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    1,
+    1
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 6,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Goblin Cutthroat",
+   "slots": 0.5,
+   "sheet": "A goblin with a rusty sickle. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 7 Physical damage, and the target is Slowed 2 times and Bleeding 2 times."
+  }
+ }
+}

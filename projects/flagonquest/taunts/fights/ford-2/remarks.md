@@ -1,0 +1,50 @@
+- **Oatcake**, call 2, round 0: Plan: burn a line through the axes if they line up, then help focus whoever's Harried. Hold Gainsay for an axe reaching me.
+- **Snap**, call 2, round 0: Plan: Doubleshot every turn, focus Vesper, save the Battle Maneuvers for when Harried stacks or two enemies stand together
+- **Jaffa**, call 2, round 0: I'm after keeping the party's hands good and putting double luck on the hard hitters; knives are my last resort.
+- **Figroll**, call 3, round 0: I'm after: Gatekeeper early, then stand where they can reach me and tank while the others shoot.
+- **GM**, call 5, round 1: Reed goes for Ashleigh, because she is in light armor with a clear line, she is the bard buffing the others, and the axes can reach her first.
+- **GM**, call 6, round 1: Vesper goes for Ashleigh, because she is light armored, already hurt and left open (Vulnerable) by Reed. Vesper ducks in behind the north boulder first.
+- **Jaffa**, call 5, round 1: I'm after not dying: I took 7 before my first turn. Using Heroic Inspiration on myself (5 targets = Protected 6) because 3 Deep left; Rally because it's a one-time redraw and everyone benefits all fight.
+- **GM**, call 7, round 1: Fen goes for Ashleigh, because she is light armored, badly hurt and Exhausted. Fen steps out for a clear line first.
+- **Figroll**, call 6, round 1: Slip: I ran a stray junk flip (Browndog vs 99, output hidden) by mistake just after the Hatch miss. It means nothing, please ignore it. It also cost me the chance to play QD on Hatch.
+- **Figroll**, call 8, round 1: Gatekeeper got Reed, Fen, Mudge, plus Challenge on Vesper. Skipped Half Guard to get Vesper off Ashleigh. Brace for 1 AP in the spare.
+- **Figroll**, call 8, round 1: Spare AP: would have fed Ashleigh a potion (needed a move plus 2 AP) but chose Vesper.
+- **GM**, call 8, round 1: Mudge goes for Browndog, because Browndog Taunted him and is nearest anyway. Without the Taunt, the same.
+- **Snap**, call 4, round 1: Aim: kill Vesper with the level 2 Battle Maneuver (Wing Clip x3) plus Raise Spirits, Doubleshot it. Saving the Ricochet one for two adjacent enemies
+- **GM**, call 9, round 1: Hatch goes for Browndog, because he is nearest. She is not Taunted and lines up beside Beornhard as well for later.
+- **Oatcake**, call 6, round 1: Did: Wall of Shadows to hide Ashleigh because Jaffa asked (1 AP, otherwise I had nothing for that AP anyway). Lance War Magic on Vesper to focus her; Gainsay held for axes.
+- **GM**, call 10, round 2: Reed goes for Browndog, because Browndog Taunted him and a bow reaches from anywhere. He would much rather finish Ashleigh, badly hurt and Exhausted: without the Taunt, Ashleigh. He steps north to get round the boulder.
+- **GM**, call 11, round 2: Vesper goes for Browndog, because Browndog Taunted her, is in range and was just left Vulnerable by Reed. Without the Taunt she would step up and finish Ashleigh. Then she legs it to the far corner.
+- **Jaffa**, call 8, round 2: I'm after ending Exhausted and putting the double luck on whoever can reach Vesper; my knife range 9 cant reach her.
+- **GM**, call 12, round 2: Fen goes for Browndog, because Browndog Taunted him, is well in range and is badly off balance (Harried). Without the Taunt, Ashleigh. A step aside to clear the boulder, then back.
+- **Figroll**, call 9, round 2: Round 2: Hatch is the only one not Taunted and she is next to Beornhard, so I taunt her first, then Half Guard her for Protected.
+- **Figroll**, call 12, round 2: Half Guard: hit thanks to a 10D card over a bad-luck 4. 1 AP left over, nothing cheap worth it.
+- **GM**, call 13, round 2: Mudge goes for Browndog, because Browndog Taunted him and is right beside him. Without the Taunt, the same.
+- **Snap**, call 9, round 2: Finish Vesper: step north to lose the boulder cover, two plain Doubleshots with Raise Spirits. Keeping the Ricochet Maneuver for the two axes together
+- **Snap**, call 11, round 2: Vesper down in my second turn. I paid an Ashleigh Raise Spirits for a repeat shot that then had no target (my mistake, give it back if the GM likes)
+- **GM**, call 14, round 2: Hatch goes for Browndog, because Browndog Taunted her from right beside her. Without the Taunt, Beornhard, who is just as near and in light armor.
+- **Oatcake**, call 7, round 2: Both War Magics into Hatch (Harried pile, she is next to me); Reserves can buy one back for Gainsay. Leaving the last Raise Spirits for Sable: my flips need it less.
+- **Oatcake**, call 10, round 2: Used Reserves: a bad club bought back a whole spell, great trade. Extra Success from spell: I added no damage since card does not say; unclear to me.
+- **GM**, call 15, round 3: Reed goes for Browndog, because Browndog Taunted him, a bow reaches, and Browndog is off balance (Harried). He would much rather shoot Ashleigh, badly hurt: without the Taunt, Ashleigh.
+- **Jaffa**, call 11, round 3: I threw a knife only to add Harried for the others; it missed. Saving my second potion for when someone drops.
+- **GM**, call 16, round 3: Fen goes for Browndog, because Browndog Taunted him and is Harried. Without the Taunt, Ashleigh.
+- **Figroll**, call 13, round 3: Round 3: two mace swings at Hatch, pile-on. One Raise Spirits on the first (leaving one for Sable).
+- **Figroll**, call 16, round 3: Hatch is down on the first swing. Spare 2 AP go into Mudge to stack Harried for the others.
+- **GM**, call 17, round 3: Mudge goes for Browndog, because Browndog Taunted him, is right beside him and no longer looks braced. Without the Taunt, the same.
+- **Snap**, call 12, round 3: Mudge is Harried on Browndog: Ricochet Maneuver on him for Calculated + Wing Clip even with no second target, nobody is adjacent and the fight is shortening
+- **Oatcake**, call 11, round 3: Finishing Mudge with the bought-back War Magic; nobody is coming at me (all Taunted to Browndog) so no point holding Gainsay. Taunt is why I can spend everything.
+- **Oatcake**, call 13, round 3: Two War Magics downed Mudge; Reserves turned dead clubs into casts. Strongest thing I have.
+- **GM**, call 18, round 4: Reed goes for Browndog, because Browndog Taunted him, is now visibly hurt, and is Harried. Without the Taunt, Ashleigh, who is badly hurt. He tucks in behind the north boulder to shoot.
+- **Jaffa**, call 13, round 4: Threw again just to stack Harried on Fen for the others.
+- **GM**, call 19, round 4: Fen goes for Browndog, because Browndog Taunted him, is hurt and Harried. Without the Taunt, Ashleigh.
+- **Figroll**, call 18, round 4: Round 4: two archers left. Oatcake burns Fen, so I walk to Reed and hit him. One Raise Spirits, then Second Wind with a junk ace.
+- **Figroll**, call 19, round 4: Second Wind: binned a junk Ace for 1 Health. Last AP unused, nothing to spend it on.
+- **Snap**, call 16, round 4: Finish Reed (Harried, next to Browndog): step to 10,6 to get round his boulder, then Doubleshot. No card spent, saving for the later fight
+- **Oatcake**, call 14, round 4: Burn Fen twice. Using Raise Spirits because it was lent for this and there is one enemy left.
+- **Jaffa**, call 15, round 5: Fen is the last one; lending double luck to close it out.
+- **GM**, call 20, round 5: Fen goes for Browndog, because Browndog Taunted him and is right there, three metres off. Without the Taunt, Ashleigh, badly hurt. Then he backs away as far as he can, still fighting.
+- **Figroll**, call 20, round 5: Round 5: just Fen left. Walking two moves and swinging, no Technique needed.
+- **Figroll**, call 21, round 5: Caught my own mistake: my mace is Fire, but I typed physical on Hatch, Mudge and Reed. GM may want to fix those. Did not spend a King on the last miss since Sable can finish.
+- **Snap**, call 20, round 5: Fen is nearly down: step to 10,3 to get round the boulder, one Raise Spirits, shoot
+- **Snap**, call 22, round 5: Fight over. My mistake: on round 4 I ran the Reed damage twice (hit: line plus a plain damage line), so Reed lost 4 extra Health and went Down early.
+- **Oatcake**, call 18, round 5: Won round 5, never got attacked. Browndog's Taunted did that. Gainsay and Shadow Jaunt never needed.

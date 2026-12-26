@@ -1,0 +1,152 @@
+{
+ "name": "The other party",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "Somebody's got here first: five of them, with matching bags. \"Ah,\" says the one in the good robe. \"You must be the other ones he hired.\"",
+ "asks": "What happens when they've got a tank too?",
+ "from": "That's No Cave!, by Oyvind Paulsen, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The other party",
+  "key": "One square is 1 m. # walls. ~ ribs of something, growing out of the floor. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Nothing special. The knight's Taunts work on you exactly as Browndog's do on them.",
+  "rows": [
+   "######################",
+   "#....................#",
+   "#.....~.......~......#",
+   "#....................#",
+   "#.........~..........#",
+   "#....................#",
+   "#.....~.......~......#",
+   "#....................#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   6,
+   4
+  ],
+  "Ashleigh": [
+   3,
+   5
+  ],
+  "Sable": [
+   3,
+   3
+  ],
+  "Beornhard": [
+   3,
+   4
+  ]
+ },
+ "foes": {
+  "Kestrel": {
+   "reflex": 5,
+   "mark": "K",
+   "pos": [
+    13,
+    3
+   ],
+   "parry": 18,
+   "dodge": 16,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 16,
+   "speed": 4,
+   "defend": "parry",
+   "omniguard": true,
+   "manual": "Hedge Knight",
+   "slots": 1.0,
+   "sheet": "A knight with a loud voice and a clean shield. Goes for whoever's nearest.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Taunted 2 times.\nThe target's Harried 1 more, whether it hits or is Parried.\nOnce a turn, free: Taunt one creature within 8 meters once. No flip. Picks whoever hits hardest.\nOmniguard: Harried does nothing to Kestrel."
+  },
+  "Hollis": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    13,
+    5
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Executioner",
+   "slots": 1.0,
+   "sheet": "Carries an axe and the lunch. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 11 Physical damage.\nThe Health it would take off becomes that much Bleeding instead."
+  },
+  "Dunnock": {
+   "reflex": 5,
+   "mark": "D",
+   "pos": [
+    17,
+    4
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 17,
+   "mental": 18,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Field Medic",
+   "slots": 1.0,
+   "sheet": "Their healer. Apologizes a lot. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +5 vs Parry or Dodge, range 11. Takes aim, so it always has Good Luck. If it hits, it deals 6 Physical damage, and the target is Slowed 2 times.\nOr, for 2 AP: heal 3 Health on a friend within 5 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nCan't Parry."
+  },
+  "Linnet": {
+   "reflex": 5,
+   "mark": "W",
+   "pos": [
+    19,
+    6
+   ],
+   "parry": 8,
+   "dodge": 16,
+   "vital": 13,
+   "mental": 18,
+   "vigilant": 17,
+   "physical": 5,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Blast Mage",
+   "slots": 1.0,
+   "sheet": "The one in the good robe. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Dodge only, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 6 Fire damage.\nEverybody next to the target is attacked as well, friends included.\nCan't Parry."
+  },
+  "Corbel": {
+   "reflex": 5,
+   "mark": "C",
+   "pos": [
+    19,
+    7
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Crossbow Sniper",
+   "slots": 1.0,
+   "sheet": "Has a crossbow and a cushion to kneel on. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +7 vs Parry or Dodge, range 22. Takes aim, so it always has Good Luck. If it hits, it deals 8 Physical damage, and the target is Vulnerable 4 times.\nCan't Parry."
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "name": "Three levers",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "The furnace is cold, for now. A priest looks up from the last page of something. \"Oh, they're early,\" he says. \"Never mind. Levers, everybody.\"",
+ "asks": "Does a Taunt stop somebody who has a job to do?",
+ "from": "Mezrak's Foundry, by the Nameless Designer, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "Three levers",
+  "key": "One square is 1 m. # walls. ~ anvils and ore carts. l the squares you can pull a lever from. X the furnace. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Pulling a lever, or putting it back, is 2 AP from its square. If all three are down at the end of a round, the furnace lights and the party's lost. The cultists would rather pull levers than fight, unless somebody makes that hard.",
+  "rows": [
+   "######################",
+   "#.........l..........#",
+   "#...~...........~....#",
+   "#.........XX.........#",
+   "#.........XX.........#",
+   "#.........XX.........#",
+   "#...~...........~....#",
+   "#.....l.......l......#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   4,
+   4
+  ],
+  "Ashleigh": [
+   2,
+   5
+  ],
+  "Sable": [
+   2,
+   3
+  ],
+  "Beornhard": [
+   2,
+   4
+  ]
+ },
+ "foes": {
+  "Warrick": {
+   "reflex": 5,
+   "mark": "W",
+   "pos": [
+    19,
+    4
+   ],
+   "parry": 8,
+   "dodge": 14,
+   "vital": 17,
+   "mental": 18,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "dodge",
+   "manual": "Warpriest",
+   "slots": 1.0,
+   "sheet": "A priest with a page to finish. Stays by the others and shields them. Pulls a lever if nobody else can.\nAttack (2 AP): +5 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Frightened 2 times.\nOr, for 2 AP: give 3 Protected to a friend within 5 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nThe target's Harried 1 more, whether it hits or is Parried.\nAt the start of its turn, Warrick is Protected once more, up to 4.\nCan't Parry."
+  },
+  "Ingot": {
+   "reflex": 5,
+   "mark": "I",
+   "pos": [
+    16,
+    4
+   ],
+   "parry": 18,
+   "dodge": 16,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 8,
+   "other": 5,
+   "health": 16,
+   "speed": 3,
+   "defend": "parry",
+   "resist": {
+    "fire": 7
+   },
+   "manual": "Iron Sentinel",
+   "slots": 1.0,
+   "sheet": "A suit of armor with nobody in it. Stands in the way of whoever's nearest to a lever.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 6 Frost damage.\nAt the start of its turn, Ingot loses 1 of each bad effect.\nSturdy: anybody trying to grapple Ingot has Bad Luck, and Pushes only move it half as far."
+  },
+  "Finch": {
+   "reflex": 5,
+   "mark": "F",
+   "pos": [
+    18,
+    3
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 6,
+   "defend": "parry",
+   "manual": "Skulking Footpad",
+   "slots": 1.0,
+   "sheet": "A quick one in an apron. Runs for the nearest lever that's up. Only fights if somebody's in the way.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Slowed 2 times and Bleeding 2 times.\nParting Shot (once a round, free): when a creature moves out of Finch's reach, make the attack against them."
+  },
+  "Nettie": {
+   "reflex": 5,
+   "mark": "N",
+   "pos": [
+    18,
+    5
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 6,
+   "defend": "parry",
+   "manual": "Skulking Footpad",
+   "slots": 1.0,
+   "sheet": "A quick one with a crowbar. Runs for the nearest lever that's up. Only fights if somebody's in the way.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Slowed 2 times and Bleeding 2 times.\nParting Shot (once a round, free): when a creature moves out of Nettie's reach, make the attack against them."
+  },
+  "Cole": {
+   "reflex": 5,
+   "mark": "C",
+   "pos": [
+    19,
+    6
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "dodge",
+   "resist": {
+    "fire": 9,
+    "frost": 4
+   },
+   "aimed": true,
+   "manual": "Ember Caster",
+   "slots": 1.0,
+   "sheet": "Wants the furnace lit more than anybody. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Dodge only, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 7 Fire damage, and the target is Vulnerable 2 times.\nCan't Parry."
+  }
+ }
+}

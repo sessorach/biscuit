@@ -1,0 +1,149 @@
+{
+ "name": "The plank",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "It's one stone plank over a drop with no bottom you can see, and Browndog's just stepped off the far end. Boots scrape behind the rest of you. \"Nobody comes back this way,\" says somebody, \"so nobody's going to miss you.\"",
+ "asks": "Will enemies ignore a Taunter who's stuck on the wrong side of a chasm?",
+ "from": "Mad Abbott's Lair, by Mark Murphy, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The plank",
+  "key": "One square is 1 m. # walls. X the drop. = the plank, one person wide. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody Pushed into the drop catches the edge: they're out of the fight till the end of their next turn, lose 3 Health, and climb out next to where they fell.",
+  "rows": [
+   "######################",
+   "#.........XXXX.......#",
+   "#.........XXXX.......#",
+   "#.........XXXX.......#",
+   "#.........====.......#",
+   "#.........XXXX..~....#",
+   "#.........XXXX.......#",
+   "#.........XXXX.......#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   14,
+   4
+  ],
+  "Ashleigh": [
+   6,
+   5
+  ],
+  "Sable": [
+   6,
+   4
+  ],
+  "Beornhard": [
+   8,
+   4
+  ]
+ },
+ "foes": {
+  "Harl": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    2,
+    4
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Brute",
+   "slots": 1.0,
+   "sheet": "A big man with a maul. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times."
+  },
+  "Moss": {
+   "reflex": 5,
+   "mark": "M",
+   "pos": [
+    3,
+    2
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Brute",
+   "slots": 1.0,
+   "sheet": "Another one, with a bigger maul. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times."
+  },
+  "Gant": {
+   "reflex": 5,
+   "mark": "G",
+   "pos": [
+    3,
+    6
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 10,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Glaive Dancer",
+   "slots": 1.0,
+   "sheet": "Spins a glaive and hums. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Slowed 4 times."
+  },
+  "Kett": {
+   "reflex": 5,
+   "mark": "K",
+   "pos": [
+    1,
+    7
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "parry",
+   "manual": "Executioner",
+   "slots": 1.0,
+   "sheet": "Has a hood and a very clean axe. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 11 Physical damage.\nThe Health it would take off becomes that much Bleeding instead."
+  },
+  "Rusk": {
+   "reflex": 5,
+   "mark": "R",
+   "pos": [
+    18,
+    3
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 10,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Marsh Archer",
+   "slots": 1.0,
+   "sheet": "A lookout with a bow, on the far side. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +9 vs Parry or Dodge, range 22. Takes aim, so it always has Good Luck. If it hits, it deals 7 Physical damage, and the target is Crippled 4 times and Vulnerable 2 times.\nCan't Parry."
+  }
+ }
+}

@@ -73,3 +73,7 @@ If you get ten quiet minutes, everything that's once an encounter comes back and
 ### Performing in a fight
 
 A song, a speech or a show meant to change an enemy's mood is 2 AP, and one Performance check against the Mental Defense of each enemy who can hear it. Any that it beats lose 2 AP on their next turn. One of them stops fighting for good for every 2 Extra Successes, starting with whoever had the least reason to be there. It doesn't work on anybody who's asleep, enchanted or mindless, or who's been hurt since their last turn.
+
+### Frightened, when they're gone
+
+If the creature who Frightened you goes Down or leaves the fight, you lose all your stacks. The book says this for Taunted and not for Frightened, and the designer thinks it probably should be the same (December 26, 2026). The table does it for you.

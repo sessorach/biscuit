@@ -17,9 +17,11 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 26, 2026** | [Two new parties](characters/2026-12-26/README.md), a travelling show and a night shift, with ideas borrowed from films and games | Eight legal characters, and [how they compare with the designer's](characters/2026-12-26/COMPARISON.md) |
 | **December 26, 2026** | [The strongest party they can build](power/README.md), against the best one a computer search found | 3.5 days blind, 18 after testing, 25 for the computer. Then we tried every way of standing, and the Biscuits came out well ahead |
 | **December 26, 2026** | [The simulator's balance cases, played](balance/README.md): Taunts, Raise Spirits, Doubleshot and Commander's Gambit, two fights twice each | The simulator's enemies always obey a Taunt, and the GM's never did. Two of the four cases agree. One fight has [a replay](balance/replays/ford-A.html) |
+| **December 26, 2026** | [Taunts, by the designer's rule](taunts/README.md): the ford twice, the second time with the party in the open | Taunted enemies went for the tank 26 times out of 26. In the second fight, 9 of the 12 would rather have hit somebody else |
 
 ## Read these first
 
+- **[A dozen test fights](testbed/README.md),** ready to deal, each asking something different
 - **[How we test](TESTING.md):** the standard setup, one GM and four players, and where the results go
 - **[The party](notes/THE_PARTY.md):** who they made, and how the GM judged them
 - **[What they said, sorted](notes/FEEDBACK.md)**

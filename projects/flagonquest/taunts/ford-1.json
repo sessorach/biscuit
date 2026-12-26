@@ -32,5 +32,6 @@
   "5 Beornhard": "This went through his own wall, so it should have had Bad Luck twice.",
   "6 Beornhard": "Wasted on Hatch again.",
   "7 Beornhard": "Still blind, so he passed."
- }
+ },
+ "fright_stays": true
 }

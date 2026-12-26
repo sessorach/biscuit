@@ -1,0 +1,158 @@
+{
+ "name": "Steam and stepping stones",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "The mountain's shaking, there are three empty holes in the altar, and the people who emptied them are between you and the door. One of them hisses. That's the floor, actually.",
+ "asks": "Will a Taunted enemy walk through fire to get to the tank?",
+ "from": "Volcanic Panic, by Plan of aTAK, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "Steam and stepping stones",
+  "key": "One square is 1 m. # walls. ~ boulders. v steam vents. X lava. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who goes into a vent's square, or is Pushed into one, takes 6 Fire damage, once a turn. Anybody Pushed into the lava takes 12 and ends up on the nearest rock.",
+  "rows": [
+   "######################",
+   "#.......vXXv.........#",
+   "#...~...vXXv....~....#",
+   "#.......vvvv.........#",
+   "#.......vvvv.........#",
+   "#.......vvvv.........#",
+   "#...~...vXXv....~....#",
+   "#....................#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   5,
+   4
+  ],
+  "Ashleigh": [
+   2,
+   5
+  ],
+  "Sable": [
+   2,
+   3
+  ],
+  "Beornhard": [
+   2,
+   4
+  ]
+ },
+ "foes": {
+  "Hask": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    14,
+    3
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Brute",
+   "slots": 1.0,
+   "sheet": "A treasure hunter with a pickaxe. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times."
+  },
+  "Marl": {
+   "reflex": 5,
+   "mark": "M",
+   "pos": [
+    14,
+    5
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Brute",
+   "slots": 1.0,
+   "sheet": "A treasure hunter with a bigger pickaxe. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times."
+  },
+  "Ruddle": {
+   "reflex": 5,
+   "mark": "R",
+   "pos": [
+    18,
+    5
+   ],
+   "parry": 17,
+   "dodge": 14,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Ram Brute",
+   "slots": 1.0,
+   "sheet": "Has a hammer, and has noticed the lava. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 2 times.\nEach hit also Pushes the target 4 meters.\nParting Shot (once a round, free): when a creature moves out of Ruddle's reach, make the attack against them."
+  },
+  "Kindle": {
+   "reflex": 8,
+   "mark": "K",
+   "pos": [
+    18,
+    2
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "dodge",
+   "resist": {
+    "fire": 9,
+    "frost": 4
+   },
+   "aimed": true,
+   "manual": "Cinder Adept",
+   "slots": 1.0,
+   "sheet": "Enjoying the heat. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 6 Fire damage, and the target is Crippled 4 times.\nCan't Parry."
+  },
+  "Clinker": {
+   "reflex": 8,
+   "mark": "C",
+   "pos": [
+    18,
+    6
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "dodge",
+   "resist": {
+    "fire": 9,
+    "frost": 4
+   },
+   "aimed": true,
+   "manual": "Cinder Adept",
+   "slots": 1.0,
+   "sheet": "Also enjoying the heat. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 6 Fire damage, and the target is Crippled 4 times.\nCan't Parry."
+  }
+ }
+}

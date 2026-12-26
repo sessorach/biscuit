@@ -50,6 +50,7 @@ def aim(foe, t, dfn, extra=0):
 def add(kind, **k): turns[-1]['items'].append({'kind': kind, **k}); return turns[-1]['items'][-1]
 
 
+wants = [x for x in lines(f'{F}/thoughts.jsonl') if x['who'] == 'GM']
 for i, l in enumerate(log):
     t = l['text']; T = turns[-1]; T['to'] = i
     for w in notes.get('scenery', []):
@@ -77,6 +78,8 @@ for i, l in enumerate(log):
                 b = a['defense']; miss = m[4] != taunter
                 hurt = [(now[p]['hp'] / top[p], end[p]['resist']['physical'], p) for p in PCS if not now[p]['down']]; worst = min(h[0] for h in hurt)
                 choices.append({'n': len(choices) + 1, 'turn': len(turns) - 1, 'round': T['round'], 'foe': m[1], 'at': m[4], 'taunter': taunter, 'with': aim(m[1], m[4], b, -1 if miss else 0), 'without': aim(m[1], m[4], b), 'double': aim(m[1], m[4], b, -2), 'obey': aim(m[1], taunter, b), 'hit': m[8] == 'hits', 'lost': 0, 'frm': [*now[m[1]]['pos']], 'to': [*now[m[4]]['pos']], 'tpos': [*now[taunter]['pos']], 'worst': now[m[4]]['hp'] / top[m[4]] == worst})
+                said = next((x['text'] for x in reversed(wants) if x['round'] == T['round'] and x['text'].startswith(m[1] + ' goes for')), ''); other = re.search('|'.join(PCS), said.lower().partition('without the taunt')[2].title())
+                if notes.get('rather') and other and other[0] != m[4]: choices[-1]['other'] = (other[0], aim(m[1], other[0], b, -1), aim(m[1], other[0], b, -2))
                 last['choice'] = choices[-1]
         if 'is Harried once' in t: now[m[4]]['fx']['Harried'] = now[m[4]]['fx'].get('Harried', 0) + 1
         continue
@@ -91,7 +94,7 @@ for i, l in enumerate(log):
         if 'IS DOWN' in t:
             c['down'] = True; tail = f' <b>{n} is Down.</b>'
             for o in now.values():
-                for e in ('Taunted', 'Grappled'):
+                for e in ('Taunted', 'Grappled') + (() if notes.get('fright_stays') else ('Frightened',)):  # it stayed in the fights before December 26's ruling
                     if o['by'].get(e) == n: o['fx'].pop(e, None)
             c['fx'].pop('Grappled', None)
         sum_ = f'{raw} {kind} damage, less {min(res, raw)} Resist' + (f', less {p} Protected' if p else '') + f': <b>{n} loses {lost} Health</b> ({c["hp"]} of {top[n]} left).' + tail
@@ -192,18 +195,21 @@ for i, T in enumerate(turns): rounds.setdefault(T['round'], []).append(block(i, 
 play = ''.join((f'<h3 id="round-{r}">Round {r}</h3>' if r else '') + ''.join(b) for r, b in rounds.items())
 
 past = [c for c in choices if c['at'] != c['taunter']]; pct = lambda x: f'{x * 100:.0f}%'
-rows = ''.join(f'<tr class="{"" if c in past else "obey"}"><td>{c["round"]}</td><td><a href="#t{c["turn"]}">{c["foe"]}</a> at {c["at"]}</td><td class="bar"><i style="width:{c["without"][0] * 100:.0f}%"></i><b style="width:{c["with"][0] * 100:.0f}%"></b><span>{pct(c["with"][0]) + (", from " + pct(c["without"][0]) if c in past else "")}</span></td><td>{c["with"][1]:.1f}</td>{f'<td>{c["obey"][1]:.1f}</td>' if c in past else "<td>Did</td>" if past else ""}<td>{"Missed" if not c["hit"] else "Hit, " + str(c["lost"]) + " Health"}</td></tr>' for c in choices)
+rows = ''.join(f'<tr class="{"" if c in past else "obey"}"><td>{c["round"]}</td><td><a href="#t{c["turn"]}">{c["foe"]}</a> at {c["at"]}</td><td class="bar"><i style="width:{c["without"][0] * 100:.0f}%"></i><b style="width:{c["with"][0] * 100:.0f}%"></b><span>{pct(c["with"][0]) + (", from " + pct(c["without"][0]) if c in past else "")}</span></td><td>{c["with"][1]:.1f}</td>{f'<td>{c["obey"][1]:.1f}</td>' if c in past else "<td>Did</td>" if past else ""}{(f'<td>{c["other"][0]}, {c["other"][1][1]:.1f}, or {c["other"][2][1]:.1f} with Bad Luck twice</td>' if c.get("other") else "<td>The same</td>") if notes.get("rather") else ""}<td>{"Missed" if not c["hit"] else "Hit, " + str(c["lost"]) + " Health"}</td></tr>' for c in choices)
 def fill(t):
     v = {'attacks': len(choices), 'past': len(past), 'saved': f'{sum(c["without"][1] - c["with"][1] for c in past):.1f}', 'worst': sum(c['worst'] for c in past), 'better': sum(c['with'][1] > c['obey'][1] for c in past), 'flips': checks['flips'], 'foeflips': checks['foe'], 'obeyhp': f'{sum(c["obey"][1] for c in past):.1f}', 'pasthp': f'{sum(c["with"][1] for c in past):.1f}'}
     return re.sub(r'\{(\w+)\}', lambda m: str(v[m[1]]), t)
 print({k: v for k, v in checks.items()}, fill('past {past}/{attacks}, saved {saved}, worst hurt {worst}, better by odds {better}, expected {pasthp} against {obeyhp}'))
 for c in choices: print(f"round {c['round']}, {c['foe']} at {c['at']}: average Health with no Taunt {c['without'][1]:.2f}, with it {c['with'][1]:.2f}, if it gave Bad Luck twice {c['double'][1]:.2f}, going for {c['taunter']} {c['obey'][1]:.2f}")
+for c in choices:
+    if c.get('other'): print(f"round {c['round']}, {c['foe']} would rather {c['other'][0]}: {c['other'][1][1]:.2f}, or {c['other'][2][1]:.2f} with Bad Luck twice, against {c['with'][1]:.2f}")
 sec = lambda k: ''.join(f'<li>{fill(x)}</li>' for x in notes[k])
 data = {'turns': [{'who': T['who'], 'round': T['round'], 's': T['after'], 'b': T['before'], 'm': list(T.get('marks', {}).items()), 'a': [[f['frm'], f['to'], f['hit']] for f in T['items'] if f['kind'] == 'flip']} for T in turns], 'top': top, 'pcs': PCS, 'start': next((c['turn'] for c in past), 1)}
 first = turns[0]['before']
 page = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'replay.html')).read()
 for k, v in {'TITLE': esc(notes['title']), 'SEARCH': esc(notes['about']), 'LEAD': fill(notes['lead']), 'WARN': fill(notes['warning']), 'PICTURE': picture() if choices else '', 'CAPTION': fill(notes['caption']), 'ROWS': rows, 'HIDE': '' if choices else 'hidden', 'TAUNTER': choices[0]['taunter'] if choices else '', 'FOUND': sec('found'), 'CHECKED': sec('checked'), 'MISSING': sec('missing'), 'BOARD': field(f'0 0 {W} {H}', '<g id="marks"></g><g id="shots"></g>' + ''.join(token(n, first[n][0], first[n][1]) for n in end)),
              'ROSTER': ''.join(f'<li data-r="{n}" class="{"pc" if n in PCS else "foe"}"><i>{mark[n]}</i><b>{n}</b><span class="hp"><u></u></span><em></em><small></small></li>' for n in end), 'PLAY': play, 'JUMPS': ''.join(f'<a href="#round-{r}">Round {r}</a>' for r in rounds if r), 'DATA': json.dumps(data, separators=(',', ':')).replace('</', '<\\/')}.items(): page = page.replace(f'[[{k}]]', v)
+if notes.get('rather'): page = page.replace('<th>What happened</th>', "<th>Who they'd rather have hit</th><th>What happened</th>")
 if not past: page = re.sub(r"<th>If they'd gone for .*?</th>", '', page).replace('The bar is the chance to hit, and the paler part is what it would\'ve been without the Taunt. Average damage is the Health each choice takes off', 'The bar is the chance to hit. Average damage is the Health each attack takes off').replace('What the Taunt did to each attack', 'Every attack by a Taunted enemy')  # nobody ignored a Taunt, so there's nothing to compare
 assert not re.findall(r'\[\[[A-Z]+\]\]', page)
 open(OUT, 'w').write(page)

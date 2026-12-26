@@ -1,0 +1,119 @@
+{
+ "name": "The noisy barn",
+ "level": 3,
+ "slots": 4.0,
+ "read_aloud": "Widow Jenkins said there was a noise in her barn. It's a young dragon the size of the hay cart, with two small ones. \"Shoo!\" says the widow, behind you, with a pitchfork.",
+ "asks": "Can a Taunt keep one big enemy off a bystander?",
+ "from": "The Noisy Barn, by SDGibson, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The noisy barn",
+  "key": "One square is 1 m. # walls. ~ stalls and hay bales. w Widow Jenkins, who stays there unless somebody spends 1 AP next to her to move her with them. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. The widow has Dodge 10, no Resist and 6 Health, and doesn't fight. The GM keeps track of her. At the end of round 4 and every round after, the roof falls in: +6 against everybody's Dodge, 6 Physical damage.",
+  "rows": [
+   "####################",
+   "#..~......~.....~..#",
+   "#..................#",
+   "#.................~#",
+   "#.......w..........#",
+   "#..................#",
+   "#..................#",
+   "#..~......~.....~..#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   6,
+   3
+  ],
+  "Ashleigh": [
+   2,
+   5
+  ],
+  "Sable": [
+   2,
+   3
+  ],
+  "Beornhard": [
+   2,
+   4
+  ]
+ },
+ "foes": {
+  "Dragon": {
+   "reflex": 5,
+   "mark": "D",
+   "pos": [
+    13,
+    4
+   ],
+   "parry": 17,
+   "dodge": 14,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 42,
+   "speed": 5,
+   "defend": "parry",
+   "resist": {
+    "fire": 9
+   },
+   "manual": "Gravel Ogre",
+   "slots": 2.0,
+   "sheet": "A young dragon, and frightened. Goes for whoever's nearest, the widow included.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 10 Fire damage, and the target is Crippled 4 times.\nIf it hits, Dragon is also grappling them (rules Grapple).\nSturdy: anybody trying to grapple Dragon has Bad Luck, and Pushes only move it half as far."
+  },
+  "Cricket": {
+   "reflex": 8,
+   "mark": "C",
+   "pos": [
+    11,
+    2
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "dodge",
+   "resist": {
+    "fire": 9,
+    "frost": 4
+   },
+   "aimed": true,
+   "manual": "Cinder Adept",
+   "slots": 1.0,
+   "sheet": "A small dragon that spits. Goes for whoever's nearest, the widow included.\nAttack (2 AP): +8 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 6 Fire damage, and the target is Crippled 4 times.\nCan't Parry."
+  },
+  "Thimble": {
+   "reflex": 8,
+   "mark": "T",
+   "pos": [
+    11,
+    6
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 5,
+   "defend": "dodge",
+   "resist": {
+    "fire": 9,
+    "frost": 4
+   },
+   "aimed": true,
+   "manual": "Cinder Adept",
+   "slots": 1.0,
+   "sheet": "Another small dragon, spits further than you would think. Goes for whoever's nearest, the widow included.\nAttack (2 AP): +8 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 6 Fire damage, and the target is Crippled 4 times.\nCan't Parry."
+  }
+ }
+}

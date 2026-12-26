@@ -35,6 +35,8 @@ From the designer's standing decisions ("Enemies don't know the party's Defenses
 
 Deal the table with `--cues` and the GM sees the party as unhurt, hurt or badly hurt, and can't open their sheets. The first four balance fights were played without it, and their GM was told to do whatever a sensible enemy would, so their Taunt results only cover that.
 
+**Which fight:** there are [a dozen to choose from](testbed/README.md), each asking something different, besides [the ford](balance/ford.json) and [the quarry](balance/quarry.json).
+
 ## 4. Play it
 
 ```bash
@@ -54,7 +56,7 @@ Start all five together with the [slim agent](../../.claude/agents/biscuit-playe
 
 An Interrupt on an enemy's turn goes in a note, and the GM does it for them. The whole log is still kept for you, the audit and the replay.
 
-**What it saves: not shown yet.** [brief_saving.py](balance/brief_saving.py) predicted a third less, but its 4.2 and 2.7 million tokens a fight were both too low, because it assumed each Biscuit starts at 10,000 tokens and they really start at 21,000 to 27,000. With the real sizes, the [first trial](taunts/README.md) came to about 6.9 million against about 6.6 for the balance fights. A crash made that trial longer than it should have been, so it isn't a fair comparison either. Allow about 7 million a fight. The savings come from shorter pages and from the GM playing each enemy's whole turn in one call. Starting five new Biscuits every round saves nothing more, because they'd all read their sheets again. It'd be worth it if one gets cut off, since the brief is enough to sit down with halfway.
+**What it saves: not shown yet.** [brief_saving.py](balance/brief_saving.py) predicted a third less, but its 4.2 and 2.7 million tokens a fight were both too low, because it assumed each Biscuit starts at 10,000 tokens and they really start at 21,000 to 27,000. With the real sizes, the [first trial](taunts/README.md) came to about 6.9 million against about 6.6 for the balance fights. A crash made that trial longer than it should have been, so it isn't a fair comparison either. The [second one](taunts/README.md) had no crash: about 4 million by the same sums, and under 10 minutes for 5 rounds. Allow 4 to 7 million a fight. The savings come from shorter pages and from the GM playing each enemy's whole turn in one call. Starting five new Biscuits every round saves nothing more, because they'd all read their sheets again. It'd be worth it if one gets cut off, since the brief is enough to sit down with halfway.
 
 A replay is only as good as what they say while they play, so the prompts ask for:
 

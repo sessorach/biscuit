@@ -26,6 +26,7 @@ old = json.load(open(f'{a.after}/state.json'))['creatures'] if a.after else {}
 for f in ('techniques', 'items'): shutil.copy(f'{a.repo}/data/{f}.json', f'{a.out}/rules/')
 
 
+looks = json.load(open(f'{PARTY}/looks.json')) if os.path.exists(f'{PARTY}/looks.json') else {}  # what anybody can see: armor and weapons, for the GM's brief
 ITEMS = {i['name'].lower() for i in json.load(open(f'{a.repo}/data/items.json'))}
 
 
@@ -67,7 +68,7 @@ for seat in a.seats:
         if n in old:
             c.update({k: old[n][k] for k in ('shallow', 'deep', 'hand', 'deck', 'discard')})
             log.append({'who': 'the table', 'text': f"{n} has already been in a fight today. Health and cards are as they were. Techniques are back. Gone for good: {', '.join(u for u in old[n]['used'] if u.lower() in ITEMS) or 'nothing'}.", 'only': None, 'ping': None, 'at': ''})
-        c['defend'] = 'parry' if c['parry'] >= c['dodge'] else 'dodge'; people[n] = c
+        c['defend'] = 'parry' if c['parry'] >= c['dodge'] else 'dodge'; c['looks'] = looks.get(n, ''); people[n] = c
 
 for n, f in e['foes'].items():
     people[n] = foe(f); open(f'{a.out}/sheets/{n}.md', 'w').write(page(n, f))

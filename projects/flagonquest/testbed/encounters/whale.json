@@ -1,0 +1,172 @@
+{
+ "name": "Kelp",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "It's dark, it's warm, and it smells of old fish. The people who live down here have a shanty town, a lot of hooks, and no other visitors this month.",
+ "asks": "Does a Taunt still work when the tank can't move?",
+ "from": "A Tale of a Whale, by Steve Adkins and Daniel Rubenstein, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "Kelp",
+  "key": "One square is 1 m. # walls. ~ ribs. , kelp: 1 degree of Difficult Terrain. The locals know the way through, and ignore it. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn in the kelp is Slowed twice.",
+  "rows": [
+   "######################",
+   "#....,,,,,,,,,,......#",
+   "#..~.,,,,,,,,,,..~...#",
+   "#....,,,,,,,,,,......#",
+   "#....,,,,,,,,,,......#",
+   "#....,,,,,,,,,,......#",
+   "#..~.,,,,,,,,,,..~...#",
+   "#....,,,,,,,,,,......#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   4,
+   4
+  ],
+  "Ashleigh": [
+   2,
+   5
+  ],
+  "Sable": [
+   2,
+   3
+  ],
+  "Beornhard": [
+   2,
+   4
+  ]
+ },
+ "foes": {
+  "Dredge": {
+   "reflex": 5,
+   "mark": "D",
+   "pos": [
+    10,
+    4
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 18,
+   "vigilant": 17,
+   "physical": 7,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "dodge",
+   "manual": "Fen Warden",
+   "slots": 1.0,
+   "sheet": "A wide woman with a hook on a chain. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Dodge only, Close. If it hits, it deals 5 Fire damage, and the target is Slowed 4 times.\nOnce a turn, free: Taunt one creature within 8 meters once. No flip. Picks whoever hits hardest.\nAt the start of its turn, Dredge is Protected once more, up to 4.\nCan't Parry.\nAbout the place, for you only: The kelp leaves anybody alone who's sung something that turn, which is free. Don't tell the players. Say that the locals hum whenever they walk through it, and see if somebody works it out."
+  },
+  "Flotsam": {
+   "reflex": 5,
+   "mark": "F",
+   "pos": [
+    9,
+    7
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 6,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Shieldbearer",
+   "slots": 0.5,
+   "sheet": "Has a barrel lid for a shield. Goes for whoever's nearest.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Taunted 2 times.\nThe target's Harried 1 more, whether it hits or is Parried."
+  },
+  "Jetsam": {
+   "reflex": 5,
+   "mark": "J",
+   "pos": [
+    9,
+    1
+   ],
+   "parry": 18,
+   "dodge": 17,
+   "vital": 17,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 6,
+   "speed": 4,
+   "defend": "parry",
+   "manual": "Shieldbearer",
+   "slots": 0.5,
+   "sheet": "Has the barrel. Goes for whoever's nearest.\nAttack (2 AP): +9 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Taunted 2 times.\nThe target's Harried 1 more, whether it hits or is Parried."
+  },
+  "Wrack": {
+   "reflex": 5,
+   "mark": "W",
+   "pos": [
+    18,
+    5
+   ],
+   "parry": 8,
+   "dodge": 18,
+   "vital": 13,
+   "mental": 18,
+   "vigilant": 17,
+   "physical": 5,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Mire Witch",
+   "slots": 1.0,
+   "sheet": "Wears a great many shells. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Slowed 4 times and Necrotic 4 times.\nAt the start of its turn, Wrack loses 1 of each bad effect.\nCan't Parry."
+  },
+  "Hake": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    18,
+    3
+   ],
+   "parry": 8,
+   "dodge": 16,
+   "vital": 13,
+   "mental": 18,
+   "vigilant": 17,
+   "physical": 5,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Bog Hexer",
+   "slots": 1.0,
+   "sheet": "Thin, damp and cross. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +10 vs Dodge only, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Fire damage, and the target is Crippled 4 times and Vulnerable 2 times and Slowed 2 times.\nShadow Jaunt (1 AP, once a fight): teleport up to 8 meters.\nCan't Parry."
+  },
+  "Cockle": {
+   "reflex": 5,
+   "mark": "C",
+   "pos": [
+    19,
+    6
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 13,
+   "mental": 18,
+   "vigilant": 17,
+   "physical": 5,
+   "other": 5,
+   "health": 12,
+   "speed": 4,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Curse Weaver",
+   "slots": 1.0,
+   "sheet": "Counts the loot out loud. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Mental, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Vulnerable 4 times and Frightened 4 times.\nCan't Parry."
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "rather": true,
+ "title": "Halfway over the ford: the Taunt does its job",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. The second test of how Taunted enemies pick targets, this time with softer people in plain sight. A combat log, battle report or fight viewer.",
+ "lead": "<p>The same five enemies, but the party started strung out in open water. All {attacks} attacks by Taunted enemies went at Browndog, and <b>for 9 of them the GM wanted somebody else</b>: Ashleigh 8 times and Beornhard once.</p><p>Browndog lost 4 Health to them. The party won in round 5 with nobody Down.</p>",
+ "warning": "<p><b>Reed went Down about 2 Health early.</b> Sable's player put the same hit on Reed twice in round 4, by mistake.</p><p>Browndog's player also typed the burning mace as Physical, which took 1 Health off each of four hits. The two slips roughly cancel out, and neither changed who the enemies went for.</p>",
+ "caption": "The {attacks} attacks by Taunted enemies, from where each one stood. Every one went at Browndog. Faded markers are the same person in a later round. The arrow into open water is round 5, when Browndog had walked over to Fen.",
+ "scenery": [],
+ "found": [
+  "<b>This time the Taunt changed the fight.</b> Before it landed, Reed, Vesper and Fen all went for Ashleigh, who lost 7 Health before her first turn. Afterwards nobody attacked her again.",
+  "<b>Nobody took the Bad Luck.</b> The GM's reason: “With bows and range 8 magic, too far never happens.” So on open ground your rule works as you described it, and Bad Luck twice wouldn't have changed anything.",
+  "<b>Ashleigh only looked like the better target.</b> She used Heroic Inspiration on herself, and with that much Protected an attack on her was worth almost nothing. By the odds only Hatch gave something up, by not hitting Beornhard.",
+  "<b>Browndog going in the middle of the round helped.</b> Two of the five enemies still hadn't acted when the Taunt landed.",
+  "<b>Warmage's Reserves again.</b> Beornhard bought back a War Magic four times, for one card each, and hit with all seven casts.",
+  "<b>Too easy, says the GM.</b> Heavy armor and Protected stopped most of what hit Browndog."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "All {foeflips} enemy attacks had the Luck their effects called for, were in range, and did the damage on their page.",
+  "The new brief worked for all five of them all evening.",
+  "The GM went for the lightest armor before the worst hurt, because I wrote it that way round. Your notes say the worst hurt first. It changed nothing here: Ashleigh was both.",
+  "<b>The GM never used Light Cover,</b> and my instructions wrongly said it isn't Bad Luck. It moved the archers for clear lines instead, so it may not have come up. Fixed for next time."
+ ],
+ "missing": [
+  "<b>An enemy who can't get at the Taunter.</b> That's when your rule says they'd take the Bad Luck, and it needs a different map.",
+  "<b>The route of each move.</b> Only where it ended.",
+  "<b>Gainsay.</b> Nobody attacked Beornhard, so it never came up."
+ ],
+ "turns": {
+  "1 Browndog": "The flip with +0 is a stray. It used up a card and did nothing else.",
+  "4 Sable": "The last 10 damage on Reed is the same hit typed twice. Reed should have had 2 Health left."
+ }
+}

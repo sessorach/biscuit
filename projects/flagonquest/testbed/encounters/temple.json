@@ -1,0 +1,154 @@
+{
+ "name": "The temple that walks",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "The temple takes another step and everything slides. Up in the organ pipes, something with wings plays a chord with its feet and laughs at you.",
+ "asks": "Can you Taunt somebody you can't catch?",
+ "from": "The Ambulatory Temple, by Robin Gibson, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The temple that walks",
+  "key": "One square is 1 m. # walls. = organ pipes, 3 meters up: only the harpies can stand there, and you can't reach them with anything Close. X the edge. ~ altars. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. At the end of every round the temple takes a step. The GM flips a card, and everybody who isn't on the pipes slides 2 meters: Spades up the map, Hearts right, Diamonds down, Clubs left. An altar or a wall stops you. Go over the edge and you're out till the end of your next turn, and lose 3 Health.",
+  "rows": [
+   "####################",
+   "#==================#",
+   "#..................#",
+   "#....~........~....#",
+   "#..................#",
+   "#.........~........#",
+   "#..=.~........~.=..#",
+   "#..................#",
+   "#..................#",
+   "XXXXXXXXXXXXXXXXXXXX"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   7,
+   4
+  ],
+  "Ashleigh": [
+   5,
+   5
+  ],
+  "Sable": [
+   3,
+   4
+  ],
+  "Beornhard": [
+   3,
+   5
+  ]
+ },
+ "foes": {
+  "Hesper": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    6,
+    1
+   ],
+   "parry": 8,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 7,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Bog Skirmisher",
+   "slots": 1.0,
+   "sheet": "A harpy with a sling. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +10 vs Parry or Dodge, range 11. Takes aim, so it always has Good Luck. If it hits, it deals 6 Physical damage, and the target is Crippled 2 times and Slowed 2 times.\nCan't Parry."
+  },
+  "Kiki": {
+   "reflex": 5,
+   "mark": "K",
+   "pos": [
+    12,
+    1
+   ],
+   "parry": 8,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 7,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Bog Skirmisher",
+   "slots": 1.0,
+   "sheet": "A harpy who finds this very funny. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +10 vs Parry or Dodge, range 11. Takes aim, so it always has Good Luck. If it hits, it deals 6 Physical damage, and the target is Crippled 2 times and Slowed 2 times.\nCan't Parry."
+  },
+  "Reeve": {
+   "reflex": 5,
+   "mark": "R",
+   "pos": [
+    2,
+    6
+   ],
+   "parry": 8,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 7,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Bog Skirmisher",
+   "slots": 1.0,
+   "sheet": "A harpy with a good eye. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +10 vs Parry or Dodge, range 11. Takes aim, so it always has Good Luck. If it hits, it deals 6 Physical damage, and the target is Crippled 2 times and Slowed 2 times.\nCan't Parry."
+  },
+  "Moth": {
+   "reflex": 8,
+   "mark": "M",
+   "pos": [
+    17,
+    6
+   ],
+   "parry": 8,
+   "dodge": 18,
+   "vital": 13,
+   "mental": 15,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 12,
+   "speed": 6,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Shade Stalker",
+   "slots": 1.0,
+   "sheet": "A gray harpy you keep losing sight of. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +9 vs Dodge only, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Necrotic 2 times.\nThe target's Harried 2 more, whether it hits or is Parried.\nShadow Jaunt (1 AP, once a fight): teleport up to 8 meters.\nCan't Parry."
+  },
+  "Wick": {
+   "reflex": 8,
+   "mark": "W",
+   "pos": [
+    15,
+    5
+   ],
+   "parry": 8,
+   "dodge": 18,
+   "vital": 13,
+   "mental": 15,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 12,
+   "speed": 6,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Shade Stalker",
+   "slots": 1.0,
+   "sheet": "Another gray one, down on the floor. Goes for whoever's nearest, and steps back first if somebody's right next to it.\nAttack (2 AP): +9 vs Dodge only, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Necrotic 2 times.\nThe target's Harried 2 more, whether it hits or is Parried.\nShadow Jaunt (1 AP, once a fight): teleport up to 8 meters.\nCan't Parry."
+  }
+ }
+}

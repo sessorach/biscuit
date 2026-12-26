@@ -1,0 +1,74 @@
+{
+ "plank": {
+  "wins": 100,
+  "someone_down": 24,
+  "health_left": 34.6,
+  "rounds": 4.0
+ },
+ "barn": {
+  "wins": 100,
+  "someone_down": 11,
+  "health_left": 38.0,
+  "rounds": 3.8
+ },
+ "golem": {
+  "wins": 100,
+  "someone_down": 11,
+  "health_left": 40.7,
+  "rounds": 3.3
+ },
+ "crypt": {
+  "wins": 100,
+  "someone_down": 7,
+  "health_left": 37.6,
+  "rounds": 4.2
+ },
+ "temple": {
+  "wins": 100,
+  "someone_down": 0,
+  "health_left": 38.7,
+  "rounds": 4.7
+ },
+ "retreat": {
+  "wins": 95,
+  "someone_down": 29,
+  "health_left": 30.4,
+  "rounds": 4.6
+ },
+ "bear": {
+  "wins": 99,
+  "someone_down": 14,
+  "health_left": 36.9,
+  "rounds": 5.3
+ },
+ "whale": {
+  "wins": 100,
+  "someone_down": 25,
+  "health_left": 33.9,
+  "rounds": 4.0
+ },
+ "foundry": {
+  "wins": 100,
+  "someone_down": 4,
+  "health_left": 38.7,
+  "rounds": 4.5
+ },
+ "rivals": {
+  "wins": 100,
+  "someone_down": 3,
+  "health_left": 39.8,
+  "rounds": 3.9
+ },
+ "flame": {
+  "wins": 84,
+  "someone_down": 69,
+  "health_left": 21.4,
+  "rounds": 5.8
+ },
+ "volcano": {
+  "wins": 99,
+  "someone_down": 5,
+  "health_left": 34.1,
+  "rounds": 4.1
+ }
+}
