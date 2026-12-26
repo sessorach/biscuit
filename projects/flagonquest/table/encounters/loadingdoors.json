@@ -1,0 +1,109 @@
+{
+ "name": "The loading doors",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "Grudge takes a brass handbell off her belt and rings it once. In the dark, the chewing stops. Then the floor starts to shake.",
+ "map": {
+  "name": "The loading doors",
+  "key": "One square is 1 m. # rock wall. E the big doors, with the town on the other side. = the squares next to the doors. ~ stacked cheese barrels (nobody can stand there, Light Cover)",
+  "rows": [
+   "####################",
+   "#.....~......~.....#",
+   "#.................=E",
+   "#.................=E",
+   "#.................=E",
+   "#.................=E",
+   "#.................=E",
+   "#.....~......~.....#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   4
+  ],
+  "Bramble": [
+   2,
+   5
+  ],
+  "Tansy": [
+   3,
+   3
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Ollie": {
+   "mark": "O",
+   "pos": [
+    10,
+    4
+   ],
+   "parry": 12,
+   "dodge": 9,
+   "vital": 13,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 25,
+   "speed": 4,
+   "sheet": "A young giant, as big as a hay barn. Ears full of candle wax. Goes to whoever rang the bell last, and swings at anybody next to him when he gets there or can't get any further (page 10). Worth two of anybody else.\nAttack (2 AP): a fist, then a grab, +5 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, the target is Crippled twice, and he's grappling them (rules Grapple). He lets go when the bell rings.\nSturdy: anybody trying to grapple him has Bad Luck, and Pushes only move him half as far."
+  },
+  "Grudge": {
+   "mark": "G",
+   "pos": [
+    17,
+    4
+   ],
+   "parry": 13,
+   "dodge": 10,
+   "vital": 10,
+   "mental": 13,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 6,
+   "speed": 3,
+   "sheet": "The Overseer (she/her), with the brass bell. Stays by the doors, rings it on every one of her turns, and wants it back if she loses it (page 10).\nThe bell (1 AP, once a turn): Ollie comes to her.\nAttack (2 AP): a cavalry sword and shield, +8 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Frightened of her twice. If it hits or is Parried, the target is Harried once more.\nParting Shot: once a round, if somebody next to her walks away, she attacks them for free."
+  },
+  "Hinge": {
+   "mark": "H",
+   "pos": [
+    14,
+    3
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 4,
+   "speed": 3,
+   "sheet": "Stands between them and the Overseer. Keeps well clear of Ollie.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."
+  },
+  "Rivet": {
+   "mark": "R",
+   "pos": [
+    14,
+    5
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 4,
+   "speed": 3,
+   "sheet": "The same as Hinge.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more."
+  }
+ }
+}
