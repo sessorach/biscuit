@@ -1,0 +1,92 @@
+{
+ "name": "The dining car",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "\"My friends,\" says the Admiral, tapping his glass, \"there's no cause for alarm.\" Sixty people, who weren't alarmed, put down their spoons. Two waiters lock the door and take off their aprons. Underneath, they're wearing armor made of petals.",
+ "map": {
+  "name": "The dining car",
+  "key": "One square is 1 m. # walls and windows, with nothing at all outside. X dining tables, full of passengers (nobody can stand there): A at the top left, B at the bottom, C at the top right. = the squares next to a table",
+  "rows": [
+   "####################",
+   "#...=XX=......=XX=.#",
+   "#...====......====.#",
+   "#..................#",
+   "#........====......#",
+   "#........=XX=......#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   3
+  ],
+  "Bramble": [
+   2,
+   4
+  ],
+  "Tansy": [
+   4,
+   4
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Vetch": {
+   "mark": "V",
+   "pos": [
+    17,
+    3
+   ],
+   "parry": 8,
+   "dodge": 10,
+   "vital": 12,
+   "mental": 13,
+   "vigilant": 12,
+   "physical": 4,
+   "other": 4,
+   "health": 25,
+   "speed": 4,
+   "defend": "dodge",
+   "sheet": "Lord Vetch (he/him), wearing the Admiral's face. His medals are on his right. Worth two of anybody else.\nWith the face on: goes to the nearest table and makes an announcement (2 AP, once a turn), Panic +1. Doesn't attack (page 10).\nWithout it, attack (2 AP, twice a turn if he can): a really hurtful remark, +5 vs Mental, range 4. If it hits, it deals 6 Shadow damage, and the target is Frightened of him twice and Vulnerable twice. Can't Parry."
+  },
+  "Bracken": {
+   "mark": "K",
+   "pos": [
+    13,
+    3
+   ],
+   "parry": 13,
+   "dodge": 11,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 10,
+   "speed": 3,
+   "omniguard": true,
+   "sheet": "Sir Bracken (he/him), a knight of the Hunt, dressed as a waiter. Wants to stand next to a table and be alarming.\nAttack (2 AP): sword and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more.\nHave at you (1 AP, once a turn): a creature within 6 meters is Taunted once. No flip.\nOmniguard: he can't be Harried. Tell anybody who's about to try."
+  },
+  "Foxglove": {
+   "mark": "F",
+   "pos": [
+    14,
+    4
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 6,
+   "speed": 4,
+   "sheet": "Dame Foxglove (she/her), a knight of the Hunt, dressed as a waiter. Wants to stand next to a table and twirl.\nAttack (2 AP): a glaive, +5 vs Parry or Dodge, Close. If it hits, it deals 8 Physical damage and the target is Slowed twice."
+  }
+ }
+}

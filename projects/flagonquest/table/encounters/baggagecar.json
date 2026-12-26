@@ -1,0 +1,125 @@
+{
+ "name": "The baggage car",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "The door slides shut behind you, very softly. Three passengers look round, and their faces slide off like wet paper. One of them puts a long green finger to its lips. Then it smiles, and reaches for a flower pot.",
+ "map": {
+  "name": "The baggage car",
+  "key": "One square is 1 m. # walls. ~ trunks and crates (nobody can stand there, Light Cover). The mandrakes are P, in pots at 8,2 and 11,4 and 15,2: nobody can stand on one, and next to it means any of the eight squares around it. The door to the sleeping passengers is behind you, on the left",
+  "rows": [
+   "####################",
+   "#...~~.......~.....#",
+   "#.......P......P...#",
+   "#..................#",
+   "#......~...P.......#",
+   "#...~~.......~~....#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   3
+  ],
+  "Bramble": [
+   2,
+   4
+  ],
+  "Tansy": [
+   4,
+   2
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Larch": {
+   "mark": "L",
+   "pos": [
+    14,
+    3
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 8,
+   "speed": 5,
+   "sheet": "Miss Larch (she/her), without the governess. Very straight back, a lot of teeth.\nGoes for the nearest pot and pulls it up (2 AP, page 9). When there are none left, goes for whoever's hurt.\nAttack (2 AP): a thorn as long as a hand, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nParting Shot: once a round, if somebody next to them walks away, they attack for free."
+  },
+  "Dapple": {
+   "mark": "D",
+   "pos": [
+    16,
+    4
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 8,
+   "speed": 5,
+   "sheet": "Mr. Dapple (he/him), who never sold a spoon in his life.\nGoes for the nearest pot and pulls it up (2 AP, page 9). When there are none left, goes for whoever's hurt.\nAttack (2 AP): a thorn as long as a hand, +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nParting Shot: once a round, if somebody next to them walks away, they attack for free."
+  },
+  "Sedge": {
+   "mark": "S",
+   "pos": [
+    17,
+    2
+   ],
+   "parry": 8,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 8,
+   "speed": 6,
+   "defend": "dodge",
+   "sheet": "Colonel Sedge (he/him). Kept the mustache.\nGoes for the nearest pot and pulls it up (2 AP, page 9). When there are none left, stays away from everybody and spits thorns.\nAttack (2 AP): thorns, +7 vs Parry or Dodge, range 5. If it hits, it deals 5 Physical damage, the target is Slowed twice and Crippled twice. Can't Parry."
+  },
+  "Burr": {
+   "mark": "U",
+   "pos": [
+    12,
+    2
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 6,
+   "sheet": "A dog made of thistles. Doesn't bark. Goes for whoever's carrying a pot, then for whoever's hurt.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and it's grappling them (rules Grapple). It's 2 AP to try and get loose.\nBlows away when Larch, Dapple and Sedge are all down."
+  },
+  "Bristle": {
+   "mark": "R",
+   "pos": [
+    13,
+    4
+   ],
+   "parry": 13,
+   "dodge": 13,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 6,
+   "sheet": "A dog made of thistles. Doesn't bark. Goes for whoever's carrying a pot, then for whoever's hurt.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and it's grappling them (rules Grapple). It's 2 AP to try and get loose.\nBlows away when Larch, Dapple and Sedge are all down."
+  }
+ }
+}

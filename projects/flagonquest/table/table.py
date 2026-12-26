@@ -35,7 +35,7 @@ order <name> <up or down> <N> | end <name>   end finishes their turn: effects ti
 GM_HELP = """start   everybody flips Reflex and round 1 begins. "start warned" gives the party Good Luck on it
 finish <how it ended>   the fight's over. In an adventure, use it again when the whole evening is
 In an adventure: page <heading> (your notes; "page" lists them) | scene <what they see> | track <name> <+1 or a number>, like "track Pressure +1"
-fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | out <enemy> <how>, for one who leaves a fight without being hurt | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
+fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | out <enemy> <how>, for one who leaves a fight without being hurt | clear <x,y> (takes something off the map, like a pot that's been moved) | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
 
 
 # What one more stroke of chalk can turn a letter into.
@@ -225,7 +225,7 @@ class Table:
         return self.tell(f"{n} ends up at {m[1]},{m[2]}, {self.put(n, int(m[1]), int(m[2]))} m away")
     def put(self, n, x, y):
         rows = self.s['map']['rows']
-        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~XE': raise Oops(f'Nobody can stand at {x},{y}.')
+        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~XEP': raise Oops(f'Nobody can stand at {x},{y}.')
         who = next((m for m, c in self.c.items() if c['pos'] == [x, y] and m != n and not c['down']), None)
         if who: raise Oops(f'{who} is standing there.')
         p = self.c[n]['pos']; self.c[n]['pos'] = [x, y]; return max(abs(p[0] - x), abs(p[1] - y))
@@ -446,6 +446,12 @@ class Table:
     def do_track(self, a):
         self.gm(); k, v = a.rsplit(' ', 1); t = self.s.setdefault('track', {}); t[k] = t.get(k, 0) + int(v) if v[0] in '+-' else int(v)
         return self.tell(f'{k}: {t[k]}')
+    def do_clear(self, a):
+        self.gm(); m = re.match(r'(\d+)\s*,\s*(\d+)', a); rows = (self.s.get('map') or {}).get('rows')
+        if not m or not rows: raise Oops('Say where, like "clear 8,2", with a map on the table.')
+        x, y = int(m[1]), int(m[2])
+        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#.': raise Oops(f"There's nothing to clear at {x},{y}.")
+        rows[y] = rows[y][:x] + '.' + rows[y][x + 1:]; return self.tell(f'{x},{y} is clear now')
     def do_out(self, a):
         self.gm(); n, r = self.find(a); c = self.c[n]
         if c['side'] != 'foe': raise Oops(f"{n} isn't one of yours.")
