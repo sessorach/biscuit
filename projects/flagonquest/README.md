@@ -12,6 +12,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 25, 2026** | [Guard Duty](adventures/2026-12-25-guard-duty/STORY.md), a whole day with two fights in it, also converted | They won both fights, mostly by singing and making offers. Nobody died, on either side |
 | **December 25, 2026** | [The Lennox Family Amazing Circus](adventures/2026-12-25-lennox-circus/STORY.md), six tents to visit in any order and two fights, also converted | They won both fights without hitting anybody, by calling people by their real names. All four said too easy |
 | **December 26, 2026** | [The circus again](adventures/2026-12-26-lennox-circus-again/STORY.md), with harder fights, and new notebooks for the players | Three rounds a fight, Aldric Downed twice, and they still won by talking. The first fight's a bit easy, the second about right |
+| **December 26, 2026** | [Do Goblins Actually Force-Feed Giants in Caves?](adventures/2026-12-26-goblins-giants/STORY.md), a badly run workplace, two rows of chutes and a giant with wax in his ears, also converted | The first fight was easy. The second was a puzzle with a bell in it, and the favorite of three of them. They got everybody paid |
 
 ## Read these first
 

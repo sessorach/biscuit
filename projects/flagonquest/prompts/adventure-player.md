@@ -15,7 +15,7 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 
 - `sheet Wren` is a character sheet. Your notebook has the gist, so look at it for exact numbers
 - `talk` is out loud, as you or as your character. **Say what you're trying to do, not which Skill you want.** The GM tells you what to flip
-- `flip Wren 6 vs 11 suit diamonds` is a check: your Skill Total, the difficulty, and your Skill's suit. Add `good 1` or `bad 1` for Luck and `gamble 1` for more if you make it. After a flip you can `play Wren QS over 4H` from your hand to swap a card, or `play Wren QS` to add its suit
+- `flip Wren 6 vs 11 suit diamonds` is a check: your Skill Total, the difficulty, and your Skill's suit. Add `good 1` or `bad 1` for Luck and `gamble 1` for more if you make it. The table never adds Luck for you, so if they're Harried 3, that's `good 3` and you type it. After a flip you can `play Wren QS over 4H` from your hand to swap a card, or `play Wren QS` to add its suit
 - To help somebody, say how, and flip one of your own against 11. If it works, they've got Good Luck
 - `rules <heading>` is the book: `rules Skill Checks`, `rules Social Challenges`, `rules Table Rulings`
 - `look` shows everybody and your cards. `ask GM <question>` when you need to know something. `wait` hangs on till the GM says something

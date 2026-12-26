@@ -20,7 +20,7 @@ HELP = """look (the whole table) | sheet <name> | rules <heading or words> | han
 talk <what you say out loud> | ask <GM or player> <question> | say <a remark for the people who made this, private> | wait
 move <name> <x,y>   one move action, 1 AP. "move <name> <x,y> free" if it costs nothing, "place <name> <x,y>" for a Push or Shift
 spend <name> <AP> <on what>   for anything that isn't a move. On a flip you can write "ap 2" instead
-flip <name> <bonus> vs <target> <defense> suit <suit> [ap N] [good N] [bad N] [gamble N]   or "vs <number>" for a plain check
+flip <name> <bonus> vs <target> <defense> suit <suit> [ap N] [good N] [bad N] [gamble N]   (the table doesn't add Luck for you, so count Harried and the rest yourself)   or "vs <number>" for a plain check
     Weapons are against Parry or Dodge, and the defender picks. Grenades and some Spells are Dodge only: write "dodge only"
 play <name> <card> [over <card>]   play a card from hand on the flip that just happened
 hit: <action> / miss: <action>   only happens if the last flip hit or missed
@@ -35,7 +35,7 @@ order <name> <up or down> <N> | end <name>   end finishes their turn: effects ti
 GM_HELP = """start   everybody flips Reflex and round 1 begins. "start warned" gives the party Good Luck on it
 finish <how it ended>   the fight's over. In an adventure, use it again when the whole evening is
 In an adventure: page <heading> (your notes; "page" lists them) | scene <what they see> | track <name> <+1 or a number>, like "track Pressure +1"
-fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
+fight <name> (puts that fight on the table, then "start") | write <name>: <SENTENCE> (puts it on the blackboard, and "write <name>:" with nothing after it wipes it) | out <enemy> <how>, for one who leaves a fight without being hurt | breather (ten quiet minutes: effects wear off, Techniques come back) | rest (a full night)"""
 
 
 # What one more stroke of chalk can turn a letter into.
@@ -177,6 +177,7 @@ class Table:
     def do_talk(self, a): return self.tell(f'"{a}"', ping=[r for r in self.s['calls'] if re.search(rf'\b{r}\b', a, re.I) and r != self.who]) and '(said)'
     def do_ask(self, a):
         to, _, q = a.partition(' '); to = next((r for r in self.s['calls'] if r.lower() == to.lower().strip(',:')), None)
+        if not to: to = next((c['owner'] for n, c in self.c.items() if c['side'] == 'pc' and n.lower() == a.partition(' ')[0].lower().strip(',:')), None)  # "ask Aldric" goes to whoever plays Aldric
         if not to: raise Oops(f"Ask who? {', '.join(self.s['calls'])}")
         self.log(f'(to {to}) "{q}"', ping=[to]); return '(asked)'
     def do_say(self, a): open(f'{self.dir}/remarks.md', 'a').write(f"- **{self.who}**, call {self.s['calls'][self.who]}, round {self.s['round']}: {a}\n"); return '(noted)'
@@ -445,6 +446,12 @@ class Table:
     def do_track(self, a):
         self.gm(); k, v = a.rsplit(' ', 1); t = self.s.setdefault('track', {}); t[k] = t.get(k, 0) + int(v) if v[0] in '+-' else int(v)
         return self.tell(f'{k}: {t[k]}')
+    def do_out(self, a):
+        self.gm(); n, r = self.find(a); c = self.c[n]
+        if c['side'] != 'foe': raise Oops(f"{n} isn't one of yours.")
+        c['down'] = True; c['fx'] = {}
+        for m in self.c.values(): m['fx'] = {e: v for e, v in m['fx'].items() if not (e in ('taunted', 'grappled') and v['by'] == n)}
+        return self.tell(f"{n} is out of the fight{', ' + r if r else ''}, and not hurt")
     def ready(self):
         for n in [n for n, c in self.c.items() if c['side'] == 'foe']: del self.c[n]
         for c in self.c.values(): c.update(fx={}, used=[u for u in c['used'] if u.lower() in self.s.get('items', [])], ap=4, style='')

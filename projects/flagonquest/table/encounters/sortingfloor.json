@@ -1,0 +1,145 @@
+{
+ "name": "The sorting floor",
+ "level": 1,
+ "slots": 4,
+ "read_aloud": "A whistle goes, one long and two short. \"Nobody on the sorting floor without a badge,\" says a sergeant with a neat gray braid. Two big shields close up on the strip of floor between the chutes. Something under the floor is chewing.",
+ "map": {
+  "name": "The sorting floor",
+  "key": "One square is 1 m. # rock wall. v open rubbish chutes, in two rows (anybody who ends up in one is gone, page 9). The planks across are at 7,4 and 13,4. ~ crates of turnips (nobody can stand there, Light Cover). E the pay chest. = the squares next to it",
+  "rows": [
+   "####################",
+   "#......~.....~.....#",
+   "#......v.....v.....#",
+   "#......v.....v..===#",
+   "#...............=E=#",
+   "#......v.....v..===#",
+   "#......v.....v.....#",
+   "#......~.....~.....#",
+   "####################"
+  ]
+ },
+ "party_at": {
+  "Aldric": [
+   5,
+   4
+  ],
+  "Bramble": [
+   2,
+   5
+  ],
+  "Tansy": [
+   3,
+   3
+  ],
+  "Wren": [
+   2,
+   2
+  ]
+ },
+ "foes": {
+  "Pike": {
+   "mark": "P",
+   "pos": [
+    14,
+    4
+   ],
+   "parry": 13,
+   "dodge": 11,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 10,
+   "speed": 3,
+   "omniguard": true,
+   "sheet": "Sergeant Pike (she/her), who's done thirty years and wants her pension. Goes for whoever's nearest.\nAttack (2 AP): sword and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more.\nEyes front (0 AP, once a turn): a creature within 6 meters is Taunted once. No flip.\nOmniguard: she can't be Harried.\nWill Shove somebody down a chute if they're standing next to one (page 9)."
+  },
+  "Mallet": {
+   "mark": "M",
+   "pos": [
+    11,
+    4
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 4,
+   "speed": 3,
+   "sheet": "Holds the strip between the chutes. Goes for whoever's nearest and doesn't like leaving.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more.\nWill Shove somebody down a chute if they're standing next to one (page 9)."
+  },
+  "Dent": {
+   "mark": "D",
+   "pos": [
+    11,
+    3
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 12,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 5,
+   "other": 3,
+   "health": 4,
+   "speed": 3,
+   "sheet": "The same as Mallet, and stands next to him.\nAttack (2 AP): mace and shield, +6 vs Parry or Dodge, Close. If it hits, it deals 5 Physical damage and the target is Taunted twice. If it hits or is Parried, the target is Harried once more.\nWill Shove somebody down a chute if they're standing next to one (page 9)."
+  },
+  "Quarrel": {
+   "mark": "Q",
+   "pos": [
+    15,
+    2
+   ],
+   "parry": 8,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 6,
+   "speed": 4,
+   "defend": "dodge",
+   "sheet": "The company archer. Stays the far side of both rows of chutes and shoots whoever looks softest. Can't Parry.\nAttack (2 AP): a bow, +6 vs Parry or Dodge, range 10. If it hits, it deals 6 Physical damage, and the target is Crippled twice and Vulnerable twice."
+  },
+  "Nub": {
+   "mark": "N",
+   "pos": [
+    9,
+    2
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 4,
+   "sheet": "A goblin (he/him) with a kitchen knife and a paper badge. Goes for whoever's hurt.\nAttack (2 AP): a kitchen knife, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nOnly here for the wages. If the pay chest opens, he takes them and goes home (page 9)."
+  },
+  "Scrape": {
+   "mark": "S",
+   "pos": [
+    9,
+    6
+   ],
+   "parry": 13,
+   "dodge": 12,
+   "vital": 10,
+   "mental": 8,
+   "vigilant": 10,
+   "physical": 4,
+   "other": 3,
+   "health": 3,
+   "speed": 4,
+   "sheet": "A goblin (she/her) with a ladle she's sharpened herself. Goes for whoever's hurt.\nAttack (2 AP): a sharp ladle, +6 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target gains Bleeding twice and is Slowed twice.\nOnly here for the wages. If the pay chest opens, she takes them and goes home (page 9)."
+  }
+ }
+}

@@ -3,7 +3,7 @@
 Text versions of the 84 entries from the 2022 [One Page Dungeon Contest](https://www.dungeoncontest.com/), read from the PDFs on December 25, 2026. Most of the originals are pictures, so a GM at our table couldn't use them as they are. Each page here says what the adventure's about, how it's put together, where it turns, and what we'd do with it in FlagonQuest.
 
 - **They're summaries, not copies.** The wording's ours. For the maps, the art and the full text, go to the original.
-- **"For us" is one reader's guess** at how well it'd play with new characters in one evening. Nobody has played any of these with FlagonQuest yet.
+- **"For us" is one reader's guess** at how well it'd play with new characters in one evening. Four have been converted so far, 11, 17, 55 and 74, and they're in [adventures](../adventures).
 - **The numbers are suggestions,** from [CONVERTING.md](../CONVERTING.md): 8 easy, 11 ordinary, 14 hard, 17 very hard.
 - **Licenses:** each page has its author's name and license, and our summary of it is shared under that same license. Nearly all are Creative Commons share-alike, so a converted adventure has to be too. Number 40 is non-commercial. Six pages show no license (21, 23, 56, 57, 81 and 83), so don't convert those without asking the author.
 
