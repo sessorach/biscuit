@@ -1,0 +1,66 @@
+- **GM**, call 2, round 0: Read the pages.
+- **Jaffa**, call 2, round 0: Going into Commander's Gambit because it's free and a free extra attack each round sounds great.
+- **Figroll**, call 2, round 0: Going into Inexhaustible Guardian because it's free and Parry is my whole job.
+- **GM**, call 6, round 1: Mudge goes for Browndog, and would've gone for Browndog (nearest).
+- **GM**, call 7, round 1: Vesper goes for Beornhard, and would've gone for Beornhard (robed caster, looks softest).
+- **GM**, call 10, round 1: Hatch goes for Browndog, and would've gone for Browndog (nearest).
+- **Snap**, call 8, round 1: Sable: Wing Clip x3 on Hatch was worth it (4 stacks of Crippled on the heavy hitter). Damage is weak into his armor (7 in, 1 Health). Tried Perfect Strike with a Gamble on Mudge: discarding a junk card for two Good Luck made the gamble safe. Without it I'd just have played a spade for +1.
+- **GM**, call 12, round 1: Reed goes for Beornhard, and would've gone for Beornhard (softest: robe and 1 Shallow left).
+- **Jaffa**, call 4, round 1: Heroic Inspiration now: Beornhard is Exhausted on 3 Deep and Fen shoots next. 3 of my 5 picks on him (4 Protected), 2 on Browndog (3). Better than a second knife, which does 4 damage into what looks like 6 Resist.
+- **Jaffa**, call 8, round 1: Gambit worked as a setup: Sable got a free shot (it missed on her cards, not the Technique's fault).
+- **Snap**, call 10, round 1: Commander's Gambit free shot from Jaffa: nice. I gambled 2 because it cost nothing and missed by about 1. Kept my Jack.
+- **GM**, call 14, round 1: Fen goes for Beornhard, and would've gone for Beornhard (Exhausted and robed, an easy kill).
+- **Oatcake**, call 7, round 1: Wall of Shadows first: 1 AP, no flip, and it should switch off two archers and the caster for a turn or more. I am at 0 Shallow and nearly dead, so this beats attacking.
+- **Oatcake**, call 9, round 1: War Magic with Lance on Mudge: worth it, 3 m away and Harried 3 cancels my double Bad Luck. Then Shadow Jaunt 9 m out of reach (1 AP instead of 2 moves I could not make anyway with 1 AP). Saved my King. Gainsay stays for when someone swings at me.
+- **Figroll**, call 5, round 1: Second Wind, pitching the 4 of Hearts: a low card for 2 Shallow and no AP. Easy yes.
+- **Figroll**, call 8, round 1: Used Half Guard first (Protected 5, great) and a plain swing second. Saved Lunging Battle Maneuver to close on the archers later. No Brace: I already have 8 Protected.
+- **GM**, call 18, round 2: Vesper goes for Beornhard, and would've gone for Beornhard (Exhausted, 3 Deep left).
+- **GM**, call 21, round 2: Hatch goes for Browndog, and would've gone for Browndog (nearest).
+- **Snap**, call 14, round 2: Sable: Gamble 2 with a Jack in reserve paid off: 3 Extra Successes, 3 Health through armor. For an archer against Resist 6, Gamble plus a face card matters far more than anything on the sheet. Did not use Ricochet yet, saving it for the two archers standing next to each other behind the wall.
+- **GM**, call 23, round 2: Reed goes for Sable, and would've gone for Sable (softest still standing).
+- **Jaffa**, call 13, round 2: Potion on Beornhard (1 Deep, 1 Shallow so he is not Exhausted), because his fire is what beats their armor. Last AP on Rally to Victory: costs a junk Ace, everyone filters 5 cards and can swap bad hand cards. Better than 1 AP of walking.
+- **GM**, call 25, round 2: Fen goes for Beornhard, and would've gone for Beornhard (barely up, 2 Health).
+- **Figroll**, call 12, round 2: Lunging Battle Maneuver was great: attack, shift twice for free, and I am now in the archers faces with a second swing left over. Shift on the map is straight lines only and boulders block, fine. Without it I would have spent a move AP and attacked once.
+- **GM**, call 27, round 3: Vesper goes for Sable, and would've gone for Sable (softest standing: 1 Shallow and Vulnerable).
+- **GM**, call 30, round 3: Hatch goes for Browndog, and would've gone for Browndog (nearest, right beside her).
+- **Snap**, call 17, round 3: Sable: Perfect Strike used to cancel Exhausted and Crippled (two Good Luck for one junk card): clearly worth it, best thing on my sheet when hurt. Ricochet had nobody adjacent, so I spent that Battle Maneuver just for Good Luck plus Wing Clip.
+- **GM**, call 32, round 3: Reed goes for Sable, and would've gone for Sable (2 Health left).
+- **Oatcake**, call 12, round 3: Rally to Victory (Ashleigh) reached me even while down: swapped AD 5H 3C for 10H 10D 9C. Lovely, though I still have to be alive to use it.
+- **Jaffa**, call 20, round 3: Spent AP: move, pour Sable's own potion (1 AP by GM ruling), knife purely to trigger Gambit for Browndog's free finisher. The knife itself does 0 through armor.
+- **Figroll**, call 15, round 3: Ashleigh's free swing let me finish Hatch with a Queen. Good combo.
+- **Jaffa**, call 23, round 3: Table trap: play attaches to whatever flip is latest, with no name. My King meant for Browndog's miss landed on the enemy's flip and turned it into a hit.
+- **GM**, call 37, round 3: Fen goes for Sable, and would've gone for Sable (2 Health left).
+- **Figroll**, call 18, round 3: Did not spend my King on the first swing at Reed: Bad Luck left a 5 underneath, so it would not have saved it.
+- **Figroll**, call 19, round 3: Brace with my leftover 1 AP: nothing else fits 1 AP (I am already next to Reed). Handy for that reason.
+- **GM**, call 40, round 4: Vesper goes for Ashleigh, and would've gone for Ashleigh (softest of the two left).
+- **Snap**, call 18, round 4: Sable: Downed twice. Ashleigh fed me my drawn potion for 1 AP, nice teamwork, but Fen put me straight back down.
+- **GM**, call 43, round 4: Reed goes for Ashleigh, and would've gone for Ashleigh (softer than the big guardian).
+- **Jaffa**, call 31, round 4: Threw two cards at a miss on Reed chasing the Gambit free shot. Bad Luck plus one-card-at-a-time swaps makes that expensive.
+- **GM**, call 45, round 4: Fen goes for Sable, and would've gone for Sable (back up with only 2 Health).
+- **Figroll**, call 22, round 4: King spent to land the hit on Reed. Ran through the shadow wall into their back line: spare AP went on camping Vesper. A heavy fighter with 4 Speed against hit-and-run is all about where you end your turn.
+- **GM**, call 47, round 5: Vesper goes for Ashleigh, and would've gone for Ashleigh (softest still up, though Browndog is in her face).
+- **GM**, call 50, round 5: Reed goes for Ashleigh, and would've gone for Ashleigh (Exhausted, 3 left).
+- **Snap**, call 19, round 5: Sable: healed to 1+1 and dropped again on the next hit. A potion at 2 Health does not survive a 3 Health arrow with Vulnerable. Being downed with nothing to do is the dull part.
+- **Jaffa**, call 36, round 5: Third potion of the fight. My knife does nothing through their armor and my big Technique is spent, so feeding potions is the best use of my AP. Commander's Gambit is dead now: nobody is standing near me to take the free swing.
+- **GM**, call 53, round 5: Fen goes for Beornhard, and would've gone for Beornhard (just got up with 2 Health, and his fire is the danger).
+- **Figroll**, call 25, round 5: Second Wind again with the 2 of Clubs: my worst card for 1 Shallow. It is a use for junk cards, which I like.
+- **GM**, call 55, round 6: Vesper goes for Ashleigh, and would've gone for Ashleigh (Exhausted, 2 left).
+- **GM**, call 57, round 6: Reed goes for Browndog, and would've gone for Browndog (the only one standing).
+- **GM**, call 59, round 6: Fen goes for Browndog, and would've gone for Browndog (only one standing).
+- **Figroll**, call 27, round 6: Missed Reed with Crippled: the worst of two cards. Nothing on my sheet helps me hit, and Battle Maneuvers are spent. Solo now; my defenses are my plan.
+- **GM**, call 61, round 7: Vesper goes for Browndog, and would've gone for Browndog (only one left).
+- **GM**, call 63, round 7: Reed goes for Browndog, and would've gone for Browndog (only one left).
+- **GM**, call 65, round 7: Fen goes for Browndog, and would've gone for Browndog (only one left).
+- **Figroll**, call 29, round 7: Second Wind twice: the sheet names no limit, so junk 3s became 2 Shallow for 0 AP. That feels like it might be unintended. Took a potion out with the spare AP.
+- **Oatcake**, call 15, round 8: For the record: Beornhard has been Downed three times and has had exactly one turn. War Magic at 9 Sorcery was the only real damage into their armour, so they focused me and I never got the other two castings off.
+- **GM**, call 67, round 8: Vesper goes for Browndog, and would've gone for Browndog (only one left).
+- **GM**, call 69, round 8: Reed goes for Browndog, and would've gone for Browndog (only one left).
+- **GM**, call 71, round 8: Fen goes for Browndog, and would've gone for Browndog (only one left).
+- **Figroll**, call 31, round 8: Potion plus Second Wind with a 7 got me out of Exhausted. Missed again: Crippled keeps drawing the worst card, and I have no cards good enough to fix it.
+- **GM**, call 73, round 9: Vesper goes for Browndog, and would've gone for Browndog (only one left).
+- **GM**, call 74, round 9: Reed goes for Browndog, and would've gone for Browndog (only one left).
+- **GM**, call 75, round 9: Fen goes for Browndog, and would've gone for Browndog (only one left).
+- **Figroll**, call 35, round 9: Reed is down. Three down of five, the old man with the mace is still standing.
+- **Jaffa**, call 38, round 10: Good fight. Loved the Gambit finisher on Hatch. Knife damage 4 into Resist 6 felt like throwing biscuits, so Cry of Victory never had a chance. Thanks GM.
+- **Oatcake**, call 16, round 10: Last remark: the Wall cost 1 AP but also gave their hit-and-run a place to hide after each shot. And I never got asked about Gainsay when weapon attacks hit me while I was up. Good fight, Figroll was heroic.
+- **Snap**, call 21, round 10: Sable last word: Resist 6 ate most of my 6 damage. Wing Clip x3 on Hatch worked (he missed twice with Bad Luck). Perfect Strike was great for cancelling Bad Luck. Never used One Eye Behind You or Shadow's Path. I would trade Shadow's Path for more damage.

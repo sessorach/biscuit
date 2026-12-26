@@ -27,6 +27,7 @@ hit: <action> / miss: <action>   only happens if the last flip hit or missed
 damage <target> <amount> <type>   e.g. "damage Brute 6+es physical". es is your Extra Successes. Resist comes off by itself
 give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or all>   stacks can count suits: "3+clubs". "give Wren grappled 1 from Fang" (and Fang from Wren) keeps track of a hold
 heal <name> <amount> <shallow or deep>
+lend <name> <Technique> <times>   lets friends spend your AP on it, for something you'd do on their turn. "lend <name> <Technique> 0" stops
 use <name> <Technique or item>   says you've used it up | style <name> <Style or none>
 draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then keep <name> <cards to put back>
 defend <name> <parry or dodge>   what they'll use when attacked, till you change it
@@ -233,8 +234,17 @@ class Table:
     def pay(self, n, k):
         if self.c[n]['ap'] < k: raise Oops(f"{n} only has {self.c[n]['ap']} AP.")
         self.c[n]['ap'] -= k
+    def do_lend(self, a):
+        n, r = self.find(a, own=True); m = re.fullmatch(r'(.+?)\s+(\d+)', r)
+        if not m: raise Oops('Say what and how many times, like "lend Ashleigh Raise Spirits 2".')
+        self.c[n]['lent'] = {'what': m[1], 'n': int(m[2])}
+        return self.tell(f"{n} lends out {m[1]}, up to {m[2]} times. Friends: \"spend {n} 1 {m[1]}\" just before your flip")
     def do_spend(self, a):
-        n, r = self.find(a, own=True); m = re.match(r'(\d+)\s*(?:AP)?\s*(?:on\s+)?(.*)', r, re.I)
+        n, r = self.find(a); lent = self.c[n].get('lent') or {}
+        if self.who not in ('GM', self.c[n]['owner']):
+            if not lent.get('n') or lent['what'].lower() not in r.lower(): raise Oops(f"{n} isn't yours, and hasn't lent that out.")
+            lent['n'] -= 1
+        m = re.match(r'(\d+)\s*(?:AP)?\s*(?:on\s+)?(.*)', r, re.I)
         if not m: raise Oops('Say how much, like "spend Wren 2 attack".')
         self.pay(n, int(m[1])); return self.tell(f"{n} spends {m[1]} AP{f' on {m[2]}' if m[2] else ''} ({self.c[n]['ap']} left)")
     def do_use(self, a):

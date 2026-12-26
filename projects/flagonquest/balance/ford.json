@@ -1,0 +1,139 @@
+{
+ "name": "The ford",
+ "level": 3,
+ "slots": 5,
+ "read_aloud": "It's a wide, shallow ford, and there are five people on the far bank who were waiting for somebody richer. \"You'll do,\" says the big woman with the axe. Everybody's weapons are out and everybody's seen everybody.",
+ "map": {
+  "name": "The ford",
+  "key": "One square is 1 m. # trees, too thick to go through. ~ boulders (nobody can stand there; Light Cover if one is right between you and the attacker)",
+  "rows": [
+   "######################",
+   "#....................#",
+   "#......~......~......#",
+   "#....................#",
+   "#..........~.........#",
+   "#....................#",
+   "#......~......~......#",
+   "#....................#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   5,
+   4
+  ],
+  "Ashleigh": [
+   3,
+   5
+  ],
+  "Sable": [
+   2,
+   2
+  ],
+  "Beornhard": [
+   3,
+   3
+  ]
+ },
+ "foes": {
+  "Hatch": {
+   "reflex": 5,
+   "mark": "H",
+   "pos": [
+    13,
+    3
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "sheet": "The big woman with the axe. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times."
+  },
+  "Mudge": {
+   "reflex": 5,
+   "mark": "M",
+   "pos": [
+    13,
+    5
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 15,
+   "speed": 4,
+   "defend": "parry",
+   "sheet": "Her brother, with a bigger axe. Goes for whoever's nearest.\nAttack (2 AP): +8 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times."
+  },
+  "Fen": {
+   "reflex": 5,
+   "mark": "F",
+   "pos": [
+    18,
+    2
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 11,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "sheet": "An archer. Goes for whoever looks softest: least armor, least Health, least able to get away.\nAttack (2 AP): +9 vs Parry or Dodge, range 22. Takes aim, so it always has Good Luck. If it hits, it deals 7 Physical damage, and the target is Crippled 4 times and Vulnerable 2 times.\nCan't Parry."
+  },
+  "Reed": {
+   "reflex": 5,
+   "mark": "R",
+   "pos": [
+    18,
+    6
+   ],
+   "parry": 8,
+   "dodge": 17,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 11,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "sheet": "Another archer, and a better one, he says. Goes for whoever looks softest: least armor, least Health, least able to get away.\nAttack (2 AP): +9 vs Parry or Dodge, range 22. Takes aim, so it always has Good Luck. If it hits, it deals 7 Physical damage, and the target is Crippled 4 times and Vulnerable 2 times.\nCan't Parry."
+  },
+  "Vesper": {
+   "reflex": 5,
+   "mark": "V",
+   "pos": [
+    16,
+    4
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 14,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "sheet": "A thin woman who gets into your head. Goes for whoever looks softest: least armor, least Health, least able to get away.\nAttack (2 AP): +8 vs Mental, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 7 Shadow damage, and the target is Frightened 4 times and Vulnerable 2 times.\nCan't Parry."
+  }
+ }
+}

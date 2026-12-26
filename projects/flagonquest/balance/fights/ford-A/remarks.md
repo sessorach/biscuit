@@ -1,0 +1,44 @@
+- **Oatcake**, call 3, round 0: Going into Overchanneling: +1 damage on every spell for losing Parry, and I dodge anyway, so it costs me nothing. Free and obvious.
+- **GM**, call 5, round 1: Mudge goes for Browndog, and would have gone for Browndog (nearest, no Taunt in play).
+- **GM**, call 5, round 1: Vesper goes for Ashleigh, and would have gone for Ashleigh (softest she can reach).
+- **GM**, call 7, round 1: Hatch goes for Browndog, and would have gone for Browndog (nearest).
+- **Snap**, call 8, round 1: Perfect Strike on my Mudge repeat: threw away an Ace of spades, so plus one Good Luck and plus one damage. Armour 6 means every extra damage is a whole Health, so this is a great use of a junk card.
+- **Snap**, call 11, round 1: Ricochet plus Wing Clip plus Doubleshot is ridiculous: 3 AP, four attack flips, two enemies Crippled. Best thing on my sheet by miles.
+- **GM**, call 8, round 1: Reed goes for Ashleigh, and would have gone for Ashleigh (most hurt, softest).
+- **Oatcake**, call 7, round 1: Big idea: Level 4 War Magic with Furrow is a 4 m line from me, so I step to 6,2 and fire straight down through Hatch AND Mudge. Two for one, and Sable already made them both Harried.
+- **Oatcake**, call 8, round 1: Furrow War Magic was superb: 2 AP for 10 fire on two people, much better than a staff swing on one. Wall of Shadows for my last AP, because it splits their team in half. Without it that AP would have been a Shadow Jaunt or wasted. GM: if Hatch or Mudge swings at me I want Gainsay with a Level 2 War Magic.
+- **Jaffa**, call 8, round 1: Turn 1: Heroic Inspiration (2 AP) for 9 Protected across four of us beat attacking, since my knife does about nothing through 6 Resist and I am Exhausted and Crippled. Rally to Victory (1 AP) swapped three duds for sevens, cheap and nice. Raise Spirits lent x2. Skipped removing my Frightened: it only bites against Vesper who is behind the wall.
+- **GM**, call 10, round 1: Fen goes for Ashleigh, and would have gone for Ashleigh (Exhausted and nearly Downed).
+- **Figroll**, call 15, round 1: Gatekeeper: 1 AP to Taunt all five, permanently, through a sight-blocking wall since they can hear me. Landed on 4 of 5 even with Bad Luck. Absurdly good for the price. Half Guard over a plain swing was a free upgrade. Brace with my last AP because everyone must now target me; Second Wind cost a junk heart and no AP.
+- **GM**, call 13, round 2: Mudge goes for Browndog, and would have gone for Browndog (nearest, right beside her).
+- **GM**, call 13, round 2: Vesper goes for Ashleigh, and would have gone for Ashleigh (she is Taunted but takes the Bad Luck for the softest target).
+- **GM**, call 14, round 2: Hatch goes for Beornhard, and would have gone for Beornhard (adjacent, and the fire mage is the one hurting her).
+- **Oatcake**, call 9, round 2: Hatch just swung at me while Gainsay was on offer (I asked for it out loud) and it did not get prompted, so it did not fire. Interrupts that trigger on a GM attack are easy to lose at a table like this.
+- **Snap**, call 13, round 2: Using Jaffa's Raise Spirits and Perfect Strike (junk Ace for Good Luck) to finish Hatch. Holding my second Battle Maneuver: Crippled on a nearly dead man is wasted.
+- **Snap**, call 15, round 2: Second Battle Maneuver (Calculated, Wing Clip x3): same 2 AP as a plain shot, so it was free value. Kept my Jack, it would not have finished Mudge.
+- **GM**, call 15, round 2: Reed goes for Ashleigh, and would have gone for Ashleigh (Exhausted, softest; takes the Taunt penalty to finish her).
+- **Oatcake**, call 11, round 2: JACKPOT: Fen, Vesper and Reed are standing in a column at x=9. Warmage Reserves (two junk cards, one a club) buys back Furrow, I step to 9,2 behind my own wall line and fire straight down all three.
+- **Oatcake**, call 12, round 2: Best turn I have had: Furrow again (bought back by Warmage Reserves for two junk cards at 0 AP, superb) hit three untouched enemies for 30 damage total. Shadow Jaunt for the last AP: a free getaway, nice but optional. Rally to Victory sift let me stock a QH KS KD and that was great.
+- **Jaffa**, call 11, round 2: Round 2: had only 2 AP after lending, so it went on a Healing Potion. Raise Spirits (lent x2) was great: Sable used both, downed Hatch and crippled Mudge. The catch is it silently halves my own turn. Rally and Heroic Inspiration are spent; Protected has soaked 3 of my damage and kept me standing.
+- **GM**, call 16, round 2: Fen goes for Ashleigh, and would have gone for Ashleigh (softest; takes the Taunt penalty).
+- **Figroll**, call 20, round 2: Battle Maneuver (Lunging) was a mace swing with a free 2 m shift, only marginally used: the shift was nice, the attack is what killed. Gatekeeper is doing the heavy lifting: with everyone Taunted, I have not had to think about protecting anyone.
+- **GM**, call 17, round 3: Vesper goes for Ashleigh, and would have gone for Ashleigh (softest, nearly Downed; takes the Taunt penalty).
+- **Snap**, call 17, round 3: Vesper and Fen are behind our own shadow wall, so Reed is my only target. Perfect Strike with a junk 5 plus Raise Spirits lets me Gamble twice.
+- **GM**, call 18, round 3: Reed goes for Ashleigh, and would have gone for Ashleigh (one Health left).
+- **Oatcake**, call 13, round 3: All three are lined up AGAIN at x=11 (11,2 / 11,3 / 11,5). Buy Furrow back once more, walk through the wall to 11,1, fire down the column. No cover because I am on their side of it.
+- **Oatcake**, call 14, round 3: Furrow number three: 4 cards total across two Reserves casts have now bought me two extra uses of my best spell. That combo is very strong, maybe too strong: 0 AP, and junk cards pay for it. Forgot to hold a card to play on the Fen miss: the table only lets you fix the last flip, so flip one at a time.
+- **GM**, call 19, round 3: Fen goes for Beornhard, and would have gone for Beornhard (softest one she can see, 2 m away).
+- **Figroll**, call 22, round 3: Missed Vesper. Keeping my King for the second fight. 1 AP left over and no Technique worth it: Challenge and Exert Pressure only Taunt, and Gatekeeper already did that to everyone, so both are dead buttons after it.
+- **Jaffa**, call 12, round 4: Down in round 3: three shooters all kept picking me at Dodge 14, plus Vulnerable piled up. Raise Spirits spent on Sable put Luck +4 on a shot, very fun.
+- **GM**, call 20, round 4: Vesper goes for Beornhard, and would have gone for Beornhard (softest adjacent; takes the Taunt penalty).
+- **Snap**, call 20, round 4: Skipping my shot to feed Jaffa a potion. Both live enemies are hiding in the shadow wall, so it costs me little.
+- **Oatcake**, call 18, round 4: Own goal: my Wall of Shadows was great in round 1 and 2, but it lasts the whole scene and I cannot drop it, and the enemy now hides inside it. Exhausted + Crippled + Heavy Cover = four Bad Luck on me, so no attack. Potion and step back instead. I would pay to be able to dismiss it.
+- **Jaffa**, call 13, round 4: Round 4: up thanks to Sable. Nothing worth throwing knives at (enemies are inside the shadow wall), so I drank potion 2 and lend Raise Spirits: it is exactly the answer to Heavy Cover, two Good Luck vs two Bad.
+- **GM**, call 23, round 4: Fen goes for Ashleigh, and would have gone for Ashleigh (fewest Health; takes the Taunt penalty).
+- **Figroll**, call 31, round 4: Raise Spirits twice on my turn is what killed Vesper through the double Bad Luck. 1 Ashleigh AP to cancel my cover penalty felt like a great deal.
+- **Snap**, call 22, round 5: Perfect Strike as a cover-breaker: two Good Luck from one junk 8 cancels the double Bad Luck from the wall. Very nice interaction.
+- **Snap**, call 23, round 5: Repeat missed; keeping my Jack for fight two, Fen is alone and surrounded.
+- **Oatcake**, call 20, round 5: Raise Spirits was already all spent by Browndog, so none for me. Using a Level 2 War Magic (Lance) instead of spending more cards on Furrow: one target left.
+- **Oatcake**, call 22, round 5: Forgot Draw Power: my Furrow downed Reed and I should have drawn a card. Easy to forget, it is buried in the Level 4 text. Gainsay never fired: asked for it once, GM attack resolved with no prompt, and after that enemies were Taunted onto Ashleigh and Browndog.
+- **Jaffa**, call 14, round 5: End: I never made an attack all fight. Still felt useful: Raise Spirits turned misses and wall penalties into hits.
+- **GM**, call 25, round 5: The Gatekeeper and the Wall of Shadows were the big ones. Taunted archers and Vesper mostly just took the Bad Luck and shot the softest player anyway.

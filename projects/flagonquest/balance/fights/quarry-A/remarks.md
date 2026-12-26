@@ -1,0 +1,62 @@
+- **Figroll**, call 2, round 0: Old hand opening: Gatekeeper first, because a fight-long taunt on everyone for 1 AP from a Parry 19 body looks like the best button on the sheet.
+- **GM**, call 5, round 1: Cinder goes for Browndog, and would've gone for Browndog (nearest, no Taunt on it).
+- **Jaffa**, call 5, round 1: Used Rally to Victory first turn: cheap at 1 AP plus a junk card, and it helps everyone's hands for two fights. Held Heroic Inspiration because nobody is hurt or in reach yet and Protected wears off a stack per turn.
+- **GM**, call 8, round 1: Ram goes for Browndog, and would've gone for Browndog (nearest, no Taunt on it).
+- **Oatcake**, call 5, round 1: Using War Magic Lv2 (Lance) on Ram: he is 3 m off and not next to me, so the reach is what I am paying for. Saving the Lv4 line for when two enemies stack up. Taking Raise Spirits because an Encounter spell that whiffs is gone for good.
+- **Oatcake**, call 7, round 1: Ducking behind the block at 6,2 with my spare AP, so the crossbow has to shoot through it. 1 AP left over and nothing for it; Wall of Shadows would have blinded Sable too.
+- **GM**, call 10, round 1: Tully goes for Ashleigh, and would've gone for Ashleigh (softest, clear line, no Taunt on it).
+- **Snap**, call 6, round 1: Opening on Ram with the Lv2 Battle Maneuver repeated by Doubleshot: Wing Clip twice is the point. Saving the Lv3 one for when two enemies are adjacent, so Ricochet does something.
+- **Snap**, call 6, round 1: Perfect Strike with a junk 3 of clubs: two Good Luck for a dead card, and more flipped cards means more spades means more damage.
+- **Snap**, call 8, round 1: Ram's physical resist looks about 7: my second arrow did 7 damage and nothing at all. The bow lives on Extra Successes. Wing Clip still stuck, so the Technique earned its AP even so.
+- **GM**, call 12, round 1: Gravel goes for Browndog, and would've gone for Browndog (nearest, no Taunt on it).
+- **Figroll**, call 6, round 1: Gatekeeper landed on 3 of 4 for 1 AP. Ram shrugged it off, but Ram is standing next to me anyway. Now Half Guard on him: same 2 AP as a plain swing plus free Protected, so there is no reason not to.
+- **Figroll**, call 8, round 1: Brace for the spare 1 AP: 3 Protected. Challenge was the other choice, but Ram is already at my elbow and badly hurt. Half Guard gave 4 more Protected for nothing, and my King turned a miss into 6 Health off Ram.
+- **GM**, call 14, round 2: Cinder goes for Browndog, and would've gone for Browndog (nearest anyway; the Taunt changes nothing for it this turn).
+- **Jaffa**, call 9, round 2: Heroic Inspiration now: the turn order nudge lets Beornhard hit Ram while it still has 4 Harried, before it acts. The rest went on Protected, mostly Browndog. A knife would barely scratch these hides.
+- **Oatcake**, call 9, round 2: Big one: War Magic Lv4 with Furrow. Standing at 6,1 puts Gravel and Ram in the same 4 m line down column 6 with no friends in it, and I am right beside the block so it should not count as cover for Gravel.
+- **Oatcake**, call 10, round 2: Draw Power downed Ram, so he is dead and I drew a card. That is one Furrow: 10 on each of two enemies. Very good.
+- **Oatcake**, call 11, round 2: Spending my last 1 AP on Wall of Shadows: the back two are Taunted onto Browndog and this ought to stop them seeing him. It is scenery I get to make, so I love it. Warmage Reserves costs cards and no AP and is not Encounter as written, so I plan to rebuy War Magic with it.
+- **GM**, call 18, round 2: Tully goes for Ashleigh, and would've gone for Ashleigh (hurt and softest). Taunted onto Browndog, but shooting Browndog through 6 Protected is pointless, so he takes the Bad Luck.
+- **Snap**, call 11, round 2: Gravel: no second enemy next to him, so I am NOT spending the Lv3 Battle Maneuver. Without Ricochet it is just one extra Good Luck. Plain Doubleshot, and Gamble 3 because I hold two Kings as a safety net.
+- **Snap**, call 15, round 2: Gamble 3 then a King swapped in: five Extra Successes, 11 damage, 4 Health. Against this much Physical Resist, gambles and spades are the whole damage. Perfect Strike on shot two was worth it: a spade card became a sure extra Health.
+- **GM**, call 20, round 2: Gravel goes for Browndog, and would've gone for Browndog (nearest; already on him, so the Taunt changes nothing this turn).
+- **Jaffa**, call 10, round 2: Raise Spirits spent by Oatcake and Snap already: it ate 3 of my next 4 AP. Worth it, since their hits do far more than my knife. Heroic Inspiration already stopped 2 damage on me.
+- **Figroll**, call 15, round 2: Lunging Battle Maneuver was worth it just for the 6 m of free Shifting after the swing: I end next to Tully the crossbow without spending a move. Raise Spirits for me: Ashleigh had not lent it, and Crippled hurt. 8S and JS out of my hand turned two misses into 10 Health off Gravel.
+- **GM**, call 22, round 3: Cinder goes for Browndog, and would've gone for Browndog (nearest, per its page). It steps through the shadow wall to see, then steps back.
+- **Jaffa**, call 11, round 3: Only 1 AP left on my turn so Rally was the choice over a 1 m step. It costs a junk card and gives the party fresh cards for the next fight too.
+- **Oatcake**, call 14, round 3: Warmage Reserves: two of my worst cards buy back the big Furrow. No AP, no once-per-fight. This feels far too cheap.
+- **Oatcake**, call 15, round 3: One card, 7S, buys back the Lance War Magic as well. Two War Magics in one turn, four in two turns. Aiming the second at Gravel to put him down before he swings.
+- **Oatcake**, call 16, round 3: Gravel is a sponge: 31 Health-damage-halves and counting. Both War Magics did exactly 5 each, no luck or suits change it, so the flip only matters to hit.
+- **GM**, call 24, round 3: Tully goes for Ashleigh, and would've gone for Ashleigh (softest). Taunted, takes the Bad Luck: shooting Browndog does nothing through his hide.
+- **Snap**, call 20, round 3: Gravel ate 7 Health from me this turn and is still up. Doubleshot is the star: the second arrow costs 1 AP instead of 2, and by then Harried is 5 plus, so it is nearly a free extra hit. I left 1 AP unused: nothing on my sheet costs 1.
+- **GM**, call 25, round 3: Gravel goes for Ashleigh, and would've gone for Ashleigh (nearest and hurt). Taunted onto Browndog, takes the Bad Luck.
+- **Figroll**, call 16, round 3: Took Raise Spirits, 1 of Ashleigh AP, purely to cancel my Crippled so a single card decides and my King can fix it. Finishing Gravel matters more than anything, he has hold of Ashleigh.
+- **Figroll**, call 18, round 3: Not using Exert Pressure or Challenge: everyone alive is already taunted by Gatekeeper, so both are dead buttons for the rest of the fight. Spare AP went on a potion for Ashleigh.
+- **GM**, call 27, round 4: Cinder goes for Beornhard, and would've gone for Beornhard (nearest). Takes the Bad Luck rather than poke at Browndog.
+- **Jaffa**, call 13, round 4: Did not throw at Gravel: my knife does 4 and he resists about 7, so it would do nothing. Drank a potion to stop being Exhausted and used the last AP on Rally.
+- **Oatcake**, call 18, round 4: Rebuying Lance again, one card (3C), to drop Gravel and get Ashleigh loose. Three War Magic casts have come back off cards now.
+- **Oatcake**, call 19, round 4: Not taking the second Lance: Tully is behind my own wall, Heavy Cover plus Crippled, about a coin flip even with Raise Spirits. My wall is in my way, ha. Walking round it with 2 moves instead and keeping Shadow Jaunt.
+- **GM**, call 28, round 4: Tully goes for Beornhard, and would've gone for Beornhard (soft and in the open on his side of the wall). Takes the Bad Luck.
+- **Snap**, call 21, round 4: Walking past the shadow wall first: two moves cost me the Repeat, but a shot through it would have Bad Luck twice. Now spending the Lv3 Battle Maneuver on Cinder. No two enemies are adjacent, so Ricochet is dead weight this fight; it is just Good Luck and a small Cripple.
+- **Snap**, call 22, round 4: Cinder: the gamble missed by a hair and a King fixed it. Cards in hand are doing as much work as the Techniques.
+- **Figroll**, call 19, round 4: Nothing on my sheet helps me cross a quarry, so this turn is all walking plus the potion for Beornhard. Challenge would do nothing on an already taunted Cinder.
+- **GM**, call 29, round 5: Cinder goes for Browndog, and would've gone for Browndog (nearest; the Taunt changes nothing).
+- **Oatcake**, call 22, round 5: Lance again, one card (8H). Cinder first, she is hurt and there is no wall between us now.
+- **Oatcake**, call 23, round 5: Cinder shrugged off all but 1, she resists fire. Lance has no damage type swap; only the Lv4 can go Shadow. So the next Lance goes at Tully, one more card (9H).
+- **Oatcake**, call 24, round 5: Seven War Magic casts so far, five of them bought back with 7 cards total. Each one is a flat 10 fire, and Cinder soaks nearly all of it.
+- **GM**, call 30, round 5: Tully goes for Ashleigh, and would've gone for Ashleigh (softest, 5 Health left). Takes the Bad Luck.
+- **Snap**, call 23, round 5: One step for a clear line, then exactly 3 AP left: Doubleshot fits perfectly. Skipping Perfect Strike to keep cards for the next fight; Harried and Raise Spirits are enough.
+- **Snap**, call 24, round 5: No Raise Spirits left after all, so Perfect Strike after all: a junk Jack of clubs for two Good Luck.
+- **Snap**, call 27, round 5: Two arrows, 5 Health, Cinder still up. Everyone here has more Health than I expected. I held the 7 of spades for the second fight.
+- **Figroll**, call 20, round 5: Using the shield, not my Elemental-Forged mace: Cinder shrugged off 9 of 10 fire, and 6 physical plus Extra Successes gets through better. Gambling 2 with a King of spades in hand.
+- **Figroll**, call 22, round 5: Cinder down with a shield bash: gamble 2 plus King of spades made 5 Extra Successes. Satisfying. Best moment of the night along with the Gatekeeper.
+- **Jaffa**, call 17, round 6: Skipped Rally and the knife this turn: the fight is nearly over, Rally would cost a card I want for the next fight, and an Exhausted and Crippled knife throw does nothing. Kept the second potion too.
+- **Oatcake**, call 25, round 6: Two more Lances at Tully, one card each (7C then 8S). He is the last one and 4 m off, not adjacent, so the Lance feature is still doing the work.
+- **Oatcake**, call 27, round 6: I got the last flip wrong: 2 Luck I had not paid for.
+- **GM**, call 35, round 6: Tully goes for Ashleigh, and would've gone for Ashleigh (softest, 3 Health left). Takes the Bad Luck.
+- **GM**, call 36, round 6: Tully had already stepped through the wall; I moved him by mistake and am spending the AP to step him back.
+- **Snap**, call 31, round 6: Tully has about 4 Health left. Raise Spirits from Ashleigh instead of my own last junk card, and one arrow first: the Repeat only costs 1 AP if he is still up.
+- **Snap**, call 36, round 6: Tully down with the very last point, on the 1 AP Repeat. That is all four. I end with one card, the 7 of spades.
+- **Figroll**, call 26, round 6: Fight over. Second Wind never needed: I lost no Health at all, Protected and Resist ate both fire hits.
+- **Jaffa**, call 21, round 7: Fight won. Cry of Victory never fired: I never Downed anyone, my knife could not get through their Resist.
+- **Figroll**, call 27, round 7: Last remark: I never once claimed the Protected from Inexhaustible Guardian, though I was attacked on my Parry many times. My fault, but a once-a-round may-gain is very easy to forget, and the sheet does not say how much.

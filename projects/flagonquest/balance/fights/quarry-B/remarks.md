@@ -1,0 +1,51 @@
+- **Snap**, call 2, round 0: Going into Suppressing Fire: it is free and passive, so every arrow that lands also makes the target Crippled. No reason not to.
+- **Oatcake**, call 2, round 0: Overchanneling on before the fight: free, +1 damage, and I only lose Parry which I never use (I defend with Dodge). Easy yes.
+- **GM**, call 5, round 1: Cinder goes for Browndog, and would've gone for Browndog (nearest, same person).
+- **Jaffa**, call 3, round 1: Heroic Inspiration first thing: 2 AP for 9 stacks of Protected spread over all four of us (3 on Browndog), before anyone has been hit. Better than a knife that might miss.
+- **Jaffa**, call 6, round 1: Used Rally to Victory round 1: 1 AP plus my 2C, the whole party gets to swap out junk cards. Alternative was a knife at Cinder with Bad Luck from the stone block.
+- **GM**, call 6, round 1: Ram goes for Ashleigh, and would've gone for Ashleigh (nearest, same person).
+- **Oatcake**, call 7, round 1: Warmage's Reserves: one junk club (2C) to get War Magic Lv2 back, 0 AP. Ridiculously cheap, obviously yes; otherwise my other 2 AP would have been a walk plus nothing much (no weapon reach).
+- **GM**, call 8, round 1: Tully goes for Beornhard, and would've gone for Beornhard (soft, and he's the one burning Ram; same person).
+- **Figroll**, call 9, round 1: Lunging was worth it: 8 m fight, Ram was 2 m off, the Shift got me in without paying a move. Then Half Guard as the second attack because it is the same 2 AP as a plain swing plus free Protected, so no reason to swing plain. Put a jack of spades in to turn a miss into the hit, then an 8 of spades for +1 damage and +1 Protected. Ram went down. Skipped Brace: with 2 AP, Half Guard gives attack plus Protected.
+- **Snap**, call 6, round 1: Perfect Strike: discarded a junk 4D for two Good Luck (one cancelled Light Cover). It costs 0 AP and a dud card, so I would use it on almost every shot. Also added my AS just for the spade, +1 damage from a card worth 1.
+- **Snap**, call 6, round 1: Battle Maneuver Calculated plus Wing Clip: same 2 AP as a plain shot, so it is pure profit. Cinder is now Crippled a pile.
+- **Snap**, call 9, round 1: Spent a QC turning a Gamble miss into a hit. Cinder is Harried 2 and Crippled 6: friends get two Good Luck on her.
+- **GM**, call 10, round 1: Gravel goes for Ashleigh, and would've gone for Ashleigh (tied nearest with Browndog, she is the softer one; same person).
+- **GM**, call 12, round 2: Cinder goes for Ashleigh, and would've gone for Ashleigh (tied nearest, and the hurt one; same person).
+- **Jaffa**, call 11, round 2: Grappled, Crippled and Exhausted: drank a potion (2 AP) to stop being Exhausted rather than struggle. Then stabbing the ogre who has me, so Browndog gets a free swing through Commander's Gambit.
+- **GM**, call 13, round 2: Tully goes for Ashleigh, and would've gone for Ashleigh (exhausted and held, softest by far; same person).
+- **Figroll**, call 13, round 2: Gravel came to me with 4 Harried from the pile-on, so two plain swings with a Gamble each. No Battle Maneuvers left, and Brace was not needed with Protected 6 already from Half Guard. Heroic Inspiration plus Half Guard has made me basically untouchable so far.
+- **Snap**, call 10, round 2: Gravel is Harried 5, the perfect moment to Gamble. Perfect Strike with my 7S: one Good Luck plus a spade in the pool. Saving Ricochet Maneuver: nobody is adjacent and Calculated is worth little on top of six Good Lucks.
+- **Snap**, call 12, round 2: Perfect Strike again with a junk AC, purely for the extra Good Luck. Note: the table did not add my earlier 7S to the spade pool.
+- **GM**, call 14, round 2: Gravel goes for Ashleigh, and would've gone for Ashleigh (it is holding her and keeps pounding; same person).
+- **GM**, call 15, round 3: Cinder goes for Browndog, and would've gone for Browndog (nearest standing; same person).
+- **Oatcake**, call 14, round 3: Third War Magic in a row at Gravel. Passed over feeding Ashleigh a potion myself: move + potion is 3 AP and Browndog is already next to her.
+- **GM**, call 16, round 3: Tully goes for Beornhard, and would've gone for Beornhard (soft, already hurt; same person).
+- **Figroll**, call 17, round 3: Had to pick between a second swing at a nearly dead Gravel and getting Ashleigh up; picked the potion. Did not use Second Wind: I am still at full Health. Protected from Half Guard ate all of Cinder's fire.
+- **Snap**, call 16, round 3: Gravel had 3 Harried: Perfect Strike for two more Good Luck, one Gamble. Hit with 4 Extra Successes.
+- **Snap**, call 17, round 3: Second Maneuver on Cinder: Ricochet has no second target (Tully is 4 m off), but Calculated cancels the Light Cover from the stone block and it costs the same 2 AP. Perfect Strike with JS.
+- **Snap**, call 18, round 3: This time adding the Perfect Strike spade by hand: +1 damage.
+- **GM**, call 17, round 4: Cinder goes for Ashleigh, and would've gone for Ashleigh (tied nearest, barely back up; same person).
+- **Jaffa**, call 15, round 4: Second potion, then hid behind the stone block so both the caster and the crossbow have Bad Luck on me. Skipped a knife throw (cover plus Crippled, about 1 in 4) and skipped Rally (costs me a card and I want some for fight two).
+- **Oatcake**, call 16, round 4: Shadow Jaunt: 1 AP to teleport to a spot where the cut block no longer shields Cinder and she is in range. Great value here, a walk would not have reached.
+- **Oatcake**, call 18, round 4: Wall of Shadows for 1 AP: I am Exhausted with 6 Vulnerable and the crossbow keeps finding me. Also: Cinder took only 1 damage from a 10 fire hit.
+- **GM**, call 18, round 4: Tully goes for Beornhard, and would've gone for Beornhard (exhausted, one good bolt drops him; same person).
+- **Figroll**, call 20, round 4: Charged Tully instead of getting Beornhard up: the crossbow is what keeps downing people and I still have 7 health boxes on each track. Missed (crippled bad luck). Did not spend cards on it, saving them for the second fight.
+- **Snap**, call 19, round 4: No Perfect Strike on this one: my only card is a KD and I would rather keep it to turn a miss into a hit than discard it for Good Luck.
+- **Snap**, call 21, round 4: Cinder was hit by a 15 just now, so with a King in hand a three Gamble is safe.
+- **Snap**, call 23, round 4: Gamble 3 with a King in hand landed on a 12 anyway, so I still have the King.
+- **Jaffa**, call 19, round 5: Knife hit Tully: Commanders Gambit gives Browndog a free swing. Added 5D for one Extra Success.
+- **Jaffa**, call 20, round 5: I threw before the GM answered about the wall and was missing two Bad Luck. Told the GM. Also 5 physical did 0 damage to Tully.
+- **Figroll**, call 22, round 5: Commanders Gambit handed me a free mace swing on Tully, hit with two spades. That is a great Style to stand next to.
+- **Oatcake**, call 19, round 5: Downed by Tully: Exhausted plus a crossbow. The wall did not stop him since he stepped to 14,5, next to it - I placed it one square from where it needed to be.
+- **GM**, call 22, round 5: Tully goes for Ashleigh, and would've gone for Ashleigh (softest, one bolt from Down; same person).
+- **Figroll**, call 26, round 5: Brace with the spare 1 AP: Tully has one shot and Protected soaks it, cost nothing I would use otherwise. Spent a 9 from hand to replace an ace instead of a heart, keeping hearts for Second Wind.
+- **Snap**, call 24, round 5: Skipping two arrows to potion Beornhard: two shots of mine do maybe 6 Health, but Beornhard on his feet throws two 10 damage fires before Tully acts.
+- **Snap**, call 25, round 5: Last spare AP: shifting next to Ashleigh so next turn my potion costs just 2 AP.
+- **Oatcake**, call 20, round 6: Potion on Ashleigh instead of a fourth War Magic: from here my shot at Tully goes through my own wall (Bad Luck twice) and would do about 5 after resist. Her knives plus the free Browndog swing are worth more.
+- **GM**, call 24, round 6: Tully goes for Beornhard, and would've gone for Beornhard (softest she can shoot without the wall penalty; same person).
+- **Snap**, call 26, round 6: Spending 1 AP to step past the shadow wall: two Bad Luck gone beats a second arrow. Keeping the KD as rescue instead of discarding it for Perfect Strike.
+- **Snap**, call 29, round 6: The fight is won. I spent all 10 cards, which hurts for the second fight: Perfect Strike is what ate them.
+- **Jaffa**, call 24, round 7: Fight over. Cry of Victory never fired because I never Downed anyone. Commanders Gambit hit once and got cancelled by my cover mistake, so it never actually paid off.
+- **Figroll**, call 30, round 7: Fight won. Never used Second Wind: I did not lose a single point of Health, parry 19 plus Protected. Cards left QH AH JD 7C 9H, three hearts saved for Second Wind in the next fight.
+- **Oatcake**, call 24, round 8: Final: Gainsay only answers, it does not stop the shot. I spent 2 AP of next turn and a queued counter and still went down. War Magic plus Reserves was the star: one club per extra cast.

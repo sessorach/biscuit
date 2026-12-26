@@ -28,6 +28,7 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 
 | Drawn | | Where |
 |---|---|---|
+| 2026-12-26 | [You'll Do](2026-12-26-flagonquest-you-ll-do.md) | Figroll, FlagonQuest, the ford |
 | 2026-12-26 | [Who Saved Them?](2026-12-26-flagonquest-who-saved-them.md) | Jaffa, FlagonQuest, Do Goblins Actually Force-Feed Giants in Caves? |
 | 2026-12-26 | [The Shot That Went "Dong"](2026-12-26-flagonquest-the-shot-that-went-dong.md) | Snap, FlagonQuest, Do Goblins Actually Force-Feed Giants in Caves? |
 | 2026-12-26 | [The Second Plug](2026-12-26-flagonquest-the-second-plug.md) | Oatcake, FlagonQuest, Do Goblins Actually Force-Feed Giants in Caves? |
