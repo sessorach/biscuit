@@ -70,7 +70,7 @@ def build(f):
     if f.get('secret'): first = next(iter(foes.values())); first['sheet'] += '\nAbout the place, for you only: ' + f['secret']
     return {'name': f['name'], 'level': 3, 'slots': sum(x['slots'] for x in foes.values()), 'read_aloud': f['aloud'],
             'asks': f['asks'], 'from': f"{f['of']}, by {f['by']}, One Page Dungeon Contest 2022, CC {f['lic']}. The fight is ours, shared under the same license.",
-            'map': {'name': f['name'], 'key': f"One square is 1 m. {PLAIN.split('. ')[0]}. {f['key']} Nobody can stand on ~, and it's {f.get('cover', 'Light Cover')} if one is right between you and the attacker. {f['rule']}", 'rows': [''.join(r) for r in rows]},
+            'map': {'name': f['name'], 'key': f"One square is 1 m. {PLAIN.split('. ')[0]}. {f['key']} Nobody can stand on ~, and it's {f.get('cover', 'Light Cover')} if one is right between you and the attacker. {f['rule']}", 'paths': True, 'rows': [''.join(r) for r in rows]},
             'party_at': {n: at[n] for n in PARTY.values()}, 'foes': foes}
 
 

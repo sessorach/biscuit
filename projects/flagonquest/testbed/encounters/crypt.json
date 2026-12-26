@@ -8,6 +8,7 @@
  "map": {
   "name": "Both ends of the corridor",
   "key": "One square is 1 m. # walls. ~ statues with spears, in the walls. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn right next to a statue gets one jab from it: +6 against Dodge, 6 Physical damage.",
+  "paths": true,
   "rows": [
    "######################",
    "######~#####~####~####",

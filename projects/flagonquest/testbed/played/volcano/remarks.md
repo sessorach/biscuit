@@ -1,0 +1,45 @@
+- **Jaffa**, call 2, round 0: Jaffa here. Plan: stay behind Browndog, far from the lava, and make friends' big shots land. Never let anyone go in the lava.
+- **GM**, call 4, round 1: Kindle goes for Browndog, because he is the nearest one, and the only one in range after one move. No Taunt on Kindle yet.
+- **GM**, call 5, round 1: Clinker goes for Browndog, because he is nearest and the only one in range after one move. No Taunt yet.
+- **Jaffa**, call 3, round 1: I'm after keeping Browndog alive: he has no Shallow left and two fire guys on him. Heroic Inspiration, all five picks on him for 6 Protected, instead of walking over to pour a potion in (3 AP for 2 Health).
+- **GM**, call 6, round 1: Ruddle goes for Browndog, because he is the nearest. Cannot reach and swing this turn, so he just stomps over the south ledge to get next to him, avoiding the vents.
+- **Figroll**, call 3, round 1: Ouch, 9 damage before my first turn. Patch up with Second Wind on two junk cards to get rid of Exhausted, then taunt everyone so nobody does that to the squishies.
+- **GM**, call 7, round 1: Marl goes for Browndog, because Browndog Taunted him, and he is the nearest anyway. He cuts straight through the vents, since he is dressed for the heat and that is the only way to get a swing this turn.
+- **Snap**, call 3, round 1: Sable: Ruddle and Marl are standing together, so Ricochet Shot both, finish Ruddle if I can
+- **Snap**, call 7, round 1: Sable: the +1 in that damage is the discarded 8S, which is a spade (Perfect Strike)
+- **GM**, call 8, round 1: Hask goes for Browndog, because he is nearest. Same shortcut through the steam that he just watched Marl take.
+- **Oatcake**, call 3, round 1: Three of them are stacked in a column, so I step up to the end of it, torch all three, then jaunt out before they can hit me.
+- **GM**, call 9, round 2: Kindle goes for Browndog, because Browndog Taunted them, and he is the nearest anyway.
+- **GM**, call 10, round 2: Clinker goes for Browndog, because he is still the nearest and the only one in range. No Taunt on Clinker. Clinker would not know who else to pick anyway.
+- **Jaffa**, call 4, round 2: My 2 leftover AP vanish at end of turn, so I am throwing a knife at Ruddle. It barely scratches armour, but it may Harry him again or finish him for Cry of Victory.
+- **Jaffa**, call 5, round 2: Missed with 15 (I thought that would beat his dodge). Keeping my King: even a hit would have done no damage. He is Harried once more, which was the point.
+- **GM**, call 11, round 2: Ruddle goes for Browndog, because he is adjacent and nearest, even though Ruddle is badly hurt. He would love to knock somebody into the lava, but from here the Push only shoves Browndog away from the lava and away from Ruddle friends, so if it hits he holds the Push back.
+- **Figroll**, call 8, round 2: Finish Ruddle first, he is the one next to me and nearly down.
+- **Figroll**, call 10, round 2: Ruddle is down. Now Exert Pressure on Hask, who is not Taunted yet and is right by me.
+- **GM**, call 12, round 2: Marl goes for Browndog, because Browndog Taunted him and is right next to him. Without the Taunt he would still hit Browndog as nearest. He saw one fire spell catch all three of them in a row, so he steps round to the south side of the shield first to break up the line with Hask.
+- **Snap**, call 10, round 2: Sable: Wing Clip maneuver on Hask (Harried), with Perfect Strike and gambles to get past the armour
+- **GM**, call 13, round 2: Hask goes for Browndog, because Browndog Taunted him and is adjacent and nearest anyway. Hask stays where he is, since he and Marl are already on different sides of the shield.
+- **Oatcake**, call 8, round 2: Two small fire lances into Hask to drop him, so one fewer person is chewing on Browndog. Saving my lent Raise Spirits for someone who needs it.
+- **GM**, call 14, round 3: Kindle goes for Browndog, because Browndog Taunted them and is the nearest too. Kindle can see the fire is fizzling off some shimmer on him, but there is nobody else in reach.
+- **GM**, call 15, round 3: Clinker goes for Browndog, because he is still the only one in range after a move. No Taunt on Clinker. Clinker would rather hit somebody softer, such as the three at the back, but cannot reach them and still throw.
+- **Jaffa**, call 6, round 3: Two down, lovely. Spending my last 2 AP on a knife at Marl purely to make him Harried for the others. No Technique: Rally would cost a card and nobody looks stuck yet.
+- **Jaffa**, call 7, round 3: It hit but 5 damage does not get through armour, so my knife is basically a Harry token. Kept my cards.
+- **Figroll**, call 12, round 3: Only Marl left near us. Two mace swings, with a Gamble since he is Harried and I have Queens.
+- **Figroll**, call 15, round 3: Marl is down. Two shooters left across the lava; I have to walk round the south side.
+- **Snap**, call 13, round 3: Sable: two left, start on Kindle. Gambling big because anything small bounces off their armour
+- **Oatcake**, call 11, round 3: Pile on Kindle. Walking up into lance range and burning one low card to get a small War Magic back, rather than jaunting.
+- **Oatcake**, call 13, round 3: Surprise: 10 Fire did only 1 to Kindle, she shrugs off heat. Next turn I want to try the big War Magic turned to Shadow damage instead.
+- **GM**, call 16, round 4: Kindle goes for Browndog, because Browndog Taunted them and one move still gets in range. Without the Taunt it would be Beornhard, the fire thrower, who is now nearest.
+- **GM**, call 17, round 4: Clinker goes for Beornhard, because the fire thrower is now the nearest. No Taunt on Clinker. Also Clinker just watched Kindle get burned and shot, so this is personal.
+- **Jaffa**, call 8, round 4: Rally to Victory now: Browndog is down to 4 cards and there is another fight today, so fresh cards are worth a 2 of spades and 1 AP. Cannot reach to pour a potion in (needs 3 AP).
+- **Figroll**, call 16, round 4: Rally first. Then I want to reach Clinker: two walks along the south ledge and Lunging Battle Maneuver to close the rest.
+- **Figroll**, call 19, round 4: Lunging got me 14 metres and a hit in one turn, very happy.
+- **Snap**, call 19, round 4: Sable: finishing Kindle. Got fresh spades from Rally
+- **Snap**, call 21, round 4: Sable: last one, one shot at Clinker while he is Harried
+- **Oatcake**, call 16, round 4: Last one standing. Teleporting in and casting the big line as Shadow, since heat does nothing to these two.
+- **GM**, call 18, round 5: Clinker goes for Browndog, because he is adjacent and nearest, and looks badly hurt. No Taunt on Clinker. Clinker does not run or fuss with moving, he just lets fly point blank.
+- **Jaffa**, call 11, round 5: Trotting along the safe south ledge to get back within 10 m of Browndog, so my Raise Spirits can reach the finishing blow. Too far to throw this turn.
+- **Figroll**, call 20, round 5: Clinker is nearly done. Cheap card to Second Wind off Exhausted, then finish him, big Gamble with a King in hand.
+- **Figroll**, call 22, round 5: Clinker down, that is all five, everybody is coming home. GG.
+- **Oatcake**, call 20, round 5: Great fight. Torching three in a row then vanishing was the best turn I have had, and Shadow damage getting past their heat was the clever bit.
+- **Jaffa**, call 12, round 5: Won in round 5, nobody Down. The last blow was Browndog with my Raise Spirits on it, which is exactly the bit I came for.

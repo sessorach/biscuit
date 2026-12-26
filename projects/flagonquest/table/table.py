@@ -9,7 +9,7 @@ state.json, so a table survives restarts, and any number of agents can sit at it
 It does what the things on a real table do (shuffle, count, keep chips) and leaves the rules to
 the people. It never says "you forgot your Good Luck". It writes that in audit.jsonl for the host.
 """
-import fcntl, json, os, random, re, sys, time
+import fcntl, json, os, random, re, sys, time, heapq
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SUITS = {'S': 'spades', 'H': 'hearts', 'D': 'diamonds', 'C': 'clubs'}
@@ -177,6 +177,7 @@ class Table:
             elif m := re.match(r'(.+?) gets (\w+(?: \w+)?) \d+', t): add(cur, f'{m[1]} {m[2]}')
             elif m := re.match(r'(.+?) heals ', t): add(cur, f'{m[1]} heals' if self.veiled() else t.split(':')[0])
             elif m := re.match(r'(.+?) (uses|enters|leaves) ', t): add(m[1], t[len(m[1]) + 1:])
+            elif (m := re.match(r'(.+?) spends \d+ AP on (.+?) \(', t)) and self.c.get(m[1], {}).get('owner') != l['who']: add(cur, f"with {m[1]}'s {re.sub(' for .*', '', m[2])}")  # somebody used what a friend lent
             elif 'IS DOWN' in t: add(cur, re.split(r"'s turn ends", t)[0] + ' IS DOWN')
             elif re.match(r'.+ on the map at |.+ is off the map', t): add(cur, t)
         return [f"  {w + ': ' if w else ''}{'; '.join(x)}" for w, x in out]
@@ -188,7 +189,7 @@ class Table:
     def brief(self):
         g = self.s['map']; rows = [list(r) for r in g['rows']]
         for x, y in (p for ps in self.s.get('marks', {}).values() for p in ps):
-            if rows[y][x] == '.': rows[y][x] = '%'
+            if rows[y][x] in '.l': rows[y][x] = '%'
         for c in self.c.values():
             if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
         mine = [n for n, c in self.c.items() if c['owner'] == self.who and not c['down']]; now = self.now()
@@ -235,7 +236,7 @@ class Table:
             return '\n'.join(o)
         g = self.s['map']; rows = [list(r) for r in g['rows']]
         for x, y in (p for ps in self.s.get('marks', {}).values() for p in ps):
-            if rows[y][x] == '.': rows[y][x] = '%'
+            if rows[y][x] in '.l': rows[y][x] = '%'
         for n, c in self.c.items():
             if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
         o = [f"== Round {self.s['round']} == {g['name']}. " + g['key'] + ''.join(f' % {w}.' for w in self.s.get('marks', {})), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
@@ -337,10 +338,31 @@ class Table:
         n, r = self.find(a, own=True); m = re.fullmatch(r'(\d+)\s*,\s*(\d+)(\s+free)?', r)
         if not m: raise Oops('Say where, like "move Wren 4,6".')
         if not m[3]: self.pay(n, 0 if self.c[n]['ap'] else 1)  # a move that can't happen doesn't cost anything
-        d = self.put(n, int(m[1]), int(m[2])); speed = max(0, self.c[n]['speed'] - self.c[n]['fx'].get('slowed', {}).get('n', 0))
+        speed = max(0, self.c[n]['speed'] - self.c[n]['fx'].get('slowed', {}).get('n', 0)); way = ''
+        if self.s['map'].get('paths') and not m[3]:
+            far, steam = self.walk(n, int(m[1]), int(m[2]), speed)
+            if far > max(speed, 1): raise Oops(f"{n} can't get to {m[1]},{m[2]} in one move. " + ('There\'s no way through on foot.' if far > 900 else f"It's {far} meters the way you'd have to walk, and they can go {speed}. Stop part of the way."))
+            if steam: way = ' through the steam'
+        d = self.put(n, int(m[1]), int(m[2]))
         if d > speed: self.audit(kind='too far', name=n, moved=d, speed=speed)
         if not m[3]: self.pay(n, 1)
-        return self.tell(f"{n} moves {d} m to {m[1]},{m[2]}" + ('' if m[3] else f" (1 AP, {self.c[n]['ap']} left)"))
+        return self.tell(f"{n} moves {d} m to {m[1]},{m[2]}{way}" + ('' if m[3] else f" (1 AP, {self.c[n]['ap']} left)"))
+    def walk(self, n, x, y, speed):
+        """Meters on foot, round walls, drops and enemies, and whether it goes through a steam vent. Only where the map says paths."""
+        rows = self.s['map']['rows']; side = self.c[n]['side']; shut = {tuple(c['pos']) for c in self.c.values() if not c['down'] and c['side'] != side}; best = {}
+        for vents in (False, True):
+            heap = [(0, *self.c[n]['pos'])]; seen = {}
+            while heap:
+                d, i, j = heapq.heappop(heap)
+                if (i, j) in seen: continue
+                seen[i, j] = d
+                for u in (i - 1, i, i + 1):
+                    for v in (j - 1, j, j + 1):
+                        if not (0 <= v < len(rows) and 0 <= u < len(rows[0])) or (u, v) in seen or (u, v) in shut or rows[v][u] in '#~XEP' or rows[v][u] == 'v' and not vents: continue
+                        heapq.heappush(heap, (d + (2 if rows[v][u] == ',' and side == 'pc' else 1), u, v))
+            best[vents] = seen.get((x, y), 999)
+        if best[False] <= max(speed, 1): return best[False], False
+        return (best[True], True) if best[True] <= max(speed, 1) else (min(best.values()), False)
     def do_place(self, a):
         n, r = self.find(a); m = re.match(r'(\d+)\s*,\s*(\d+)', r)
         if not m: raise Oops('Say where, like "place Brute 4,6".')
@@ -397,6 +419,9 @@ class Table:
             if dfn in ('parry', 'dodge') and not only: dfn = self.c[target]['defend']
             if self.c[target]['down'] and self.c[target]['side'] != self.c[n]['side']: raise Oops(f'{target} is already Down.')
             need = 8 if dfn == 'none' else self.c[target][dfn]
+        if target and dfn in ('parry', 'dodge') and (m2 := re.search(r'(?:^|[,;] ?|\band )harried(?: x?(\d+))?', why.strip().lower())):
+            have = self.c[target]['fx'].get('harried', {}).get('n', 0)  # an old brief is easy to count from
+            if int(m2[1] or 1) > have: raise Oops(f"{target} has {have} Harried right now, not {m2[1] or 1}. It clears when their turn ends. Nothing's been flipped or spent, so take that Luck off and flip again.")
         if opt.get('ap'): self.pay(n, opt['ap'])
         if target: self.check(n, target, dfn, opt, why)
         good, bad = opt.get('good', 0), opt.get('bad', 0); net = good - bad

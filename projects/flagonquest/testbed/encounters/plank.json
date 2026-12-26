@@ -8,6 +8,7 @@
  "map": {
   "name": "The plank",
   "key": "One square is 1 m. # walls. X the drop. = the plank, one person wide. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody Pushed into the drop catches the edge: they're out of the fight till the end of their next turn, lose 3 Health, and climb out next to where they fell.",
+  "paths": true,
   "rows": [
    "######################",
    "#.........XXXX.......#",

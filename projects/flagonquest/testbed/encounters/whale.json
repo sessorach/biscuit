@@ -8,6 +8,7 @@
  "map": {
   "name": "Kelp",
   "key": "One square is 1 m. # walls. ~ ribs. , kelp: 1 degree of Difficult Terrain. The locals know the way through, and ignore it. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn in the kelp is Slowed twice.",
+  "paths": true,
   "rows": [
    "######################",
    "#....,,,,,,,,,,......#",

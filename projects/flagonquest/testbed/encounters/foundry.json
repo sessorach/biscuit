@@ -8,6 +8,7 @@
  "map": {
   "name": "Three levers",
   "key": "One square is 1 m. # walls. ~ anvils and ore carts. l the squares you can pull a lever from. X the furnace. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Pulling a lever, or putting it back, is 2 AP from its square. If all three are down at the end of a round, the furnace lights and the party's lost. The cultists would rather pull levers than fight, unless somebody makes that hard.",
+  "paths": true,
   "rows": [
    "######################",
    "#.........l..........#",

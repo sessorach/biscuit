@@ -1,0 +1,77 @@
+- **Snap**, call 2, round 0: After: a big double-shot and finishing someone off.
+- **Jaffa**, call 2, round 0: Plan: stay behind the front, keep everyone within 10 m, pour Raise Spirits on whoever is about to stop a lever-puller. Lending 2 now so friends can use it before my first turn.
+- **Oatcake**, call 2, round 0: Plan: stay mid-back, burn whoever is heading for a lever, keep a line shot for when they bunch up.
+- **Jaffa**, call 4, round 1: Aim this turn: get to the west lever and stay close enough to spend Raise Spirits on everyone. No Heroic Inspiration yet: nobody has been hit, and Protected is Fleeting so it would probably fade before mattering. No Rally yet: my hand is decent and I only get it once. 3 AP going spare.
+- **GM**, call 4, round 1: Finch attacks nobody, because nobody is in the way of the levers. She runs to the east one (nearest, 4 squares), pulls it, then uses her last move to reach the north lever ready for next turn.
+- **GM**, call 5, round 1: Ingot cannot reach anyone and attack in one turn, so it marches at Ashleigh, the party member nearest a lever, and plants itself beside her.
+- **Oatcake**, call 3, round 1: Finch is one step from the north lever, so I'm spending the long-range fire on her now, with Ashleigh's Raise Spirits. Want her dead before she pulls.
+- **Oatcake**, call 5, round 1: Shuffled up so next turn I can reach with the 4m line. Using Gainsay only if somebody comes for me; unused AP otherwise just goes.
+- **GM**, call 6, round 1: Nettie attacks nobody. The north lever already has Finch on it, so she sprints for the west one, which Ashleigh is beside but not standing on, pulls it and stays put on the pulling square.
+- **GM**, call 7, round 1: Cole goes for Ashleigh, because she is the nearest of the party. No Taunt or Fright. Then he ducks behind the anvil.
+- **Figroll**, call 3, round 1: I am after getting every eye on me, then hitting whoever is standing on the west lever so somebody can put it back.
+- **Figroll**, call 7, round 1: Taunted Nettie, Finch and Warrick, missed Ingot and Cole. Burned two cards to land the hit on Nettie because the lever can lose us the game.
+- **GM**, call 8, round 1: Warrick attacks nobody. Two friends are hurt, so he wards one: Finch, who is closest and about to matter most at the north lever. His Taunt from Browndog does not stop helping a friend. Then he steps back behind an anvil.
+- **Snap**, call 3, round 1: Finch is on the last lever and two are down. She dies or we do. Using the Lv2 Maneuver (no one beside her, so saving Ricochet) with Doubleshot and Jaffa's Raise Spirits.
+- **Snap**, call 6, round 1: Finch survived 14 damage-ish from two arrows; her armor is bigger than I thought. Using the 1 spare AP to edge toward the west lever.
+- **Jaffa**, call 5, round 2: East and west are down and Finch is stood on the north one. If she pulls, we lose. Throwing a knife at her with all I have left (3 Harried).
+- **Jaffa**, call 7, round 2: Surprise: hit with 6 damage and Finch lost 0. I burned a Jack for nothing. Expected my knife to finish a badly hurt one.
+- **GM**, call 9, round 2: Finch attacks nobody. Taunted or not, the lever is right under her hand and nobody is within reach. She pulls it and stays standing on the pulling square so it cannot easily be put back.
+- **GM**, call 10, round 2: Ingot goes for Ashleigh: adjacent, and she is right by the west lever. No Taunt on it. After that it heads for the east lever, the only one with nobody standing on it. A sharper GM might skip the swing and stand on that square; I did not.
+- **Oatcake**, call 6, round 2: All three levers are down and the round ends soon. East lever square 14,7 is empty and exactly 9 m away: Shadow Jaunt, put it back, stand on it. That beats burning Finch.
+- **Oatcake**, call 8, round 2: Wall of Shadows cuts Cole and Warrick off from me; it also blocks our own shots at them, which I accept.
+- **GM**, call 11, round 2: Nettie goes for Browndog, because Browndog Taunted her and is right next to her, and she stays put on the west lever. Without the Taunt, Ashleigh: adjacent, lighter armor and already Harried.
+- **GM**, call 13, round 2: Cole goes for Beornhard, because Beornhard is the nearest of the party and is holding the one lever that matters. No Taunt on Cole. He steps through the wall of shadows to get a clear shot.
+- **Figroll**, call 8, round 2: Aim: knock Nettie off the west lever, two swings.
+- **Figroll**, call 12, round 2: Hit Nettie twice, needed my King. No AP left for the lever myself. Saved the lunge since it would not have got me the lever.
+- **GM**, call 17, round 2: Warrick attacks nobody. Nettie looks nearly done and is holding the west lever, so he crosses the room to get within 5 m of her and ward her. Finch is hurt too but Nettie looks worse.
+- **Snap**, call 7, round 2: Warrick has stepped next to Finch, so Ricochet Maneuver plus Doubleshot plus Perfect Strike (pitching a 4). Kill Finch, sting the priest.
+- **Snap**, call 11, round 2: Finished her with the second arrow. That was the best moment so far. Warrick got nicked twice by ricochet and is crippled.
+- **Jaffa**, call 9, round 3: Using Heroic Inspiration now: Beornhard is alone behind a wall with 1 Shallow and Cole swinging at him. My knife would only chip at Nettie through her ward. 3 picks on Beornhard (Protected 4), 2 on Browndog (Protected 3, covers his Bleeding).
+- **GM**, call 18, round 3: Ingot goes for Beornhard: right next to it and standing on the only lever that is up, which is what is keeping the party alive. No Taunt on it. It stays beside him.
+- **Oatcake**, call 10, round 3: I am nearly Exhausted but holding the lever. 2 AP: big War Magic straight into Ingot next to me. No line catches two cleanly, and Cole is behind my own wall.
+- **Oatcake**, call 11, round 3: Using Warmage's Reserves (discard 4S) to get Gainsay back, so Cole or Ingot gets fire in the face if they swing again.
+- **GM**, call 19, round 3: Nettie goes for Browndog, because of the Taunt, and he is adjacent. Without it, Ashleigh: the lightest armor next to her and the one the party wants to put the lever back. She will not leave the west lever, even nearly Downed.
+- **GM**, call 20, round 3: Cole goes for Beornhard again: nearest, visibly hurt, and on the east lever. No Taunt. He steps through the shadow wall for a clear shot.
+- **Figroll**, call 13, round 3: Aim: finish Nettie with the lunge, step onto her square and put the west lever back in the same turn.
+- **Figroll**, call 17, round 3: That was lovely: she went down to a 9 on the last swing. Lunge used up without needing its shift in the end.
+- **GM**, call 21, round 3: Warrick attacks nobody. He wards Ingot, who is hurt and within 5 m, then, seeing Nettie fall, hurries to stand on the west lever himself so it cannot be put back. He is Taunted and Crippled, so swinging at Beornhard would have been poor. Without the Taunt I might have gone to finish Beornhard.
+- **Snap**, call 12, round 3: Warrick is squatting on the west lever, 3 m away. Cole is behind the shadow wall, so he gets no arrow. No Maneuvers left, so Perfect Strike (pitching the Ace) plus Raise Spirits.
+- **Snap**, call 14, round 3: Warrick seems to shrug off about 7, so each arrow does a point. Surprised: plain bow damage feels tiny against him.
+- **Jaffa**, call 10, round 4: Warrick is on the west lever next to me. Gambling 2 on a knife to stack Extra Successes past his armor, with QH in hand as the safety net.
+- **Jaffa**, call 12, round 4: Hit with 4 Extra Successes for 8 damage and Warrick lost 1. Third time my knife has felt like nothing. I should stick to helping.
+- **GM**, call 22, round 4: Ingot goes for Beornhard: adjacent, visibly exhausted and badly hurt, and on the only lever that is up. No Taunt. It stays where it is.
+- **GM**, call 23, round 4: Cole attacks nobody. Beornhard is down and the east lever is free, and Cole wants the furnace lit more than anybody. He runs over, steps across Beornhard and pulls it. I rule a Downed body does not stop somebody else standing on the lever square.
+- **Figroll**, call 18, round 4: Aim: kill Warrick off the west lever so a friend can step on and haul one up before the furnace lights.
+- **Figroll**, call 21, round 4: Warrick went down to a fistful of seven cards. Now it is all on getting one lever up this round.
+- **Snap**, call 15, round 4: All levers down and the furnace lights at round end, so no shooting first: I run to the west lever (3 AP) instead of counting on anyone.
+- **Snap**, call 16, round 4: Spare AP: potion in hand, and I am staying on the lever square so nobody can stand on it.
+- **Jaffa**, call 14, round 5: West lever is already up so we are safe this round. Going for Beornhard: two moves and pull a potion out this turn, pour it next turn. A sensible bard would hang back, but nobody gets left behind.
+- **GM**, call 24, round 5: Ingot goes for Ashleigh: right beside it, next to the lever, and about to patch up Beornhard by the look of the potion. No Taunt. It stays put.
+- **GM**, call 25, round 5: Cole goes for Ashleigh: she is the nearest, right next to him. No Taunt. He stays on the east lever so it cannot be put back.
+- **Figroll**, call 22, round 5: Aim: get between Cole and Ashleigh and pull his and the suit's attention onto me. Too far and slow to swing this turn.
+- **Figroll**, call 24, round 5: Both stare-downs whiffed, so that was a walk and nothing else. Kept my last cards.
+- **Snap**, call 17, round 5: Everything into Cole from the lever, I am not moving off it. Perfect Strike (pitching the 7), Raise Spirits, Gamble 2 for big Extra Successes since armor eats plain hits.
+- **Snap**, call 20, round 5: Two arrows, Cole down to badly hurt but not dead. Leftover 1 AP has nothing to do.
+- **Jaffa**, call 15, round 6: Potion into Beornhard with 1 AP, then backing off with the other: I am on 1 Shallow and Ingot is beside me. Skipping Rally to Victory, staying alive matters more right now.
+- **GM**, call 26, round 6: Ingot goes for Beornhard: adjacent, only just back on his feet, visibly badly hurt, and nearest to the east lever. No Taunt. Browndog is also adjacent but heavy armored and unhurt. A kinder GM might have switched to Browndog.
+- **GM**, call 27, round 6: Cole goes for Browndog: nearest of those still standing. No Taunt. Badly hurt as he is, he stays on the east lever.
+- **Figroll**, call 25, round 6: Aim: step up and finish Cole, then patch myself with Second Wind and brace for the suit.
+- **Figroll**, call 27, round 6: Healed with two cards and braced. Cole shrugged off most of a good hit, which I did not expect.
+- **Snap**, call 21, round 6: Finisher time on Cole. Pitching the 10 for Perfect Strike, last Raise Spirits, Gamble 2, King in reserve.
+- **Snap**, call 25, round 6: Cole down with an arrow, second finisher. Poked Ingot with the spare 2 AP. Tried to borrow a Raise Spirits that was already used up.
+- **Jaffa**, call 16, round 7: Only Ingot left and my knife cannot get through it, so Rally to Victory: freshen hands for this fight and the next one. Unused Encounter powers are wasted.
+- **GM**, call 28, round 7: Ingot goes for Browndog: adjacent and nearest to the east lever. No Taunt.
+- **Figroll**, call 28, round 7: Aim: everybody on the suit. Two mace swings at Ingot.
+- **Figroll**, call 32, round 7: Two hits on Ingot, only 4 Health between them. That armor is thick.
+- **Snap**, call 27, round 7: Rally sift showed AC 2H 6H 2C 7D, all dud, so threw them away. Kept KD QC. Ingot eats plain arrows, so Gamble 3 for Extra Successes.
+- **Jaffa**, call 18, round 8: Pile-on time: Ingot has 4 Harried, so gambling 3 on a knife, QH and 8D in hand to back it up.
+- **Jaffa**, call 20, round 8: Missed even with a Queen. Three gambles was greedy, one or two would have landed. Should have remembered the penalty is -2 each.
+- **GM**, call 29, round 8: Ingot goes for Browndog: adjacent, and the one hammering it. No Taunt. Retreating is not in it.
+- **Figroll**, call 33, round 8: Aim: end the tin man with a big reckless swing.
+- **Figroll**, call 35, round 8: Two gamble-2 swings with seven and eight cards each. Ingot down, last one. Loved it.
+- **GM**, call 30, round 8: Good night, that was a proper one. The levers really mattered.
+- **Snap**, call 31, round 8: Ran over and fed the held potion to Beornhard.
+- **Jaffa**, call 21, round 8: Fight over. Best bit: Beornhard getting back up, and Browndog finishing the armor on two of my Raise Spirits.
+- **Oatcake**, call 12, round 8: GG. Note: the second Gainsay was legal I think - I had discarded 4S with Reserves to get it back first. Jaunting onto the lever was the best thing I did.
+- **Figroll**, call 36, round 8: Last word: great fight. Being the one they all had to deal with was lovely, and the lever clock made every turn matter. I burned nearly all my cards though.
+- **Snap**, call 32, round 8: Last words: great fight. Two finishers and a run to the lever. Thank you.

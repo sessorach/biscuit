@@ -8,6 +8,7 @@
  "map": {
   "name": "Steam and stepping stones",
   "key": "One square is 1 m. # walls. ~ boulders. v steam vents. X lava. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who goes into a vent's square, or is Pushed into one, takes 6 Fire damage, once a turn. Anybody Pushed into the lava takes 12 and ends up on the nearest rock.",
+  "paths": true,
   "rows": [
    "######################",
    "#.......vXXv.........#",

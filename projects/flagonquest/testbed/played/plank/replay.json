@@ -1,0 +1,37 @@
+{
+ "rather": true,
+ "look": {
+  "floor": "#a9b0b8",
+  "#": "#4a525c",
+  "~": "#6f7884",
+  "X": "#1b1a1f",
+  "=": "#ddd2b8"
+ },
+ "title": "The plank: when enemies ignore a Taunt",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. Browndog Taunts everybody from the wrong side of a chasm. A combat log, battle report or fight viewer.",
+ "lead": "<p>Browndog started across a chasm from her friends and Taunted all five enemies from there. In round 2, <b>four of them took the Bad Luck and hit Sable and Ashleigh anyway</b>. When she'd run back over the plank, everybody went for her.</p><p>The party won in round 4. Sable and Ashleigh each went Down twice.</p>",
+ "warning": "<p><b>Beornhard's big spell was too good here.</b> Twice, his player made one flip for all four enemies in the line, when the rules want one for each. By the odds, about 2 or 3 of those 8 hits should have missed, which is 10 to 15 Health. So the fight was harder than it looks.</p>",
+ "caption": "The {attacks} attacks by Taunted enemies, from where each one stood. The four at Sable and Ashleigh are all round 2, before Browndog got back. B is Browndog, S Sable and A Ashleigh. Faded markers are the same person later on, and the arrows ending by Moss are round 3, when Browndog had come back.",
+ "names": false,
+ "scenery": [],
+ "found": [
+  "<b>Your rule works at both ends.</b> Enemies went past the Taunt when Browndog was out of reach, and came back to her when she wasn't. All 6 attacks at Browndog would have gone at Sable or Ashleigh without the Taunt.",
+  "<b>One Bad Luck barely slowed them.</b> By the odds, the four who ignored it should have done {pasthp} Health between them. It would've been 15.8 with no Taunt at all, and 9.7 with Bad Luck twice.",
+  "<b>That's because Good Luck piles up on hurt people.</b> Harl had Good Luck 5 on Sable, from Harried and Exhausted, so 1 Bad Luck got lost in it. Kett and Gant had less, and it cost them about a third.",
+  "<b>Sable was Down before her first turn.</b> Three enemies acted before her and all went for her. Her player's first real turn was round 3."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "All {foeflips} enemy attacks were in range and did the damage on their page."
+ ],
+ "missing": [
+  "<b>What Bad Luck twice would do to the GM's choices.</b> The odds above keep the same targets.",
+  "<b>The route of each move.</b> Only where it ended."
+ ],
+ "turns": {
+  "1 Kett": "The GM took this off Ashleigh's Health, when Kett's axe should turn it into Bleeding. It put that right in round 2.",
+  "2 Kett": "The GM worked out the Bleeding by hand here.",
+  "1 Beornhard": "One flip for four enemies. It should have been four flips.",
+  "2 Beornhard": "One flip for four enemies again."
+ }
+}

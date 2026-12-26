@@ -8,6 +8,7 @@
  "map": {
   "name": "The emperor and the hole",
   "key": "One square is 1 m. # walls. ~ pillars. X the hole. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. A Push that would put the emperor in the hole ends the fight. The emperor only goes half as far when it's Pushed. Anybody else who's Pushed in is out till the end of their next turn and loses 3 Health.",
+  "paths": true,
   "rows": [
    "####################",
    "#..................#",

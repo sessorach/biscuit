@@ -8,6 +8,7 @@
  "map": {
   "name": "Get to the ford",
   "key": "One square is 1 m. # walls. ~ carts and wreckage. , mud: 1 degree of Difficult Terrain. o the way out. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn on the way out can leave. The party wins if everybody still standing has left by the end of round 6. A Downed friend can be carried by somebody next to them, at half Speed.",
+  "paths": true,
   "rows": [
    "########################",
    "#...~......,,,....~....o",

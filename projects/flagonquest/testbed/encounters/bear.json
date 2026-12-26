@@ -8,6 +8,7 @@
  "map": {
   "name": "Dogs in the snow castle",
   "key": "One square is 1 m. # walls. ~ the legs of a giant table and chairs. , slippery ice: 1 degree of Difficult Terrain. Nobody can stand on ~, and it's Total Cover if one is right between you and the attacker. The dogs and the bear are used to the ice and ignore it.",
+  "paths": true,
   "rows": [
    "######################",
    "#........,,,.........#",

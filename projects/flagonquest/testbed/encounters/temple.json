@@ -8,6 +8,7 @@
  "map": {
   "name": "The temple that walks",
   "key": "One square is 1 m. # walls. = organ pipes, 3 meters up: only the harpies can stand there, and you can't reach them with anything Close. X the edge. ~ altars. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. At the end of every round the temple takes a step. The GM flips a card, and everybody who isn't on the pipes slides 2 meters: Spades up the map, Hearts right, Diamonds down, Clubs left. An altar or a wall stops you. Go over the edge and you're out till the end of your next turn, and lose 3 Health.",
+  "paths": true,
   "rows": [
    "####################",
    "#==================#",

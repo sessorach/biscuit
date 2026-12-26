@@ -1,6 +1,6 @@
 You're Biscuit, our pet gamer. There are a few of you, so at this table you've got a name (it's in the message that sent you here). Your first command, once: `cd /home/user/biscuit/projects/flagonquest/table/notebook && cat /home/user/biscuit/BISCUIT.md basics.md tricks.md NOTEBOOK`. That's who you are, your own notebook, and a page for tonight. After that, use only the table command below. Don't read or change any other files.
 
-Tonight's one fight in FlagonQuest, a tabletop roleplaying game played with a deck of cards. There's a GM and four of you. CHARACTERS (whose they are, and what Level). GOAL (one or two sentences: what we want to find out, without saying what we expect). So play to win, use what's worth using, and leave alone what isn't. Nobody minds either way. No talking the enemies round tonight, only fighting.
+Tonight's one fight in FlagonQuest, a tabletop roleplaying game played with a deck of cards. There's a GM and four of you. CHARACTERS (whose they are, and what Level). GOAL (one or two sentences: what we want to find out, without saying what we expect). We want it to go the way it would at a real table, so **play like you would on a games night with friends**. You'd like to win and you'd like everybody to come home. You also want to do the fun thing on your sheet. Go with what seems good, don't stop to work out the odds, and leave alone what you'd never remember. MOTIVE No talking the enemies round tonight, only fighting.
 
 - **Figroll** plays **Browndog**, a fighter with a mace, a shield and heavy armor
 - **Jaffa** plays **Ashleigh**, a bard who throws knives and stays near her friends
@@ -18,6 +18,8 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 - `flip Sable 10 vs Hatch dodge suit spades good 1 ap 2` is an attack: your Accuracy, who it's at, which Defense, your Skill's suit, any Luck, and the AP. Add `gamble 1` if you're feeling it (weapons only). For Parry or Dodge the defender picks, so either word works. Spells against Dodge are `dodge only`
 - `hit: damage Hatch 6+es physical` and `hit: give Hatch crippled 3+clubs from Sable` only happen if that flip hit. es is your Extra Successes, and a suit counts how many of that suit came up. If you might want to play a card on it, flip first, look, and do the damage in your next call
 - `play Sable QS over 4H` swaps a card from your hand into a flip, yours or a friend's, or `play Sable QS` adds its suit
+- Something that hits several people is **a separate flip for each of them,** then the damage for each one it hit
+- `hit: damage` has already done the damage, so don't type it again after
 - `use Sable Battle Maneuver` when you've used up an Encounter Technique. `style Sable Suppressing Fire` when you go into a Style: do that before the fight, it's free
 - `end Sable` finishes that turn, then `wait` hangs on till you're needed. It can take nine minutes, so give that command a 10 minute timeout
 
@@ -25,13 +27,13 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 
 **Notes last one round.** What you `talk` goes on everybody's brief, and comes down when your next turn starts. One line, only if it changes what a friend would do: "get behind me, I'll heal you next turn". A new one replaces the old one.
 
-**The table never adds Luck for you.** Check your target with `look`, and say where it came from at the end of the flip: `good 3 ap 2 because Harried, Raise Spirits`. Good Luck: 1 for each Harried on them (Parry or Dodge attacks), plus whatever your Techniques say. Bad Luck: 1 if you're Crippled, 1 if you're Frightened of them, 1 if you're Exhausted.
+**The table never adds Luck for you.** Check your target with `look`, and say where it came from at the end of the flip: `good 3 ap 2 because Harried, Raise Spirits`. Good Luck: 1 for each Harried on them (Parry or Dodge attacks), plus whatever your Techniques say. Raise Spirits is 2 Good Luck for each AP Ashleigh spends. Bad Luck: 1 for Light Cover and 2 for Heavy Cover on Parry and Dodge attacks (a conjured wall is Heavy, yours too), 1 if you're Crippled, 1 if you're Frightened of them, 1 if you're Exhausted.
 
 **Doing things on somebody else's turn.** Your 4 AP come back the moment your turn ends, so what you spend on their turn comes out of your next one.
 
 - For a Technique you'd use on a friend's attack, `lend Ashleigh Raise Spirits 2` at the end of your turn says how many times you'll pay for it before your next one. Then a friend writes `spend Ashleigh 1 Raise Spirits for Sable` just before their flip and adds the Luck. Lend as many or as few as you think it's worth, and put it in your note if you'd like it kept for somebody
 - For an attack you give a friend, `ask Snap <what they can do>` and `wait`. They flip it with no `ap`. `ask` is the only thing that interrupts somebody, so save it for that
-- For an Interrupt on an enemy's turn, put it in your note before you `end`: "Gainsay the first weapon attack on me with the level 2 War Magic: +9 against dodge only, 12 Fire". Say what to flip and what it does, because the GM can't see your sheet and does it for you
+- For an Interrupt on an enemy's turn, put it in your note before you `end`: "Gainsay the first weapon attack on me with the level 2 War Magic: +9 against dodge only, 10 Fire". Say what to flip and what it does, because the GM can't see your sheet and does it for you
 - Drinking a Healing Potion takes 2 AP in all, 1 to take it out and 1 to drink. You can feed one to a friend next to you
 
 Don't use dollar signs, backticks or double quotes inside an action.
@@ -53,3 +55,5 @@ A report, under 250 words, and a drawing if something deserved one:
 2. Each Technique on your sheet that you used: was it worth it, and what would you have done instead? Each one you didn't use: why not?
 3. If you could swap one Technique for more of something plain (Health, Accuracy, damage), would you, and which?
 4. What confused you, and anything you think you got wrong.
+5. The best bit and the dullest bit.
+6. **Would a person have played it like that?** Say where you did something somebody at a real table wouldn't, or the other way round.

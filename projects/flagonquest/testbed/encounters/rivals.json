@@ -8,6 +8,7 @@
  "map": {
   "name": "The other party",
   "key": "One square is 1 m. # walls. ~ ribs of something, growing out of the floor. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Nothing special. The knight's Taunts work on you exactly as Browndog's do on them.",
+  "paths": true,
   "rows": [
    "######################",
    "#....................#",

@@ -62,6 +62,12 @@ for i, l in enumerate(log):
         c = now[m[1]]
         for e, n in re.findall(r'(\w+) down to (\d+)', m[2]): c['fx'][e] = int(n)
         for e in re.findall(r'(\w+) (?:ends|clears)', m[2]): c['fx'].pop(e, None)
+        if b := re.search(r'bleeds, loses (\d+) Health(?: \((\d+) stopped by Protected\))?', m[2]):
+            lost, kept = int(b[1]), int(b[2] or 0); c['hp'] -= lost; c['sh'] = max(0, c['sh'] - lost); add('note', text=f"{m[1]} bleeds and loses {lost} Health" + (f' ({kept} stopped by Protected)' if kept else '') + (f'. {m[1]} is Down' if 'IS DOWN' in m[2] else ''))
+            for e, k in (('Protected', kept), ('Bleeding', lost + kept)):
+                if e in c['fx']: c['fx'][e] -= k
+                if c['fx'].get(e, 1) <= 0: c['fx'].pop(e)
+            if 'IS DOWN' in m[2]: c['down'] = True
         T['after'] = snap(); T['marks'] = dict(marks); turns.append({'who': m[3], 'round': int(m[4]), 'items': [], 'before': snap()}); last = None; continue
     if m := re.match(r'(\w+) (?:moves (\d+) m to|ends up at) (\d+),(\d+)', t): now[m[1]]['pos'] = [int(m[3]), int(m[4])]; add('move', text=t.replace(',', ', ', 1)); T['ap'] = T.get('ap', 0) + ('(1 AP' in t); last = None; continue
     if m := re.match(r'(\w+) flips (.*?)(?: \(Luck ([+-]\d+)\))? against (\w+): (\d+)([+-]\d+) = (\d+), (hits|misses)(?: with (\d+) Extra)?', t):
@@ -138,8 +144,15 @@ for x in th:
     (at or turns[0 if x['round'] == 0 else -1]).setdefault('think', []).append(x)
 
 # ---- the page
+LOOK = notes.get('look')  # colours for a map that isn't the river: floor, wall, solid, and one for each other letter
 W, H = len(enc['map']['rows'][0]), len(enc['map']['rows']); mark = {n: end[n]['mark'] for n in end}
 def field(box, extra='', tokens=True, names=()):
+    if LOOK:
+        o = [f'<svg viewBox="{box}" role="img" aria-label="Battle map">', f'<rect width="{W}" height="{H}" fill="{LOOK["floor"]}"/>']
+        for y, r in enumerate(enc['map']['rows']):
+            for m in re.finditer(r'([^.~])\1*', r): o.append(f'<rect x="{m.start()}" y="{y}" width="{len(m[0])}" height="1.02" fill="{LOOK[m[1]]}"/>')
+            o += [f'<rect x="{x + .1}" y="{y + .1}" width=".8" height=".8" rx=".18" fill="{LOOK["~"]}"/>' for x, c in enumerate(r) if c == '~']
+        return ''.join(o) + f'<path class="grid" d="{"".join(f"M{x} 0V{H}" for x in range(1, W))}{"".join(f"M0 {y}H{W}" for y in range(1, H))}"/>' + extra + '</svg>'
     o = [f'<svg viewBox="{box}" role="img" aria-label="Battle map">', f'<rect class="water" x="0" y="0" width="{W}" height="{H}"/>']
     o += [f'<path class="ripple" d="M{x} {y}q.5-.18 1 0t1 0"/>' for x, y in [(4, 1.9), (9, 3.2), (16, 1.7), (13, 7.3), (5, 7.5), (18.5, 4.6), (2, 4.4), (8, 5.6), (15, 5.1)]]
     for y, r in enumerate(enc['map']['rows']):
@@ -161,7 +174,7 @@ def picture():
     for c in choices:
         for n, p in ((c['foe'], c['frm']), (c['at'], c['to']), (c['taunter'], c['tpos'])): spots.setdefault(n, []).append(tuple(p))
     for n, ps in spots.items():
-        for j, p in enumerate(list(dict.fromkeys(ps))[:1 if n == choices[0]['taunter'] else None]): o.append(token(n, *p, '' if j == 0 else 'ghost', f'<text class="nm" style="text-anchor:{"start" if n in FOES else "middle" if p[0] < 4 else "end"}" x="{.56 if n in FOES else 0 if p[0] < 4 else -.56}" y="{.17 if n in FOES or p[0] >= 4 else .98}">{n}</text>' if j == 0 else ''))
+        for j, p in enumerate(list(dict.fromkeys(ps))[:1 if n == choices[0]['taunter'] else None]): o.append(token(n, *p, '' if j == 0 else 'ghost', f'<text class="nm" style="text-anchor:{"start" if n in FOES else "middle" if p[0] < 4 else "end"}" x="{.56 if n in FOES else 0 if p[0] < 4 else -.56}" y="{.17 if n in FOES or p[0] >= 4 else .98}">{n}</text>' if j == 0 and notes.get('names', True) else ''))
     defs = ''.join(f'<marker id="{i}" viewBox="0 0 6 6" refX="4" refY="3" markerWidth="4.2" markerHeight="4.2" orient="auto"><path class="{c}" d="M0 0L6 3L0 6z"/></marker>' for i, c in (('h1', 'm1'), ('h2', 'm2')))
     return field(f'{max(0, x0 - 1)} 0 {min(W, x1 + 3) - max(0, x0 - 1)} {H}', f'<defs>{defs}</defs>' + ''.join(o))
 

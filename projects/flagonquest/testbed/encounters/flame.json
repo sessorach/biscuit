@@ -8,6 +8,7 @@
  "map": {
   "name": "The yellow light",
   "key": "One square is 1 m. # walls. ~ broken pillars. l the light. X the flame. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn in the light is attacked by it: +6 against Mental. If it hits, they're Vulnerable twice. The five of them don't mind it.",
+  "paths": true,
   "rows": [
    "####################",
    "#......lllll.......#",

@@ -4,6 +4,10 @@ The standard way, agreed with the user on December 26, 2026. Use it for any figh
 
 **One Biscuit is the GM and four are the party, one character each.** You're the host: you pick what to test, set all five up, check what they tell you and write down what matters. That's 5 agents at once, so say roughly what it'll cost first. The four balance fights are [the worked example](balance/README.md).
 
+**What it's for:** getting close to a real table when there aren't any playtesters, about 80% of the way. The Biscuits clear up the obvious problems, so that real players' time goes on the subtle ones. So the players each get something they want out of the evening as well as a character, and the GM is asked to run it for friends.
+
+**Always say where they didn't act like people.** Read the log for it, because when you ask them they say "mostly". [What we've seen so far](testbed/played/README.md): they don't argue or ask, they're cheerful about bad luck, they do too many sums, and the GM misses the obvious clever play.
+
 ## 1. Write the brief first
 
 A few lines in the test's own README, before anybody sits down:

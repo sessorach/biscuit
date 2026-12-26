@@ -1,0 +1,44 @@
+- **Jaffa**, call 2, round 0: Aim: keep everybody upright with Raise Spirits and Protected, and get somebody across the plank home.
+- **Snap**, call 2, round 0: Plan: hang back, Doubleshot the nearest big man, save Wing Clips for whoever reaches us.
+- **Oatcake**, call 2, round 0: Plan: get the melee lot in a row for the big fire line, snipe with the long ones, keep Wall of Shadows for Rusk's bow or for the plank.
+- **Figroll**, call 2, round 0: Plan: Gatekeeper early so the four on the far side have Bad Luck on anyone but me, then go and hit Rusk, the only one I can reach.
+- **GM**, call 4, round 1: Moss goes for Sable, because she is 3 m off, joint nearest with Ashleigh, and she has the bow. No Taunt or Fright.
+- **GM**, call 5, round 1: Rusk goes for Sable, because all three in light armor are unhurt, and she is Harried. No Taunt or Fright. He also ducks behind the rubble on his side.
+- **GM**, call 6, round 1: Harl goes for Sable, because she is joint nearest with Ashleigh, already bleeding, and wrong-footed twice. No Taunt or Fright.
+- **GM**, call 7, round 1: Kett goes for Ashleigh, because with Sable down nobody standing is hurt, and she is the light-armored one closest to hand. No Taunt or Fright.
+- **Jaffa**, call 3, round 1: Sable is Down next to me, so: potion to get her up, then Heroic Inspiration to put Protected on all of us, me extra since I am Exhausted. No knife this turn. Raise Spirits lent for next.
+- **GM**, call 8, round 1: Gant goes for Ashleigh, because she is as near as Sable, looks just as bad, and was just seen getting Sable back on her feet. No Taunt or Fright.
+- **Oatcake**, call 4, round 1: Oh, they queued up. Four in a column. Stepping to the top of the line and lighting all four, then jaunting out.
+- **Oatcake**, call 6, round 1: Four for four. One card flip, very happy. Jaunted to the corner so chasing me costs them. Spare Raise Spirit left for Sable.
+- **Figroll**, call 3, round 1: Turn 1: keep Sable and Ashleigh alive. The Gatekeeper on all five so they all swing badly at anyone but me.
+- **Figroll**, call 5, round 1: All five Taunted, first time of asking. Now walk up to Rusk and Half Guard him for Protected, saving Brace for later.
+- **GM**, call 9, round 2: Moss goes for Sable with the Bad Luck, because Browndog is 12 m off across the drop, out of reach this turn, and Sable is right beside his maul, badly hurt. Without the Taunt, Sable too.
+- **GM**, call 10, round 2: Rusk goes for Browndog, because he Taunted him and is right in his face. Without the Taunt, he would have shot Sable, the worst hurt.
+- **GM**, call 11, round 2: Harl goes for Sable with the Bad Luck, because Browndog is over the drop and out of reach, and she is right next to him and reeling. Without the Taunt, the same.
+- **GM**, call 15, round 2: Kett goes for Ashleigh with the Bad Luck, because Browndog is across the drop and out of reach, and with Sable down Ashleigh is the only hurt one standing. Without the Taunt, the same.
+- **Jaffa**, call 5, round 2: Sable is Down again. Second potion on her so she can finish Gant, rather than my weak knife. 1 AP spare: Rally to Victory skipped, our hands are still full and it costs me a card.
+- **GM**, call 16, round 2: Gant goes for Ashleigh with the Bad Luck, because Browndog is out of reach, and she is the one who keeps putting Sable back on her feet. Without the Taunt, the same.
+- **Oatcake**, call 7, round 2: Plan: they are STILL in a column. Burning two junk cards (3C, AD) with Warmage's Reserves to get the fire line back and do it again. Ashleigh is down but Sable is right next to her.
+- **Oatcake**, call 10, round 2: Gant cooked. Last AP to walk away from the mauls.
+- **Figroll**, call 7, round 2: Turn 2: Ashleigh is down and Sable is on the floor half the time. Leaving Rusk, running back over the plank to stand between them and the mauls. Bracing with the spare AP.
+- **GM**, call 17, round 3: Moss goes for Browndog, because Browndog Taunted him and is now right next to him, which suits him fine. Without the Taunt, Sable, who is adjacent and one tap from down.
+- **GM**, call 18, round 3: Rusk goes for Browndog, because Browndog Taunted him and he has a clear shot. Without the Taunt, Sable, the worst hurt one standing. He steps out for the shot and ducks back behind the rubble.
+- **GM**, call 19, round 3: Harl goes for Browndog, because Browndog Taunted him and is within arms reach, and already wrong-footed. Without the Taunt, Sable, who is adjacent and nearly gone.
+- **Snap**, call 3, round 3: Ashleigh's down next to me and Harl and Moss are shoulder to shoulder, so: potion for her, then Ricochet Shot through both. Doubleshot gets skipped, no AP for it.
+- **Snap**, call 4, round 3: Using Ricochet Shot (the level 3 Battle Maneuver): two hurt big men side by side, and it cripples both. Perfect Strike too, ditching the 3S, because I am Exhausted and Crippled and need the luck. Gamble 1 because I feel it.
+- **Snap**, call 6, round 3: Ricochet landed on both, but their armor ate most of it (9 damage became 3). Expected them to drop.
+- **GM**, call 20, round 3: Kett goes for Browndog, because Browndog Taunted him and he can get round to him, and Browndog has been wrong-footed three times over. Without the Taunt, Ashleigh, adjacent and barely up.
+- **Jaffa**, call 7, round 3: Bleeding will drop me at the end of this turn, so I go out swinging: knife at badly hurt Harl, and a Down would set off Cry of Victory.
+- **Jaffa**, call 11, round 3: Harl went down to my knife! Cry of Victory, free, on Moss and Kett in earshot. Rusk is too far.
+- **Oatcake**, call 11, round 3: Plan: two long-range zaps, Moss then Kett, both badly hurt. Should end it over here.
+- **Oatcake**, call 13, round 3: Kett cooked. Moss flip missed at 12; I had a card to fix it but rolled the second spell before playing it, so the chance was gone. My fault. Gainsay is moot: both small War Magics are spent.
+- **Figroll**, call 9, round 3: Turn 3: Moss is one tap from done, so hit him first, then get over to Ashleigh with a potion.
+- **GM**, call 24, round 4: Rusk goes for Browndog, because the Taunt is still on him and his bow reaches. Without the Taunt, Sable, the worst hurt one standing. He stays tucked behind the rubble.
+- **Snap**, call 7, round 4: Only Rusk left. Stepping up to 7,1 so the rock is not between us, then the other Battle Maneuver (no second man next to him, this is the right one) plus Doubleshot. Big finish wanted.
+- **Snap**, call 9, round 4: No ruling yet, so the repeat shot goes without Calculated to be fair. Perfect Strike on it with the 6C, as he is badly hurt.
+- **Snap**, call 10, round 4: Missed at 15. Spending the JS over the 5H: it hits and the spade means the damage gets past his armor.
+- **Snap**, call 12, round 4: The GM ruled the repeat keeps Wing Clip, so that goes on too. Rusk is still up; no AP left.
+- **Oatcake**, call 14, round 4: Plan: burn a junk heart to get a long zap back, walk up to the plank end and shoot Rusk with Harried luck.
+- **Oatcake**, call 16, round 4: Got him through the Harried luck, a King among the three cards. Fight over from my side.
+- **Figroll**, call 12, round 4: Fight over. Potion into Ashleigh.
+- **Snap**, call 13, round 4: Good fight. Best moment was Ricochet through Harl and Moss right after getting Ashleigh up. Two rounds on the floor before I got a go was rough.
