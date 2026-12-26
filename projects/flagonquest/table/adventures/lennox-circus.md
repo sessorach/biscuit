@@ -42,7 +42,7 @@ Nobody's in. Three mirrors under a cloth. Whoever looks sees themselves, and the
 - **The gold one shows something they want.** Ask them.
 - **The black one shows something they're afraid of.** Ask, and it's 11 with Composure not to take a step back and knock something over (Eyes +1).
 
-**The plain mirror's the one that matters.** On its back: *HE WON'T HAVE THIS ONE IN THE HOUSE.* Academics, Sorcery or Theurgy 11: a devil's true name undoes him. It's as big as a tea tray, and carrying it takes both hands. If they leave it, they can come back for it before the show.
+**The plain mirror's the one that matters.** On its back: *HE WON'T HAVE THIS ONE IN THE HOUSE.* Academics, Sorcery or Theurgy 11: a devil's true name undoes him. It's as big as a tea tray, and carrying it takes both hands. Strapped to a pack, it's 2 AP to get out. If they leave it, they can come back for it before the show.
 
 ## 3. The clown's wagon
 
@@ -59,7 +59,7 @@ The curtains are drawn and there's somebody breathing in the closet. This is Wal
 A bathtub full of snakes, and on a stool on the far side a little china clown with a chipped nose. The snakes aren't asleep. They're just snakes.
 
 - Getting to it: Acrobatics, Stealth or Survival 11, or a good idea for free. A miss is an attack, Accuracy 4 against Vital Defense, 2 Physical damage that Resist doesn't help with.
-- **The china clown looks after whoever's holding it.** The first attack that would hit them tonight misses, and the clown breaks.
+- **The china clown looks after whoever's holding it.** The first attack that would hit them tonight misses, and the clown breaks. Tell them so when somebody takes it, and write down who has it: `track Clown 1`.
 - **Taking a snake along** is Survival 14. It's a perfectly ordinary snake. Let them make something of it.
 
 ## 5. The practice ring
@@ -113,7 +113,7 @@ The town thinks it's part of the show.
 
 ### The cage and the winch
 
-**At the end of each round, if nobody from the party's next to the winch (W), `track Cage +1`.** At 3 it goes down the hole. Nobody's dead: he has them, and now only his name gets them back. Next to the winch, 2 AP and Might or Craft 11 brings it up one.
+**At the end of each round, if nobody from the party's next to the winch (the = squares) and on their feet, `track Cage +1`.** At 3 it goes down the hole. Nobody's dead: he has them, and now only his name gets them back. Next to the winch, 2 AP and Might or Craft 11 brings it up one.
 
 ### His name
 

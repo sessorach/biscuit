@@ -17,7 +17,7 @@ Persuasion, Presence or Rapport. Big conversations need a few successes between 
 
 ## Fights
 
-- **4 AP a turn.** An attack is 2, a move is 1, and Techniques say. Anything I haven't spent when my turn ends is gone. "Encounter" Techniques are once a fight.
+- **4 AP a turn.** An attack is 2, a move is 1 and goes up to my Speed in meters, and Techniques say. Anything I haven't spent when my turn ends is gone. "Encounter" Techniques are once a fight.
 - Weapons go against **Parry or Dodge,** and the target picks. Each Extra Success is +1 damage.
 - **Harried:** attacks on them have Good Luck, once for each stack, till the end of their turn. Using Parry or Dodge gives them one, hit or miss.
 - **Crippled:** Bad Luck on their attacks. **Taunted:** Bad Luck unless they go for whoever did it. **Protected:** soaks up lost Health, a stack a point.

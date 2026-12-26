@@ -213,9 +213,10 @@ class Table:
     def do_move(self, a):
         n, r = self.find(a, own=True); m = re.fullmatch(r'(\d+)\s*,\s*(\d+)(\s+free)?', r)
         if not m: raise Oops('Say where, like "move Wren 4,6".')
-        if not m[3]: self.pay(n, 1)
+        if not m[3]: self.pay(n, 0 if self.c[n]['ap'] else 1)  # a move that can't happen doesn't cost anything
         d = self.put(n, int(m[1]), int(m[2])); speed = max(0, self.c[n]['speed'] - self.c[n]['fx'].get('slowed', {}).get('n', 0))
         if d > speed: self.audit(kind='too far', name=n, moved=d, speed=speed)
+        if not m[3]: self.pay(n, 1)
         return self.tell(f"{n} moves {d} m to {m[1]},{m[2]}" + ('' if m[3] else f" (1 AP, {self.c[n]['ap']} left)"))
     def do_place(self, a):
         n, r = self.find(a); m = re.match(r'(\d+)\s*,\s*(\d+)', r)
@@ -333,8 +334,10 @@ class Table:
         n, r = self.find(a); m = re.match(r'(\S+)\s*(shallow|deep)?', r, re.I); c = self.c[n]
         if c['side'] == 'foe': k = self.amount(m[1]); c['health'] = min(c['max'], c['health'] + k); up = c['down'] and c['health'] > 0; c['down'] = c['health'] <= 0; return self.tell(f'{n} heals {k}' + (' and is back up' if up else ''))
         if not m or not m[2]: raise Oops('How much, and shallow or deep?')
-        k = self.amount(m[1]); i = m[2].lower(); c[i] = min(c['max'][i == 'deep'], c[i] + k); c['down'] = c['deep'] <= 0
-        return self.tell(f"{n} heals {k} {i.title()}: Shallow {c['shallow']}, Deep {c['deep']}")
+        k = self.amount(m[1]); i = m[2].lower(); first = i == 'shallow' and c['down'] and k > 0  # the first point gets a Downed friend up
+        if first: c['deep'] += 1; k -= 1
+        c[i] = min(c['max'][i == 'deep'], c[i] + k); c['down'] = c['deep'] <= 0
+        return self.tell(f"{n} heals {'1 Deep and ' if first else ''}{k} {i.title()}: Shallow {c['shallow']}, Deep {c['deep']}")
 
     def chip(self, n, e, k, by):
         fx = self.c[n]['fx']

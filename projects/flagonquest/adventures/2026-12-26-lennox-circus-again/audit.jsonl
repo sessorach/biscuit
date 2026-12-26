@@ -1,0 +1,23 @@
+{"round": 1, "who": "GM", "kind": "luck", "by": "Colossus", "target": "Aldric", "defense": "parry", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 1}
+{"round": 1, "who": "Figroll", "kind": "luck", "by": "Aldric", "target": "Zara", "defense": "mental", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 4}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Biscotti", "target": "Aldric", "defense": "parry", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 1}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Zara", "target": "Aldric", "defense": "parry", "good_from_chips": ["harried"], "bad_from_chips": [], "claimed": [1, 0], "net_expected": 1, "net_claimed": 1, "distance": 4}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Zara", "target": "Aldric", "defense": "parry", "good_from_chips": ["harried", "harried"], "bad_from_chips": [], "claimed": [2, 0], "net_expected": 2, "net_claimed": 2, "distance": 4}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Duchess", "target": "Aldric", "defense": "parry", "good_from_chips": ["harried", "harried", "harried", "target exhausted"], "bad_from_chips": [], "claimed": [3, 0], "net_expected": 4, "net_claimed": 3, "distance": 1}
+{"round": 2, "who": "Snap", "kind": "luck", "by": "Wren", "target": "Duchess", "defense": "parry", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 8}
+{"round": 2, "who": "Oatcake", "kind": "luck", "by": "Tansy", "target": "Duchess", "defense": "parry", "good_from_chips": ["harried", "harried", "harried", "harried", "harried"], "bad_from_chips": [], "claimed": [5, 1], "net_expected": 5, "net_claimed": 4, "distance": 1}
+{"round": 2, "who": "GM", "kind": "luck", "by": "Biscotti", "target": "Aldric", "defense": "parry", "good_from_chips": ["target exhausted"], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 1, "net_claimed": 0, "distance": 1}
+{"round": 3, "who": "Snap", "kind": "luck", "by": "Wren", "target": "Biscotti", "defense": "vigilant", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 9}
+{"round": 3, "who": "Snap", "kind": "luck", "by": "Wren", "target": "Biscotti", "defense": "parry", "good_from_chips": ["harried", "harried", "harried"], "bad_from_chips": [], "claimed": [6, 1], "net_expected": 3, "net_claimed": 5, "distance": 9}
+{"round": 3, "who": "Jaffa", "kind": "too far", "name": "Bramble", "moved": 3, "speed": 2}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Inferna", "target": "Aldric", "defense": "parry", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 3}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Odile", "target": "Aldric", "defense": "mental", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 1}
+{"round": 1, "who": "GM", "kind": "luck", "by": "Odile", "target": "Aldric", "defense": "mental", "good_from_chips": ["vulnerable"], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 1, "net_claimed": 0, "distance": 1}
+{"round": 1, "who": "GM", "kind": "luck", "by": "LongTom", "target": "Aldric", "defense": "parry", "good_from_chips": ["harried", "target exhausted"], "bad_from_chips": [], "claimed": [1, 0], "net_expected": 2, "net_claimed": 1, "distance": 2}
+{"round": 2, "who": "Jaffa", "kind": "too far", "name": "Bramble", "moved": 4, "speed": 2}
+{"round": 2, "who": "Jaffa", "kind": "too far", "name": "Bramble", "moved": 4, "speed": 2}
+{"round": 2, "who": "Jaffa", "kind": "too far", "name": "Bramble", "moved": 4, "speed": 2}
+{"round": 2, "who": "GM", "kind": "luck", "by": "Inferna", "target": "Bramble", "defense": "dodge", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 3}
+{"round": 2, "who": "GM", "kind": "luck", "by": "Inferna", "target": "Wren", "defense": "dodge", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 3}
+{"round": 2, "who": "GM", "kind": "luck", "by": "Odile", "target": "Aldric", "defense": "mental", "good_from_chips": ["vulnerable", "target exhausted"], "bad_from_chips": [], "claimed": [4, 0], "net_expected": 2, "net_claimed": 4, "distance": 1}
+{"round": 2, "who": "GM", "kind": "luck", "by": "Odile", "target": "Bramble", "defense": "mental", "good_from_chips": [], "bad_from_chips": [], "claimed": [0, 0], "net_expected": 0, "net_claimed": 0, "distance": 1}

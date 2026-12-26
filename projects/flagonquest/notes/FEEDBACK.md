@@ -2,6 +2,50 @@
 
 Newest first. Their exact words are in [`games/*/remarks.md`](../games). "Checked" means the host looked at the site's code or the rulebook. Everything in the first table was fixed the same day, along with the Feature search and a note when you're wearing armor you're not strong enough for. It's on the game's working branch and not on the live site yet. The rules questions are with the designer.
 
+## December 26, 2026: The circus again, with harder fights
+
+[The story](../adventures/2026-12-26-lennox-circus-again/STORY.md), and [the pages the GM had](../adventures/2026-12-26-lennox-circus-again/adventure-as-played.md). Same adventure, same characters, and players who didn't know they'd been before. It's the first game with the [starting notebook](../table/notebook/README.md). All four would come back. Checked against the log and the rules.
+
+**Did harder work? Mostly.**
+
+| | December 25 | December 26 |
+|---|---|---|
+| Behind the tents | under 2 rounds, 3 Health lost | into round 3, 5 Health lost, Aldric Exhausted |
+| The big top | 1 round, nobody hurt | into round 3, Aldric Downed twice, Bramble Exhausted |
+| What the players said | too easy | first about right or slightly easy, second about right to hard |
+| What the GM said | too easy | first still too easy, second about right but too short |
+
+- **Names against 12 still never failed.** Eight tries behind the tents and eight successes, three of them by swapping in a Jack or a Queen. The limit of one try a round didn't matter, because there are four players and four performers.
+- **Odile's still talked down before the good parts.** One success a round makes it three rounds and no fewer, and that's all it took. The Cage stayed at 0, nobody used the mirror till the fight was over, and the devil made one offer.
+- **Aldric took nearly all of it,** both times. Tansy and Wren weren't touched all night.
+
+**Things that went wrong at the table, and what they changed**
+
+- **Everybody forgot the china clown.** Aldric had it on his belt, and it should've made Marigold's first knife miss. He'd have lost 2 Health in that fight, not 5. The GM only told them it "would look after whoever has it". The page now says to tell them, and to keep track of who has it.
+- **Bramble ran 12 meters in three moves, and her Speed is 2.** She shouldn't have reached Aldric in round 2 of the big top. The table notes that for the host and says nothing, as it's meant to, and nobody noticed. Jaffa said she couldn't tell how far a move goes. It's in the notebook now.
+- **Aldric missed his turn in round 3.** Wren's potion should've got him up, and the table left him Downed (see below). He had the mirror, so that might be why it never came out.
+- **The GM forgot the devil's turn** at the end of round 2, and said so.
+
+**The notebook**
+
+- **They looked up the rules less, apart from Jaffa.** Figroll went from seven lookups to one, Snap from four to none. Jaffa went from two to six, all about effects she'd just been given.
+- **They used** the hand swaps, Support, piling on and "ask what's in the room". Figroll and Snap played their usual turns.
+- **Nobody Gambled, and 17 cards went home unused,** with the page about both in front of them. Figroll played none at all.
+- **Added:** how far a move goes, Bramble's Speed, that From the Brink of Death needs her next to them, and Wren's +7. **Left out:** "names before knives" and "read the whole paper", which are about this adventure.
+
+**For the designer**
+
+- **What a potion on a friend costs.** Snap wanted it on the sheet. The glossary has it: 1 AP, next to them, and it has to be in your hand.
+- **Frightened counts when you're trying to talk to them.** Right by the book, and Jaffa was surprised.
+
+**The tool's fault, both fixed**
+
+- **Healing a Downed friend's Shallow Health didn't get them up.** The book says the first point can go to Deep.
+- **A move into somebody or something solid still cost 1 AP.** Bramble lost 2 AP that way. Jaffa thought her Support had cost it. Wren probably lost one last time, too.
+- Also, W was both Wren and the squares by the winch. Those are = now.
+
+**Not decided:** make Odile's last success wait till somebody's shown the devil the mirror, so the best part of the page happens in the fight. That's the host's idea. The GM's were 4 successes, or waking Roz or Tobias first, and names against 13.
+
 ## December 25, 2026: The Lennox Family Amazing Circus
 
 [The story](../adventures/2026-12-25-lennox-circus/STORY.md), and [the pages the GM had](../adventures/2026-12-25-lennox-circus/adventure-as-played.md). Sleepwalking performers, a devil who's ashamed of his name, and a custard pie. All four would come back, and all four liked it better than a plain fight. Checked against the log and the rules.
