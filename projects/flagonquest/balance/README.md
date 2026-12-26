@@ -4,7 +4,7 @@ FlagonQuest's balance notes price a lot of Techniques with a combat simulator. T
 
 **The main find: the simulator's enemies always obey a Taunt, and the GM's never did.** The Gatekeeper is still worth having, but as Bad Luck on every enemy and not as a way to choose who gets hit.
 
-**Read that with this in mind.** The designer's notes say a Taunted enemy goes for its Taunter, and that enemies go by position and what they can see. This GM was told Taunted enemies may choose, and the table showed exact Health and Protected. So the Taunt numbers here are for enemies who choose, and they don't show that the simulator has it wrong. [How we test](../TESTING.md) has the rules for next time.
+**Read that with this in mind.** The designer expects a Taunted enemy to go for its Taunter, all else equal, unless the Taunter's hard to get to. They also say that enemies go by position and what they can see. This GM was told to do whatever a sensible enemy would, and the table showed exact Health and Protected. So the Taunt numbers here are for enemies who pick whoever they'd rather hit, and they don't show that the simulator has it wrong. [How we test](../TESTING.md) has the rules for next time.
 
 **[The replay of Ford A](replays/ford-A.html)** goes through one of these fights turn by turn, with what everybody was thinking. GitHub shows it as code, so download it to open it.
 
@@ -63,6 +63,8 @@ These came up without our testing for them, so they're leads.
 - The GM was told that Taunted enemies may choose, which is what the rule says. That's a nudge, compared with a GM who assumes they have to obey.
 - Set A and set B swap three things at once, so the fights as a whole don't say which one mattered.
 - The table's slips: it doesn't give Sable the Good Luck on Reflex from One Eye Behind You, two of Beornhard's casts in quarry B weren't paid for, and two or three Raise Spirits had their Luck undercounted.
+
+**If ignoring a Taunt gave Bad Luck twice,** which the designer has wondered about, the 15 attacks that went elsewhere would've averaged 1.1 Health and not 1.6. Without the Taunt it's 2.2. Going for Browndog averaged 0.3, so by the odds alone they'd still have ignored it 14 times out of 15, the same as now. It makes ignoring a Taunt cost nearly twice as much, but it doesn't make a tank with that much Protected worth hitting.
 
 ## Files
 

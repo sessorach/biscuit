@@ -31,9 +31,9 @@ From the designer's standing decisions ("Enemies don't know the party's Defenses
 
 - **They go by position and what they can see:** who's nearest, who looks worst hurt, who's in the lightest armor, who's Exhausted or Down.
 - **They don't know** Defenses, Resists, exact Health or cards, so "who's easiest to hit" is never the reason.
-- **A Taunted enemy goes for its Taunter.** The rule on the card only gives Bad Luck for going elsewhere, so a test can let them choose. If it does, the brief and the results both say so.
+- **A Taunted enemy goes for its Taunter, all else equal,** even over somebody it'd rather hit. It isn't forced to. If the Taunter's far away, or has moved off and left it next to the mage, it takes the Bad Luck and hits the mage. It won't spend its whole turn running after a tank. "The tank's too hard to hit" isn't a reason, because enemies don't know that. (The designer, December 26, 2026.)
 
-Deal the table with `--cues` and the GM sees the party as unhurt, hurt or badly hurt, and can't open their sheets. The first four balance fights were played without it and with enemies told they could choose, so their Taunt results only cover that.
+Deal the table with `--cues` and the GM sees the party as unhurt, hurt or badly hurt, and can't open their sheets. The first four balance fights were played without it, and their GM was told to do whatever a sensible enemy would, so their Taunt results only cover that.
 
 ## 4. Play it
 
@@ -75,6 +75,6 @@ You write the notes: the title, what to look for, what was checked and what's mi
 
 **High-level notes only,** for the user to go through in their own FlagonQuest session. A few lines for each thing worth another look:
 
-> **Re-evaluate The Gatekeeper.** We assumed a Taunt moves attacks onto the tank. With enemies free to choose, 15 of 20 went at somebody else, because the tank was so well protected. Details: a link to the test's folder here.
+> **Re-evaluate The Gatekeeper.** We assumed a Taunt moves attacks onto the tank. With enemies told to pick whoever they'd rather hit, 15 of 20 went at somebody else, because the tank was so well protected. Details: a link to the test's folder here.
 
 Say what was assumed, what happened, and under what rules. Leave the logs, chats and replays here. Notes the user has asked for can go straight onto their working branch. Changes to rules, cards or the site are theirs to make.

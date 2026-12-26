@@ -76,7 +76,7 @@ for i, l in enumerate(log):
             if taunter:
                 b = a['defense']; miss = m[4] != taunter
                 hurt = [(now[p]['hp'] / top[p], end[p]['resist']['physical'], p) for p in PCS if not now[p]['down']]; worst = min(h[0] for h in hurt)
-                choices.append({'n': len(choices) + 1, 'turn': len(turns) - 1, 'round': T['round'], 'foe': m[1], 'at': m[4], 'taunter': taunter, 'with': aim(m[1], m[4], b, -1 if miss else 0), 'without': aim(m[1], m[4], b), 'obey': aim(m[1], taunter, b), 'hit': m[8] == 'hits', 'lost': 0, 'frm': [*now[m[1]]['pos']], 'to': [*now[m[4]]['pos']], 'tpos': [*now[taunter]['pos']], 'worst': now[m[4]]['hp'] / top[m[4]] == worst})
+                choices.append({'n': len(choices) + 1, 'turn': len(turns) - 1, 'round': T['round'], 'foe': m[1], 'at': m[4], 'taunter': taunter, 'with': aim(m[1], m[4], b, -1 if miss else 0), 'without': aim(m[1], m[4], b), 'double': aim(m[1], m[4], b, -2), 'obey': aim(m[1], taunter, b), 'hit': m[8] == 'hits', 'lost': 0, 'frm': [*now[m[1]]['pos']], 'to': [*now[m[4]]['pos']], 'tpos': [*now[taunter]['pos']], 'worst': now[m[4]]['hp'] / top[m[4]] == worst})
                 last['choice'] = choices[-1]
         if 'is Harried once' in t: now[m[4]]['fx']['Harried'] = now[m[4]]['fx'].get('Harried', 0) + 1
         continue
@@ -195,7 +195,7 @@ def fill(t):
     v = {'attacks': len(choices), 'past': len(past), 'saved': f'{sum(c["without"][1] - c["with"][1] for c in past):.1f}', 'worst': sum(c['worst'] for c in past), 'better': sum(c['with'][1] > c['obey'][1] for c in past), 'flips': checks['flips'], 'foeflips': checks['foe'], 'obeyhp': f'{sum(c["obey"][1] for c in past):.1f}', 'pasthp': f'{sum(c["with"][1] for c in past):.1f}'}
     return re.sub(r'\{(\w+)\}', lambda m: str(v[m[1]]), t)
 print({k: v for k, v in checks.items()}, fill('past {past}/{attacks}, saved {saved}, worst hurt {worst}, better by odds {better}, expected {pasthp} against {obeyhp}'))
-for c in choices: print(c['round'], c['foe'], c['at'], [round(x, 2) for x in (*c['with'], *c['without'], *c['obey'])], c['worst'], c['hit'], c['lost'])
+for c in choices: print(f"round {c['round']}, {c['foe']} at {c['at']}: average Health with no Taunt {c['without'][1]:.2f}, with it {c['with'][1]:.2f}, if it gave Bad Luck twice {c['double'][1]:.2f}, going for {c['taunter']} {c['obey'][1]:.2f}")
 sec = lambda k: ''.join(f'<li>{fill(x)}</li>' for x in notes[k])
 data = {'turns': [{'who': T['who'], 'round': T['round'], 's': T['after'], 'b': T['before'], 'm': list(T.get('marks', {}).items()), 'a': [[f['frm'], f['to'], f['hit']] for f in T['items'] if f['kind'] == 'flip']} for T in turns], 'top': top, 'pcs': PCS, 'start': next((c['turn'] for c in past), 1)}
 first = turns[0]['before']
