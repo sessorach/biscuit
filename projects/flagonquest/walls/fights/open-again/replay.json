@@ -1,0 +1,30 @@
+{
+ "rather": true,
+ "whole": true,
+ "names": false,
+ "no_taunts": true,
+ "taunter": "Browndog",
+ "look": {"floor": "#a9ba86", "#": "#4e6140", "~": "#7b5b3d"},
+ "title": "The open field again: boxing Crane in",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. The same fight as last time, with players who remember it. A combat log, battle report or fight viewer.",
+ "lead": "<p>The players remembered losing here. This time they argued about the plan, settled on boxing Crane in with ice, and did it. <b>The ice cost him two turns of attacks, and four of the five enemies went Down.</b></p><p>Then nobody went after him. He stepped in, attacked and stepped away every round, and had three of the party Down when the fight was stopped after round 9.</p>",
+ "warning": "<p><b>It's one fight each way.</b> The enemies, characters and starting decks were the same as last time, but potions now have to get through Necrotic, which made this one a bit harder.</p>",
+ "caption": "",
+ "scenery": [],
+ "found": [
+  "<b>They kept to the plan.</b> Beornhard boxed Crane in even with Sable Down next to him, and the party went for the priest because he kept getting Tobble back up.",
+  "<b>The box stopped two turns of attacks.</b> Crane spent rounds 2 and 3 breaking one space.",
+  "<b>Crane still decided it.</b> He took off 27 Health from round 4 on, and lost 3."
+ ],
+ "checked": ["Replaying the log gives the same positions, Health and effects that the table finished with."],
+ "missing": [
+  "<b>Ashleigh cleared Sable's Necrotic while she was Down,</b> just before the GM ruled that she couldn't. It stood, and let the potion work.",
+  "<b>The players' own Luck</b> wasn't checked beyond Harried."
+ ],
+ "turns": {
+  "1 Beornhard": "The box: all eight spaces around Crane.",
+  "3 Crane": "He's through, after two turns of hacking.",
+  "4 Crane": "Out of the hole, attack, and back in.",
+  "6 Crane": "From here he leaves the ice and does the same thing in the open."
+ }
+}

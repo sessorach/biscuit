@@ -1,6 +1,6 @@
 # Wall of Ice and Wall of Fire
 
-**In short:** Ice is worth whatever the map makes it: far more than its price in a corridor, and nothing in [an open field](#the-third-fight-the-same-thing-in-an-open-field), where it ended up as the enemy's cover. Fire did about what it was priced for. Replays: [the corridor](ice.html), [the field](open.html).
+**In short:** Ice is worth whatever the map makes it: far more than its price in a corridor, and nothing in [an open field](#the-third-fight-the-same-thing-in-an-open-field), where a straight line ended up as the enemy's cover. [Boxing one enemy in](#the-fourth-fight-the-open-field-again-remembering-last-time) worked in the same field. Fire did about what it was priced for. Replays: [the corridor](ice.html), [the field](open.html), [the field again](open-again.html).
 
 Two fights, December 26, 2026, following [TESTING.md](../TESTING.md). This part was written before anybody played.
 
@@ -101,3 +101,49 @@ Stopped after round 9 with the enemies ahead. Prior, Tobble and Lisk were Down, 
 - **Not checked:** the players' own Luck beyond Harried.
 
 **Cost:** 16 minutes and roughly 8 million tokens, worked out the same way.
+
+# The fourth fight: the open field again, remembering last time
+
+Asked for by the designer: give them a quick rundown of how it went, a bit of foresight and a slight push to work together and stick to their plans, and see how the fight changes. Written before anybody played.
+
+- **What changes:** only the players' [notebooks](notebook-again/Beornhard.md), which now have a page on last time and end with "agree who does what in the first two rounds, and then really do it". It says what happened, and not what to do about it.
+- **What stays:** the same field, enemies, sheets and starting decks. The GM isn't told anything about last time.
+- **What else is different:** Necrotic now eats potions, which it didn't last time. That makes it a bit harder on the party.
+- **What we count:** whether they do what they planned, whether anybody goes after Crane, his attacks and the Health they take, who goes Down, and what the ice stops.
+
+## What happened
+
+Better, and still not a win. Stopped after round 9 with Tobble, Prior, Knock and Lisk Down and Crane on 11 of 14. Sable, Browndog and Beornhard were Down, and Ashleigh was unhurt. [Round by round](open-again.html).
+
+| | Last time | Remembering |
+|---|---|---|
+| Enemies Down at the end | 3 of 5 | 4 of 5 |
+| Times somebody in the party went Down | 8 | 4 |
+| Health the party lost to attacks | 69 | 43 |
+| Health the enemies lost | 61 | 77 |
+| Crane's turns with no attack because of the ice | 0 | 2 |
+| Health Crane took off from round 3 on | 34 | 27 |
+| Health Crane lost | 0 | 3 |
+
+- **They argued, settled it and stuck to it.** Three of them wanted Crane dead first. Oatcake wanted the box. Snap: "NO ice box. It hides Crane from my arrows too and we lost to ice last time." On the second go two people swapped sides past each other, and the GM had to ask Oatcake what he was actually doing. Then he boxed Crane in with Sable lying Down next to him, "as agreed".
+- **The box worked.** Eight spaces for 2 AP in round 1. Crane broke one space over rounds 2 and 3 and attacked nobody. He attacked for about 4.5 Health a turn after that, so it held up about 9. The GM only hacked once a turn. Twice a turn would have got him out in one, so call it 4.5 to 9 against a price of about 6.
+- **The plan ended when the ice did.** They'd agreed what to do if the box failed ("everyone on Crane"), and nobody did it. Instead they agreed to stay 8 m away until Knock was Down. He moves up to 5 m first, so 8 m was never far enough.
+- **Stepping in, attacking and stepping out isn't only about cover.** He did it from the hole in rounds 4 and 5, and across open ground from round 6. He put Browndog, Sable and Beornhard Down in rounds 7, 8 and 9. It was the main complaint again, from the GM and all four players.
+- **Fire:** 9 attacks, 4 hits, 10 Health. It caught four enemies at once when it was cast. Over four fights it's made 1, 4, 7 and 9, against the 3 it was priced on. The last two were out in the open, with enemies Taunted into standing in it.
+
+## Did they act like people?
+
+- **More than before:** the argument, lending each other Kings, calling out Crane's range, and dropping Prior because he kept getting Tobble back up.
+- **Nobody charged Crane, again.** Everybody complained about him for six rounds.
+- **They kept to the plan a bit too well.** A person would probably have poured a potion into Sable before building the box. Oatcake said so himself.
+- **They miscounted his reach** and never worked out why "8 m away" kept failing.
+
+## What was played wrong
+
+- **Ashleigh cleared Sable's Necrotic while she was Down,** by shouting at her. The GM ruled a moment later that she couldn't, but it stood, and the potion worked because of it.
+- **Tobble was one Good Luck short** on his round 1 hit on Sable. He hit anyway.
+- **Not checked:** the players' own Luck beyond Harried.
+
+**Can't be separated:** remembering, the nudge and plain luck. It's one fight each way. Sable went Down once in round 1 and not twice, which helped too. Potions not working through Necrotic pushed the other way.
+
+**Cost:** 16 minutes and roughly 9 million tokens, worked out the same way.

@@ -65,7 +65,7 @@ for i, l in enumerate(log):
         if b := re.search(r'bleeds, loses (\d+) Health(?: \((\d+) stopped by Protected\))?', m[2]):
             lost, kept = int(b[1]), int(b[2] or 0); c['hp'] -= lost; c['sh'] = max(0, c['sh'] - lost); add('note', text=f"{m[1]} bleeds and loses {lost} Health" + (f' ({kept} stopped by Protected)' if kept else '') + (f'. {m[1]} is Down' if 'IS DOWN' in m[2] else ''))
             for e, k in (('Protected', kept), ('Bleeding', lost + kept)):
-                if e in c['fx']: c['fx'][e] -= k
+                if e in c['fx'] and f'{e} down to' not in m[2][b.end():]: c['fx'][e] -= k  # a count given after the bleed already has it taken off
                 if c['fx'].get(e, 1) <= 0: c['fx'].pop(e)
             if 'IS DOWN' in m[2]: c['down'] = True
         T['after'] = snap(); T['marks'] = dict(marks); turns.append({'who': m[3], 'round': int(m[4]), 'items': [], 'before': snap()}); last = None; continue
@@ -111,6 +111,8 @@ for i, l in enumerate(log):
         now[m[1]]['fx'][m[2]] = int(m[4] or m[3]); now[m[1]]['by'][m[2]] = last['by'] if last else l['who'] if l['who'] in now else notes.get('taunter', l['who']); w = f'{m[1]} is {m[2]}' + (' for the rest of the fight.' if int(m[3]) > 900 else f' {m[3]} more, {m[4]} in all.' if m[4] and m[4] != m[3] else f' {m[3]}.')
         (last['then'].append(w) if last else add('note', text=w)); continue
     if m := re.match(r'(\w+) heals .*Shallow (\d+), Deep (\d+)', t): now[m[1]].update(hp=int(m[2]) + int(m[3]), sh=int(m[2]), down=False); add('note', text=t.split(':')[0] + f' ({now[m[1]]["hp"]} of {top[m[1]]}).'); continue
+    if m := re.match(r'(\w+) heals (\d+)( and is back up)?$', t):  # an enemy
+        c = now[m[1]]; c['hp'] = min(top[m[1]], c['hp'] + int(m[2])); c['down'] = False; add('note', text=f'{t} ({c["hp"]} of {top[m[1]]}).'); continue
     if m := re.match(r'(\w+) loses (\w+) (all|\d+)$', t):
         fx = now[m[1]]['fx']; fx[m[2]] = 0 if m[3] == 'all' else fx.get(m[2], 0) - int(m[3]); now[m[1]]['fx'] = {k: v for k, v in fx.items() if v > 0}; add('note', text=t); continue
     if m := re.match(r'(.+) on the map at (\d+),(\d+)(?: to (\d+),(\d+))?$', t): x, y = int(m[2]), int(m[3]); marks[m[1]] = [x, y, int(m[4] or x), int(m[5] or y)]; add('note', text=t); continue
