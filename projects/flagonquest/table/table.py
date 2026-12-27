@@ -586,10 +586,14 @@ class Table:
         n, r = self.find(a); m = re.match(r'(\S+)\s*(shallow|deep)?', r, re.I); c = self.c[n]
         if c['side'] == 'foe': k = self.amount(m[1]); c['health'] = min(c['max'], c['health'] + k); up = c['down'] and c['health'] > 0; c['down'] = c['health'] <= 0; return self.tell(f'{n} heals {k}' + (' and is back up' if up else ''))
         if not m or not m[2]: raise Oops('How much, and shallow or deep?')
-        k = self.amount(m[1]); i = m[2].lower(); first = i == 'shallow' and c['down'] and k > 0  # the first point gets a Downed friend up
+        k = self.amount(m[1]); i = m[2].lower(); eaten = min(k, c['fx'].get('necrotic', {}).get('n', 0)); note = ''
+        if eaten:  # Necrotic takes healing first, a stack a point
+            k -= eaten; self.unchip(n, 'necrotic', eaten); note = self.tell(f'{n} loses Necrotic {eaten}') + ', which ate that much of the healing\n'
+            if not k: return note + f'Nothing left to heal {n} with.'
+        first = i == 'shallow' and c['down'] and k > 0  # the first point gets a Downed friend up
         if first: c['deep'] += 1; k -= 1
         c[i] = min(c['max'][i == 'deep'], c[i] + k); c['down'] = c['deep'] <= 0
-        return self.tell(f"{n} heals {'1 Deep and ' if first else ''}{k} {i.title()}: Shallow {c['shallow']}, Deep {c['deep']}")
+        return note + self.tell(f"{n} heals {'1 Deep and ' if first else ''}{k} {i.title()}: Shallow {c['shallow']}, Deep {c['deep']}")
 
     def chip(self, n, e, k, by):
         fx = self.c[n]['fx']
@@ -637,7 +641,7 @@ class Table:
         n, r = self.find(a, own=True); c = self.c[n]
         for x in [parse_card(x) for x in re.split(r'[\s,]+', r) if x]:
             if x not in c.get('sift', []): raise Oops(f"{name_of(x)} isn't one you Sifted.")
-            c['discard'].remove(x); c['deck'].append(x)
+            if x in c['discard']: c['discard'].remove(x); c['deck'].append(x)  # if the deck's been shuffled since, it's back in already
         c['sift'] = []; random.shuffle(c['deck']); return f'{n} shuffles those back in'
 
     def do_start(self, a):

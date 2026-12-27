@@ -20,7 +20,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 26, 2026** | [Taunts, by the designer's rule](taunts/README.md): the ford twice, the second time with the party in the open | Taunted enemies went for the tank 26 times out of 26. In the second fight, 9 of the 12 would rather have hit somebody else |
 | **December 26, 2026** | [The first three test fights](testbed/played/README.md): the plank, three levers, and steam and stepping stones | Taunted enemies went for the tank 14 times out of 18, and ignored her when she was across a chasm. One Bad Luck hardly slowed them. Also where the Biscuits didn't act like people |
 | **December 26, 2026** | [Two more test fights](testbed/played/README.md#the-noisy-barn-and-dogs-in-the-snow-castle): the noisy barn and the snow castle, with Bad Luck twice for ignoring a Taunt | Nobody ignored one, so the penalty never applied. What works is telling the GM how Taunted enemies think |
-| **December 26, 2026** | [Wall of Ice and Wall of Fire](walls/README.md): two fights in a corridor, one with both and one with only Fire | Ice kept three enemies from attacking for 8 turns, well above its price, on its best map. Fire hit about as often as it was priced for, and stopped nobody attacking. [Replay](walls/ice.html) |
+| **December 26, 2026** | [Wall of Ice and Wall of Fire](walls/README.md): two fights in a corridor and one in an open field | Ice kept three enemies from attacking for 8 turns in a corridor, and none in an open field, where it became the enemy's cover. Fire hit about as often as it was priced for. Replays: [corridor](walls/ice.html), [field](walls/open.html) |
 
 ## Read these first
 

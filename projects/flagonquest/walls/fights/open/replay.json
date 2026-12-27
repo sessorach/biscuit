@@ -1,0 +1,35 @@
+{
+ "rather": true,
+ "whole": true,
+ "names": false,
+ "no_taunts": true,
+ "taunter": "Browndog",
+ "look": {
+  "floor": "#a9ba86",
+  "#": "#4e6140",
+  "~": "#7b5b3d"
+ },
+ "title": "Wall of Ice in an open field: the enemy's best cover",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. The same enemies as the corridor, with room to walk round the ice. A combat log, battle report or fight viewer.",
+ "lead": "<p>Beornhard put a wall of ice between Crane and the party in round 2. <b>Crane walked round the end of it and attacked on his very next turn,</b> then spent the rest of the fight ducking behind it.</p><p>The fight was stopped after round 9 with three of the party Down. Crane hadn't lost any Health.</p>",
+ "warning": "<p><b>Don't put the loss down to the ice alone.</b> Sable went Down twice in round 1, before it was cast.</p>",
+ "caption": "",
+ "scenery": [],
+ "found": [
+  "<b>It stopped no attacks.</b> Crane attacked in every round from 3 to 9, for 34 Health in all.",
+  "<b>It hid him from the party.</b> From the end of round 4 he stepped out, attacked and stepped back. Nobody attacked him once in the whole fight.",
+  "<b>The better idea never happened.</b> The plan was to box Crane in with 8 spaces. Beornhard attacked first, and used a straight line a round later."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with."
+ ],
+ "missing": [
+  "<b>Two potions healed people through Necrotic,</b> in rounds 5 and 6. By the book both would have stayed Down, so the party did better than it should have.",
+  "<b>The players' own Luck</b> wasn't checked beyond Harried."
+ ],
+ "turns": {
+  "1 Beornhard": "This is where the plan was to box Crane in.",
+  "2 Beornhard": "Nine spaces in a line, with a gap at both ends.",
+  "4 Crane": "The first time he ducks behind it."
+ }
+}

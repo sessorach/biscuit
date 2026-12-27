@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deal one of the dozen fights, and fill in everybody's instructions for it.
 
-    python3 deal.py <fight, like plank> <new table folder> <flagonquest repo> [seed, 1] [--double] [--party <folder of sheets>] [--notebook <folder>] [--out <folder for the prompts>]
+    python3 deal.py <fight, like plank, or a path to a .json with --out> <new table folder> <flagonquest repo> [seed, 1] [--double] [--party <folder of sheets>] [--notebook <folder>] [--out <folder for the prompts>]
 
 --double tries out the designer's idea that ignoring a Taunt or a Fright is Bad Luck twice.
 
@@ -12,7 +12,7 @@ H = os.path.dirname(os.path.abspath(__file__)); F = os.path.dirname(H); DOUBLE =
 opt = {k: os.path.abspath(args.pop(args.index(k) + 1)) for k in ('--party', '--notebook', '--out') if k in args}; args = [a for a in args if a not in opt]; fight, table, repo = args[:3]; seed = args[3] if len(args) > 3 else '1'
 SEATS = {'Figroll': ('Browndog', "What you like is being the one everybody has to deal with, so the others can get on with it. You've got opinions about where your friends stand, and you say so."), 'Jaffa': ('Ashleigh', "What you like is making somebody else's turn brilliant, and nobody getting left behind. You ask people what they need before you decide, and you speak up when a plan leaves somebody on their own."),
          'Snap': ('Sable', "What you like is a big hit and finishing somebody off. You're impatient. You hate missing a turn, and you'd sooner argue for your plan than go along with a dull one."), 'Oatcake': ('Beornhard', "What you like is a clever spell at the right moment, and you hate wasting one. If you aren't sure how something works, you ask the GM before you cast it.")}
-r = subprocess.run([sys.executable, f'{F}/table/new_table.py', table, f'{H}/encounters/{fight}.json', repo, *(f'{p}={c}' for p, (c, _) in SEATS.items()), '--party', opt.get('--party', f'{F}/balance/party/A'), '--seed', seed, '--cues', '--brief', '--planning', '--calls', '50'], capture_output=True, text=True)
+r = subprocess.run([sys.executable, f'{F}/table/new_table.py', table, fight if fight.endswith('.json') else f'{H}/encounters/{fight}.json', repo, *(f'{p}={c}' for p, (c, _) in SEATS.items()), '--party', opt.get('--party', f'{F}/balance/party/A'), '--seed', seed, '--cues', '--brief', '--planning', '--calls', '50'], capture_output=True, text=True)
 if r.returncode: raise SystemExit(r.stderr)
 if DOUBLE:
     s = json.load(open(f'{table}/state.json')); s['double'] = True; json.dump(s, open(f'{table}/state.json', 'w'))

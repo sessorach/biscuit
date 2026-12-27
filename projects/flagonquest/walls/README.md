@@ -1,6 +1,6 @@
 # Wall of Ice and Wall of Fire
 
-**In short:** Ice did far more than its price in this corridor, and Fire did about what it was priced for. [Replay of the Ice fight](ice.html).
+**In short:** Ice is worth whatever the map makes it: far more than its price in a corridor, and nothing in [an open field](#the-third-fight-the-same-thing-in-an-open-field), where it ended up as the enemy's cover. Fire did about what it was priced for. Replays: [the corridor](ice.html), [the field](open.html).
 
 Two fights, December 26, 2026, following [TESTING.md](../TESTING.md). This part was written before anybody played.
 
@@ -60,3 +60,44 @@ Two fights, December 26, 2026, following [TESTING.md](../TESTING.md). This part 
 **Cost:** about 21 minutes for the two, and roughly 11 to 12 million tokens, worked out from final sizes and number of calls.
 
 **Can't be separated:** the two fights had different decks and different spells, so don't compare who won, or how fast.
+
+# The third fight: the same thing in an open field
+
+Asked for by the designer after the first two. Written before anybody played.
+
+- **The question:** what's Wall of Ice worth when there's room to walk round it?
+- **What changes:** only the map. It's [the same five enemies](open.json) in the same places, the same character sheets as fight 1 (both walls) and the same decks. The field is 13 meters across and one casting covers 9 spaces, so it can't be shut. There are no statues.
+- **What else is different:** the table now does the brutes' Protected and lets Necrotic cancel it, which it didn't in fight 1.
+- **What we count:** enemy turns with no attack because of the ice, AP spent hacking or going round, and player turns with nobody to attack. In the corridor that was 8 turns, 8 AP and 3 turns.
+
+## What happened
+
+Stopped after round 9 with the enemies ahead. Prior, Tobble and Lisk were Down, Knock had 1 Health and Crane was unhurt. Sable, Browndog and Beornhard were Down. [Round by round](open.html).
+
+| | Corridor | Open field |
+|---|---|---|
+| Cast | Round 1, three layers, on three enemies | Round 2, one straight line of 9, against Crane only |
+| Enemy turns with no attack because of it | 8 | 0 |
+| What it cost them | 8 AP of hacking | One extra move, once |
+| Afterwards | Broken through in round 3 | Crane's cover until the end |
+
+- **It stopped nothing.** Crane walked round the north end and attacked on his next turn: "the gap is one walk away".
+- **Then it worked for him.** He'd "worked out that it works both ways". From round 4 he finished every turn behind it: a move out, an attack, a move back, for the full 4 AP. From rounds 3 to 9 he took off 34 Health and put somebody Down four times. Nobody tried to hurt him all fight.
+- **Browndog's, Sable's and Beornhard's players and the GM all brought it up.** Annoying: "Crane popping out, shooting and hiding". Arrows couldn't reach him on their own turns, and we couldn't find a rule for waiting till somebody steps out.
+- **The better idea never happened.** Oatcake planned to box Crane in, "8 squares around him", and everybody agreed. In round 1 two enemies were lined up for the big War Magic, so he took that. By round 2 he'd changed his mind and drew a line. Crane's 7 damage only does 2 to ice, so one layer would cost him 4 AP to break. That's a whole turn for 2 AP. Not tried.
+- **Don't blame the ice for the loss.** Sable went Down twice in round 1, before it was cast. Out in the open, four of the five enemies got at her that round.
+- **Fire did fine and got unlucky:** 7 attacks at an average 33% to hit, and 1 hit, which finished Lisk. Over the three fights it's made 1, 4 and 7 attacks, against the 3 it was priced on. The brutes just stood in it, because they were Taunted by somebody next to it.
+
+## Did they act like people?
+
+- **They dropped a plan they'd all agreed on,** and nobody asked what happened to it. A table would have.
+- **Nobody went after Crane.** For six rounds they talked about him and hit whoever was closest. A person would have sent somebody round the ice, or at least stood out of his line. Two of them named that themselves.
+- **The GM was cleverer than before,** because the prompt now asks it to use the place. It said a friendly one would have let Crane "get cocky and stay out".
+
+## What was played wrong
+
+- **Two potions worked through Necrotic,** in rounds 5 and 6, so Browndog and Sable each got up when they shouldn't have. The party did better than it should have. Figroll spotted it. The table does Necrotic now.
+- **`keep` refused a card** after the deck had been shuffled. Fixed.
+- **Not checked:** the players' own Luck beyond Harried.
+
+**Cost:** 16 minutes and roughly 8 million tokens, worked out the same way.

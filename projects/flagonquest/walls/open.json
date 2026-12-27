@@ -1,0 +1,168 @@
+{
+ "name": "The same five, out in a field",
+ "level": 3,
+ "slots": 5.0,
+ "read_aloud": "It's a wide, flat field at dusk with nothing in it, and you're halfway across when the ground opens up at both sides of you.",
+ "asks": "What's a Wall of Ice worth when there's room to walk round it?",
+ "from": "The same enemies as Both ends of the corridor, which came from The StoneSeeker Crypt, by Thomas Grunberg, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
+ "map": {
+  "name": "The same five, out in a field",
+  "key": "One square is 1 m. # hedge, too thick to get through. Everything else is short grass, with nothing to hide behind.",
+  "paths": true,
+  "rows": [
+   "######################",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "#....................#",
+   "######################"
+  ]
+ },
+ "party_at": {
+  "Browndog": [
+   10,
+   7
+  ],
+  "Ashleigh": [
+   9,
+   8
+  ],
+  "Sable": [
+   8,
+   7
+  ],
+  "Beornhard": [
+   9,
+   7
+  ]
+ },
+ "foes": {
+  "Tobble": {
+   "reflex": 5,
+   "mark": "T",
+   "pos": [
+    2,
+    7
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 4,
+   "defend": "parry",
+   "starts": {
+    "protected": 4,
+    "shed": true
+   },
+   "manual": "Thornhide Brute",
+   "slots": 1.0,
+   "sheet": "Dead a while, and wrapped in brambles. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times.\nBrambles: whoever hits Tobble from next to them is Bleeding once.\nAt the start of its turn, Tobble loses 1 of each bad effect. The table does it.\nAt the start of its turn, Tobble is Protected once more, up to 4. The table does it."
+  },
+  "Prior": {
+   "reflex": 5,
+   "mark": "R",
+   "pos": [
+    2,
+    8
+   ],
+   "parry": 8,
+   "dodge": 14,
+   "vital": 17,
+   "mental": 18,
+   "vigilant": 15,
+   "physical": 7,
+   "other": 5,
+   "health": 10,
+   "speed": 4,
+   "defend": "dodge",
+   "starts": {
+    "protected": 4,
+    "shed": false
+   },
+   "manual": "Deadbough Priest",
+   "slots": 1.0,
+   "sheet": "A dead priest who keeps getting the others up. Goes for whoever's nearest.\nAttack (2 AP): +4 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nOr, for 2 AP: heal 3 Health on a friend within 11 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nAt the start of its turn, Prior is Protected once more, up to 4. The table does it.\nCan't Parry."
+  },
+  "Knock": {
+   "reflex": 5,
+   "mark": "K",
+   "pos": [
+    17,
+    7
+   ],
+   "parry": 17,
+   "dodge": 15,
+   "vital": 18,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 4,
+   "defend": "parry",
+   "starts": {
+    "protected": 4,
+    "shed": true
+   },
+   "manual": "Thornhide Brute",
+   "slots": 1.0,
+   "sheet": "Dead a while, with half a door for a shield. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times.\nBrambles: whoever hits Knock from next to them is Bleeding once.\nAt the start of its turn, Knock loses 1 of each bad effect. The table does it.\nAt the start of its turn, Knock is Protected once more, up to 4. The table does it."
+  },
+  "Lisk": {
+   "reflex": 5,
+   "mark": "L",
+   "pos": [
+    18,
+    8
+   ],
+   "parry": 18,
+   "dodge": 18,
+   "vital": 15,
+   "mental": 13,
+   "vigilant": 15,
+   "physical": 6,
+   "other": 5,
+   "health": 14,
+   "speed": 6,
+   "defend": "parry",
+   "manual": "Skulking Footpad",
+   "slots": 1.0,
+   "sheet": "A grave robber who should have left. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +10 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Slowed 2 times and Bleeding 2 times.\nParting Shot (once a round, free): when a creature moves out of Lisk's reach, make the attack against them."
+  },
+  "Crane": {
+   "reflex": 5,
+   "mark": "C",
+   "pos": [
+    19,
+    7
+   ],
+   "parry": 8,
+   "dodge": 15,
+   "vital": 13,
+   "mental": 17,
+   "vigilant": 15,
+   "physical": 5,
+   "other": 5,
+   "health": 14,
+   "speed": 5,
+   "defend": "dodge",
+   "aimed": true,
+   "manual": "Grave Caller",
+   "slots": 1.0,
+   "sheet": "The one who raised them. Coughs a lot. Goes for whoever looks softest: the worst hurt first, then whoever's in the lightest armor.\nAttack (2 AP): +8 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 7 Shadow damage, and the target is Vulnerable 2 times and Necrotic 4 times.\nCan't Parry."
+  }
+ }
+}
