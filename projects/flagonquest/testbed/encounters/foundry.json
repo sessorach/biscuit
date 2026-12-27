@@ -57,9 +57,13 @@
    "health": 10,
    "speed": 4,
    "defend": "dodge",
+   "starts": {
+    "protected": 4,
+    "shed": false
+   },
    "manual": "Warpriest",
    "slots": 1.0,
-   "sheet": "A priest with a page to finish. Stays by the others and shields them. Pulls a lever if nobody else can.\nAttack (2 AP): +5 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Frightened 2 times.\nOr, for 2 AP: give 3 Protected to a friend within 5 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nThe target's Harried 1 more, whether it hits or is Parried.\nAt the start of its turn, Warrick is Protected once more, up to 4.\nCan't Parry."
+   "sheet": "A priest with a page to finish. Stays by the others and shields them. Pulls a lever if nobody else can.\nAttack (2 AP): +5 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage, and the target is Frightened 2 times.\nOr, for 2 AP: give 3 Protected to a friend within 5 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nThe target's Harried 1 more, whether it hits or is Parried.\nAt the start of its turn, Warrick is Protected once more, up to 4. The table does it.\nCan't Parry."
   },
   "Ingot": {
    "reflex": 5,
@@ -81,9 +85,13 @@
    "resist": {
     "fire": 7
    },
+   "starts": {
+    "protected": 0,
+    "shed": true
+   },
    "manual": "Iron Sentinel",
    "slots": 1.0,
-   "sheet": "A suit of armor with nobody in it. Stands in the way of whoever's nearest to a lever.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 6 Frost damage.\nAt the start of its turn, Ingot loses 1 of each bad effect.\nSturdy: anybody trying to grapple Ingot has Bad Luck, and Pushes only move it half as far."
+   "sheet": "A suit of armor with nobody in it. Stands in the way of whoever's nearest to a lever.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 6 Frost damage.\nAt the start of its turn, Ingot loses 1 of each bad effect. The table does it.\nSturdy: anybody trying to grapple Ingot has Bad Luck, and Pushes only move it half as far."
   },
   "Finch": {
    "reflex": 5,

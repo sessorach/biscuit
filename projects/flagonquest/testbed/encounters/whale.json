@@ -57,9 +57,13 @@
    "health": 10,
    "speed": 4,
    "defend": "dodge",
+   "starts": {
+    "protected": 4,
+    "shed": false
+   },
    "manual": "Fen Warden",
    "slots": 1.0,
-   "sheet": "A wide woman with a hook on a chain. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Dodge only, Close. If it hits, it deals 5 Fire damage, and the target is Slowed 4 times.\nOnce a turn, free: Taunt one creature within 8 meters once. No flip. Picks whoever hits hardest.\nAt the start of its turn, Dredge is Protected once more, up to 4.\nCan't Parry.\nAbout the place, for you only: The kelp leaves anybody alone who's sung something that turn, which is free. Don't tell the players. Say that the locals hum whenever they walk through it, and see if somebody works it out."
+   "sheet": "A wide woman with a hook on a chain. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Dodge only, Close. If it hits, it deals 5 Fire damage, and the target is Slowed 4 times.\nOnce a turn, free: Taunt one creature within 8 meters once. No flip. Picks whoever hits hardest.\nAt the start of its turn, Dredge is Protected once more, up to 4. The table does it.\nCan't Parry.\nAbout the place, for you only: The kelp leaves anybody alone who's sung something that turn, which is free. Don't tell the players. Say that the locals hum whenever they walk through it, and see if somebody works it out."
   },
   "Flotsam": {
    "reflex": 5,
@@ -121,9 +125,13 @@
    "speed": 4,
    "defend": "dodge",
    "aimed": true,
+   "starts": {
+    "protected": 0,
+    "shed": true
+   },
    "manual": "Mire Witch",
    "slots": 1.0,
-   "sheet": "Wears a great many shells. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Slowed 4 times and Necrotic 4 times.\nAt the start of its turn, Wrack loses 1 of each bad effect.\nCan't Parry."
+   "sheet": "Wears a great many shells. Goes for whoever's nearest.\nAttack (2 AP): +10 vs Vital, range 8. Takes aim, so it always has Good Luck. If it hits, it deals 5 Shadow damage, and the target is Slowed 4 times and Necrotic 4 times.\nAt the start of its turn, Wrack loses 1 of each bad effect. The table does it.\nCan't Parry."
   },
   "Hake": {
    "reflex": 5,

@@ -29,6 +29,8 @@ give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or 
 heal <name> <amount> <shallow or deep>
 lend <name> <Technique> <times>   lets friends spend your AP on it, for something you'd do on their turn. "lend <name> <Technique> 0" stops
 mark <x,y> to <x,y> <what>   draws something new on the map as %, like "mark 10,1 to 10,7 shadow wall". "unmark <what>" when it's gone
+wall <caster> <ice or fire> <x,y> to <x,y> [and <x,y> to <x,y>]   casts Wall of Ice or Wall of Fire there, 2 AP. The table burns people, and keeps count of the ice
+hack <name> <x,y> <damage> <type>   attacks one space of an ice wall, 2 AP. No flip: it can't dodge
 use <name> <Technique or item>   says you've used it up | style <name> <Style or none>
 draw <name> <N> | discard <name> <card> [card...] | sift <name> <N> [pool], then keep <name> <cards to put back>
 defend <name> <parry or dodge>   what they'll use when attacked, till you change it
@@ -149,7 +151,7 @@ class Table:
     def drama(self, n, k, gone):
         """Remember the worst thing each enemy has done, for the brief."""
         f = self.mine()
-        if not f or f['target'] != n or self.c[f['by']]['side'] != 'foe' or self.c[n]['side'] != 'pc': return
+        if getattr(self, 'quiet', False) or not f or f['target'] != n or self.c[f['by']]['side'] != 'foe' or self.c[n]['side'] != 'pc': return
         d = self.tally(f['by'])
         if k > d['worst']: d.update(worst=k, did=f'hit {n} for {k} Health')
         if gone and n not in d['downed']: d['downed'].append(n)
@@ -173,6 +175,9 @@ class Table:
             if l['who'] == self.who or t[0] in '"(' or l['only']: continue
             if m := re.match(r'(.+?) flips .*?(?: against (.+?))?: -?\d+[+-]\d+ = -?\d+, (\w+)', t): add(m[1], f"{m[3]} {m[2]}" if m[2] else m[3])
             elif m := re.match(r"(.+?) plays \w+.* on (.+?)'s flip: .*?= -?\d+, (\w+)", t): add(m[2], f'{m[3]} after a card')
+            elif m := re.match(r'(.+?) attacks (.+?): .*, (hits|misses)\.$', t): add(cur or m[2], f'{m[1][0].lower() + m[1][1:]} {m[3]} {m[2]}')
+            elif m := re.match(r'(.+?) (casts Wall of \w+|hacks at the ice at \S+)', t): add(m[1], m[2] + (', and breaks it' if 'is gone' in t else ''))
+            elif m := re.match(r'(.+?) moves .* (through the fire)', t): add(m[1], 'goes ' + m[2])
             elif m := re.match(r'(.+?) takes \d+ \w+ damage, loses (\d+) Health', t): add(cur, f"{m[1]} loses {m[2]} Health{' and IS DOWN' if 'IS DOWN' in t else ''}")
             elif m := re.match(r'(.+?) gets (\w+(?: \w+)?) \d+', t): add(cur, f'{m[1]} {m[2]}')
             elif m := re.match(r'(.+?) heals ', t): add(cur, f'{m[1]} heals' if self.veiled() else t.split(':')[0])
@@ -186,15 +191,20 @@ class Table:
         try: t = open(f'{self.dir}/sheets/{n}.md').read().split('\n')[1]
         except (OSError, IndexError): return ''
         return re.split(r'(?<=[.!?])\s', t)[0]
+    def draw(self, rows):
+        for x, y in self.s.get('fire', []): rows[y][x] = 'f'
+        for k in self.s.get('ice', {}): x, y = map(int, k.split(',')); rows[y][x] = 'i'
+    def walled(self): return (' f Wall of Fire: it attacks whoever goes into a space of it or ends their turn in one.' if self.s.get('fire') else '') + (' i Wall of Ice: solid, nobody can pass, see or attack through it.' + ''.join(f' {k} has {v} Health left.' for k, v in self.s['ice'].items() if v < 4) if self.s.get('ice') else '')
     def brief(self):
         g = self.s['map']; rows = [list(r) for r in g['rows']]
         for x, y in (p for ps in self.s.get('marks', {}).values() for p in ps):
             if rows[y][x] in '.l': rows[y][x] = '%'
+        self.draw(rows)
         for c in self.c.values():
             if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
         mine = [n for n, c in self.c.items() if c['owner'] == self.who and not c['down']]; now = self.now()
         near = [now] if now in mine else mine if self.who != 'GM' else []
-        o = [f"== Round {self.s['round']}{f', {now} to go' if now else ''} == {g['key']}" + ''.join(f' % {w}.' for w in self.s.get('marks', {})), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
+        o = [f"== Round {self.s['round']}{f', {now} to go' if now else ''} == {g['key']}" + ''.join(f' % {w}.' for w in self.s.get('marks', {})) + self.walled(), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
         o += [f'{y:>3} ' + ''.join(r) for y, r in enumerate(rows)]
         for side, title in (('foe', 'ENEMIES'), ('pc', 'THE PARTY')):
             o.append(title); down = []
@@ -214,7 +224,7 @@ class Table:
                     elif d.get('downed'): t += f" WATCH OUT: has put {' and '.join(d['downed'])} Down."
                     elif d.get('worst', 0) >= 4: t += ' WATCH OUT: ' + d['did'] + '.'
                 o.append(t)
-            if down: o.append(f"  Down: {', '.join(down)}")
+            if down: o.append('  Down: ' + ', '.join(f"{n} at {self.c[n]['pos'][0]},{self.c[n]['pos'][1]}" for n in down))
         if x := self.since(): o += ['SINCE YOU LAST LOOKED', *(self.veil(y) for y in x)]
         if x := [f'  {w}: "{v["text"]}"' for w, v in self.s.get('notes', {}).items() if w != self.who]: o += ['NOTES', *x]
         if x := [f"  {l['who']} asks you: {l['text'].partition(') ')[2]}" for l in self.s['log'][self.s['heard'][self.who]:] if l['text'].startswith(f'(to {self.who})')]: o += x
@@ -237,9 +247,10 @@ class Table:
         g = self.s['map']; rows = [list(r) for r in g['rows']]
         for x, y in (p for ps in self.s.get('marks', {}).values() for p in ps):
             if rows[y][x] in '.l': rows[y][x] = '%'
+        self.draw(rows)
         for n, c in self.c.items():
             if not c['down']: rows[c['pos'][1]][c['pos'][0]] = c['mark']
-        o = [f"== Round {self.s['round']} == {g['name']}. " + g['key'] + ''.join(f' % {w}.' for w in self.s.get('marks', {})), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
+        o = [f"== Round {self.s['round']} == {g['name']}. " + g['key'] + ''.join(f' % {w}.' for w in self.s.get('marks', {})) + self.walled(), '    ' + ''.join(str(x % 10) for x in range(len(rows[0])))]
         o += [f'{y:>3} ' + ''.join(r) for y, r in enumerate(rows)]
         mine = [n for n, c in self.c.items() if (c['owner'] == self.who) and not c['down']]
         for n in (self.s['order'] or self.c):
@@ -255,6 +266,9 @@ class Table:
 
     def needed(self):
         n = self.now(); new = self.s['log'][self.s['heard'][self.who]:]
+        if self.s.get('planning') and not n and not self.s['over']:  # everybody says a plan, hears the others', and says it again
+            said = self.s.get('plans', {}); least = min(said.get(w, 0) for w in self.s['calls'] if w != 'GM')
+            return least >= 2 if self.who == 'GM' else least >= 1 and said.get(self.who, 0) < 2 or any(self.who in (l['ping'] or []) for l in new)
         if self.s.get('brief') and not n and not self.s['over'] and self.who == 'GM': return all(w in self.s.get('notes', {}) for w in self.s['calls'] if w != 'GM')
         if not n and self.s.get('adventure') and any(l['text'].startswith('"') and l['who'] != self.who and (self.who == 'GM' or l['who'] == 'GM') for l in new): return True
         if self.s.get('brief') and n and self.who == 'GM' and not self.s.get('adventure') and any(all(c['down'] for c in self.c.values() if c['side'] == x) for x in ('foe', 'pc')): return True  # one side's all Down, so it's time to finish
@@ -282,6 +296,7 @@ class Table:
     def do_help(self, a): return HELP + ('\n' + GM_HELP if self.who == 'GM' else '')
     def do_look(self, a): return self.board()
     def do_talk(self, a):
+        if self.s.get('planning') and not self.s['order']: self.s.setdefault('plans', {})[self.who] = self.s.get('plans', {}).get(self.who, 0) + 1
         if self.s.get('brief'): self.note(a); self.log(f'"{a}"'); return '(said. It stays up till your next turn)'
         return self.tell(f'"{a}"', ping=[r for r in self.s['calls'] if re.search(rf'\b{r}\b', a, re.I) and r != self.who]) and '(said)'
     def do_ask(self, a):
@@ -300,6 +315,67 @@ class Table:
         if max(y, v) >= len(rows) or max(x, u) >= len(rows[0]): raise Oops("That's off the map.")
         spots = [[i, j] for j in range(min(y, v), max(y, v) + 1) for i in range(min(x, u), max(x, u) + 1)]
         self.s.setdefault('marks', {}).setdefault(m[5], []).extend(spots); return self.tell(f"{m[5]} on the map at {x},{y}" + (f' to {u},{v}' if m[3] else ''))
+    # Wall of Ice and Wall of Fire. s['ice'] is Health by space, s['fire'] is a list of spaces, and s['walls'] who cast each and how strong it is.
+    def cells(self, text):
+        out = []
+        for part in re.split(r'\s+and\s+|;', text):
+            m = re.fullmatch(r'\s*(\d+)\s*,\s*(\d+)(?:\s+to\s+(\d+)\s*,\s*(\d+))?\s*', part)
+            if not m: raise Oops('Say where, like "wall Beornhard ice 12,2 to 12,4".')
+            x, y = int(m[1]), int(m[2]); u, v = int(m[3] or x), int(m[4] or y)
+            out += [[i, j] for j in range(min(y, v), max(y, v) + 1) for i in range(min(x, u), max(x, u) + 1) if [i, j] not in out]
+        return out
+    def do_wall(self, a):
+        n, r = self.find(a, own=True); kind, _, r = r.partition(' '); kind = kind.lower(); c = self.c[n]; can = c.get('walls') or {}
+        if kind not in can: raise Oops(f"{n} doesn't know a Wall of {kind.title() or 'anything'}.")
+        name = f'Wall of {kind.title()}'
+        if name in c['used']: raise Oops(f"{n} has already used {name} this fight.")
+        rows = self.s['map']['rows']; spots = self.cells(r); most = can['spaces']; ice = self.s.setdefault('ice', {}); fire = self.s.setdefault('fire', [])
+        for x, y in spots:
+            if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~XEP': raise Oops(f"There's no room for it at {x},{y}.")
+            if [x, y] in fire or f'{x},{y}' in ice: raise Oops(f"There's already a wall at {x},{y}.")
+            if max(abs(x - c['pos'][0]), abs(y - c['pos'][1])) > most: raise Oops(f"{x},{y} is more than {most} meters from {n}.")
+        if len(spots) > most: raise Oops(f"That's {len(spots)} spaces, and {n} can do {most}.")
+        seen, todo = [spots[0]], [spots[0]]
+        while todo:
+            x, y = todo.pop()
+            for q in spots:
+                if q not in seen and max(abs(q[0] - x), abs(q[1] - y)) == 1: seen.append(q); todo.append(q)
+        if len(seen) < len(spots): raise Oops('All its spaces have to connect.')
+        inside = [m for m, k in self.c.items() if not k['down'] and k['pos'] in spots]
+        self.pay(n, 2); c['used'].append(name); self.s.setdefault('walls', {})[kind] = {'by': n, 'mind': can['mind']}
+        t = f"{n} casts {name} on {' '.join(f'{x},{y}' for x, y in spots)} (2 AP, {c['ap']} left)"
+        if kind == 'ice':
+            ice.update({f'{x},{y}': 4 for x, y in spots})
+            if inside: t += f". {' and '.join(inside)} can't stay there: {n} picks the side, and \"place <name> <x,y>\" puts them in the nearest empty space on it"
+            return self.tell(t)
+        fire += spots; self.tell(t); return '\n'.join([t] + [self.burn(m) for m in inside])
+    def hazard(self, n, what, acc, dfn, dmg, kind, deck):
+        """Something on the map attacks somebody. Nobody's flip, so the table does it."""
+        luck = int(dfn == 'vital' and 'vulnerable' in self.c[n]['fx']) + (dfn in ('dodge', 'parry')) * self.c[n]['fx'].get('harried', {}).get('n', 0) + int(self.c[n]['side'] == 'pc' and self.c[n]['shallow'] <= 0)
+        cards = [self.top(deck) for _ in range(1 + luck)]; self.deck(deck)['discard'] += cards; best = max(c[0] for c in cards); hit = best + acc >= self.c[n][dfn]
+        self.audit(kind='hazard', what=what, target=n, defense=dfn, accuracy=acc, luck=luck, hit=hit, at=len(self.s['log']), protected=self.c[n]['fx'].get('protected', {}).get('n', 0))
+        t = self.tell(f"{what} attacks {n}: {' '.join(map(name_of, cards))}, {best}+{acc} = {best + acc} against {dfn.title()}, {'hits' if hit else 'misses'}.")
+        if dfn == 'dodge' and not self.c[n].get('omniguard'): self.chip(n, 'harried', 1, n)
+        if not hit: return t
+        lost = max(0, dmg - self.c[n]['resist'][kind] - (2 if f'{kind} ward' in self.c[n]['fx'] else 0) + (2 if f'{kind} weakness' in self.c[n]['fx'] else 0)); self.quiet = True
+        t2 = self.tell(f"{n} takes {dmg} {kind} damage, " + self.lose(n, lost) + (f" (Resist {self.c[n]['resist'][kind]})" if self.c[n]['side'] == 'pc' or self.who == 'GM' else '')); self.quiet = False
+        return t + ' ' + t2
+    def burn(self, n): w = self.s['walls']['fire']; return self.hazard(n, 'The Wall of Fire', 7, 'vital', 3 + w['mind'], 'fire', w['by'])
+    def do_hack(self, a):
+        n, r = self.find(a, own=True); m = re.fullmatch(r'(\d+)\s*,\s*(\d+)\s+(\d+)\s+(\w+)', r); ice = self.s.get('ice', {})
+        if not m: raise Oops('Like this: hack Tobble 12,3 9 physical')
+        k = f'{m[1]},{m[2]}'; w = self.s.get('walls', {}).get('ice')
+        if k not in ice: raise Oops(f"There's no ice at {k}. It's at {' '.join(ice) or 'nowhere'}.")
+        self.pay(n, 2); left = max(0, int(m[3]) - (0 if m[4].lower() == 'fire' else w['mind'])); ice[k] -= left; gone = ice[k] <= 0
+        if gone: del ice[k]
+        self.audit(kind='hack', by=n, at=len(self.s['log']), space=k, gone=gone)
+        return self.tell(f"{n} hacks at the ice at {k} (2 AP, {self.c[n]['ap']} left): {left} gets through, " + ("and that space is gone" if gone else f"{ice[k]} Health left"))
+    def iced(self, a, b):
+        """Whether solid ice stands right between two spaces."""
+        (x, y), (u, v) = a, b; ice = self.s.get('ice', {}); k = 40 * max(abs(x - u), abs(y - v), 1)
+        for i in range(k + 1):
+            p, q = x + (u - x) * i / k, y + (v - y) * i / k
+            if abs(p - round(p)) < .45 and abs(q - round(q)) < .45 and f'{round(p)},{round(q)}' in ice: return f'{round(p)},{round(q)}'
     def do_unmark(self, a):
         if not self.s.get('marks', {}).pop(a, None): raise Oops(f"There's no \"{a}\" marked. There's: {', '.join(self.s.get('marks', {})) or 'nothing'}.")
         return self.tell(f'{a} is off the map')
@@ -343,33 +419,45 @@ class Table:
             far, steam = self.walk(n, int(m[1]), int(m[2]), speed)
             if far > max(speed, 1): raise Oops(f"{n} can't get to {m[1]},{m[2]} in one move. " + ('There\'s no way through on foot.' if far > 900 else f"It's {far} meters the way you'd have to walk, and they can go {speed}. Stop part of the way."))
             if steam: way = ' through the steam'
+            burnt = self.route[1] if self.route else []
+        else: burnt = [[int(m[1]), int(m[2])]] if [int(m[1]), int(m[2])] in self.s.get('fire', []) else []
         d = self.put(n, int(m[1]), int(m[2]))
         if d > speed: self.audit(kind='too far', name=n, moved=d, speed=speed)
         if not m[3]: self.pay(n, 1)
-        return self.tell(f"{n} moves {d} m to {m[1]},{m[2]}{way}" + ('' if m[3] else f" (1 AP, {self.c[n]['ap']} left)"))
+        t = [self.tell(f"{n} moves {d} m to {m[1]},{m[2]}{way or (' through the fire' if burnt else '')}" + ('' if m[3] else f" (1 AP, {self.c[n]['ap']} left)"))]
+        for spot in burnt:
+            t.append(self.burn(n))
+            if self.c[n]['down']:
+                if spot != self.c[n]['pos']: self.c[n]['pos'] = list(spot); t.append(self.tell(f'{n} ends up at {spot[0]},{spot[1]}, in the fire'))
+                break
+        return '\n'.join(t)
     def walk(self, n, x, y, speed):
         """Meters on foot, round walls, drops and enemies, and whether it goes through a steam vent. Only where the map says paths."""
-        rows = self.s['map']['rows']; side = self.c[n]['side']; shut = {tuple(c['pos']) for c in self.c.values() if not c['down'] and c['side'] != side}; best = {}
+        rows = self.s['map']['rows']; side = self.c[n]['side']; shut = {tuple(c['pos']) for c in self.c.values() if not c['down'] and c['side'] != side} | {tuple(map(int, k.split(','))) for k in self.s.get('ice', {})}; best = {}
+        fire = {tuple(p) for p in self.s.get('fire', [])}; self.route = None; ways = []
         for vents in (False, True):
-            heap = [(0, *self.c[n]['pos'])]; seen = {}
+            heap = [(0, 0, tuple(self.c[n]['pos']), ())]; seen = {}; far = 999  # fewest burns first among the ways that are short enough
             while heap:
-                d, i, j = heapq.heappop(heap)
-                if (i, j) in seen: continue
-                seen[i, j] = d
+                d, hot, (i, j), burnt = heapq.heappop(heap)
+                if any(x <= hot for x in seen.get((i, j), [])): continue
+                seen.setdefault((i, j), []).append(hot)
+                if (i, j) == (x, y): far = min(far, d); ways.append((vents, hot, d, burnt))
                 for u in (i - 1, i, i + 1):
                     for v in (j - 1, j, j + 1):
-                        if not (0 <= v < len(rows) and 0 <= u < len(rows[0])) or (u, v) in seen or (u, v) in shut or rows[v][u] in '#~XEP' or rows[v][u] == 'v' and not vents: continue
-                        heapq.heappush(heap, (d + (2 if rows[v][u] == ',' and side == 'pc' else 1), u, v))
-            best[vents] = seen.get((x, y), 999)
-        if best[False] <= max(speed, 1): return best[False], False
-        return (best[True], True) if best[True] <= max(speed, 1) else (min(best.values()), False)
+                        if not (0 <= v < len(rows) and 0 <= u < len(rows[0])) or (u, v) == (i, j) or (u, v) in shut or rows[v][u] in '#~XEP' or rows[v][u] == 'v' and not vents: continue
+                        on = (u, v) in fire; heapq.heappush(heap, (d + (2 if rows[v][u] == ',' and side == 'pc' else 1), hot + on, (u, v), burnt + (((u, v),) if on else ())))
+            best[vents] = far
+        short = sorted(w for w in ways if w[2] <= max(speed, 1))
+        if short: self.route = short[0][2], short[0][3]; return short[0][2], short[0][0]
+        return min(best.values()), False
     def do_place(self, a):
         n, r = self.find(a); m = re.match(r'(\d+)\s*,\s*(\d+)', r)
         if not m: raise Oops('Say where, like "place Brute 4,6".')
-        return self.tell(f"{n} ends up at {m[1]},{m[2]}, {self.put(n, int(m[1]), int(m[2]))} m away")
+        t = self.tell(f"{n} ends up at {m[1]},{m[2]}, {self.put(n, int(m[1]), int(m[2]))} m away")
+        return t + ('\n' + self.burn(n) if self.c[n]['pos'] in self.s.get('fire', []) else '')
     def put(self, n, x, y):
         rows = self.s['map']['rows']
-        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~XEP': raise Oops(f'Nobody can stand at {x},{y}.')
+        if not (0 <= y < len(rows) and 0 <= x < len(rows[0])) or rows[y][x] in '#~XEP' or f'{x},{y}' in self.s.get('ice', {}): raise Oops(f'Nobody can stand at {x},{y}.')
         who = next((m for m, c in self.c.items() if c['pos'] == [x, y] and m != n and not c['down']), None)
         if who: raise Oops(f'{who} is standing there.')
         p = self.c[n]['pos']; self.c[n]['pos'] = [x, y]; return max(abs(p[0] - x), abs(p[1] - y))
@@ -419,6 +507,7 @@ class Table:
             if dfn in ('parry', 'dodge') and not only: dfn = self.c[target]['defend']
             if self.c[target]['down'] and self.c[target]['side'] != self.c[n]['side']: raise Oops(f'{target} is already Down.')
             need = 8 if dfn == 'none' else self.c[target][dfn]
+        if target and not re.search(r'\bshouted\b', rest, re.I) and (k := self.iced(self.c[n]['pos'], self.c[target]['pos'])): raise Oops(f"There's solid ice between {n} and {target}, at {k}. Nothing's been flipped or spent. If it only needs them to hear you, write \"shouted\" after the Defense.")
         if target and dfn in ('parry', 'dodge') and (m2 := re.search(r'(?:^|[,;] ?|\band )harried(?: x?(\d+))?', why.strip().lower())):
             have = self.c[target]['fx'].get('harried', {}).get('n', 0)  # an old brief is easy to count from
             if int(m2[1] or 1) > have: raise Oops(f"{target} has {have} Harried right now, not {m2[1] or 1}. It clears when their turn ends. Nothing's been flipped or spent, so take that Luck off and flip again.")
@@ -520,7 +609,11 @@ class Table:
         if not m: raise Oops('How many stacks?')
         k = self.amount(m[1]); by = self.find(m[2])[0] if m[2] else self.now()
         if k: self.chip(n, e, k, by)
-        return self.tell(f"{n} gets {e.title()} {k}" + (f" (now {self.c[n]['fx'][e]['n']})" if e in self.c[n]['fx'] else ''))
+        t = self.tell(f"{n} gets {e.title()} {k}" + (f" (now {self.c[n]['fx'][e]['n']})" if e in self.c[n]['fx'] else '')); fx = self.c[n]['fx']
+        if 'necrotic' in fx and 'protected' in fx:  # they cancel, one for one
+            k = min(fx['necrotic']['n'], fx['protected']['n'])
+            for e in ('necrotic', 'protected'): self.unchip(n, e, k); t += '\n' + self.tell(f'{n} loses {e.title()} {k}')
+        return t
     def do_take(self, a):
         n, r = self.find(a); e, r = self.effect(r)
         if e not in self.c[n]['fx']: raise Oops(f"{n} hasn't got any {e}.")
@@ -556,7 +649,13 @@ class Table:
         self.s['order'] = sorted(self.c, key=lambda n: r[n][:2], reverse=True); self.s['round'], self.s['turn'], self.s['acted'] = 1, 0, False
         for c in self.c.values(): c['ap'] = 4
         self.wipe()
-        return self.tell('Reflex: ' + ', '.join(f'{n} {r[n][0]}' for n in self.s['order']) + f'. {self.now()} goes first.')
+        return self.tell('Reflex: ' + ', '.join(f'{n} {r[n][0]}' for n in self.s['order']) + f'. {self.now()} goes first.') + self.wake()
+    def wake(self):
+        """What some enemies do at the start of every turn, by their page: shake off 1 of each bad effect, and be Protected once more."""
+        n = self.now(); s = self.c[n].get('starts') or {}; fx = self.c[n]['fx']; t = []
+        for e in [e for e in fx if s.get('shed') and e not in ('protected', 'hasted', 'grappled') and not e.endswith('ward')]: self.unchip(n, e, 1); t.append(self.tell(f'{n} loses {e.title()} 1'))
+        if fx.get('protected', {}).get('n', 0) < s.get('protected', 0): self.chip(n, 'protected', 1, n); t.append(self.tell(f"{n} gets Protected 1 (now {fx['protected']['n']})"))
+        return ''.join('\n' + x for x in t)
     def do_order(self, a):
         n, r = self.find(a); m = re.match(r'(up|down)\s+(\d+)', r, re.I); o = self.s['order']; cur = self.now(); i = o.index(n)
         j = max(0, min(len(o) - 1, i + (-1 if m[1].lower() == 'up' else 1) * int(m[2]))); o.insert(j, o.pop(i)); self.s['turn'] = o.index(cur) if self.s.get('acted', True) else 0  # before anybody's finished a turn, whoever's on top starts
@@ -564,7 +663,10 @@ class Table:
     def do_end(self, a):
         n, _ = self.find(a, own=True)
         if n != self.now(): raise Oops(f"It's {self.now()}'s turn.")
-        self.s['acted'] = True; c = self.c[n]; t = []
+        self.s['acted'] = True; c = self.c[n]; t = []; hurt = []
+        if not c['down'] and c['pos'] in self.s.get('fire', []): hurt.append(self.burn(n))
+        if not c['down'] and (j := (self.s.get('map') or {}).get('jab')) and any(self.s['map']['rows'][y][x] == j['from'] for x in range(max(0, c['pos'][0] - 1), c['pos'][0] + 2) for y in range(max(0, c['pos'][1] - 1), c['pos'][1] + 2) if y < len(self.s['map']['rows']) and x < len(self.s['map']['rows'][0])):
+            hurt.append(self.hazard(n, j['name'], j['accuracy'], j['defense'], j['damage'], j['type'], next(k for k, v in self.c.items() if v['side'] == 'foe')))
         for e in list(c['fx']):
             if e not in c['fx'] or e == 'grappled': continue  # Bleeding can use up the last of your Protected
             v = c['fx'][e]
@@ -579,7 +681,7 @@ class Table:
             if self.s['turn'] == 0: self.s['round'] += 1
             if not self.c[self.now()]['down']: break
         self.wipe()
-        return self.tell(f"{n}'s turn ends{': ' + ', '.join(t) if t else ''}. Now {self.now()} (round {self.s['round']}).")
+        return '\n'.join(hurt + [''])[bool(not hurt):] + self.tell(f"{n}'s turn ends{': ' + ', '.join(t) if t else ''}. Now {self.now()} (round {self.s['round']}).") + self.wake()
     # ---- between fights
     def gm(self):
         if self.who != 'GM': raise Oops("That's for the GM.")

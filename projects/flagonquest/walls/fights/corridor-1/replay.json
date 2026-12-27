@@ -1,0 +1,36 @@
+{
+ "rather": true,
+ "whole": true,
+ "names": false,
+ "look": {
+  "floor": "#b3aea6",
+  "#": "#57524c",
+  "~": "#7d766c"
+ },
+ "title": "Wall of Ice in a corridor: three enemies shut out for three rounds",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. Beornhard shuts a corridor with Wall of Ice while enemies come from both ends. A combat log, battle report or fight viewer.",
+ "lead": "<p>Beornhard filled the corridor with ice in round 1. The three enemies behind it <b>had 8 turns before it broke, and didn't get a single attack out of them</b>. The party used the time to put the other two Down.</p><p>The party won in round 7, with Sable Down.</p>",
+ "warning": "<p><b>The table's rulings, not the book's:</b> the card doesn't say whether you can see, shoot or shout through the ice. We played that only shouting works.</p>",
+ "caption": "The {attacks} attacks by Taunted enemies, all at Browndog.",
+ "scenery": [],
+ "found": [
+  "<b>Four hacks to get through three layers.</b> One hit from Knock breaks a space, as the notes expected. Crane's 7 damage only cracked one.",
+  "<b>It shut the party out too.</b> In round 3 Sable, Ashleigh and Beornhard had nobody to attack, and all three called it the dullest part or a wasted turn.",
+  "<b>Fire was an afterthought.</b> With Ice doing the blocking, Wall of Fire was cast around one enemy, attacked once and took 3 Health."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with."
+ ],
+ "missing": [
+  "<b>The players' own Luck</b> wasn't checked beyond Harried.",
+  "<b>One of Crane's attacks</b> was a Good Luck short: Sable was Exhausted as well as Vulnerable, and he hit her anyway.",
+  "<b>The brutes' Protected</b> at the start of round 1 was forgotten and added in round 2."
+ ],
+ "turns": {
+  "1 Beornhard": "Nine spaces, three layers thick. Knock, Lisk and Crane are now on the far side.",
+  "3 Knock": "He broke the last block and was next to Browndog the same turn, but had no AP left to swing.",
+  "7 Beornhard": "Shadow Jaunt is a teleport, so the 9 meters is allowed."
+ },
+ "taunter": "Browndog",
+ "no_taunts": true
+}

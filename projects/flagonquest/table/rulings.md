@@ -77,3 +77,11 @@ A song, a speech or a show meant to change an enemy's mood is 2 AP, and one Perf
 ### Frightened, when they're gone
 
 If the creature who Frightened you goes Down or leaves the fight, you lose all your stacks. The book says this for Taunted and not for Frightened, and the designer thinks it probably should be the same (December 26, 2026). The table does it for you.
+
+### Wall of Ice
+
+The spell says it's a solid cliff with Health, and leaves the rest open. So: nobody can walk, see, shoot or cast through it, and the table won't let you. You can still hear through it. Breaking it is an attack for 2 AP, and it can't dodge, so there's no flip: `hack Tobble 12,3 9 physical`. Its Resist comes off by itself, and doesn't count against Fire. Each space breaks on its own. Going round the end is fine if there's a gap.
+
+### Wall of Fire
+
+You can see, shoot and cast through it with no cover, because the spell doesn't say otherwise. The table makes its attacks for you, whenever somebody goes into a space of it, is pushed into one, or ends their turn in one. It burns friends as well. It isn't a weapon and it isn't aimed, so no Extra Successes, and Overchanneling doesn't add to it. `move` goes round it if there's a way that's short enough, and through it if there isn't.

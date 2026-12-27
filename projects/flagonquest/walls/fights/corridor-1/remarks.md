@@ -1,0 +1,58 @@
+- **Oatcake**, call 2, round 0: Plan: cut the corridor in half so we only fight two at a time, Prior first because he gets the others up.
+- **GM**, call 5, round 1: Prior goes for Sable, because she is the nearest of you, 6 m off, and nobody on my side is hurt so there is nothing to heal. No Taunt or Fright yet. I would have liked to hang the priest back behind Tobble, but his page says nearest.
+- **GM**, call 7, round 1: Crane goes for Ashleigh, because nobody is hurt yet so it is lightest armor, and of the three in light armor she is closest to where he stops and looks like a bard, who are trouble. No Taunt or Fright.
+- **GM**, call 8, round 1: Tobble goes for Sable, because Sable is the nearest, one step closer than the others, and the priest just had a swing there. No Taunt or Fright.
+- **Snap**, call 4, round 1: Get out of the bramble arm, then Ricochet the Prior and the bramble guy both at once and Crippled them, twice over with Doubleshot. Kill the Prior.
+- **Snap**, call 9, round 1: Surprised: both soaked all 6. Crippled stuck though.
+- **Jaffa**, call 6, round 1: I am after keeping Sable alive and everyone together behind Browndog.
+- **Oatcake**, call 4, round 1: Seal the corridor three thick so Crane and friends are out of it, then burn the Prior with the small long spell. Saving the big one to finish him, Draw Power kills him for good.
+- **GM**, call 10, round 1: Lisk goes for nobody, because a wall of ice fills the corridor and she cannot see or reach any of you. The only squares next to the ice that are free get a jab from a statue, and a grave robber knows better. She stays put and lets the big one with the door go first at the wall.
+- **GM**, call 11, round 1: Knock goes for the ice, because it is between him and every one of you, and there is no way round. He is dead and patient and just starts chopping, straight down the middle. He steps back afterwards so the statue does not get him.
+- **Figroll**, call 4, round 1: I want the Gatekeeper on all of them before I close on the Prior, so nobody goes for my Exhausted friends.
+- **Figroll**, call 8, round 1: Half Guard rather than plain swing: the Prior is nearly down and Tobble is right there, so Protected is worth it.
+- **Figroll**, call 12, round 1: Gatekeeper reaching through the ice by voice alone is lovely, and Half Guard finished the Prior exactly.
+- **GM**, call 13, round 2: Crane goes for the ice, because it hides all of you and he cannot see anyone to cough at. He would have liked to cough at Sable, who is the worst hurt. He digs a bit and gets out of the big ones way.
+- **GM**, call 14, round 2: Tobble goes for Browndog, because Browndog taunted it and is right beside it. Without the Taunt it would still have been Browndog or Beornhard, being nearest.
+- **Snap**, call 10, round 2: Arrows cannot get through that bramble skin, so just pelting him to make him Harried for Oatcake and Browndog. Saving Wing Clip for Crane behind the ice. Not using Perfect Strike, a card is too dear for a shot that bounces.
+- **Jaffa**, call 8, round 2: Potion to Sable first, then refresh bad cards. Knife skipped: 4 damage does nothing to Tobble.
+- **Oatcake**, call 9, round 2: Burning Tobble twice over: my last War Magic, then the fire wall round him so wherever it steps it stays lit. Browndog taunts it from just outside.
+- **GM**, call 15, round 2: Lisk goes for nobody, because the ice still fills the corridor and her little blade would only scratch it. She waits for the big one to open it. Taunt changes nothing while she cannot reach anyone, though she is certainly thinking about Browndog.
+- **GM**, call 16, round 2: Knock goes for the ice again, because it is still in his way. He cannot reach anyone, so the Taunt only tells him which way he is walking.
+- **Figroll**, call 13, round 2: Smacking Tobble while he is Harried and stood in the fire; want him gone before Knock gets through the ice.
+- **Figroll**, call 18, round 2: Tobble went down to two swings before he could get near Sable. Three spades came for free, mace felt great.
+- **GM**, call 17, round 3: Crane goes for nobody, because the last block in row 3 still hides all of you and he cannot get at it past Knock. He would still like to cough on Sable or Ashleigh, the hurt ones. He steps out of the middle of the corridor, having noticed you like arrows and fire.
+- **Snap**, call 13, round 3: Turn wasted: Crane and Knock are behind the ice and Tobble is down, nothing to shoot. Using no Technique for that reason. Backing off the front.
+- **Jaffa**, call 10, round 3: Necrotic and Protected cancel by the rules, so removing both. Nothing I can see to throw at, so drinking my potion and banking Raise Spirits.
+- **Oatcake**, call 13, round 3: Nothing to shoot, Knock is shut in the ice. Big spells gone, so I hang back, keep my AP and cards, and add cards to friends flips.
+- **GM**, call 18, round 3: Lisk goes for nobody, because one block of ice is still in the way. She wants the hurt ones, Sable or Ashleigh, and she moves up behind the big one so she is ready to slip through when it breaks.
+- **GM**, call 19, round 3: Knock goes for the last block and then for Browndog, because Browndog taunted him and is the only thing he is thinking about. Without the Taunt he would have gone for the nearest, Beornhard or Ashleigh, in the mouth of the gap.
+- **Figroll**, call 19, round 3: Knock came to me, as promised. Two mace swings; saving Lunging to get at Crane.
+- **GM**, call 24, round 4: Crane goes for Beornhard. He wanted Sable or Ashleigh, the hurt ones, but the ice along row 2 still hides them, so he takes the softest thing he can see down the hole, light armor, and the one who has been throwing fire. No Taunt on him.
+- **Snap**, call 14, round 4: Finish Knock while he is Harried: big gambled Perfect Strike with Raise Spirits. Keeping Calculated Wing Clip for Crane.
+- **Jaffa**, call 11, round 4: I am after piling on Knock: Harried 4 means lots of cards, and my knife needs diamonds to beat his resist.
+- **Jaffa**, call 12, round 4: Missed: rolled a 16 total with a King and it was not enough. Did not expect Knock to dodge that well.
+- **Oatcake**, call 14, round 4: Knock is right next to me with 5 Harried. Going to whack him with the staff, gambling, because when will a mage get this again.
+- **GM**, call 25, round 4: Lisk goes for Browndog, because he Taunted her and she can reach him, standing shoulder to shoulder with the big one. Without the Taunt she would go for Beornhard, hurt and in light armor, from the very same square, or for Sable or Ashleigh. She hates this.
+- **GM**, call 26, round 4: Knock goes for Browndog, because Browndog Taunted him and is right there with a mace. Without the Taunt he would have gone for whoever was nearest, which is still Browndog.
+- **Figroll**, call 23, round 4: Finish Knock first while he is nearly gone, then Lisk who has walked right up to me. Crane is Snaps job.
+- **Figroll**, call 27, round 4: Door man down. The gamble with a King in pocket paid off without even needing the King.
+- **GM**, call 28, round 5: Crane goes for Sable, because she is hurt, in light armor and now where he can see her down the hole. The hurt ones first, and the archer is stepping out to shoot at him. No Taunt on him.
+- **Snap**, call 18, round 5: Crane ducks back and I am at 2 Deep, so spending the Calculated Wing Clip on Lisk, who I can reach, then getting out of the cough lane.
+- **Jaffa**, call 13, round 5: Only 1 AP after the Raise Spirits I lent. Rallying: Sable and Browndog are low on cards.
+- **Oatcake**, call 18, round 5: Lisk is right beside me and hurt, so staff her twice and end it. No potion for Sable yet, Necrotic would eat all of it.
+- **Oatcake**, call 23, round 5: I played two cards without saying over, so they only added suits to a miss. Wasted a KD and QC.
+- **GM**, call 29, round 5: Lisk goes for Browndog, because Browndog Taunted her and is right beside her. Without the Taunt she would go for Sable, badly hurt and right beside her too. She really wants to, and this Taunt is what saves the archer.
+- **Figroll**, call 29, round 5: Lunging on Lisk and using the free shifts to get most of the way to Crane, so my archer is not the one getting shot.
+- **Figroll**, call 33, round 5: Leaving Lisk for the others and Challenging Crane instead of swinging: Sable is on 2 Deep and next in the firing line.
+- **Figroll**, call 38, round 6: Walked out of her reach without thinking about Parting Shots. My mistake. Challenge also flopped.
+- **GM**, call 32, round 6: Crane goes for Sable, because she is badly hurt, out of breath and still standing in the middle of row 3 where he can see straight down. Worst hurt first. He beat off the Challenge, so no Taunt.
+- **Jaffa**, call 19, round 6: Sable has 7 Necrotic so a potion does nothing to get her up. Finishing Lisk instead.
+- **Oatcake**, call 24, round 6: Finish Lisk with two staff swings. Thinking about Shadow Jaunting through the ice to bonk Crane, but not on 1 Health.
+- **Oatcake**, call 26, round 6: Lisk is down to a mage with a stick. Jaunt stays unused, I have no AP left to do anything once Id arrived.
+- **Figroll**, call 39, round 6: Lunging time: walk 4, free shift 2, hit her, and keep 1 AP to taunt her so she cannot shoot anyone else.
+- **Figroll**, call 43, round 6: In her face and Taunted. Wall job done, she has to deal with me now.
+- **GM**, call 38, round 7: Crane goes for Browndog, because Browndog Taunted him and is standing on top of him. Without the Taunt he would still go down the corridor for Beornhard or Ashleigh, the hurt ones, if the ice let him see them.
+- **Jaffa**, call 24, round 7: Only Crane left. Supporting Browndog and coming up row 3 so he is not alone.
+- **Oatcake**, call 27, round 7: Crane is alone, so Shadow Jaunt right down the corridor and hit her from behind with the stick. It also piles Harried on her for Browndog.
+- **Figroll**, call 44, round 7: All the help in the party stacked on one mace swing. Best turn of the night.
+- **Oatcake**, call 30, round 7: Good one. The ice wall turned five enemies into two, and the teleport bonk was the best bit. Sable, sleep well.

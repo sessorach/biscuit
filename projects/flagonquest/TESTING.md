@@ -58,6 +58,8 @@ Start all five together with the [slim agent](../../.claude/agents/biscuit-playe
 - **Notes:** the last thing each person said. It comes down when their own next turn starts
 - **Their hand,** and what they've used up
 
+**`--planning` adds a planning round.** Before the fight everybody says a plan, hears the others', and speaks once more. `testbed/deal.py` turns it on.
+
 An Interrupt on an enemy's turn goes in a note, and the GM does it for them. The whole log is still kept for you, the audit and the replay.
 
 **What it saves: not shown yet.** [brief_saving.py](balance/brief_saving.py) predicted a third less, but its 4.2 and 2.7 million tokens a fight were both too low, because it assumed each Biscuit starts at 10,000 tokens and they really start at 21,000 to 27,000. With the real sizes, the [first trial](taunts/README.md) came to about 6.9 million against about 6.6 for the balance fights. A crash made that trial longer than it should have been, so it isn't a fair comparison either. The [second one](taunts/README.md) had no crash: about 4 million by the same sums, and under 10 minutes for 5 rounds. Allow 4 to 7 million a fight. The savings come from shorter pages and from the GM playing each enemy's whole turn in one call. Starting five new Biscuits every round saves nothing more, because they'd all read their sheets again. It'd be worth it if one gets cut off, since the brief is enough to sit down with halfway.

@@ -24,7 +24,7 @@ for block in open(f'{F}/transcript.txt').read().split('\n===== ')[1:]:
     head, _, body = block.partition('\n'); acts = head.partition(': ')[2].split(' || '); bad = re.search(r'^> (.*)\n!! ', body, re.M)
     for a in acts:
         if bad and a[:80] == bad[1]: break
-        m = re.match(r'flip (\w+) .*?vs \w+', a)
+        m = re.match(r'flip (\w+) .*?vs [A-Za-z]', a)
         if m: o = {k: int(v) for k, v in re.findall(r'\b(gamble|ap) (\d+)', a.partition(' because ')[0])}; typed.setdefault(m[1], []).append(o)
 
 # ---- play the log again
@@ -108,17 +108,27 @@ for i, l in enumerate(log):
         if last and last.get('choice'): last['choice']['lost'] = lost
         continue
     if m := re.match(r'(\w+) gets (\w+) (\d+)(?: \(now (\d+)\))?', t):
-        now[m[1]]['fx'][m[2]] = int(m[4] or m[3]); now[m[1]]['by'][m[2]] = last['by'] if last else l['who']; w = f'{m[1]} is {m[2]}' + (' for the rest of the fight.' if int(m[3]) > 900 else f' {m[3]} more, {m[4]} in all.' if m[4] and m[4] != m[3] else f' {m[3]}.')
+        now[m[1]]['fx'][m[2]] = int(m[4] or m[3]); now[m[1]]['by'][m[2]] = last['by'] if last else l['who'] if l['who'] in now else notes.get('taunter', l['who']); w = f'{m[1]} is {m[2]}' + (' for the rest of the fight.' if int(m[3]) > 900 else f' {m[3]} more, {m[4]} in all.' if m[4] and m[4] != m[3] else f' {m[3]}.')
         (last['then'].append(w) if last else add('note', text=w)); continue
     if m := re.match(r'(\w+) heals .*Shallow (\d+), Deep (\d+)', t): now[m[1]].update(hp=int(m[2]) + int(m[3]), sh=int(m[2]), down=False); add('note', text=t.split(':')[0] + f' ({now[m[1]]["hp"]} of {top[m[1]]}).'); continue
     if m := re.match(r'(\w+) loses (\w+) (all|\d+)$', t):
         fx = now[m[1]]['fx']; fx[m[2]] = 0 if m[3] == 'all' else fx.get(m[2], 0) - int(m[3]); now[m[1]]['fx'] = {k: v for k, v in fx.items() if v > 0}; add('note', text=t); continue
     if m := re.match(r'(.+) on the map at (\d+),(\d+)(?: to (\d+),(\d+))?$', t): x, y = int(m[2]), int(m[3]); marks[m[1]] = [x, y, int(m[4] or x), int(m[5] or y)]; add('note', text=t); continue
+    if m := re.match(r'(\w+) casts Wall of (\w+) on ([\d, ]+?) \(', t):
+        for k in m[3].split(): x, y = map(int, k.split(',')); marks[f'{m[2].lower()} {k}'] = [x, y, x, y]
+        T['ap'] = T.get('ap', 0) + 2; add('note', text=re.sub(r' \(2 AP.*?\)', '', t)); last = None; continue
+    if m := re.match(r'(\w+) hacks at the ice at (\S+) ', t):
+        if 'is gone' in t: marks.pop(f'ice {m[2]}')
+        T['ap'] = T.get('ap', 0) + 2; add('note', text=re.sub(r' \(2 AP.*?\)', '', t)); last = None; continue
+    if m := re.match(r'(The Wall of Fire|A statue) attacks (\w+): .* against (\w+), (hits|misses)', t):
+        if m[3] == 'Dodge' and not FOES.get(m[2], {}).get('omniguard'): now[m[2]]['fx']['Harried'] = now[m[2]]['fx'].get('Harried', 0) + 1
+        last = None; add('note', text=t); continue
     if m := re.match(r'(.+) is off the map$', t): marks.pop(m[1], None); add('note', text=t); continue
     if m := re.match(r'(\w+) spends (\d+) AP', t):
         if m[1] == T['who']: T['ap'] = T.get('ap', 0) + int(m[2])
     add('note', text=t)
 turns[-1]['after'] = snap(); turns[-1]['marks'] = dict(marks)
+if notes.get('no_taunts'): choices.clear()  # the fight's about something else, so leave the table of Taunts out
 
 # ---- does it end where the table did?
 for n, c in end.items():

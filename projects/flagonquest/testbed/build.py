@@ -22,8 +22,8 @@ EXTRA = {
     'Action (Intimidating)': 'Once a turn, free: Frighten the nearest creature within 8 meters once. No flip.',
     'Action (Taunting)': 'Once a turn, free: Taunt one creature within 8 meters once. No flip. Picks whoever hits hardest.',
     'Retribution Aura': 'Brambles: whoever hits {n} from next to them is Bleeding once.',
-    'Resilient': 'At the start of its turn, {n} loses 1 of each bad effect.',
-    'Durable': 'At the start of its turn, {n} is Protected once more, up to 4.',
+    'Resilient': 'At the start of its turn, {n} loses 1 of each bad effect. The table does it.',
+    'Durable': 'At the start of its turn, {n} is Protected once more, up to 4. The table does it.',
     'Sturdy': 'Sturdy: anybody trying to grapple {n} has Bad Luck, and Pushes only move it half as far.',
     'Shadow Jaunt': 'Shadow Jaunt (1 AP, once a fight): teleport up to 8 meters.',
     'Omniguard': 'Omniguard: Harried does nothing to {n}.',
@@ -49,6 +49,7 @@ def foe(mark, name, entry, looks, goes=None, kind=None):
     if e.get('resist_by_type'): o['resist'] = {k.lower(): e['elemres'] + v for k, v in e['resist_by_type'].items()}
     if reach: o['aimed'] = True
     if have['Omniguard']: o['omniguard'] = True
+    if have['Durable'] or have['Resilient']: o['starts'] = {'protected': 4 * bool(have['Durable']), 'shed': bool(have['Resilient'])}
     if kind and kind != 'Physical': o['resist'] = {**o.get('resist', {}), kind.lower(): e['elemres'] + 4}
     return o | {'manual': entry, 'slots': e['slots'], 'sheet': '\n'.join(t)}
 
@@ -70,7 +71,7 @@ def build(f):
     if f.get('secret'): first = next(iter(foes.values())); first['sheet'] += '\nAbout the place, for you only: ' + f['secret']
     return {'name': f['name'], 'level': 3, 'slots': sum(x['slots'] for x in foes.values()), 'read_aloud': f['aloud'],
             'asks': f['asks'], 'from': f"{f['of']}, by {f['by']}, One Page Dungeon Contest 2022, CC {f['lic']}. The fight is ours, shared under the same license.",
-            'map': {'name': f['name'], 'key': f"One square is 1 m. {PLAIN.split('. ')[0]}. {f['key']} Nobody can stand on ~, and it's {f.get('cover', 'Light Cover')} if one is right between you and the attacker. {f['rule']}", 'paths': True, 'rows': [''.join(r) for r in rows]},
+            'map': {'name': f['name'], 'key': f"One square is 1 m. {PLAIN.split('. ')[0]}. {f['key']} Nobody can stand on ~, and it's {f.get('cover', 'Light Cover')} if one is right between you and the attacker. {f['rule']}", 'paths': True, **({'jab': f['jab']} if 'jab' in f else {}), 'rows': [''.join(r) for r in rows]},
             'party_at': {n: at[n] for n in PARTY.values()}, 'foes': foes}
 
 

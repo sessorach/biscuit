@@ -7,8 +7,16 @@
  "from": "The StoneSeeker Crypt, by Thomas Grunberg, One Page Dungeon Contest 2022, CC BY-SA 4.0. The fight is ours, shared under the same license.",
  "map": {
   "name": "Both ends of the corridor",
-  "key": "One square is 1 m. # walls. ~ statues with spears, in the walls. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn right next to a statue gets one jab from it: +6 against Dodge, 6 Physical damage.",
+  "key": "One square is 1 m. # walls. ~ statues with spears, in the walls. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. Anybody who ends their turn right next to a statue gets one jab from it: +6 against Dodge, 6 Physical damage. The table does it.",
   "paths": true,
+  "jab": {
+   "from": "~",
+   "name": "A statue",
+   "accuracy": 6,
+   "defense": "dodge",
+   "damage": 6,
+   "type": "physical"
+  },
   "rows": [
    "######################",
    "######~#####~####~####",
@@ -55,9 +63,13 @@
    "health": 14,
    "speed": 4,
    "defend": "parry",
+   "starts": {
+    "protected": 4,
+    "shed": true
+   },
    "manual": "Thornhide Brute",
    "slots": 1.0,
-   "sheet": "Dead a while, and wrapped in brambles. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times.\nBrambles: whoever hits Tobble from next to them is Bleeding once.\nAt the start of its turn, Tobble loses 1 of each bad effect.\nAt the start of its turn, Tobble is Protected once more, up to 4."
+   "sheet": "Dead a while, and wrapped in brambles. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times.\nBrambles: whoever hits Tobble from next to them is Bleeding once.\nAt the start of its turn, Tobble loses 1 of each bad effect. The table does it.\nAt the start of its turn, Tobble is Protected once more, up to 4. The table does it."
   },
   "Prior": {
    "reflex": 5,
@@ -76,9 +88,13 @@
    "health": 10,
    "speed": 4,
    "defend": "dodge",
+   "starts": {
+    "protected": 4,
+    "shed": false
+   },
    "manual": "Deadbough Priest",
    "slots": 1.0,
-   "sheet": "A dead priest who keeps getting the others up. Goes for whoever's nearest.\nAttack (2 AP): +4 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nOr, for 2 AP: heal 3 Health on a friend within 11 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nAt the start of its turn, Prior is Protected once more, up to 4.\nCan't Parry."
+   "sheet": "A dead priest who keeps getting the others up. Goes for whoever's nearest.\nAttack (2 AP): +4 vs Parry or Dodge, Close. If it hits, it deals 6 Physical damage.\nOr, for 2 AP: heal 3 Health on a friend within 11 meters. No flip. Does this when a friend's hurt or in trouble, and attacks when nobody is.\nAt the start of its turn, Prior is Protected once more, up to 4. The table does it.\nCan't Parry."
   },
   "Knock": {
    "reflex": 5,
@@ -97,9 +113,13 @@
    "health": 14,
    "speed": 4,
    "defend": "parry",
+   "starts": {
+    "protected": 4,
+    "shed": true
+   },
    "manual": "Thornhide Brute",
    "slots": 1.0,
-   "sheet": "Dead a while, with half a door for a shield. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times.\nBrambles: whoever hits Knock from next to them is Bleeding once.\nAt the start of its turn, Knock loses 1 of each bad effect.\nAt the start of its turn, Knock is Protected once more, up to 4."
+   "sheet": "Dead a while, with half a door for a shield. Goes for whoever's nearest.\nAttack (2 AP): +7 vs Parry or Dodge, Close. If it hits, it deals 9 Physical damage, and the target is Crippled 4 times.\nBrambles: whoever hits Knock from next to them is Bleeding once.\nAt the start of its turn, Knock loses 1 of each bad effect. The table does it.\nAt the start of its turn, Knock is Protected once more, up to 4. The table does it."
   },
   "Lisk": {
    "reflex": 5,

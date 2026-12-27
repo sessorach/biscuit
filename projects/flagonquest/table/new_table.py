@@ -15,6 +15,7 @@ ap.add_argument('--party', help='a folder of printed sheets to use instead of pa
 ap.add_argument('--seed', type=int, help='deal the same decks every time, for playing one fight twice')
 ap.add_argument('--cues', action='store_true', help="the GM sees who's hurt and who's Exhausted, and not the party's exact Health, Resists or sheets")
 ap.add_argument('--brief', action='store_true', help='everybody gets a short page on their turn in place of the whole log, and what they say stays up for a round')
+ap.add_argument('--planning', action='store_true', help='before the fight everybody says a plan, hears the others, and speaks once more')
 ap.add_argument('--adventure', help='a page from adventures/, for a night with more than a fight in it. The encounter is then only used if it says so')
 a = ap.parse_args(); PARTY = a.party
 HERE = os.path.dirname(os.path.abspath(__file__)); e = json.load(open(a.encounter)); PARTY = PARTY or f'{HERE}/party'
@@ -35,7 +36,7 @@ def deck(who):
 
 
 def foe(f):
-    return {'side': 'foe', 'owner': 'GM', 'mark': f['mark'], 'pos': f['pos'], 'max': f['health'], 'health': f['health'], 'speed': f['speed'], 'reflex': f.get('reflex', 3), 'aimed': f.get('aimed'), 'omniguard': f.get('omniguard'),
+    return {'side': 'foe', 'owner': 'GM', 'mark': f['mark'], 'pos': f['pos'], 'max': f['health'], 'health': f['health'], 'speed': f['speed'], 'reflex': f.get('reflex', 3), 'aimed': f.get('aimed'), 'omniguard': f.get('omniguard'), 'starts': f.get('starts'),
                  'resist': {k: f['physical' if k == 'physical' else 'other'] for k in ('physical', 'fire', 'frost', 'brilliant', 'shadow')} | f.get('resist', {}),
                  **{k: f[k] for k in ('parry', 'dodge', 'vital', 'mental', 'vigilant')}, 'defend': f.get('defend') or ('parry' if f['parry'] >= f['dodge'] else 'dodge'), 'ap': 4, 'fx': {}, 'used': [], 'down': False}
 
@@ -68,12 +69,14 @@ for seat in a.seats:
         if n in old:
             c.update({k: old[n][k] for k in ('shallow', 'deep', 'hand', 'deck', 'discard')})
             log.append({'who': 'the table', 'text': f"{n} has already been in a fight today. Health and cards are as they were. Techniques are back. Gone for good: {', '.join(u for u in old[n]['used'] if u.lower() in ITEMS) or 'nothing'}.", 'only': None, 'ping': None, 'at': ''})
+        if w := [k for k in ('ice', 'fire') if re.search(rf'^Wall of {k.title()}$', t, re.M)]:  # a wall is Sorcery Total spaces, and Mind is how hard its ice is and how hot its fire
+            skill = int(re.search(r'Sorcery: .*Total (\d+)', t)[1]); mind = int(re.search(r'^Mind: (\d+)', t, re.M)[1]); c['walls'] = {**{k: True for k in w}, 'spaces': skill, 'mind': mind}
         c['defend'] = 'parry' if c['parry'] >= c['dodge'] else 'dodge'; c['looks'] = looks.get(n, ''); people[n] = c
 
 for n, f in e['foes'].items():
     people[n] = foe(f); open(f'{a.out}/sheets/{n}.md', 'w').write(page(n, f))
 for c in people.values(): c.update(ap=4, fx={}, used=[], down=False)
 who = ['GM'] + [s.split('=')[0] for s in a.seats]
-json.dump({'map': e['map'], 'creatures': people, 'gm': {'deck': deck('GM'), 'discard': []}, 'order': [], 'turn': 0, 'round': 0, 'over': False, 'adventure': bool(a.adventure), 'cues': a.cues, 'brief': a.brief, 'track': {}, 'items': sorted(ITEMS), 'flips': {}, 'last': {}, 'log': log,
+json.dump({'map': e['map'], 'creatures': people, 'gm': {'deck': deck('GM'), 'discard': []}, 'order': [], 'turn': 0, 'round': 0, 'over': False, 'adventure': bool(a.adventure), 'cues': a.cues, 'brief': a.brief, 'planning': a.planning, 'track': {}, 'items': sorted(ITEMS), 'flips': {}, 'last': {}, 'log': log,
            'heard': {w: 0 for w in who}, 'calls': {w: 0 for w in who}, 'limit': {w: a.gm_calls if w == 'GM' else a.calls for w in who}}, open(f'{a.out}/state.json', 'w'))
 print(f"{e['name']}: {', '.join(people)} at {a.out}")

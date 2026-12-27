@@ -18,7 +18,7 @@ p{margin:0 0 .7em;max-width:68ch}a{color:inherit}
 .tok circle{fill:var(--foe);stroke:#fff;stroke-width:.06}.tok.pc circle{fill:#fff;stroke:#0d4350;stroke-width:.09}.tok text{font:800 .58px "Alegreya Sans",sans-serif;text-anchor:middle;fill:#fff}.tok.pc text{fill:#0d4350}
 .tok text.nm{font-size:.5px;fill:#0b2a31;stroke:#cfe8ea;stroke-width:.13;paint-order:stroke}.ghost{opacity:.45}.gone{opacity:.25}.tok.on circle{stroke:#ffce3a;stroke-width:.16}
 .shot{fill:none;stroke:#b3261e;stroke-width:.09}.shot.obey{stroke:#0d4350}.m1{fill:#b3261e}.m2{fill:#0d4350}.line{stroke:#b3261e;stroke-width:.1}.line.no{stroke-dasharray:.22 .16;stroke:#14262b}
-.wall{fill:#24123c;opacity:.62}
+.wall{fill:#24123c;opacity:.62}.wall.ice{fill:#6fc3e8;opacity:.9;stroke:#fff;stroke-width:.08}.wall.fire{fill:#f0641e;opacity:.72}
 .stage .tok{transition:transform .35s}@media(prefers-reduced-motion:reduce){.stage .tok{transition:none}}
 table{border-collapse:collapse;width:100%}th{text-align:start;font-weight:700;font-size:15px;vertical-align:bottom}th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
 td.bar{position:relative;width:32%;min-width:150px}td.bar i,td.bar b{position:absolute;inset-inline-start:0;top:8px;bottom:8px;background:light-dark(#d9e8e9,#24434a)}td.bar b{background:light-dark(#8cc3c9,#1d6a78)}td.bar span{position:relative;padding-inline-start:8px;font-weight:700}
@@ -63,7 +63,7 @@ function show(i){if(i===cur||!D.turns[i])return;cur=i;const t=D.turns[i];
  for(const [n,[x,y,hp,fx,down,ex]] of Object.entries(t.s)){const g=root.querySelector(`[data-n="${n}"]`),r=root.querySelector(`[data-r="${n}"]`);
   g.style.transform=`translate(${x+.5}px,${y+.5}px)`;g.classList.toggle('gone',down);g.classList.toggle('on',n===t.who);r.classList.toggle('on',n===t.who);
   r.querySelector('u').style.width=hp/D.top[n]*100+'%';r.querySelector('em').textContent=hp+'/'+D.top[n];r.querySelector('small').textContent=[down?'Down':ex?'Exhausted':'',down?'':fx].filter(Boolean).join(', ')}
- $('#marks').innerHTML=t.m.map(([,[a,b,c,d]])=>`<rect class="wall" x="${a}" y="${b}" width="${c-a+1}" height="${d-b+1}"/>`).join('');
+ $('#marks').innerHTML=t.m.map(([n,[a,b,c,d]])=>`<rect class="wall ${/^(ice|fire) \d/.test(n)?n.split(' ')[0]:''}" x="${a}" y="${b}" width="${c-a+1}" height="${d-b+1}"/>`).join('');
  $('#shots').innerHTML=t.a.map(([[a,b],[c,d],h])=>`<line class="line ${h?'':'no'}" x1="${a+.5}" y1="${b+.5}" x2="${c+.5}" y2="${d+.5}"/>`).join('');
  arts.forEach((a,j)=>a.classList.toggle('on',j===i));$('#prev').disabled=!i;$('#next').disabled=i===D.turns.length-1}
 const wide=matchMedia('(min-width:900px)'),top_=()=>document.documentElement.style.setProperty('--top',(wide.matches?16:root.offsetHeight+8)+'px');

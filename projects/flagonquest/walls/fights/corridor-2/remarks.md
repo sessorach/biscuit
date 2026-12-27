@@ -1,0 +1,45 @@
+- **Figroll**, call 2, round 0: I'm after being the one everybody has to hit, with Gatekeeper first.
+- **Snap**, call 2, round 0: Plan: kill the Prior before anything can get back up, and see a wall keep half the room out of it.
+- **Jaffa**, call 2, round 0: I'm after keeping everyone near each other and making their attacks better with Raise Spirits. Also not ending a turn next to a statue (I start diagonal to one).
+- **Jaffa**, call 5, round 1: Opening with Rally to Victory with my spare AP: hands are fresh, so bad cards everybody holds get swapped early. Then a knife at the Prior to make him Harried for Snap.
+- **GM**, call 4, round 1: Knock goes for Browndog, because he is the nearest thing with a pulse. No Taunt or Fright on him.
+- **GM**, call 5, round 1: Prior goes for Ashleigh, because she is tied for nearest and she just threw a knife at him. Nobody on his side is hurt, so no healing yet. No Taunt or Fright.
+- **Oatcake**, call 4, round 1: Plan: fire wall lands on Knock at x11-13 (burns him now and keeps Crane and Lisk off us), then a lance bolt into the Prior. Rally: binning five low cards.
+- **GM**, call 6, round 1: Lisk goes for Beornhard, because he is in light armor, nobody is hurt yet, and he is the one who just lit the fire. There is no way round it, and Lisk saw it miss Knock, so he runs straight through. No Taunt or Fright.
+- **GM**, call 8, round 1: Crane goes for Beornhard, because he is the only one who looks hurt and he is in light armor. Crane stays behind the fire and coughs at him from 8 m. No Taunt or Fright.
+- **Figroll**, call 4, round 1: Gatekeeper first with Raise Spirits, then stay put as the plug between Lisk and Knock and the back line.
+- **Figroll**, call 6, round 1: Half Guard on Lisk, who is next to me and already hurt, so I get Protected while they pile onto me.
+- **GM**, call 9, round 1: Tobble goes for Ashleigh, because she is tied for nearest and she is off balance from the Prior. He is not Taunted. He stands shoulder to shoulder with the Prior so getting west past them is tight.
+- **Snap**, call 4, round 1: Turn 1: finish the Prior. Ricochet Maneuver on him and Tobble next to him, because two targets is the fun thing and Crippled helps Ashleigh. Doubleshot it too.
+- **Snap**, call 7, round 1: Arrows are barely scratching these dead things (9 damage, 2 lost). Repeating on the Prior with a big Gamble, since every Extra Success is a whole point through.
+- **Snap**, call 9, round 1: Prior down on turn 1, very happy. Spent the last AP on nothing: every square nearby is next to a statue or an enemy.
+- **Jaffa**, call 8, round 2: Using Heroic Inspiration now: Beornhard is exhausted and bleeding and I'm on 1 Shallow. A knife does nothing through 7 resist, so Protected beats attacking. Did not expect to be Crippled and nearly out this fast.
+- **GM**, call 10, round 2: Knock goes for Browndog, because Browndog Taunted him and is right there. Without the Taunt, the badly hurt Beornhard. Knock saw what the fire did to Lisk, so he steps out of it first, even though it puts him by a statue.
+- **Oatcake**, call 7, round 2: Round 2: nearly flat. Drinking a potion to lose Exhausted, then finishing Lisk with a small bolt. Necrotic 4 and Protected 4 cancel each other by the rules, so taking both off.
+- **GM**, call 11, round 2: Crane goes for Browndog, because Browndog Taunted him and is in range. Without the Taunt, Beornhard, who is badly hurt and lightly armored. He badly wanted to finish him. He edges back a step.
+- **Figroll**, call 10, round 2: Going to Tobble: walk next to him, Exert Pressure to Taunt him, then mace him, so everyone awake is pointed at me.
+- **GM**, call 12, round 2: Tobble goes for Browndog, because Browndog Taunted him and is right next to him. Without the Taunt, Sable, who is lightly armored, adjacent, and Harried nobody is counting.
+- **Snap**, call 10, round 2: Turn 2: finish Tobble or cripple him badly. Using my other Maneuver: fight is half over and it should not go to waste.
+- **Snap**, call 12, round 2: Repeat missed with three weak cards; kept my hand. Tobble lost 9 so far.
+- **Jaffa**, call 9, round 3: Knife cannot get through their resist, so I am throwing only to stack Harried on Tobble for Beornhard and Sable to finish him.
+- **GM**, call 13, round 3: Knock goes for Browndog, because the Taunt is on him and he can still get there round the top and swing. Without the Taunt, Beornhard, badly hurt and one step away. He would much rather have done that.
+- **Oatcake**, call 11, round 3: Round 3: Tobble and Knock are side by side. Shadow Jaunt to 3,3 puts both in my 4 m line with Sable just past the end. Big War Magic, the clever-spell moment.
+- **GM**, call 15, round 3: Crane goes for Browndog, because the Taunt is on him and he can get into range. Without the Taunt, Beornhard, but he has vanished to the far west. Crane steps up, coughs, and scuttles back behind the fire.
+- **Figroll**, call 15, round 3: Only Knock and Crane left. Two mace swings at Knock, who is hurt and next to me.
+- **Snap**, call 13, round 3: Turn 3: Knock is mine. Huge Gamble on a Harried target, he's the finisher shot. No Maneuvers left.
+- **Snap**, call 16, round 3: Crane is alone behind the fire. I want to shoot him now instead of waiting. Raise Spirits cancels the wall cover.
+- **Snap**, call 17, round 3: Long shot hit; seeing how much gets through his resist. Keeping potions and 6 cards for the next fight.
+- **Jaffa**, call 11, round 4: Only Crane left and he has to get through fire, so I drink a potion (1 Shallow) instead of throwing a knife that bounces off.
+- **Oatcake**, call 16, round 4: Round 4: out of spells, Exhausted. Drinking my second potion and hanging back; the fire does my work now.
+- **GM**, call 16, round 4: Crane goes for Browndog, because the Taunt is on him, he is hurt and open, and Crane can step into range. Without the Taunt, Ashleigh, hurt and lightly armored. Then he hurries to the back of the corridor, having noticed arrows come through fire. He will not walk into it.
+- **Figroll**, call 19, round 4: Crane is 13 m away behind the fire and I have nothing ranged, so I hold back, stay his favourite target (Deep still full) and offer my cards. Potion and Second Wind would mostly just be eaten by Necrotic.
+- **Snap**, call 18, round 4: Turn 4: two arrows at Crane through the fire, Raise Spirits on each to cancel the cover. Not paying a card for Perfect Strike, saving cards.
+- **Snap**, call 20, round 4: Chip damage: about 2 to 3 a shot through his resist. Plinking is the dull part.
+- **Jaffa**, call 12, round 5: Crane is out of knife range behind the fire, so: Rally to Victory again to freshen hands for the next fight, and lend Raise Spirits x3 to the shooters.
+- **Oatcake**, call 17, round 5: Round 5: nothing of mine reaches Crane at 15 m and I will not walk through my own fire. Taking the Rally, holding cards for Sable, and waiting.
+- **GM**, call 17, round 5: Crane goes for Ashleigh, because Browndog is now far too far to reach without walking through fire, and Ashleigh is the hurt, lightly armored one he can reach. He shrugs off the Taunt and takes the Bad Luck. Without the Taunt, the same. He would have liked to shut up the archer too. Then back he scurries.
+- **Figroll**, call 20, round 5: Oops, ended next to a statue last turn and got jabbed. I misread the map. Stepping off it, the others are finishing Crane.
+- **Snap**, call 21, round 5: Turn 5: going for the kill. Perfect Strike for the first time (discard 6D) because Crane is badly hurt and I want a fat Gambled arrow.
+- **GM**, call 18, round 5: Good game. Fire across the whole width made the fight two fights, and Crane spent it alone on the far side.
+- **Snap**, call 27, round 5: Won. Oatcake dropped the QS and the extra point of damage was the kill (lost 5, needed about that).
+- **Oatcake**, call 19, round 5: Last word: Jaunting to 3,3 and catching Tobble and Knock in one line was the best thing I did all night. I forgot to take the Draw Power card for killing Tobble.

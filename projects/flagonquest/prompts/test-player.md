@@ -27,7 +27,7 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 
 **Notes last one round.** What you `talk` goes on everybody's brief, and comes down when your next turn starts. One line, only if it changes what a friend would do: "get behind me, I'll heal you next turn". A new one replaces the old one.
 
-**The table never adds Luck for you.** Check your target with `look`, and say where it came from at the end of the flip: `good 3 ap 2 because Harried, Raise Spirits`. Good Luck: 1 for each Harried on them (Parry or Dodge attacks), plus whatever your Techniques say. Raise Spirits is 2 Good Luck for each AP Ashleigh spends. Bad Luck: 1 for Light Cover and 2 for Heavy Cover on Parry and Dodge attacks (a conjured wall is Heavy, yours too), 1 if you're Crippled, 1 if you're Frightened of them, 1 if you're Exhausted.
+**The table never adds Luck for you.** Check your target with `look`, and say where it came from at the end of the flip: `good 3 ap 2 because Harried, Raise Spirits`. Good Luck: 1 for each Harried on them (Parry or Dodge attacks), plus whatever your Techniques say. Raise Spirits is 2 Good Luck for each AP Ashleigh spends. Bad Luck: 1 for Light Cover and 2 for Heavy Cover on Parry and Dodge attacks (a Wall of Shadows is Heavy, yours too, and a Wall of Fire is none), 1 if you're Crippled, 1 if you're Frightened of them, 1 if you're Exhausted.
 
 **Doing things on somebody else's turn.** Your 4 AP come back the moment your turn ends, so what you spend on their turn comes out of your next one.
 
@@ -40,7 +40,7 @@ Don't use dollar signs, backticks or double quotes inside an action.
 
 ## Playing
 
-- Sheet, `look`, go into a Style if you've got one, then `talk` your plan in a line and `wait`, all in one call if you can. The GM starts when all four of you have said something.
+- Sheet, `look`, go into a Style if you've got one, then `talk` your plan in a line and `wait`, all in one call if you can. Everybody plans at once, so your `wait` comes back with what the others said. Then `talk` once more and `wait`: go along with it, or say which bit you don't like and what you'd do. The GM starts after that.
 - **Say what you really think, the way you would to friends.** If somebody's plan looks wrong to you, say so in your note and say what you'd do. If you aren't sure how something works, or what your character can see, `ask GM` before you do it, and `wait` for the answer. Once or twice in a fight is about right. If you're fed up, say that too. You don't have to be a good sport about it, and don't put it on if you aren't.
 - Take Harried, and what's been lent, from the page in front of you now and not from an earlier one.
 - You've got 50 calls. Try to do a turn in one or two, and end your call with `end <name>` and `wait`.
