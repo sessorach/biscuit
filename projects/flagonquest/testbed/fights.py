@@ -24,7 +24,7 @@ FIGHTS = [
   watch="Whether she lives, and who the dragon's breath is pointed at when the roof starts to go.",
   aloud="Widow Jenkins said there was a noise in her barn. It's a young dragon the size of the hay cart, with two small ones. \"Shoo!\" says the widow, behind you, with a pitchfork.",
   key='~ stalls and hay bales. w Widow Jenkins, who stays there unless somebody spends 1 AP next to her to move her with them.',
-  rule="The widow has Dodge 10, no Resist and 6 Health, and doesn't fight. The GM keeps track of her. At the end of round 4 and every round after, the roof falls in: +6 against everybody's Dodge, 6 Physical damage.",
+  rule="The widow has 10 in every Defense, no Resist and 12 Health, and doesn't fight. The GM keeps track of her. At the end of round 4 and every round after, the roof falls in: +6 against everybody's Dodge, 6 Physical damage.",
   rows=["####################","#..~......~.....~..#","#..........C.......#","#.S...B...........~#","#.E.....w....D.....#","#.A................#","#..........T.......#","#..~......~.....~..#","####################"],
   foes=[('D','Dragon','Gravel Ogre','A young dragon, and frightened.',"Goes for whoever's nearest, the widow included.",'Fire'),('C','Cricket','Cinder Adept','A small dragon that spits.',"Goes for whoever's nearest, the widow included."),('T','Thimble','Cinder Adept','Another small dragon, spits further than you would think.',"Goes for whoever's nearest, the widow included.")]),
  dict(id='golem', name='The emperor and the hole', page='06', of="Alicarnassus' Mausoleum", by='BarakielTheArchangel', lic='BY-SA 3.0',

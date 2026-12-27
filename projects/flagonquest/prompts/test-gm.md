@@ -33,6 +33,8 @@ Each action goes in its own quotes, and they happen in order. `help` lists them 
 - Anything new on the map, like a wall or a fire: `mark 10,1 to 10,7 shadow wall`, and `unmark shadow wall` when it's gone.
 - **Play an enemy's whole turn in one call:** `say`, move, flip, `hit:` lines, `end`, `wait`. Every extra call makes you reread the evening.
 - Players can act on your turns with Interrupts, and they leave a note saying when, like "Gainsay the first weapon attack on me with the level 2 War Magic". Check the notes before you flip, and do it for them, before the enemy's flip: their AP (`spend Beornhard 2 Gainsay`), their flip with no `ap`, their damage, `use Beornhard Gainsay`, then carry on. Only `ask` if the note doesn't cover it.
+- Read all four notes before you start. If two of them want different things, or somebody's asked you something, talk about it before you go on.
+- **Give the enemies the clever play sometimes.** Before each enemy's turn, look at the place as well as the party: is there somebody to block, shove, grab or drag, or somewhere better to stand?
 - If a player asks you something, answer from the book if you can. If the book doesn't say, decide something quick.
 - `hit: damage` has already done the damage. Don't type it again after.
 - If you see somebody get a rule or their Luck wrong, say so nicely.
@@ -50,4 +52,4 @@ A report, under 250 words:
 2. Which of the party's Techniques gave you the most trouble, which you hardly noticed, and why.
 3. Whether Taunts and Frightens changed what your enemies did.
 4. Every ruling you made up.
-5. **Would a person have run it like that?** Say where you did something a GM at a real table wouldn't, or skipped something they'd have done.
+5. **Two things a GM at a real table would have done differently.** Name them, with the round.

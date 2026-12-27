@@ -1,0 +1,54 @@
+- **Jaffa**, call 2, round 0: After: everyone home, and feed Raise Spirits to whoever is hitting hardest
+- **Snap**, call 2, round 0: After: a fast kill on Cricket or Thimble so I get to finish something.
+- **GM**, call 5, round 1: Thimble goes for Widow Jenkins, because she is plainly the nearest (3 m, Browndog is 5). No Taunt yet. Then he ducks behind the bale.
+- **GM**, call 7, round 1: Cricket goes for Widow Jenkins, because she is the nearest (3 m, Browndog is 5) and already singed. No Taunt yet. I would rather have left her a round, but nearest means nearest.
+- **Jaffa**, call 4, round 1: Round 1: armor up everybody with Heroic Inspiration before the spitting starts, then get next to the widow so I can potion her next turn
+- **Oatcake**, call 3, round 1: Round 1: after killing Cricket, the spitter that decked the widow, with both small Lance bolts. Saving the big line for when two are in a row.
+- **Snap**, call 3, round 1: Turn 1: finish off Cricket (pile on Harried), Gambling because scales soak my 6.
+- **Snap**, call 8, round 1: Cricket went down in my first turn, got my finisher. Skipped Perfect Strike: added spades from hand instead.
+- **Figroll**, call 3, round 1: I want both dragons Taunted and then to get in Thimble's face, so the spitting comes at my armor and not the widow or the others.
+- **Figroll**, call 3, round 1: Gatekeeper first: 1 AP for both, whole fight, this is the thing on my sheet.
+- **Figroll**, call 6, round 1: Half Guard on the first swing: I am about to be the only target, so Protected now is worth more than saving it. A plain mace hit was the other option.
+- **GM**, call 11, round 1: Dragon goes for Browndog, because he is the nearest (3 m) and has just Taunted it. Taunt changes nothing here: without it, still Browndog.
+- **GM**, call 13, round 2: Thimble goes for Browndog, because he is adjacent and Taunted it. Without the Taunt, still Browndog (nearest). Then it scuttles behind the far bale.
+- **Jaffa**, call 5, round 2: Round 2: after helping Sable kill Cricket, deciding between potion on the widow and a knife for Harried
+- **Jaffa**, call 8, round 2: Round 2: knife into the Dragon to put a Harried on it for the others; widow cannot leave, so killing fast is how she lives
+- **Oatcake**, call 9, round 2: Round 2: aiming to get Thimble Harried just before Sable shoots. My damage barely scratches these things, so my job is setting up. Using Warmage's Reserves to re-buy a small bolt for one junk card.
+- **Snap**, call 9, round 2: Turn 2: trying to kill Thimble with Ricochet (single target, nobody adjacent) and heavy Gamble, Kings as backup.
+- **Snap**, call 13, round 2: Thimble down too. Two kills in two turns, Ricochet was never used for its second target because the dragons never stood together.
+- **Figroll**, call 9, round 2: Just Dragon left and it is right next to me. Big Gambled swing with one Raise Spirits; I leave the other two for Sable, who hits harder than me.
+- **Figroll**, call 11, round 2: No Raise Spirits after all, she is out of AP. Gamble 2 anyway, a plain hit cannot get through those scales, and even a miss leaves it Harried for Sable.
+- **Figroll**, call 12, round 2: Not spending my King to scratch it. Second swing, same idea, it is Harried 2 now.
+- **Figroll**, call 13, round 2: Both missed, as gambling with no Luck to speak of goes. Fine: it made the Dragon Harried 3 for Sable. Holding the King.
+- **GM**, call 16, round 2: Dragon goes for Browndog, because he is right there and Taunted it. Without the Taunt, still Browndog, he is nearest. It stays put to keep hold of the man it can reach.
+- **Jaffa**, call 10, round 3: Round 3: no AP left because the lends got used, which is fine, that is what I wanted. Lending all 4 to finish the Dragon
+- **Oatcake**, call 11, round 3: Round 3: Harry the Dragon twice just before Sable shoots. Two junk cards for two re-bought bolts, keeping the big line, a low card (2C) to spoil the roof flip if the GM lets me.
+- **Snap**, call 14, round 3: Turn 3: all of Ashleigh's lent Raise Spirits into two big Gambled shots on the Dragon. Want to hurt it before the roof.
+- **Snap**, call 16, round 3: I over-Gambled: with Gamble 4 even a King could not reach its Dodge, and I spent a King finding out.
+- **Figroll**, call 14, round 3: Harried 4 and Raise Spirits to burn: this is the swing. Gamble 2.
+- **Figroll**, call 15, round 3: Table says Ashleigh has no AP, again, despite her note. Swinging without it: Harried 4 is plenty.
+- **Figroll**, call 16, round 3: Four cards and not one above 8. Still holding the King for one with spades on it.
+- **Figroll**, call 17, round 3: THREE SPADES. King time.
+- **Figroll**, call 18, round 3: That felt great: 5 Extra Successes, 4 Health off it. Dragon defends around 18 on parry.
+- **GM**, call 19, round 3: Dragon goes for Browndog, because he is adjacent, Taunted it, and just bonked it. Without the Taunt, still Browndog. The only other thing I thought of was backing away to the far wall; a frightened dragon with Speed 5 could, but his Taunt and his mace keep it in his face.
+- **Jaffa**, call 11, round 4: Round 4: again 0 AP on my own turn, all my turn went into friends. My Physical Resist 6 should eat the roof
+- **Oatcake**, call 16, round 4: Round 4: one big bolt to Harry the Dragon for Sable, then Wall of Shadows as an umbrella: the roof gets Bad Luck twice against whoever stands inside. Skipping a second bolt to afford it. Wall keeps clear of Sable s line of sight.
+- **Snap**, call 18, round 4: Turn 4: all 4 Raise Spirits into two shots, gentle Gamble this time, Perfect Strike on junk cards because nothing else to use them on, then hide in Oatcake's wall for the roof.
+- **Figroll**, call 19, round 4: Down to 2 Shallow. Second Wind, three times, on cards I would never attack with (Ace of hearts gives 2). Free, so much better than a potion at 2 AP.
+- **Figroll**, call 20, round 4: Holding the Queen, second swing is better Lucked.
+- **Figroll**, call 22, round 4: Roof does 6 physical and my Physical Resist is 6, so I ignore it and stay on the Dragon. No need for me to go and hide in the wall. Also QH stays for a friend.
+- **GM**, call 23, round 4: Dragon goes for Browndog, because it is holding him, he Taunted it, and he is nearest. Without the Taunt, still Browndog. It will not let go: the shadows hide the others and he is the one it can see and reach.
+- **Jaffa**, call 12, round 5: Round 5: still feeding the others, nothing for me to do with 0 AP but cheer
+- **Oatcake**, call 18, round 5: Round 5: hop out of the wall, one re-bought bolt to Harry the Dragon for Sable, hop back under the umbrella before the next roof fall.
+- **Snap**, call 21, round 5: Turn 5: finish the Dragon. Gamble 3, all Raise Spirits, junk cards on Perfect Strike, a King waiting if the flip is bad.
+- **Snap**, call 25, round 5: It has soaked 30 and is still up. Out of Raise Spirits and nearly out of cards, leaving the finisher to friends through gritted teeth.
+- **Figroll**, call 23, round 5: Finish it. Gamble 2, my Queen is the safety net.
+- **Figroll**, call 27, round 5: Nearly had it. 4 Extra Successes on the last swing, 3 Health.
+- **GM**, call 26, round 5: Dragon goes for Browndog, because it has hold of him and he Taunted it. Without the Taunt, still Browndog. I would have liked to drag itself into the shadow wall for cover, but letting go, moving and biting is more AP than it has.
+- **Jaffa**, call 13, round 6: Round 6: one good hit left in it, lending the lot so whoever swings gets double Good Luck
+- **Oatcake**, call 20, round 6: Round 6: Harry once more, chip 1, and offer my spades to Sable for extra damage to finish it. Correction for the record: my round 4 bolt was the big War Magic, so that one is spent.
+- **Snap**, call 26, round 6: Turn 6: one good hit ends it, finishing with two gambled shots and calling in friends' spades.
+- **Figroll**, call 28, round 6: Dragon down. I still have 4 AP and the widow is on the floor, so she gets a Browndog potion.
+- **Jaffa**, call 14, round 6: Over: everyone home. Raise Spirits did the work, I basically never got a turn after round 2 and did not mind much. The widow fell to the first spit before anyone could cover her.
+- **Oatcake**, call 23, round 6: Last one: the umbrella wall was my favourite. My 10S landed on my own old flip instead of Sable s when I typed play without over. Good night, hen belongs to Gerald.
+- **Figroll**, call 29, round 6: Lovely fight. Gatekeeper did its job: both live dragons stuck on me from round 1 to the end. The GM note gave away the dragon health (8 of 42), and the brief lists roof flips as Dragon attacks, which confused me.

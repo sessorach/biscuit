@@ -1,0 +1,31 @@
+{
+ "rather": true,
+ "look": {
+  "floor": "#eef4f8",
+  "#": "#9db4c4",
+  "~": "#8a6a4c",
+  ",": "#bfe0ef"
+ },
+ "names": false,
+ "title": "Dogs in the snow castle: Taunted off an easy kill",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. Six dogs and a bear, with double Bad Luck for ignoring a Taunt. A combat log, battle report or fight viewer.",
+ "lead": "<p>Five dogs went for Sable and put her Down before her first turn. Then Browndog Taunted the bear and two of the dogs, and <b>all {attacks} attacks by Taunted enemies went at her</b>, even with Sable back up on 2 Health.</p><p>The party won in round 4.</p>",
+ "warning": "<p><b>This was played with double Bad Luck</b> for ignoring a Taunt. Nobody ignored one, so it never came into play.</p>",
+ "caption": "The {attacks} attacks by Taunted enemies, all at Browndog. W is the bear, Winter, and K is Kip, a very young dog.",
+ "scenery": [],
+ "found": [
+  "<b>The GM's instructions did the work, not the penalty.</b> By the odds, 4 of the 5 attacks would still have done more to Sable or Ashleigh, even with Bad Luck twice. The GM went for Browndog because she'd Taunted them and was in reach.",
+  "<b>A pack can put somebody Down before they've moved.</b> Harried, Exhausted and Grappled all add up on one person, so the fifth dog had Good Luck 6.",
+  "<b>We didn't find out whether a Taunt pulls a dog off somebody it's holding.</b> Huff was Taunted with Sable in its mouth, but went Down before its next turn."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "All {foeflips} enemy attacks had the Luck their effects called for, were in range, and did the damage on their page."
+ ],
+ "missing": [
+  "<b>The players' own Luck</b> wasn't checked beyond Harried.",
+  "<b>The route of each move.</b> Only where it ended."
+ ],
+ "turns": {},
+ "whole": true
+}

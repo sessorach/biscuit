@@ -1,6 +1,6 @@
 # A dozen test fights
 
-Made on December 26, 2026 at the user's request, so that one party can be tried in different places and not in the same fight over and over. The first three have been played: see [what came of them](played/README.md). [All the maps on one page](index.html).
+Made on December 26, 2026 at the user's request, so that one party can be tried in different places and not in the same fight over and over. The first five have been played: see [what came of them](played/README.md). [All the maps on one page](index.html).
 
 | Run | Fight | What it asks | Slots |
 |---|---|---|---|
@@ -21,8 +21,8 @@ Made on December 26, 2026 at the user's request, so that one party can be tried 
 
 - **Numbers** are the FlagonQuest monster manual's at Level 3, with 1.5 times the Health, like the ford and the quarry. The hazards' numbers are ours: +6 (3 + Level) and about one weapon hit. They're suggestions.
 - **Strength:** [sim.json](sim.json) has the simulator's results on open ground, 150 fights each. The yellow light is much the hardest (84% wins, somebody Down in 69%). The rest win 95% or more. It doesn't know about the terrain or the special rules, so treat it as a rough guide.
-- **Checked:** a bot dealt each one and played two rounds of plain attacks through the table. Only the first three's special rules have been played.
-- **Quicker:** `python3 deal.py <name> <new table folder> <flagonquest repo> [seed]` deals the table and writes everybody's instructions into `played/<name>/prompts`.
+- **Checked:** a bot dealt each one and played two rounds of plain attacks through the table. Only the first five's special rules have been played.
+- **Quicker:** `python3 deal.py <name> <new table folder> <flagonquest repo> [seed]` deals the table and writes everybody's instructions into `played/<name>/prompts`. Add `--double` to try Bad Luck twice for ignoring a Taunt or a Fright.
 - **To change one,** edit [fights.py](fights.py), then run `python3 build.py <flagonquest repo> --sim` and `python3 page.py`.
 
 **Where they're from:** each starts from an entry in the 2022 One Page Dungeon Contest, by way of [our summaries](../table/one-page-dungeons/README.md). The fights and wording are ours. Each one names its author and license, and is shared under that license, which is always CC BY-SA.

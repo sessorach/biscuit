@@ -1,0 +1,32 @@
+- **Jaffa**, call 3, round 1: Round 1: after softening up a near dog with two knives so my friends hit a Harried one, then lending some Raise Spirits. Keeping Heroic Inspiration for Taunts, Frights or a hurt friend.
+- **Jaffa**, call 5, round 1: Missed both: 16 did not even hit a dog. Lending 2 Raise Spirits, keeping 2 AP for myself.
+- **GM**, call 7, round 1: Clod goes for Sable, because everybody is unhurt so it picks light armor, and Sable is the nearest of the three in light armor and standing out on her own.
+- **GM**, call 8, round 1: Dab goes for Sable, because nobody is hurt, she is in light armor, and Clod already has her ducking. Dogs gang up.
+- **Oatcake**, call 4, round 1: Want both left dogs in one Furrow without frying Sable: stepping to 5,5 and firing north.
+- **GM**, call 9, round 1: Gus goes for Sable, because she is visibly the only one hurt and is ducking two ways already. Spoon dog smells blood.
+- **GM**, call 10, round 1: Fleck goes for Sable, because she is the worst hurt by a mile, visibly Exhausted, and a sprint gets him there. Browndog is nearer but looks fine. Note Sable is also in Gus jaws, so that is Good Luck on top.
+- **GM**, call 11, round 1: Huff goes for Sable, because she is badly hurt and Exhausted with two dogs already hanging off her. He runs round the far side, away from the big two-hander.
+- **Figroll**, call 3, round 1: After: be the one they all have to bite, and get a potion into Sable. Gatekeeper first, so they have Bad Luck twice on anyone but me.
+- **Snap**, call 4, round 1: Fleck and Huff are side by side, so Ricochet both. I was just Downed and I am annoyed. Raise Spirits because it is free luck for me and about to run out.
+- **Snap**, call 10, round 1: Two dogs hit with a double shot, one dead. Huff resists a lot, I expected him to die too.
+- **GM**, call 12, round 1: Winter goes for Browndog, because Browndog Taunted her and she can just reach him. Without the Taunt she would go for Ashleigh or Beornhard, a metre nearer and in lighter armor.
+- **GM**, call 13, round 1: Kip goes for Browndog, because Browndog Taunted him and two sprints get him there. Without the Taunt he would go for Sable, who is one nip from the floor. He would love to.
+- **Jaffa**, call 6, round 2: Round 2: keep Sable alive. Heroic Inspiration (2 AP) instead of a knife that needs a 17: 4 of the 5 picks on Sable (5 Protected), 1 on Beornhard (2), since both are next to teeth.
+- **Oatcake**, call 8, round 2: Gus first (he is loose on Sable), then burn a low club to get the little bolt back and hit Huff, who is holding her.
+- **Figroll**, call 6, round 2: After: finish the pup Kip quick with Half Guard for Protected, then start on the bear.
+- **Snap**, call 11, round 2: Bear is Harried and hurt, so big gambled arrow with all the luck going, to Cripple it so it cannot maul anybody. Then repeat.
+- **Snap**, call 16, round 2: Cripple stacked to 8 on the bear, which feels great. Stepped back because Figroll is right that I am squishy.
+- **GM**, call 14, round 2: Winter goes for Browndog again, because he Taunted her and is right under her nose. Without the Taunt, she would still pick between him and Ashleigh, both a step away. She stays Crippled and grumpy.
+- **GM**, call 15, round 2: Kip goes for Browndog, because he is still Taunted and already has a mouthful of him. Without the Taunt, he would go for Sable, badly hurt, though that means letting go first.
+- **Jaffa**, call 7, round 3: Round 3: not healing Sable, she has 4 Protected and is out of reach. A knife at the bear mostly just to make it Harried for the others, then lending 2 Raise Spirits. Skipping Rally to Victory: nobody can flip while sorting it and cards are not yet the problem.
+- **Oatcake**, call 11, round 3: Recharging the big line (4C and 3H) and stepping to 9,5 so it runs diagonally through bear and Kip and misses Browndog.
+- **Figroll**, call 11, round 3: After: two big swings at the bear while it's Harried, with Jaffa's luck on the first, and Second Wind to get off 1 Shallow.
+- **Snap**, call 17, round 3: I am finishing this bear. All the gambles, King in hand as backup.
+- **Snap**, call 22, round 3: The bear did not die, I wanted it so badly. One arrow of 10 damage only took 3 Health. Got my potion out with the spare AP.
+- **GM**, call 16, round 3: Winter goes for Browndog, because he Taunted her and she is still hanging on to him. Without the Taunt, she would go for Ashleigh, just as close and in much lighter armor.
+- **Jaffa**, call 9, round 4: Round 4: bear nearly done, Browndog is fine at 3+7. Throwing a knife instead of the potion thing, then lending Raise Spirits for the finisher.
+- **Jaffa**, call 11, round 4: Round 4: my knife hit for 5 and the bear lost 0. So all 4 AP go into Raise Spirits for the finisher (next turn I do nothing, fine).
+- **Oatcake**, call 18, round 4: Finish the bear: burn 6C to get the little bolt back and cast it, one Raise Spirits so friends keep the rest.
+- **Figroll**, call 14, round 4: After: finish Winter. Gambling 1 now because the luck is huge and I hold a King.
+- **Snap**, call 24, round 5: Great fight. Downed before my first turn, then got to Ricochet two dogs and put 8 Cripple on a bear. Would play again.
+- **Oatcake**, call 23, round 5: Last word: recharging the bolt with spare clubs felt great. I hogged Raise Spirits more than I needed to. Good fight.

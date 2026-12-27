@@ -7,7 +7,7 @@
  "from": "The Noisy Barn, by SDGibson, One Page Dungeon Contest 2022, CC BY-SA 3.0. The fight is ours, shared under the same license.",
  "map": {
   "name": "The noisy barn",
-  "key": "One square is 1 m. # walls. ~ stalls and hay bales. w Widow Jenkins, who stays there unless somebody spends 1 AP next to her to move her with them. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. The widow has Dodge 10, no Resist and 6 Health, and doesn't fight. The GM keeps track of her. At the end of round 4 and every round after, the roof falls in: +6 against everybody's Dodge, 6 Physical damage.",
+  "key": "One square is 1 m. # walls. ~ stalls and hay bales. w Widow Jenkins, who stays there unless somebody spends 1 AP next to her to move her with them. Nobody can stand on ~, and it's Light Cover if one is right between you and the attacker. The widow has 10 in every Defense, no Resist and 12 Health, and doesn't fight. The GM keeps track of her. At the end of round 4 and every round after, the roof falls in: +6 against everybody's Dodge, 6 Physical damage.",
   "paths": true,
   "rows": [
    "####################",

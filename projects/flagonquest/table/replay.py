@@ -176,6 +176,7 @@ def picture():
     for n, ps in spots.items():
         for j, p in enumerate(list(dict.fromkeys(ps))[:1 if n == choices[0]['taunter'] else None]): o.append(token(n, *p, '' if j == 0 else 'ghost', f'<text class="nm" style="text-anchor:{"start" if n in FOES else "middle" if p[0] < 4 else "end"}" x="{.56 if n in FOES else 0 if p[0] < 4 else -.56}" y="{.17 if n in FOES or p[0] >= 4 else .98}">{n}</text>' if j == 0 and notes.get('names', True) else ''))
     defs = ''.join(f'<marker id="{i}" viewBox="0 0 6 6" refX="4" refY="3" markerWidth="4.2" markerHeight="4.2" orient="auto"><path class="{c}" d="M0 0L6 3L0 6z"/></marker>' for i, c in (('h1', 'm1'), ('h2', 'm2')))
+    if notes.get('whole'): return field(f'0 0 {W} {H}', f'<defs>{defs}</defs>' + ''.join(o))
     return field(f'{max(0, x0 - 1)} 0 {min(W, x1 + 3) - max(0, x0 - 1)} {H}', f'<defs>{defs}</defs>' + ''.join(o))
 
 SUIT = {'S': '♠', 'H': '♥', 'D': '♦', 'C': '♣'}; cards = lambda t: re.sub(r'\b(10|[2-9AJQK])([SHDC])\b', lambda m: f'<span class="{"red" if m[2] in "HD" else ""}">{m[1]}{SUIT[m[2]]}</span>', t)

@@ -19,6 +19,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 26, 2026** | [The simulator's balance cases, played](balance/README.md): Taunts, Raise Spirits, Doubleshot and Commander's Gambit, two fights twice each | The simulator's enemies always obey a Taunt, and the GM's never did. Two of the four cases agree. One fight has [a replay](balance/replays/ford-A.html) |
 | **December 26, 2026** | [Taunts, by the designer's rule](taunts/README.md): the ford twice, the second time with the party in the open | Taunted enemies went for the tank 26 times out of 26. In the second fight, 9 of the 12 would rather have hit somebody else |
 | **December 26, 2026** | [The first three test fights](testbed/played/README.md): the plank, three levers, and steam and stepping stones | Taunted enemies went for the tank 14 times out of 18, and ignored her when she was across a chasm. One Bad Luck hardly slowed them. Also where the Biscuits didn't act like people |
+| **December 26, 2026** | [Two more test fights](testbed/played/README.md#the-noisy-barn-and-dogs-in-the-snow-castle): the noisy barn and the snow castle, with Bad Luck twice for ignoring a Taunt | Nobody ignored one, so the penalty never applied. What works is telling the GM how Taunted enemies think |
 
 ## Read these first
 

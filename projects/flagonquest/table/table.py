@@ -443,6 +443,9 @@ class Table:
         recent = sorted(self.s['flips'].values(), key=lambda f: (f['by'] == n, f['at']), reverse=True)
         if not recent: raise Oops('There\'s no flip to play it on.')
         f = recent[0]
+        if len(w) > 2 and w[-2].lower() == 'for':  # "play Beornhard 10S for Sable" adds its suit to her flip
+            to, _ = self.find(w[-1]); f = next((x for x in recent if x['by'] == to), None); w = w[:1]
+            if not f: raise Oops(f"{to} hasn't flipped anything.")
         card = parse_card(w[0]); h = self.c[n]['hand']
         if card not in h: raise Oops(f"{n} doesn't have {w[0]}.")
         if len(w) > 2:
@@ -462,8 +465,8 @@ class Table:
         if a.get('aimed'): g.append('aimed shot')
         if a['side'] == 'pc' and a['shallow'] <= 0: d.append('exhausted')
         if 'crippled' in a['fx']: d.append('crippled')
-        if 'taunted' in a['fx'] and a['fx']['taunted']['by'] != t: d.append('taunted by somebody else')
-        if 'frightened' in a['fx'] and a['fx']['frightened']['by'] == t: d.append('frightened')
+        if 'taunted' in a['fx'] and a['fx']['taunted']['by'] != t: d += ['taunted by somebody else'] * (2 if self.s.get('double') else 1)  # double: trying out Bad Luck twice
+        if 'frightened' in a['fx'] and a['fx']['frightened']['by'] == t: d += ['frightened'] * (2 if self.s.get('double') else 1)
         self.audit(kind='luck', by=n, target=t, defense=dfn, good_from_chips=g, bad_from_chips=d, claimed=[opt.get('good', 0), opt.get('bad', 0)],
                    net_expected=len(g) - len(d), net_claimed=opt.get('good', 0) - opt.get('bad', 0), distance=self.dist(n, t),
                    at=len(self.s['log']), ap=opt.get('ap', 0), gamble=opt.get('gamble', 0), why=why.strip())

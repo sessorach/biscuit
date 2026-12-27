@@ -6,7 +6,7 @@ The standard way, agreed with the user on December 26, 2026. Use it for any figh
 
 **What it's for:** getting close to a real table when there aren't any playtesters, about 80% of the way. The Biscuits clear up the obvious problems, so that real players' time goes on the subtle ones. So the players each get something they want out of the evening as well as a character, and the GM is asked to run it for friends.
 
-**Always say where they didn't act like people.** Read the log for it, because when you ask them they say "mostly". [What we've seen so far](testbed/played/README.md): they don't argue or ask, they're cheerful about bad luck, they do too many sums, and the GM misses the obvious clever play.
+**Always say where they didn't act like people.** Read the log for it, and ask each of them to name two things a person in their seat would have done differently. ("Would a person have played it like that?" only gets "mostly".) [What we've seen so far](testbed/played/README.md): they don't argue or ask, they're cheerful about bad luck, they do too many sums, and the GM misses the obvious clever play.
 
 ## 1. Write the brief first
 
