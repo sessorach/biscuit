@@ -28,6 +28,7 @@ damage <target> <amount> <type>   e.g. "damage Brute 6+es physical". es is your 
 give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or all>   stacks can count suits: "3+clubs". "give Wren grappled 1 from Fang" (and Fang from Wren) keeps track of a hold
 heal <name> <amount> <shallow or deep>
 lend <name> <Technique> <times>   lets friends spend your AP on it, for something you'd do on their turn. "lend <name> <Technique> 0" stops
+hold <name> <the attack> when <what sets it off>   2 AP, only if tonight's rules have it. "spring <name>" when it's set off, by whoever did that, then "wait". The holder flips it with "ap 2", or "pass <name>". "unsprung <name> <why>" if it isn't set off
 mark <x,y> to <x,y> <what>   draws something new on the map as %, like "mark 10,1 to 10,7 shadow wall". "unmark <what>" when it's gone
 wall <caster> <ice or fire> <x,y> to <x,y> [and <x,y> to <x,y>]   casts Wall of Ice or Wall of Fire there, 2 AP. The table burns people, and keeps count of the ice
 hack <name> <x,y> <damage> <type>   attacks one space of an ice wall, 2 AP. No flip: it can't dodge
@@ -183,6 +184,7 @@ class Table:
             elif m := re.match(r'(.+?) heals ', t): add(cur, f'{m[1]} heals' if self.veiled() else t.split(':')[0])
             elif m := re.match(r'(.+?) (uses|enters|leaves) ', t): add(m[1], t[len(m[1]) + 1:])
             elif (m := re.match(r'(.+?) spends \d+ AP on (.+?) \(', t)) and self.c.get(m[1], {}).get('owner') != l['who']: add(cur, f"with {m[1]}'s {re.sub(' for .*', '', m[2])}")  # somebody used what a friend lent
+            elif m := re.match(r"(.+?) holds an attack |(.+?)'s held attack is set off", t): add(m[1] or cur, 'holds an attack' if m[1] else f"{m[2]}'s held attack goes off")
             elif 'IS DOWN' in t: add(cur, re.split(r"'s turn ends", t)[0] + ' IS DOWN')
             elif re.match(r'.+ on the map at |.+ is off the map', t): add(cur, t)
         return [f"  {w + ': ' if w else ''}{'; '.join(x)}" for w, x in out]
@@ -214,6 +216,7 @@ class Table:
                 if c['down']: down.append(n); continue
                 far = ', ' + ', '.join(f'{self.dist(m, n)} m from {m}' for m in near if m != n) if [m for m in near if m != n] else ''
                 t = f"  [{c['mark']}] {n} at {c['pos'][0]},{c['pos'][1]}{far}: {self.state_of(n)}"
+                if h := c.get('held'): t += f". HOLDING AN ATTACK: {h['what']}, when {h['when']}" if c['owner'] == self.who or side == 'pc' else '. HOLDING AN ATTACK, waiting for something'
                 if (c.get('lent') or {}).get('n'): t += f". {c['lent']['what']} lent, {c['lent']['n']} left"
                 if side == 'pc' and self.who == 'GM' and c.get('looks'): t += f". {c['looks']}"
                 if side == 'foe':
@@ -230,6 +233,7 @@ class Table:
         if x := [f"  {l['who']} asks you: {l['text'].partition(') ')[2]}" for l in self.s['log'][self.s['heard'][self.who]:] if l['text'].startswith(f'(to {self.who})')]: o += x
         for n in mine:
             c = self.c[n]
+            if (c.get('held') or {}).get('sprung') == 'now': o.append(f"NOW: {self.now()} has set off {n}'s held attack ({c['held']['what']}). {n} goes first. Flip it with ap 2, do its damage, and wait. Or: pass {n}")
             if c['side'] == 'pc': o.append(f"{n}'s hand: {' '.join(name_of(x) for x in c['hand']) or 'empty'}" + (f". Used so far: {', '.join(f'{u} x{c["used"].count(u)}' if c['used'].count(u) > 1 else u for u in dict.fromkeys(c['used']))}" if c['used'] else ''))
         self.s['heard'][self.who] = len(self.s['log'])
         return '\n'.join(o)
@@ -266,6 +270,7 @@ class Table:
 
     def needed(self):
         n = self.now(); new = self.s['log'][self.s['heard'][self.who]:]
+        if (up := [c for c in self.c.values() if (c.get('held') or {}).get('sprung')]) and not self.s['over']: return any(c['owner'] == self.who and c['held']['sprung'] == 'now' for c in up)
         if self.s.get('planning') and not n and not self.s['over']:  # everybody says a plan, hears the others', and says it again
             said = self.s.get('plans', {}); least = min(said.get(w, 0) for w in self.s['calls'] if w != 'GM')
             return least >= 2 if self.who == 'GM' else least >= 1 and said.get(self.who, 0) < 2 or any(self.who in (l['ping'] or []) for l in new)
@@ -376,6 +381,44 @@ class Table:
         for i in range(k + 1):
             p, q = x + (u - x) * i / k, y + (v - y) * i / k
             if abs(p - round(p)) < .45 and abs(q - round(q)) < .45 and f'{round(p)},{round(q)}' in ice: return f'{round(p)},{round(q)}'
+        rows = self.s['map']['rows']  # stone blocks everything as well, on maps that say so
+        if self.s['map'].get('solid'):
+            for i in range(k + 1):
+                p, q = x + (u - x) * i / k, y + (v - y) * i / k
+                if abs(p - round(p)) < .45 and abs(q - round(q)) < .45 and rows[round(q)][round(p)] == '#': return f'{round(p)},{round(q)}'
+
+    # Holding an attack, a rule being tried out: 2 AP to set it, and its normal cost when it goes off. s['hold'] is that price, and there's no holding without it.
+    def do_hold(self, a):
+        n, r = self.find(a, own=True); what, _, when = r.partition(' when '); c = self.c[n]
+        if not self.s.get('hold'): raise Oops("There's no holding attacks tonight.")
+        if n != self.now(): raise Oops('You set it on your own turn.')
+        if not when: raise Oops('Say the attack and what sets it off, like "hold Sable a plain arrow at Hatch when Hatch comes out from behind the cart".')
+        if c.get('held'): raise Oops(f'{n} is already holding one.')
+        self.pay(n, self.s['hold']); c['held'] = {'what': what.strip(), 'when': when.strip(), 'sprung': None}; self.audit(kind='hold', by=n, at=len(self.s['log']), what=what, when=when)
+        return self.tell(f"{n} holds an attack ({self.s['hold']} AP, {c['ap']} left): {what.strip()}, when {when.strip()}")
+    def holding(self, n):
+        """Whoever's holding an attack on the other side from n, and hasn't been told yet whether n sets it off this turn."""
+        return [m for m, c in self.c.items() if c.get('held') and c['side'] != self.c[n]['side'] and not c['down'] and c['held'].get('asked') != [self.s['round'], n]]
+    def held_up(self, n):
+        for m in self.holding(n) if n == self.now() else []:
+            h = self.c[m]['held']; raise Oops(f"{m} is holding an attack: {h['what']}, when {h['when']}. Nothing's been flipped, spent or ended. If {n} has set that off, or is about to, \"spring {m}\" and \"wait\", then carry on after. If not, \"unsprung {m} <why>\" and carry on.")
+    def do_spring(self, a):
+        n, r = self.find(a); h = self.c[n].get('held')
+        if not h: raise Oops(f"{n} isn't holding an attack.")
+        h.update(sprung='now', asked=[self.s['round'], self.now()]); self.audit(kind='spring', by=n, at=len(self.s['log']), turn=self.now())
+        return self.tell(f"{n}'s held attack is set off by {self.now()}: {h['what']}, when {h['when']}", ping=[self.c[n]['owner']])
+    def do_unsprung(self, a):
+        n, r = self.find(a); h = self.c[n].get('held')
+        if not h: raise Oops(f"{n} isn't holding an attack.")
+        h['asked'] = [self.s['round'], self.now()]; self.audit(kind='unsprung', by=n, at=len(self.s['log']), turn=self.now(), why=r); return '(noted, carry on)'
+    def do_pass(self, a):
+        n, r = self.find(a, own=True); h = self.c[n].get('held')
+        if not h or not h['sprung']: raise Oops(f'Nothing has set off a held attack of {n}\'s.')
+        h['sprung'] = None; self.audit(kind='pass', by=n, at=len(self.s['log']), why=r); return self.tell(f'{n} lets it go by, and is still holding')
+    def let_go(self):
+        """Once the holder has flipped it and waits, the turn it interrupted goes on."""
+        for n, c in self.c.items():
+            if c['owner'] == self.who and (c.get('held') or {}).get('sprung') == 'flipped': c['held'] = None
     def do_unmark(self, a):
         if not self.s.get('marks', {}).pop(a, None): raise Oops(f"There's no \"{a}\" marked. There's: {', '.join(self.s.get('marks', {})) or 'nothing'}.")
         return self.tell(f'{a} is off the map')
@@ -491,6 +534,8 @@ class Table:
     def do_flip(self, a):
         n, r = self.find(a, own=True)
         if self.c[n]['down']: raise Oops(f'{n} is down.')
+        self.held_up(n); h = self.c[n].get('held') or {}
+        if h and n != self.now() and h['sprung'] != 'now': raise Oops(f"{n}'s held attack hasn't been set off." if not h['sprung'] else f'{n} has already made that attack.')
         m = re.match(r'\+?(-?\d+)\s+vs\.?\s+(.*)', r, re.I)
         if not m: raise Oops('Like this: flip Wren 7 vs Brute dodge suit spades good 1 gamble 1. For a plain check: flip Wren 5 vs 11 suit diamonds')
         rest, _, why = m[2].partition(' because '); opt = {k: int(v) for k, v in re.findall(r'\b(good|bad|gamble|ap)\s+(\d+)', rest, re.I)}
@@ -507,11 +552,13 @@ class Table:
             if dfn in ('parry', 'dodge') and not only: dfn = self.c[target]['defend']
             if self.c[target]['down'] and self.c[target]['side'] != self.c[n]['side']: raise Oops(f'{target} is already Down.')
             need = 8 if dfn == 'none' else self.c[target][dfn]
-        if target and not re.search(r'\bshouted\b', rest, re.I) and (k := self.iced(self.c[n]['pos'], self.c[target]['pos'])): raise Oops(f"There's solid ice between {n} and {target}, at {k}. Nothing's been flipped or spent. If it only needs them to hear you, write \"shouted\" after the Defense.")
+        if target and not re.search(r'\bshouted\b', rest, re.I) and (k := self.iced(self.c[n]['pos'], self.c[target]['pos'])): raise Oops(f"There's something solid between {n} and {target}, at {k}. Nothing's been flipped or spent. If it only needs them to hear you, write \"shouted\" after the Defense.")
         if target and dfn in ('parry', 'dodge') and (m2 := re.search(r'(?:^|[,;] ?|\band )harried(?: x?(\d+))?', why.strip().lower())):
             have = self.c[target]['fx'].get('harried', {}).get('n', 0)  # an old brief is easy to count from
             if int(m2[1] or 1) > have: raise Oops(f"{target} has {have} Harried right now, not {m2[1] or 1}. It clears when their turn ends. Nothing's been flipped or spent, so take that Luck off and flip again.")
+        if h.get('sprung') == 'now' and target and not opt.get('ap'): raise Oops('A held attack still has its normal cost, so write "ap 2".')
         if opt.get('ap'): self.pay(n, opt['ap'])
+        if h.get('sprung') == 'now' and target: h['sprung'] = 'flipped'; self.audit(kind='held flip', by=n, target=target, at=len(self.s['log']), turn=self.now())
         if target: self.check(n, target, dfn, opt, why)
         good, bad = opt.get('good', 0), opt.get('bad', 0); net = good - bad
         cards = [self.top(n) for _ in range(1 + abs(net))]; self.deck(n)['discard'] += cards
@@ -667,6 +714,7 @@ class Table:
     def do_end(self, a):
         n, _ = self.find(a, own=True)
         if n != self.now(): raise Oops(f"It's {self.now()}'s turn.")
+        if self.c[n]['side'] == 'foe': self.held_up(n)
         self.s['acted'] = True; c = self.c[n]; t = []; hurt = []
         if not c['down'] and c['pos'] in self.s.get('fire', []): hurt.append(self.burn(n))
         if not c['down'] and (j := (self.s.get('map') or {}).get('jab')) and any(self.s['map']['rows'][y][x] == j['from'] for x in range(max(0, c['pos'][0] - 1), c['pos'][0] + 2) for y in range(max(0, c['pos'][1] - 1), c['pos'][1] + 2) if y < len(self.s['map']['rows']) and x < len(self.s['map']['rows'][0])):
@@ -684,7 +732,9 @@ class Table:
             self.s['turn'] = (self.s['turn'] + 1) % len(o)
             if self.s['turn'] == 0: self.s['round'] += 1
             if not self.c[self.now()]['down']: break
-        self.wipe()
+        self.wipe(); k = self.c[self.now()]
+        for m, x in self.c.items():
+            if x.get('held') and (x['down'] or m == self.now()): self.audit(kind='lapse', by=m, at=len(self.s['log'])); t.append(f"{m}'s held attack is lost"); x['held'] = None
         return '\n'.join(hurt + [''])[bool(not hurt):] + self.tell(f"{n}'s turn ends{': ' + ', '.join(t) if t else ''}. Now {self.now()} (round {self.s['round']}).") + self.wake()
     # ---- between fights
     def gm(self):
@@ -765,7 +815,7 @@ def main():
     s['calls'][who] += 1; out = []; board = False
     for a in actions:
         if a.strip().lower() == 'wait':
-            t.save(); end = time.time() + (570 if s.get('brief') else 95)
+            t.let_go(); t.save(); end = time.time() + (570 if s.get('brief') else 95)
             while not t.needed() and time.time() < end:
                 fcntl.flock(lock, fcntl.LOCK_UN); time.sleep(1); fcntl.flock(lock, fcntl.LOCK_EX)
                 t.__init__(folder, who); s = t.s

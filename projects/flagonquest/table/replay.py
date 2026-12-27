@@ -72,9 +72,10 @@ for i, l in enumerate(log):
     if m := re.match(r'(\w+) (?:moves (\d+) m to|ends up at) (\d+),(\d+)', t): now[m[1]]['pos'] = [int(m[3]), int(m[4])]; add('move', text=t.replace(',', ', ', 1)); T['ap'] = T.get('ap', 0) + ('(1 AP' in t); last = None; continue
     if m := re.match(r'(\w+) flips (.*?)(?: \(Luck ([+-]\d+)\))? against (\w+): (\d+)([+-]\d+) = (\d+), (hits|misses)(?: with (\d+) Extra)?', t):
         a = audit[ai]; ai += 1; assert (a['by'], a['target']) == (m[1], m[4]), (i, t, a)
-        o = typed[m[1]].pop(0); T['ap'] = T.get('ap', 0) + o.get('ap', 0); checks['flips'] += 1
+        o = typed[m[1]].pop(0); T['ap'] = T.get('ap', 0) + o.get('ap', 0) * (m[1] == T['who']); checks['flips'] += 1
         last = add('flip', by=m[1], at=m[4], cards=m[2], luck=int(m[3] or 0), best=int(m[5]), bonus=int(m[6]), total=int(m[7]), hit=m[8] == 'hits', es=int(m[9] or 0), dfn=a['defense'], need=end[m[4]][a['defense']],
                    good=a['good_from_chips'], bad=a['bad_from_chips'], gap=a['net_claimed'] - a['net_expected'], claimed=a['claimed'], why=a.get('why', ''), gamble=o.get('gamble', 0), then=[], plays=[], frm=[*now[m[1]]['pos']], to=[*now[m[4]]['pos']])
+        if m[1] != T['who']: last['owed'] = o.get('ap', 0)  # a held attack
         if m[1] in FOES:
             checks['foe'] += 1
             if a['net_claimed'] != a['net_expected']: checks['luck'].append(t)
@@ -126,6 +127,7 @@ for i, l in enumerate(log):
         if m[3] == 'Dodge' and not FOES.get(m[2], {}).get('omniguard'): now[m[2]]['fx']['Harried'] = now[m[2]]['fx'].get('Harried', 0) + 1
         last = None; add('note', text=t); continue
     if m := re.match(r'(.+) is off the map$', t): marks.pop(m[1], None); add('note', text=t); continue
+    if re.match(r'\w+ holds an attack \(', t): T['ap'] = T.get('ap', 0) + int(re.search(r'\((\d+) AP', t)[1])
     if m := re.match(r'(\w+) spends (\d+) AP', t):
         if m[1] == T['who']: T['ap'] = T.get('ap', 0) + int(m[2])
     add('note', text=t)
@@ -142,6 +144,7 @@ debt = {}  # what friends spent of yours comes out of your next turn
 for T in turns:
     for it in T['items']:
         m = it['kind'] == 'note' and re.match(r'(\w+) spends (\d+) AP', it['text'])
+        if it.get('owed'): debt[it['by']] = debt.get(it['by'], 0) + it['owed']
         if m and m[1] != T['who']: debt[m[1]] = debt.get(m[1], 0) + int(m[2])
     if T['who'] and T.get('ap', 0) + debt.pop(T['who'], 0) > 4: checks['over'].append((T['round'], T['who']))
 

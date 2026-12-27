@@ -1,0 +1,41 @@
+{
+ "rather": true,
+ "whole": true,
+ "names": false,
+ "no_taunts": true,
+ "taunter": "Browndog",
+ "look": {
+  "floor": "#a9ba86",
+  "#": "#5b6358",
+  "~": "#7b5b3d"
+ },
+ "title": "Holding an attack: the bolt that caught Crane",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight testing a rule for holding an attack, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. A combat log, battle report or fight viewer.",
+ "lead": "<p>Holding an attack cost 2 AP to set, and the attack's normal cost when it went off. <b>The players used it twice in 30 turns, and it paid off once:</b> Beornhard's fire caught Crane as he stepped out from behind a tomb, for half his Health.</p><p>The party won in round 8, with everybody standing.</p>",
+ "warning": "<p><b>This map was made to suit the rule.</b> Don't compare the win with the last two fights either, because the map and one character's spells were different.</p>",
+ "caption": "",
+ "scenery": [],
+ "found": [
+  "<b>The players held 2 attacks.</b> Beornhard's went off and took 7 Health. Sable went Down before hers could.",
+  "<b>The enemies held 2 as well.</b> The priest's never went off. Crane's did, and missed.",
+  "<b>Neither one that went off stopped anything.</b> Crane took the hit and attacked anyway, and his own shot missed.",
+  "<b>The usual reason not to:</b> somebody was already in reach, and attacking now cost half as much."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "Every enemy attack had the right Luck."
+ ],
+ "missing": [
+  "<b>Beornhard cast one War Magic too many</b> in round 3. The GM gave Tobble the 6 Health back.",
+  "<b>The GM forgot Lisk's Parting Shot</b> on Sable in round 3.",
+  "<b>The players' own Luck</b> wasn't checked beyond Harried."
+ ],
+ "turns": {
+  "1 Prior": "The first enemy to try it. Nobody came near him.",
+  "1 Sable": "Held, and lost when Knock put her Down.",
+  "1 Beornhard": "2 AP now, and 2 more when it goes off.",
+  "2 Crane": "The one that worked.",
+  "8 Crane": "Crane does it back.",
+  "8 Beornhard": "He walks in on purpose to draw it."
+ }
+}

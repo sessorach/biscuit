@@ -1,0 +1,72 @@
+- **Jaffa**, call 2, round 0: Plan: kill the Crane problem with held shots, nobody left alone.
+- **GM**, call 5, round 1: R1 Prior holds instead of attacking: nobody is hurt yet, and a dead priest does not run alone into four people ahead of his big friend. Nearest is Sable, 6 m off. He waits for whoever comes to him.
+- **GM**, call 6, round 1: R1 Crane goes for Ashleigh, because she is in light armor, unhurt like the rest, and one of the two he can reach within 8 from the gap between the tombs. No Taunt or Fright. He steps out, coughs, and tucks in behind the south tomb.
+- **GM**, call 7, round 1: R1 Tobble goes for Sable, because she is nearest. No Taunt or Fright.
+- **Snap**, call 4, round 1: Sable R1: get off Tobble and keep a shot ready for Crane, who beat us last time. Thought about holding: yes, doing it - the team asked and he has to walk in to cough. Giving up my Prior shot for it. Using the Calculated + Wing Clip x3 Maneuver on him.
+- **GM**, call 8, round 1: R1 Knock goes for Sable, because she is now the nearest, and she is visibly holding something and badly hurt. No Taunt or Fright. Her hold does not make him think twice, he is dead and she is right there.
+- **Oatcake**, call 4, round 1: Sable is Down so her held shot for Crane is gone; I am putting fire on Tobble and Knock and then holding the small bolt for Crane myself.
+- **GM**, call 9, round 1: R1 Lisk goes for Ashleigh, because Sable is down and Ashleigh is the worst hurt still standing, in light armor. No Taunt or Fright. He runs round the near end of the fire, which leaves row 8 open.
+- **Jaffa**, call 5, round 1: Aim: get Sable back up. Thought about holding a knife at Crane, but 2 AP is exactly the potion, and Sable comes first.
+- **Figroll**, call 4, round 1: R1: after getting everybody Taunted so they come at me not Sable/Ashleigh, then hit Knock off them. Held attack: not this turn, Gatekeeper + a swing is better and Sable and Beornhard already hold for Crane.
+- **GM**, call 10, round 2: R2 Prior heals Knock, because Knock is hurt and in trouble on the fire side. He is Taunted by Browndog, but a heal is friendly, so the Taunt changes nothing. His held crook never went off and is gone.
+- **GM**, call 12, round 2: R2 Crane goes for Browndog, because Browndog Taunted him and is in reach. Without the Taunt he would go for Sable, the worst hurt. He cannot see from behind the tomb who is waiting for him, so he steps out as usual.
+- **Oatcake**, call 7, round 2: The held bolt caught Crane stepping out, before he coughed. That is exactly what we could not do last two times. Added a junk 3 of clubs for 1 more.
+- **GM**, call 14, round 2: R2 Tobble goes for Browndog, because Browndog Taunted him and he can still reach by going round the end of the fire. Without the Taunt he would hit Beornhard, 2 m away and in light armor.
+- **Snap**, call 5, round 2: Sable R2: going to finish Crane, the man who beat us. One step to 16,6 sees him past the tomb corner, leaving AP for Doubleshot. Thought about holding: no, he is standing there hurt and may duck off, shoot now. Perfect Strike (discard 3S) for the Good Luck and the spade, since I am Exhausted and Crippled.
+- **Snap**, call 7, round 2: Perfect Strike used for the suit option: the discarded 3S is one more spade, so +1 on top of what the table counts.
+- **GM**, call 15, round 2: R2 Knock goes for Browndog, because Browndog Taunted him and is right next to him. Without the Taunt, Ashleigh is just as close and looks softer to anyone, so he would likely hit her. Crane is down.
+- **Oatcake**, call 8, round 2: Crane is down after the held bolt plus Sable. 2 AP left: small bolt at Knock, the one Browndog is on. No new hold this turn, only 2 AP and hitting now is better.
+- **GM**, call 16, round 2: R2 Lisk goes for Browndog, because Browndog Taunted him and he can reach. Without the Taunt he would run for Sable, the worst hurt. With his last AP he steps off to Sable, ready to take a parting shot if she moves.
+- **Jaffa**, call 9, round 2: Aim: keep Sable standing. Thought about holding a knife for when Prior goes to raise Crane, but Heroic Inspiration on Sable matters more than 4 damage.
+- **Figroll**, call 11, round 2: R2: finish Knock with Ashleigh's cheer, then Tobble. Not holding: there are two things already in reach, waiting would just waste a swing.
+- **GM**, call 17, round 3: R3 Prior gets Knock back up, because Knock is Down and 10 m off in plain view. Crane is further and behind a tomb. Taunt does not stop a heal.
+- **GM**, call 18, round 3: R3 Tobble goes for Browndog, because he is adjacent and nearest, Taunt or no Taunt.
+- **Snap**, call 10, round 3: Sable R3: Crane is dead and I got him, wonderful. Now finish Knock and step away from Lisk. Thought about holding: yes, one on Prior coming to raise Crane, but he is 14 m out and probably will not arrive this round, and I have a finish right here.
+- **Oatcake**, call 10, round 3: Thought about holding the small bolt for Prior, but he is already in sight and reach, so holding would cost 4 AP for what 2 does now. Aim: burn Tobble off Browndog.
+- **Oatcake**, call 12, round 3: Using the big line spell on Tobble with 2 AP left rather than waste them; if it Downs it, Draw Power kills it for good.
+- **GM**, call 19, round 3: R3 I forgot Lisk's Parting Shot when Sable walked away from him. Too late now, I am letting it go. Lisk goes for Browndog, because Browndog Taunted him and he can reach. Without the Taunt he would finish Sable, on her last legs and next to him. He stays by both, so whoever steps away gets the Parting Shot this time.
+- **Jaffa**, call 10, round 3: Aim: help finish Tobble while he is Harried. Thought about holding the knife for Prior, but Prior is 8 m off and Protected, and Tobble is Harried 2 right now. Heal for Sable needs 3 AP I do not have.
+- **Jaffa**, call 11, round 3: Missed by a bit, keeping my good cards rather than buy a tiny knife hit.
+- **Figroll**, call 15, round 3: R3: kill Tobble, then lean on Lisk who is between me and Sable. Not holding: both are in reach right now, and Prior is too far to set a trigger I could reach.
+- **Figroll**, call 18, round 3: Second Wind: binned a dud club for 1 Health, kept my good cards.
+- **GM**, call 20, round 4: R4 Prior gets Tobble back up, because he is in plain view within 11 m, and Knock got knocked down twice already and is still crippled. Then he does what Crane did and puts a tomb between himself and all of you.
+- **GM**, call 21, round 4: R4 Tobble goes for Browndog, because he is adjacent, Taunt or no Taunt.
+- **Snap**, call 15, round 4: Sable R4: finish off Lisk (arrows work on him, not on brambles) and end beside Ashleigh for a potion. Thought about holding: no, everyone I want is in front of me now, and the Prior is Oatcake's to wait for. Perfect Strike on 5D to beat my Exhaustion.
+- **Oatcake**, call 14, round 4: My mistake: I cast War Magic FOUR times but only have three (small x2, big x1). Telling the GM.
+- **Oatcake**, call 16, round 4: Out of spells, so the staff: Lisk is Harried 3, pile on. No hold: nothing of mine left worth holding.
+- **GM**, call 22, round 4: Ruling: Oatcake cast War Magic once more than he had. Too much had happened to rewind, so Tobble got the 6 Health back and the casts are spent.
+- **GM**, call 23, round 4: R4 Lisk goes for Browndog, because Browndog Taunted him and is right next to him. Without the Taunt he would turn on Sable, the worst hurt.
+- **Jaffa**, call 13, round 4: Aim: get Sable out of Exhausted. No holding this turn, the potion is all my 2 AP.
+- **Figroll**, call 19, round 4: R4: finish Lisk with the cheer, then Tobble. Not holding: two enemies are in reach now; Prior never comes near enough to make a trigger worth it for a slow fighter.
+- **Figroll**, call 23, round 4: R4: Lisk down. Binned 7C for 1 Health with Second Wind (bleeding).
+- **GM**, call 24, round 5: R5 Prior peeks out, gets Lisk back up, and ducks behind the tomb again. Lisk because he is the fast one who hunts the hurt. A heal is friendly so the Taunt does not matter.
+- **GM**, call 25, round 5: R5 Tobble goes for Browndog, because Browndog Taunted him and is next to him. Beornhard is just as close in lighter armor, so without the Taunt he would likely hit Beornhard.
+- **Snap**, call 18, round 5: Sable R5: finishing Lisk. Thought about holding: no, he is badly hurt and standing right there, a held shot would only give him time to be healed.
+- **Oatcake**, call 18, round 5: Tobble is next to me, so two staff swings with the team before we all go for Prior. No hold: he is adjacent and it is my turn, just hit him.
+- **Oatcake**, call 20, round 5: Shadow Jaunt (1 AP) instead of a second weak staff poke: jumping next to Prior so he cannot wander off and raise anyone, and I swing next turn.
+- **Jaffa**, call 14, round 5: Aim: add Harried and a bit of damage to Tobble before Browndog and Sable swing. Thought about holding the knife for Prior, but throwing now makes Tobble Harried for my friends, and a held knife would not stop Prior healing.
+- **Figroll**, call 24, round 5: R5: drop Tobble, then stomp west to the Prior because Oatcake is alone beside him. Not holding: Tobble is right here, a swing now beats waiting.
+- **Figroll**, call 27, round 5: R5: all four downed, only the Prior left. Second Wind with QH for 2.
+- **GM**, call 26, round 6: R6 Prior gets Lisk back up rather than swinging at Beornhard, because every friend he has is down. Lisk because he is the fastest and can get over here. Then he shuffles a step round so the tomb still hides him from the others.
+- **Snap**, call 22, round 6: Sable R6: Lisk is back up on a sliver, so two arrows to put him out again, then go looking for the Prior. Thought about holding: yes, on the Prior as he comes round the tomb, but Lisk can be finished now.
+- **Snap**, call 23, round 6: Sable: changed my mind, Lisk has 3 Health and needs two of my arrows, so Browndog can swat him. I go round for the Prior, the one who undoes our work.
+- **Oatcake**, call 21, round 6: Prior soaked a 7 damage arrow, so I gamble 2 on the staff for extra damage, with Raise Spirits plus Harried for the Luck and a King ready. No hold: he is in front of me now.
+- **Oatcake**, call 26, round 6: Gamble 2 with the King got 11 through, only 3 Health off him. Last AP wasted: a hold needs 2.
+- **GM**, call 27, round 6: R6 Lisk goes for Browndog, because Browndog Taunted him and is next to him. Without the Taunt he would go for Ashleigh. He stays put so that walking off west costs a Parting Shot.
+- **Jaffa**, call 16, round 6: Aim: finish Lisk before the Prior patches him up again. Thought about holding the knife, but Lisk is right here with about 3 Health, so just throw. Knife at Prior is useless, he soaked 7.
+- **Jaffa**, call 18, round 6: My knife did literally nothing to Lisk (5 damage, 0 lost), and that cost me my King. Annoying.
+- **Figroll**, call 28, round 6: R6: finish the risen Lisk with Battle Maneuver, then use its free Shifts to hurry 6 m west past the fire, because I am Slowed and would crawl. Saving the cheer for the Prior shooters. Holding: no, Prior will never walk up to me.
+- **GM**, call 28, round 7: R7 Prior gets Tobble up, the sturdiest of them, then slips off east along the bottom hedge, back toward his dead and away from the mace and the fire. Taunt does not stop a heal.
+- **GM**, call 29, round 7: R7 Tobble goes for Browndog, because Browndog Taunted him and two moves still reaches. Without the Taunt he would hit Ashleigh, 3 m away. So the Taunt drags him right across the field.
+- **Snap**, call 26, round 7: Sable R7: everything into the Prior with big gambles, he has to die before he gets anyone up. Thought about holding: no, he is in the open now and Harried stacks make shooting straight away better than waiting.
+- **Oatcake**, call 27, round 7: Prior badly hurt and Harried: running the long way round the tomb to whack him with the staff, one gamble.
+- **Jaffa**, call 19, round 7: Aim: throw just to make Prior more Harried for Browndog and Beornhard; the knife itself will not get through. Thought about holding it, but the Harried is only useful if I throw now.
+- **Figroll**, call 31, round 7: R7: swat the risen Tobble next to me (King in hand makes a gamble safe), then walk at the Prior. Holding: no, he is across the field and I could not reach him on any trigger.
+- **GM**, call 30, round 8: R8 Prior has 1 Health left and knows it. He runs for the far side of the south-east tomb, out of everyone's sight, and gets Crane up there, his master and the one who can hurt from cover. Taunt does not stop a heal or a move.
+- **GM**, call 31, round 8: R8 Crane holds his cough instead of stepping out. He has 3 Health, he is Crippled, and the last time he stepped out somebody was waiting with fire. Now he does the waiting. Without this he would go for Browndog, because of the Taunt, and without the Taunt for Sable, the worst hurt.
+- **Snap**, call 29, round 8: Sable R8: Crane is up again and waiting to cough, so I go round the north to 17,2, outside his 8 m, and shoot the Prior, who is the one doing the raising. Thought about holding: yes, for whenever one of them steps out, but the Prior is shootable now and Crane already showed he can sit and wait.
+- **Oatcake**, call 31, round 8: Prior is Down, Crane is up, badly hurt and holding a cough. I am at full health, so I walk round the tomb to draw it and then whack him.
+- **GM**, call 32, round 8: Crane's cough goes at Beornhard, the first one round the tomb. He is not Browndog, so the Taunt is Bad Luck, and Crane takes the shot anyway: the man is right on top of him.
+- **Oatcake**, call 35, round 8: CRANE IS DOWN. Walked in, ate the held cough (missed), clubbed him with the staff. All five down.
+- **Jaffa**, call 21, round 8: We all came home. Loved Sable getting up and shooting the Prior from across the field. I never held: something better was always there, and a knife is too weak to be worth waiting with.
+- **Figroll**, call 34, round 8: Over. We won, nobody stayed Down. Never held an attack: with a slow melee fighter there was always something in reach to hit now. Oatcake holding at Crane was the good use of it.

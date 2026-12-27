@@ -21,6 +21,7 @@ A tabletop roleplaying game played with a deck of cards. It has a website with a
 | **December 26, 2026** | [The first three test fights](testbed/played/README.md): the plank, three levers, and steam and stepping stones | Taunted enemies went for the tank 14 times out of 18, and ignored her when she was across a chasm. One Bad Luck hardly slowed them. Also where the Biscuits didn't act like people |
 | **December 26, 2026** | [Two more test fights](testbed/played/README.md#the-noisy-barn-and-dogs-in-the-snow-castle): the noisy barn and the snow castle, with Bad Luck twice for ignoring a Taunt | Nobody ignored one, so the penalty never applied. What works is telling the GM how Taunted enemies think |
 | **December 26, 2026** | [Wall of Ice and Wall of Fire](walls/README.md): two fights in a corridor and two in an open field | Ice kept three enemies from attacking for 8 turns in a corridor, and a straight line of it stopped none in an open field. Players who remembered that boxed the caster in, which cost him two turns, and did better without winning. Fire hit about as often as it was priced for. Replays: [corridor](walls/ice.html), [field](walls/open.html), [field again](walls/open-again.html) |
+| **December 26, 2026** | [Holding an attack](held/README.md): one fight, trying a rule that costs 2 AP to set | Used on 2 of 30 player turns. One was lost, and one caught a caster stepping out of hiding for half his Health. Neither side's held attacks stopped an attack. [Replay](held/tombs.html) |
 
 ## Read these first
 
