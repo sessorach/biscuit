@@ -28,7 +28,7 @@ damage <target> <amount> <type>   e.g. "damage Brute 6+es physical". es is your 
 give <target> <effect> <stacks> from <name> | take <target> <effect> <stacks or all>   stacks can count suits: "3+clubs". "give Wren grappled 1 from Fang" (and Fang from Wren) keeps track of a hold
 heal <name> <amount> <shallow or deep>
 lend <name> <Technique> <times>   lets friends spend your AP on it, for something you'd do on their turn. "lend <name> <Technique> 0" stops
-hold <name> <the attack> when <what sets it off>   2 AP, only if tonight's rules have it. "spring <name>" when it's set off, by whoever did that, then "wait". The holder flips it with "ap 2", or "pass <name>". "unsprung <name> <why>" if it isn't set off
+hold <name> <the attack> when <what sets it off>   only if tonight's rules have it, for the AP they say. "spring <name>" when it's set off, by whoever did that, then "wait". The holder flips it with "ap 2", or "pass <name>". "unsprung <name> <why>" if it isn't set off
 mark <x,y> to <x,y> <what>   draws something new on the map as %, like "mark 10,1 to 10,7 shadow wall". "unmark <what>" when it's gone
 wall <caster> <ice or fire> <x,y> to <x,y> [and <x,y> to <x,y>]   casts Wall of Ice or Wall of Fire there, 2 AP. The table burns people, and keeps count of the ice
 hack <name> <x,y> <damage> <type>   attacks one space of an ice wall, 2 AP. No flip: it can't dodge
@@ -535,7 +535,7 @@ class Table:
         n, r = self.find(a, own=True)
         if self.c[n]['down']: raise Oops(f'{n} is down.')
         self.held_up(n); h = self.c[n].get('held') or {}
-        if h and n != self.now() and h['sprung'] != 'now': raise Oops(f"{n}'s held attack hasn't been set off." if not h['sprung'] else f'{n} has already made that attack.')
+        if h and n != self.now() and h['sprung'] != 'now' and not (h['sprung'] == 'flipped' and re.search(r'\bap 1\b', r)): raise Oops(f"{n}'s held attack hasn't been set off." if not h['sprung'] else f'{n} has already made that attack.')
         m = re.match(r'\+?(-?\d+)\s+vs\.?\s+(.*)', r, re.I)
         if not m: raise Oops('Like this: flip Wren 7 vs Brute dodge suit spades good 1 gamble 1. For a plain check: flip Wren 5 vs 11 suit diamonds')
         rest, _, why = m[2].partition(' because '); opt = {k: int(v) for k, v in re.findall(r'\b(good|bad|gamble|ap)\s+(\d+)', rest, re.I)}

@@ -1,0 +1,97 @@
+- **Jaffa**, call 2, round 0: Planning round. I have thought about Hold an Attack: it looks made for Crane, who walks in, coughs and walks off.
+- **Oatcake**, call 2, round 0: After Crane, who beat us by hit-and-run; the new hold rule looks made for him, so I'm planning to keep a fire bolt held for when he steps in.
+- **Snap**, call 2, round 0: Plan is to kill Crane early. I am thinking about Hold an Attack for his cough-and-duck trick.
+- **Figroll**, call 2, round 0: Plan is to Taunt the lot, and get Sable to use the new hold rule on Crane, who beat us by walking out of sight.
+- **GM**, call 5, round 1: Prior has nobody hurt and nobody in reach without running out alone ahead of Tobble, so as a cautious dead priest he shuffles up a little and holds his swing for whoever comes to him.
+- **GM**, call 6, round 1: Crane goes for Sable, because she is one of three in light armor, nobody is hurt yet, and hers is the bow that can reach him. He steps to the corner of the south-east tomb, coughs at her, and ducks back behind it.
+- **GM**, call 7, round 1: Tobble goes for Sable, because she is simply the nearest of the four.
+- **Oatcake**, call 4, round 1: Crane is behind a tomb, so: fire Lance at Prior now and hold the other Lance for when Crane steps out. Holding is the only way I can touch him; not using potion on Sable since she is Necrotic. Wall of Fire kept for a clump.
+- **GM**, call 9, round 1: Lisk goes for Ashleigh. Sable is Down and no threat, so she is left be, and of the two unhurt in light armor the knife-thrower looks easier than the man with the big two-hander.
+- **Jaffa**, call 4, round 1: Round 1. After: keep Beornhard and me standing till Sable can be healed, and finish Prior. Hold an Attack: thought about holding a knife for Crane, but Oatcake already holds a bolt on him and my knives are weak, so I will knife Prior now and shield people with Heroic Inspiration.
+- **Jaffa**, call 7, round 1: Knife did 0 through Prior's resist, so I am not throwing at him again. Heroic Inspiration next: Beornhard and me are the soft ones near Lisk and Tobble, so Protected beats another knife.
+- **GM**, call 10, round 1: Knock goes for Browndog, because he is simply the nearest to the door-shield, and the mace is in the way.
+- **Figroll**, call 4, round 1: Goal: Taunt everybody so they come for me and not for a Down Sable, then hit Lisk off Ashleigh.
+- **Figroll**, call 9, round 1: Thought about holding one with my last AP: no, everyone adjacent was already hittable and they are all about to hit me, so Brace (3 Protected) beat paying for a swing that might never go off.
+- **Figroll**, call 10, round 1: Thought about holding one with my last AP: no, the adjacent ones were already hittable and are about to hit me, so Brace beat paying for a swing that might never go off.
+- **GM**, call 11, round 2: The Gatekeeper Taunt changes nothing about healing: Prior heals the robber, who is hurt, then slips behind the south-west tomb, where the fire man will have trouble seeing him.
+- **GM**, call 12, round 2: Crane wants Browndog because of the Taunt, but Beornhard is visibly holding fire ready and he has just watched him throw it. A man who likes solid things between him and trouble thinks twice, so he stays behind the tomb and waits with his own cough instead. Without the held Lance he would have stepped out, attacked Browndog and stepped back. So the hold bought a whole Crane turn without being fired.
+- **GM**, call 13, round 2: Tobble goes for Browndog, the one who Taunted him and an easy reach. Without the Taunt, Ashleigh or Beornhard, who were as near or nearer and softer to hit.
+- **Oatcake**, call 9, round 2: Gatekeeper pulled them into a clump, so big Furrow fire line through Tobble and Lisk diagonally, no friends in it. Did not need the held bolt, Crane stayed hidden so that 1 AP just evaporated and cost me nothing from this turn.
+- **Oatcake**, call 10, round 2: Note for the maker: the table just told me what Crane was holding and his trigger, which I should not know.
+- **GM**, call 14, round 2: Lisk goes for Browndog, the Taunter and right beside him, already off balance. Without the Taunt, Ashleigh, who is the softest thing within reach, Slowed and in light armor.
+- **Jaffa**, call 8, round 2: Round 2. After: finish Lisk beside us, which would also set off Cry of Victory. Hold: thought about it, but Lisk is right here and nearly dead, so knife him now; a hold would cost an extra AP to do the same thing later.
+- **Jaffa**, call 11, round 2: Missed Lisk even with a 10, and kept my King. Not moving: no AP left.
+- **GM**, call 15, round 2: Knock goes for Browndog, the Taunter, right beside him and reeling. Without the Taunt, probably Ashleigh or Browndog alike, both about as near.
+- **Figroll**, call 11, round 2: Goal: finish Lisk so Ashleigh is free.
+- **Figroll**, call 15, round 2: Lisk is down. Thought about holding: no, finishing Lisk now with all 4 AP mattered more; nothing I could hold would reach Crane.
+- **GM**, call 16, round 3: Prior puts the robber back on his feet, because that is what he is for.
+- **GM**, call 17, round 3: Crane goes for Browndog, because of the Taunt. He waited one turn and cannot hide for ever while his friends fall, so he steps out this time despite the readied fire. Without the Taunt, Ashleigh, who is in light armor.
+- **Oatcake**, call 15, round 3: Bug-ish: hold went off with Crane at 17,8 but the tomb at 15,9 blocks my line, so my see-him trigger was never actually true.
+- **GM**, call 26, round 3: Tobble goes for Browndog, the Taunter, right beside him. Without the Taunt, Ashleigh, who is also adjacent and much lighter armored.
+- **Oatcake**, call 21, round 3: Getting Sable up beats finishing Lisk: she is our Crane shooter. Hold the last Lance with the leftover 1 AP; from row 8 I can see more of the field. No Wall of Fire, everyone is mixed together.
+- **Oatcake**, call 22, round 3: I typed heal 1 first; the potion heals 2 and Necrotic ate 1, so this is the other 1, not an extra.
+- **GM**, call 30, round 3: Lisk goes for Browndog because Browndog Taunted him from right beside him. He would dearly like to finish Sable, who is barely up, worn out and in light armor, and without the Taunt he would. He also edges a step back from the others.
+- **Jaffa**, call 13, round 3: Round 3. After: finish Lisk so Cry of Victory frightens the brambles off us. Hold: no, Lisk is in reach and visible right now.
+- **Jaffa**, call 15, round 3: King wasted: 4 damage did 0 through Lisk. I should have added the 9 of diamonds for an extra point before dealing damage; I forgot. My knives really do nothing to these.
+- **GM**, call 31, round 3: Knock goes for Browndog, the Taunter right beside him. Without the Taunt I would have liked the worn-out archer, but she is two steps further.
+- **Figroll**, call 17, round 3: Goal: put Lisk down again, then start on Tobble before it puts Sable down.
+- **Figroll**, call 19, round 3: Lisk down again and Tobble badly hurt. Thought about holding: no, two real targets were in reach so attacking now was better than 1 AP on a maybe.
+- **GM**, call 32, round 4: Prior gets the robber up again. Tobble is hurt too, but a friend on the floor comes first.
+- **GM**, call 33, round 4: Crane goes for Browndog again, because of the Taunt. Without it he would go for Sable, who is barely standing. He knows the fire man is waiting and that there is no corner left to sneak it from, so he steps out and takes his chances.
+- **Oatcake**, call 25, round 4: The held bolt landed on Crane, the first time anyone has touched him on his own turn. Brilliant.
+- **Oatcake**, call 25, round 4: Snag: Ashleigh writes that she lent Raise Spirits but the table refuses it, so I shot without.
+- **GM**, call 35, round 4: Tobble goes for Browndog because of the Taunt. Sable is just as near and barely standing, and without the Taunt it could easily have gone for her.
+- **Snap**, call 6, round 4: Finishing Lisk. Not moving: Tobble is Taunted onto Browndog, and moving would cost me the hold. Saving Battle Maneuvers for Crane.
+- **Snap**, call 9, round 4: Repeat with Perfect Strike, throwing 3S for the extra spade.
+- **Snap**, call 11, round 4: Held one: yes. Crane is the walk-in-and-cough guy, the exact case for it. Cost was only the 1 AP left over. Skipped moving for it.
+- **Oatcake**, call 26, round 4: No hold this turn: both fire bolts are spent and the staff is the only thing left to hold. Wall of Fire instead, on Tobble, Knock and the downed Lisk, no friends in it.
+- **Jaffa**, call 17, round 4: Round 4. After: get Sable off Exhausted with a potion, and back her held Wing Clip with Raise Spirits. Hold: no, my knife does nothing to these, so there is no attack of mine worth holding.
+- **GM**, call 36, round 4: Knock goes for Browndog, the Taunter, right beside him. He has felt the fire now and stays inside the ring where he is, rather than walking through it.
+- **Figroll**, call 20, round 4: Goal: kill Tobble, then lean on Knock while the fire cooks them.
+- **Figroll**, call 22, round 4: Tobble nearly gone. Thought about holding: no, finishing Tobble now beat keeping 1 AP back, and I cannot reach Crane to hold against him.
+- **GM**, call 37, round 5: Prior gets the robber up once more. Tobble is nearly gone, but raising the fallen is what this priest does.
+- **GM**, call 38, round 5: Crane goes for Browndog, because of the Taunt. He can see the archer taking aim and would dearly love to finish her first, barely standing as she is, but with his side falling he does not hang back again and does what the Taunt pushes him to.
+- **Snap**, call 13, round 5: Perfect Strike on the held shot, pitching 5D for double Good Luck.
+- **Snap**, call 15, round 5: Repeating the held shot (1 more AP, 3 total out of next turn).
+- **GM**, call 43, round 5: Tobble goes for Browndog, the Taunter, who is now worn out and badly hurt. Sable is just as near.
+- **Snap**, call 19, round 5: Tobble is down and Crane is Crippled 8. Held: yes again, the spare 1 AP could not buy anything else anyway.
+- **Oatcake**, call 28, round 5: Lisk has 4 Harried and a sliver left, so staff bonk with a gamble; no fire needed. Getting to finally use the stick.
+- **Oatcake**, call 30, round 5: Spare 1 AP: held a staff swing at Knock beside me. Free to keep or pass, and it would be a whack before his.
+- **Jaffa**, call 18, round 5: Round 5. After: Rally to Victory so everyone swaps bad cards, since Browndog cannot be healed (Necrotic 7) and my knives do nothing. Hold: no, nothing of mine would hurt Crane.
+- **GM**, call 44, round 5: Knock goes for Browndog, the Taunter beside him, who is worn out and badly hurt. He sees the man with the big weapon poised but is a dead thing with a door and does not care.
+- **Oatcake**, call 32, round 5: Staff swing before his attack missed at 16; not spending a court card on a stick poke.
+- **Figroll**, call 25, round 5: Goal: batter Knock, I am walled in by our own fire so I am not going anywhere.
+- **Figroll**, call 28, round 5: Knock badly hurt. Thought about holding: no, he was right there and Harried, so two swings now. Note the fire wall ended up boxing me in.
+- **GM**, call 47, round 6: Prior heals Knock this time instead of raising anyone. Both fallen are lying in the fire, and Knock is the last one still on his feet.
+- **GM**, call 48, round 6: Crane goes for Browndog: the Taunt, and Browndog is now the worst hurt and worn out, one good cough from falling. He knows the archer is waiting and hesitates, but this is his best chance. Without the Taunt he would still pick Browndog or the archer.
+- **Snap**, call 22, round 6: Crane sets off the second held arrow. Gambling 1: I just drew two Kings.
+- **Snap**, call 27, round 6: Repeat of the held arrow. Crane beat us twice, I want this one.
+- **Snap**, call 28, round 6: CRANE IS DOWN. Held arrows did it, both times before he got to cough. Now holding on Prior so he can't quietly raise the dead.
+- **Oatcake**, call 37, round 6: Did not hold anything now: no AP left after the last one fired.
+- **Jaffa**, call 21, round 6: Round 6. After: Knock is Harried 3, so I Gamble a knife at him for extra damage. Hoping to down him. Hold: no, he is here now and the Harried stacks are now.
+- **Jaffa**, call 22, round 6: Gamble missed on 15, so Knock must defend at 16 or more. The knife still gave him a Harried for the others.
+- **GM**, call 53, round 6: Knock goes for Browndog, the Taunter beside him, worn out and badly hurt.
+- **Figroll**, call 29, round 6: Goal: finish Knock.
+- **Figroll**, call 30, round 6: Held one: nothing left to swing at in reach, only Prior far off behind the fire, so 1 AP to swat whoever he raises beside me is the best use of 2 spare AP.
+- **GM**, call 56, round 7: Prior raises Tobble, not Knock or the robber. Tobble is the first he ever had with him and hits hardest, and Browndog is visibly stood over Knock waiting.
+- **GM**, call 58, round 7: Tobble goes for Browndog, the Taunter beside him, worn out and badly hurt. Without the Taunt it would go for the archer. Having burned once, it swings and then steps out of the ring of fire.
+- **Snap**, call 31, round 7: Tobble popped up beside me and Browndog is down. Running west for a line on Prior, the man doing the raising.
+- **Snap**, call 33, round 7: No hold this turn: spent every AP shooting. My arrows bounce off Prior, so not spending the King.
+- **Oatcake**, call 38, round 7: Potion on Browndog would be eaten by Necrotic, so I go finish Tobble with the stick and dump clubs while I am at it.
+- **Oatcake**, call 41, round 7: Miss; a Queen wasted on a 15. Leftover 1 AP holds another swing for when Tobble goes for someone.
+- **Jaffa**, call 23, round 7: Round 7, 1 AP. Thought about holding a knife for Tobble (the only way to attack on 1 AP), but brambles eat knives and it would cost 2 from next turn. Rally to Victory again instead: better cards also last into the next fight. Browndog is Necrotic so a potion is wasted.
+- **GM**, call 59, round 8: Prior patches up Tobble, the one friend still standing, rather than raising anyone into the fire. Then he shuffles behind the south-west tomb out of the arrows.
+- **GM**, call 61, round 8: Tobble goes for Beornhard, simply the nearest now that the Taunt is gone.
+- **Oatcake**, call 44, round 8: Took the swing: it lands before his claw, and hit. Not dumping clubs, another fight later.
+- **Snap**, call 35, round 8: Going after Prior, not Tobble. He is the one who keeps getting them up.
+- **Snap**, call 38, round 8: No hold: moved twice for a line, then shot. Prior resists so much that 9 damage does 1.
+- **Oatcake**, call 47, round 8: Staff on Tobble missed again at 16; no AP left so nothing to hold.
+- **Jaffa**, call 25, round 8: Round 8. After: finish the priest. Prior is badly hurt and Harried, so this is the moment: big Gamble with my King of diamonds in reserve. Hold: no, he is in range now and may get up to more healing if I wait.
+- **Jaffa**, call 26, round 8: The tomb is in my way. 2 AP is not enough to move and throw, so this is where Hold really helps: walk round for a clear line (1 AP) and hold the knife (1 AP) for when Prior does anything.
+- **GM**, call 63, round 9: Prior heals Tobble, who is hurt, even with the bard aiming a knife at him. Healing his friend is what he does, and a little knife does not worry him much.
+- **Jaffa**, call 31, round 9: The hold worked: my knife went in before the priest finished muttering. 6 Extra Successes took 2 Health off him. Not down yet.
+- **GM**, call 65, round 9: Tobble goes for Beornhard, the nearest, right beside it.
+- **Snap**, call 39, round 9: Last round. Everything on Prior. Gambling for damage since arrows only get through with Extra Successes.
+- **Oatcake**, call 48, round 9: Last round and Tobble cannot realistically be killed by my stick, so one honest swing to Harry him and no cards spent; no hold since the fight gets called.
+- **Jaffa**, call 32, round 9: Last round, 1 AP. Cry of Victory never fired: Sable got the last hit on Prior. Hold: no, the fight ends after my turn so nothing could set it off. I go to Browndog instead.
+- **Figroll**, call 31, round 10: Good game. My held swing named Knock or Lisk and Prior raised Tobble instead, right beside me. I should have said anyone who gets up. That one is on me, and it cost me my last Health. Snap holding on Crane was the moment of the fight.

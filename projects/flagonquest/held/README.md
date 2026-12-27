@@ -1,8 +1,8 @@
 # Holding an attack
 
-**In short:** at 2 AP to set, it's a niche tool that's good when it fits. The players used it on 2 of 30 turns. One was lost, and the other took 7 of Crane's 14 Health as he stepped out of hiding. [Round by round](tombs.html).
+**In short:** 1 AP to set looks better than 2. At 2 it's safe and hardly used (2 of 30 turns). At 1 it was used on 10 of 30, stopped two attacks, and was still worth less for its AP than an ordinary attack. It takes more of the GM's attention. Replays: [2 AP](tombs.html), [1 AP](tombs-1ap.html).
 
-One fight, December 26, 2026, following [TESTING.md](../TESTING.md). This part was written before anybody played.
+Two fights, December 26, 2026, following [TESTING.md](../TESTING.md). This part was written before anybody played.
 
 - **The question:** the designer wants a way to hold an attack and make it as an Interrupt. He picked the dearer of two drafts to try first: is it ever worth using, and if so by how much?
 - **The rule tested (option C):** 2 AP on your turn to set it and name a trigger, then the attack's normal cost when it goes off, out of your next turn's 4. So a 2 AP attack costs 4 in all, and 2 are gone if nothing happens. The other draft (A) is 1 AP to set. The full wording is in [the prompts](fights/tombs/prompts/snap.md).
@@ -58,3 +58,61 @@ The party won in round 8 with everybody standing. Sable went Down once, in round
 
 **Cost:** 15 minutes and roughly 7 million tokens, worked out from final sizes and number of calls.
 
+# The second fight: 1 AP to set
+
+Asked for by the designer. Written before anybody played.
+
+- **The question:** how does option A, 1 AP to set and the attack's normal cost when it goes off, compare with 2 AP? Does it get used more, does it pay off more, and does it turn into something everybody does with spare AP?
+- **What changes:** only the price. It's the same map, enemies, sheets, notebooks and starting decks. The players don't know there's been a 2 AP version, and don't remember that fight.
+- **What we count:** the same as last time, and how many of the holds were set with AP that had nothing else to do.
+
+## What happened
+
+Stopped after round 9 with the party well ahead: Prior, Crane, Lisk and Knock Down, Tobble on 9 of 14. Browndog was Down, and Sable had been in round 1.
+
+| | 2 AP to set | 1 AP to set |
+|---|---|---|
+| Player turns that set one | 2 of 30 | 10 of 30 |
+| Went off | 1 | 6 (5 hit) |
+| Health taken | 7 | 19, of which 17 were Crane's |
+| Enemy attacks it stopped | 0 | 2 |
+| Came to nothing | 1 (holder went Down) | 4 (2 had no clear line, 1 ran out, 1 named the wrong enemy) |
+| Health per AP, counting the setting and the wasted ones | 1.2 | 0.8 |
+| Health per AP of ordinary attacks in the same fight | 1.5 | 1.2 |
+| Turns that ended with exactly 1 AP spare | 5 | 3 |
+| Enemies who held | 2 | 2, and neither went off |
+| Times the GM or a player had to rule that it wasn't set off | 5 | 27 |
+| Time | 15 minutes | 33 minutes |
+| How the fight ended | Won in round 8, everybody up | Four of five Down after round 9, one of the party Down |
+
+- **It's still worse than just attacking, which is what the designer asked for.** About two thirds as much for the AP. People used it anyway, because the 1 AP usually had nothing else to do: nine of the ten took the last AP of a turn.
+- **It did the job against Crane.** In round 2 he saw Beornhard holding fire and stayed behind his tomb, so he lost an attack to a hold that never went off. In round 6 Sable's held arrow, repeated with Doubleshot, put him Down "before the cough ever leaves him". Crane still attacked in rounds 1, 3, 4 and 5.
+- **It did nothing much against anybody else.** Beornhard's staff twice waited for the enemy next to him to swing: a miss, and a hit for 0. Ashleigh's knife took 2 from Prior.
+- **It didn't become automatic, but it was heading there.** Twenty turns didn't use it, mostly because somebody was in reach and attacking now was better. Beornhard set five, Sable three, Browndog and Ashleigh one each.
+- **A sure trigger is a way to split a turn.** Ashleigh had 2 AP, moved for a clear line, and held for "Prior does anything at all". She said herself it was "nearly certain, so it just split move-and-attack across turns". It cost her 1 AP, so it seems fair.
+- **The whole fight didn't go better,** so don't read 19 Health as the party being stronger. Sable was Down till round 3 this time.
+
+## For the designer
+
+- **Recommend 1 AP.** At 2 the spare AP is wasted and people forget the rule's there.
+- **Doubleshot.** The GM let Sable repeat a held shot for 1 more AP, so 3 went into it. An Opportunity Attack already allows extra AP on top of its 2, so the same here would be consistent. It did 5 of Sable's 12 held Health.
+- **"The first to" triggers.** Browndog's player named Knock or Lisk, and the GM raised Tobble, partly because it could see the trigger. It called that unfair itself. "Anybody who gets up next to me" would've worked. That's a reason to allow open triggers, and to have the GM play as if they hadn't heard them.
+- **It costs table time.** Every held attack is something for the GM to remember on every turn. Much of the extra 18 minutes was our table asking each time, and a long stall over a blocked line in round 3, so real people should lose less. It'll still be something.
+
+## Did they act like people?
+
+- **Yes, about Crane.** All four thought of holding for him before the fight, and Sable's player spent two rounds waiting for the shot.
+- **They forgot to check their line.** Two holds had a tomb in the way. With a real map, people would see that, or argue about it.
+- **The GM owned up to using a hidden trigger,** which a real one might do without noticing.
+
+## What was played wrong
+
+- **The table showed the players what enemies were holding for,** and didn't tell Sable she'd need the GM for a Doubleshot repeat. The second is fixed.
+- **The help still said 2 AP.** It charged 1. Fixed.
+- **Sable's Good Luck on Reflex was never settled,** and she was Down before her first turn.
+- **The GM let a Downed person's effects wear off,** so a potion worked on Sable in round 3. The book doesn't say.
+- **Not checked:** the players' own Luck beyond Harried.
+
+**Can't be separated:** one fight each way. The decks started the same, but the first different choice changes every card after it.
+
+**Cost:** 33 minutes and roughly 11 million tokens, worked out the same way. The GM needed 66 calls, against 33.

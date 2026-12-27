@@ -1,0 +1,43 @@
+{
+ "rather": true,
+ "whole": true,
+ "names": false,
+ "no_taunts": true,
+ "taunter": "Browndog",
+ "look": {
+  "floor": "#a9ba86",
+  "#": "#5b6358",
+  "~": "#7b5b3d"
+ },
+ "title": "Holding an attack for 1 AP: the cough that never was",
+ "about": "A round-by-round replay of one FlagonQuest tabletop fight testing a rule for holding an attack, with a battle map you step through, every card flip and its numbers, and what the game master and four players were thinking. A combat log, battle report or fight viewer.",
+ "lead": "<p>The same fight and starting decks, with holding an attack cut from 2 AP to 1. <b>The players used it on 10 of 30 turns, up from 2.</b> Six went off, for 19 Health in all.</p><p>In round 6 Sable's held arrows put Crane Down before he could attack. The fight was stopped after round 9 with four of the five enemies Down.</p>",
+ "warning": "<p><b>It didn't make the fight go better overall.</b> At 2 AP the party won in round 8 with everybody up. Here one enemy was still standing after round 9, and Browndog was Down. It's one fight each way.</p>",
+ "caption": "",
+ "scenery": [],
+ "found": [
+  "<b>It stopped two attacks.</b> Crane stayed hidden in round 2 because Beornhard was holding fire, and went Down to a held shot in round 6.",
+  "<b>It worked best on somebody who hides.</b> Crane took 17 of the 19 Health.",
+  "<b>Four of the ten came to nothing.</b> Two never had a clear line, one ran out, and one named the wrong enemy.",
+  "<b>Doubleshot goes well with it.</b> The GM let Sable repeat a held shot for 1 more AP."
+ ],
+ "checked": [
+  "Replaying the log gives the same positions, Health and effects that the table finished with.",
+  "Every enemy attack had the right Luck."
+ ],
+ "missing": [
+  "<b>The enemies' held attacks and their triggers were shown to the players,</b> which gives them away.",
+  "<b>Raise Spirits:</b> the GM gave a point back in round 7, and the table didn't show it.",
+  "<b>Sable's Good Luck on Reflex</b> was never settled, and she was Down before her first turn.",
+  "<b>The players' own Luck</b> wasn't checked beyond Harried."
+ ],
+ "turns": {
+  "1 Beornhard": "An attack, and 1 AP to hold another.",
+  "2 Crane": "He sees the fire and stays put.",
+  "3 Crane": "Set off, but the tomb's in the way.",
+  "4 Crane": "The first held attack to land.",
+  "6 Crane": "Two arrows, and he never gets to attack.",
+  "6 Browndog": "He names Knock or Lisk. The priest raises Tobble.",
+  "8 Ashleigh": "A step to get a clear line, and 1 AP to hold."
+ }
+}
