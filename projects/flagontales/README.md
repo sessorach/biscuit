@@ -6,9 +6,11 @@ A light, narrative tabletop game where you pay Agency to take the lead, and Agen
 |---|---|
 | [The Noisy Barn, as it was played](games/2027-01-01-noisy-barn/STORY.md) | The whole evening, with what they said in private. [Their reports](games/2027-01-01-noisy-barn/reports.md) too |
 | [The same again at Difficulty 13](games/2027-01-01-noisy-barn-13/STORY.md) | Five new ones who didn't know about the first game. [Their reports](games/2027-01-01-noisy-barn-13/reports.md) too |
+| **[A whole Chapter, nine times](CHAPTER.md)** | Four Scenes at a circus, adjusted till it felt balanced. Start here for the numbers |
+| [circus.md](circus.md) | The Lennox Family Amazing Circus, converted. Four Scenes, for the GM |
 | [barn.md](barn.md) | The Noisy Barn, converted. Two Scenes, for the GM |
 | [party.md](party.md) | Four characters, 35 Experience each |
-| [play-tool/](play-tool) | The table. `new_table.py` sets one out, `test_table.py` has bots play on it, `count.py` adds up a finished game, `story.py` makes it into a page, and `options.py` tries changes in the simulation |
+| [play-tool/](play-tool) | The table. `new_table.py` sets one out, `test_table.py` has bots play on it, `count.py` adds up a finished game, `story.py` makes it into a page, `options.py` tries changes in the game's simulation, `chapter_sim.py` does a whole Chapter the way the Biscuits play, and `all_games.py` lines up every circus game |
 | [prompts/](prompts) | What the GM and the players were told |
 
 ## The second time, at Difficulty 13
