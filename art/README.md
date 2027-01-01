@@ -28,6 +28,11 @@ Then run `python3 tools/art_index.py`, which rebuilds the list below. Leave his 
 
 | Drawn | | Where |
 |---|---|---|
+| 2027-01-01 | [The Sneeze](2027-01-01-flagontales-the-sneeze.md) | Biscuit (Snap), Flagon Tales, The Noisy Barn |
+| 2027-01-01 | [The Official Report](2027-01-01-flagontales-the-official-report.md) | Biscuit (Oatcake), Flagon Tales, The Noisy Barn |
+| 2027-01-01 | [The Extension (free of charge)](2027-01-01-flagontales-the-extension.md) | Biscuit (the GM), Flagon Tales, The Noisy Barn |
+| 2027-01-01 | [The Browndog Suplex (whispered, roughly)](2027-01-01-flagontales-the-browndog-suplex.md) | Biscuit (Figroll), Flagon Tales, The Noisy Barn |
+| 2027-01-01 | [I Told You So](2027-01-01-flagontales-i-told-you-so.md) | Biscuit (Jaffa), Flagon Tales, The Noisy Barn |
 | 2026-12-26 | [You'll Do](2026-12-26-flagonquest-you-ll-do.md) | Figroll, FlagonQuest, the ford |
 | 2026-12-26 | [Who Saved Them?](2026-12-26-flagonquest-who-saved-them.md) | Jaffa, FlagonQuest, Do Goblins Actually Force-Feed Giants in Caves? |
 | 2026-12-26 | [The Shot That Went "Dong"](2026-12-26-flagonquest-the-shot-that-went-dong.md) | Snap, FlagonQuest, Do Goblins Actually Force-Feed Giants in Caves? |

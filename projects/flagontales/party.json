@@ -1,0 +1,18 @@
+{
+ "Browndog": {"pronoun": "she", "item": "A very long rope",
+  "about": "Big, loud and very sure of herself. If somebody's in trouble, she's already on her way over. She'd like people to see it.",
+  "skills": {"Strength": 5, "Presence": 3, "Grit": 3}, "aspects": {"Heroism": 2, "Flourish": 1},
+  "knacks": {"Signature Move": "the Browndog Suplex, with Strength", "Tough It Out": "", "Bodyguard": ""}},
+ "Jackal": {"pronoun": "she", "item": "A bandolier of grenades she made herself",
+  "about": "An alchemist who thinks most problems could be solved with a slightly bigger bang. She makes jokes when she's nervous, and when she isn't.",
+  "skills": {"Survival": 5, "Tinkering": 3, "Daring": 3}, "aspects": {"Gambler": 2, "Jokester": 1},
+  "knacks": {"Grenadier": "with Survival", "On a Roll": ""}},
+ "Beornhard": {"pronoun": "he", "item": "A spellbook with a lot of notes in the margins",
+  "about": "A soft-hearted wizard who wants to know how everything works, and would rather not hurt it finding out.",
+  "skills": {"Magic": 5, "Lore": 3, "Charm": 3}, "aspects": {"Kind Heart": 2, "Inquisitive": 1},
+  "knacks": {"Enhancement Magic": "", "Moral Support": ""}},
+ "Ashley": {"pronoun": "don't use a pronoun, just Ashley", "item": "A lantern with a shutter",
+  "about": "A burglar with a short temper, who can see exactly how this is going to go wrong and is coming along anyway.",
+  "skills": {"Stealth": 5, "Persuasion": 3, "Cunning": 3}, "aspects": {"Rage": 2, "Cynicism": 1},
+  "knacks": {"Covert Operative": "", "Lethal Repertoire": ""}}
+}
