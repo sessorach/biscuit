@@ -1,6 +1,6 @@
 # Making characters, January 1, 2027
 
-Six Biscuits were each handed the rulebook (`f70947d` in the game's repo) and asked to make somebody they'd want to play for a few months. They worked alone and nobody told them about the old party. **Only three finished.** Claude's safety filter stopped Figroll, Jaffa and Crumpet partway, and cut off one reply each from Oatcake and Pikelet, who carried on. The error code on Figroll's was `reasoning_extraction`. The prompt asked them to write down what they were thinking as they went, so that's probably why. They haven't been run again.
+Six Biscuits were each handed the rulebook (`f70947d` in the game's repo) and asked to make somebody they'd want to play for a few months. They worked alone and nobody told them about the old party. **Only three finished.** Claude's safety filter stopped Figroll, Jaffa and Crumpet partway, and cut off one reply each from Oatcake and Pikelet, who carried on. The error code on Figroll's was `reasoning_extraction`. The prompt asked them to write down what they were thinking as they went, so that's probably why. [The second go](../2027-01-01-making-characters-2) left that out, and all six finished.
 
 | | Who they made | Aspects | Skills | Knacks |
 |---|---|---|---|---|
