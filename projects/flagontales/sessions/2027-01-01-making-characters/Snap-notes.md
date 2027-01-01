@@ -1,0 +1,10 @@
+- in a hurry so went straight to 07 Making a Character. "OK, How Do I Just Do This Quickly?" - that's me. bless whoever wrote that
+- 35 XP, 4 knack levels (8) + skill 5 (15) + two at 3 (12) = 35. sum checked. now Aspects
+- 05 Aspects: long but the examples "counts / doesn't count" are great, I only read those really. "a pun at the funeral" lol
+- knacks: Vermin Piper. A SWARM OF RATS. I'm done looking, she's a ratcatcher who stopped catching
+- Signature Move too, because you have to YELL THE NAME. Rat Cannon. obviously
+- nearly took Medical Training (Survival 3, useful) but it's the sensible one. Eat Anything needs Grit, which I'm not buying
+- Aspects: Kind Heart 2 vs three different 1s. Survivor/Catchphrase/Kind Heart at 1 each, more chances
+- items page is tiny and says "not gone over yet". only "Useful Tool" to hang a cheese tin on. fine. Good Luck or no Bad Luck? guessed Good Luck, on animals only
+- peeked at Stamina/Willpower (7 and 7) and cards. flips + cards, didn't read chapter 1, don't know what I start with in hand
+- done. 27 + 8 = 35. Mags Tallow and a rat called Alderman. signature move is UNLEASH THE BISCUIT

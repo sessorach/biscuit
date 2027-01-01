@@ -1,0 +1,16 @@
+- README first. Then straight to "Making a Character" because that's the job. Quick recipe at the bottom, thank goodness.
+- Checked the quick sum: Skill 5 = 15, two Skill 3s = 6+6, Knacks 4 levels = 8. 35. It works.
+- Don't know what an Aspect or a Knack is yet. Aspects next.
+- Aspects are "who you are" stuff that pays you back Agency. Agency isn't explained on this page, going to look at page 1.
+- OH these are fun. Catchphrase, Jokester, Survivor. Survivor made me laugh ("you'd already ducked").
+- "X refers to your Level" - read twice, got it: Level 2 = gets 2, max 2 per Scene.
+- "Bad Luck", "Spotlight", "Support", "Scene", "Chapter" are words I don't have yet.
+- Page 1: Spotlight costs 3 Agency, everyone else Supports. Example with Jackal and grenades helped a lot. I get it now.
+- Cards in Hand: Agency is literally cards. Oh that's nice. Suits match Skill groups, so putting Skills in the same suit = more +1s. I think?
+- Card page says "each Skill has a suit... some like to spread out which suits". Don't know if I should stack one suit or spread. Worried.
+- Skills: 16 of them, readable. Daring vs Agility vs Strength took a second. Profession = make one up, yes please.
+- Idea brewing: a nervous-but-kind person. A baker? Someone who gets dragged along. Looking at Knacks.
+- Knacks! Vermin Piper. A nervous BAKER who has mice following them. Health inspector's nightmare. I love this. Need (Survival or Charm) 2.
+- Nearly took Expert Expectoration just for the name. Level 3 = 6 XP and Grit 4, and my baker is not spitting acid.
+- Trusty Follower made me want a goose. Needs Presence 2 though, and the follower's thing is meant to be something "anyone can do". Maybe.
+- Level 1 knacks cost 2 each, so "4 Levels" = two Level 1s and one Level 2, or four Level 1s. Read twice.

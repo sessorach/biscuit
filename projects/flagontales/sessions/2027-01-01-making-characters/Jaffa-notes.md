@@ -1,0 +1,8 @@
+- Opened README first (need a map), then chapter 7 straight away because that's the one I'm here for. It says think about who they are first. Good, that's how I do it anyway.
+- Quick recipe is handy: 3 Aspect Levels, 4 Knack Levels, 5/3/3 in skills, one item. Nice, I can picture the shape before picking anyone.
+- Idea brewing: a rural postwoman. Knows everybody's business, has a bad knee, carries a satchel. Going to see what the skills and Aspects are called.
+- Opened Aspects. These are the good bit. Kind Heart, Jokester, Inquisitive, Vice... each one is already half a person. The "counts / doesn't count" lines are great, I read every one.
+- Postwoman is settled: Nettie Crumb, 58, walked the same route 31 years. Has ONE letter left in the bag with no address that anyone can find. Higher Purpose is right there.
+- Nearly went Distaste: dogs (postwoman!) but it says the GM should make it show up most Scenes, and I can't promise a story full of dogs. Wet socks line got me.
+- Skills: Profession lets me literally write "Postwoman". Very happy. But it says "a variety of things" that'd need several Skills, so how wide is a postwoman? Map reading, knowing who lives where, dealing with dogs? Going to guess and ask GM.
+- Scrolled the "What changed" list. Skipped most of it.

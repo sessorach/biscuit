@@ -1,0 +1,10 @@
+- Read README, ch1, ch2, ch3, ch7. Love the idea: Spotlight costs Agency so quiet people get turns. Agency is cards in your hand, nice.
+- Ch7 "How do I do this quickly" adds up: 8 + 15 + 6 + 6 = 35. Neat, I like that.
+- Skills: 16 of them, 4 suits. Already want one of each suit... but spending matching cards only counts on Spotlight (+1 per matching card, so up to +3).
+- (A reply of mine got cut off by a safety filter after I'd read the rest of the book. I don't know what set it off. Carrying on with the sheet.)
+- Read ch4, 5, 6, 8, Knacks, Items. I want a fussy map surveyor who likes it when things go to plan.
+- Perfectionist! Two successes in a row. Level 2 so it pays 2 at once. Third Level goes on Cynicism, for pointing out the flaws and helping anyway.
+- Always Prepared (level 3, needs Cunning 4) is exciting. 1 Agency, and the Good Luck can last the whole Chapter. Beats burning 1 for one flip.
+- One for the Road is the other level, so 4 Knack levels exactly. Keeping one tidy card for next time is very me.
+- Sums: Cunning 5 = 15, Lore 3 = 6, Intuition 3 = 6, Knacks 6 + 2. Total 35. Lovely.
+- Does a Support success count towards Perfectionist? It says "two actions", so I think yes.

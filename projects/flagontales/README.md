@@ -7,6 +7,7 @@ A light, narrative tabletop game where you pay Agency to take the lead, and Agen
 | [The Noisy Barn, as it was played](games/2027-01-01-noisy-barn/STORY.md) | The whole evening, with what they said in private. [Their reports](games/2027-01-01-noisy-barn/reports.md) too |
 | [The same again at Difficulty 13](games/2027-01-01-noisy-barn-13/STORY.md) | Five new ones who didn't know about the first game. [Their reports](games/2027-01-01-noisy-barn-13/reports.md) too |
 | **[A whole Chapter, nine times](CHAPTER.md)** | Four Scenes at a circus, adjusted till it felt balanced. Start here for the numbers |
+| [Making characters](sessions/2027-01-01-making-characters/README.md) | What they thought of building somebody from the rulebook |
 | [circus.md](circus.md) | The Lennox Family Amazing Circus, converted. Four Scenes, for the GM |
 | [barn.md](barn.md) | The Noisy Barn, converted. Two Scenes, for the GM |
 | [party.md](party.md) | Four characters, 35 Experience each |

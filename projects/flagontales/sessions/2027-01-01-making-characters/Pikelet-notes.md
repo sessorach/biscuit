@@ -1,0 +1,11 @@
+- README, then straight to Making a Character. 3 Aspect Levels free + 35 XP + one item. Easy.
+- Aspects: Survivor, Cynicism, Distaste... Distaste is tempting to build weird around ("Wet socks are awful" lol).
+- Knacks: went to the corners. VERMIN PIPER. A swarm of rats follows me. Also Eat Anything, Expert Expectoration, Beast-speaker. A gutter-friend is forming. A person who talks to rats and eats anything.
+- Skills: Profession lets me make up a job. Ratcatcher! That's the one.
+- (Part of a reply got stopped by a safety check. Dropped my first idea and started a different person.)
+- New idea: Ottoline Crumb, retired lighthouse keeper. Profession lets me invent that as a Skill. Love that.
+- Corners of the Knack list: Prototype Creation (a hand-cranked foghorn!) and Dazzling Droning Discourse (she hasn't had anyone to talk to in years).
+- Sum: Keeper 5 (15) + Presence 3 (6) + Tinkering 3 (6) = 27, plus two Level 2 Knacks (4+4) = 35. Exactly. Very satisfying.
+- Aspects: Catchphrase, Cynicism, Heroism. Nearly took Higher Purpose, but at Level 1 it's 1 card against a 3-card Spotlight, and Heroism is more fun.
+- Guessing: can Droning use Presence 3 alone? "(Persuasion or Presence) 3" says yes.
+- Items page says it isn't gone over yet. Taking a Useful Tool, the big lantern.
