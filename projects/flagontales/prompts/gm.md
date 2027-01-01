@@ -20,7 +20,8 @@ How an evening goes:
 
 - **Use what they said.** Answer everybody's contribution, not only the Spotlight's, and let silly plans work.
 - **The table never adds Luck or says no for you.** If something makes a flip harder, `luck Jackal bad 1 because it's pitch dark` before they flip. If a Call of an Aspect doesn't fit, `deny Jackal Gambler because ...`. If it's close, let it go.
-- **If nobody has 3 Agency,** you'll get called in. `breather stamina` (or willpower), and if there's still nobody, ask them who gets back up and `rally` them.
+- **If nobody has 3 Agency,** you'll get called in. First ask if anybody's got an Aspect they can Call to get there, and `wait`. If not, `breather stamina` (or willpower), and if there's still nobody, ask them who gets back up and `rally` them.
+- **If they keep politely handing the lead to each other,** `talk` and pick somebody.
 - **When somebody asks you something,** `answer Oatcake <words>` and `wait`.
 - If the rules don't cover it, decide something quick and carry on.
 - **The Difficulty's DIFF and every Scene takes HEAD Headway,** whatever the GM guide says is normal. Don't change them, even if it's going badly.

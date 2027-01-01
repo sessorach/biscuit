@@ -168,7 +168,8 @@ class Table:
 
     def level(self, n):
         t, d = self.total(n), self.s["round"]["difficulty"]
-        return 2 if t >= d + 3 else 1 if t >= d else 0
+        best = 1 if self.s.get("plain_replace") and self.seat(n)["flip"]["replaced"] else 2  # a test rule: a card from your hand can't Excel
+        return min(best, 2 if t >= d + 3 else 1 if t >= d else 0)
 
     def show_flip(self, what, **data):
         f = self.seat()["flip"]
@@ -426,10 +427,11 @@ class Table:
     def do_breather(self, kind):
         self.gm_only(); kind = kind.lower(); self.need(kind in ("stamina", "willpower"), "breather stamina, or breather willpower")
         self.need(self.s["round"]["phase"] == "plan", "only when nobody can Spotlight")
-        self.need(not [n for n in self.here() if len(self.seat(n)["hand"]) >= 3], "somebody still has 3 Agency")
+        rested = self.s["round"]["acted"]; pay = self.s.get("dry_gain", 1)  # the book says 1. Anything else is a test rule
+        self.need(not [n for n in self.here() if len(self.seat(n)["hand"]) >= 3] or set(self.here()) <= set(rested), "somebody still has 3 Agency")
         self.log("NOBODY CAN SPOTLIGHT. Everybody Catches Their Breath, and there's no Headway.", kind="dry")
         for n in self.here():
-            if n not in self.s["round"]["acted"]: self.gain(n, 1)
+            self.gain(n, pay - (n in rested))
             self.report(n, kind, 1, self.hurt(n, kind, 1))
         self.s["round"]["phase"] = "resolve"
 
@@ -466,6 +468,7 @@ class Table:
             if r["phase"] == "open" and {n for n in self.players() if not self.seat(n).get("dead")} <= set(r["spoke"]) and r["version"] == 0 and s["log"][-1]["who"] != "GM": return "Everybody's spoken. Carry on."
             if r["phase"] == "break": return "Half time. note <what you'll need to remember>, then you're done for now."
             if r["phase"] == "resolve": return "The Round's done. Say what happens, take the Stamina or Willpower off, and start the next one."
+            if r["phase"] == "plan" and self.here() and set(self.here()) <= set(r["acted"]): return "Everybody Caught Their Breath, so nobody's leading. breather stamina (or willpower) finishes the Round."
             if r["phase"] == "plan" and all(n in r["pref"] for n in self.here()) and all(len(self.seat(n)["hand"]) < 3 for n in self.here()) and self.seat()["seen_dry"] != s["tick"]:
                 self.seat()["seen_dry"] = s["tick"]; return "Everybody's spoken, and nobody has 3 Agency."
             return None

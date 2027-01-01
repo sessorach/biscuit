@@ -58,5 +58,5 @@ if len(sys.argv) > 2:
 print("\nThe whole game")
 lv = [e["level"] for e in log if e.get("kind") == "result"]; per = collections.Counter(e["scene"] for e in log if e.get("kind") == "round")
 print(f"  Spotlights: {lv.count(0)} failed, {lv.count(1)} succeeded, {lv.count(2)} Excelled. Rounds: {list(per.values())}. Dry Rounds: {[(e['scene'], e['round']) for e in log if e.get('kind') == 'dry']}")
-print(f"  Wounds: {[(name(e['target']), e['scene'], e['round']) for e in log if e.get('wounds')]}. Out: {[(name(e['target']), e['scene']) for e in log if 'OUT OF' in e['text']]}")
+print(f"  Wounds: {[(name(e['target']), e['scene'], e['round']) for e in log if e.get('wounds')]}. Out: {[(name(e['target']), e['scene']) for e in log if e.get('kind') == 'lose' and 'OUT OF' in e['text']]}")
 print("  Led:", dict(collections.Counter(name(e["leader"]) for e in log if e.get("kind") == "result")), " Bids:", sum(e.get("kind") == "bid" for e in log), " Breathers:", sum(e.get("kind") == "breathe" for e in log))
