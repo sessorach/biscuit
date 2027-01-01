@@ -30,7 +30,7 @@ PLAYERS, each Round
   breathe <how>              Catch Your Breath and gain 1 Agency
   spend 4D because <why>     a Knack or item that costs Agency
   takeback 6D because On a Roll
-  prevent 1 stamina because Tough It Out               takes that much off the last loss you had
+  prevent 1 stamina because Tough It Out               takes that much off your last loss, even if the next Round's started
   glory                      Death or Glory!
 Both support and flip also take: good 1, bad 1, plus 1
 
@@ -378,7 +378,7 @@ class Table:
     def fresh(self, phase, **more):
         self.s["round"] = {"n": self.s["round"]["n"], "phase": phase, "difficulty": self.s["round"]["difficulty"], "pref": {}, "bids": {}, "lead": None, "acted": [],
                            "luck": {}, "luck_from_support": 0, "version": 0, "spoke": [], **more}
-        for n in self.players(): self.seat(n)["flip"] = None; self.seat(n)["before"] = None
+        for n in self.players(): self.seat(n)["flip"] = None
         self.s["tick"] += 1; self.answered()
 
     def do_open(self, text): self.gm_only(); self.fresh("open"); self.log(f"GM: {text}", kind="open")
@@ -428,7 +428,7 @@ class Table:
     def do_endscene(self, text):
         self.gm_only(); self.need(self.s["inscene"], "no Scene going"); self.s["inscene"] = False
         for n in self.players():
-            s = self.seat(n); s["out"] = False
+            s = self.seat(n); s["out"] = False; s["before"] = None
             for k in ("stamina", "willpower"): s[k]["now"] = s[k]["max"]
         self.log(f"=== The Scene ends. {text} (Stamina and Willpower go back up to their maximums.)", kind="endscene"); self.fresh("open", spoke=self.players())
 

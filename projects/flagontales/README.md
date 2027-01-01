@@ -5,12 +5,51 @@ A light, narrative tabletop game where you pay Agency to take the lead, and Agen
 | | |
 |---|---|
 | [The Noisy Barn, as it was played](games/2027-01-01-noisy-barn/STORY.md) | The whole evening, with what they said in private. [Their reports](games/2027-01-01-noisy-barn/reports.md) too |
+| [The same again at Difficulty 13](games/2027-01-01-noisy-barn-13/STORY.md) | Five new ones who didn't know about the first game. [Their reports](games/2027-01-01-noisy-barn-13/reports.md) too |
 | [barn.md](barn.md) | The Noisy Barn, converted. Two Scenes, for the GM |
 | [party.md](party.md) | Four characters, 35 Experience each |
-| [play-tool/](play-tool) | The table. `new_table.py` sets one out, `test_table.py` has bots play on it, and `count.py` adds up a finished game |
+| [play-tool/](play-tool) | The table. `new_table.py` sets one out, `test_table.py` has bots play on it, `count.py` adds up a finished game, `story.py` makes it into a page, and `options.py` tries changes in the simulation |
 | [prompts/](prompts) | What the GM and the players were told |
 
-## What happened, January 1, 2027
+## The second time, at Difficulty 13
+
+Same dungeon, same characters, same rules (`7faa191` in the game's repo), five new Biscuits. Three things were different: the Difficulty, three answers from the designer (below), and the table now gives people time to use Tough It Out.
+
+**It's still too easy, and one step of Difficulty hardly showed.**
+
+| | Difficulty 12 | Difficulty 13 |
+|---|---|---|
+| **Spotlights** | 6 Excelled | 6 Excelled, 1 succeeded |
+| **Rounds in each Scene** | 3 and 3 | 4 and 3 |
+| **Chance of Excelling,** with the Luck they had | 84% | 78% |
+| **What the simulation says** (best Skill 83% of the time) | 73% | 58% |
+| **Most lost in a Scene** | 1 | 2 Stamina. It'd have been 3, and a Wound, without Tough It Out |
+| **Wounds** | 0 | 0 |
+| **Agency at the start of a Round,** whole party | 12 to 20 | 7 to 16 |
+| **Who led** | 2, 2, 1, 1 | 3, 2, 1, 1 |
+
+**They do better than the simulation.** They nearly always Burn a card on a Support or swap one in, they use their best Skill, and Jackal has Good Luck from Grenadier every time. So a Difficulty feels about one step easier at the table than it does on paper.
+
+**What Difficulty 14 would've done:** taking every flip from both games and only changing the Difficulty, the Spotlight Excels 57 to 60% of the time and fails 14 to 21%. That works out to about 4 Rounds for 6 Headway. At 15 it'd be closer to 6. People would spend their cards differently, so it's a rough guess.
+
+### What's new
+
+- **You can get Heroism's Agency and not lead.** Browndog Called it while she was asking for the Spotlight, gained 2, backed down and kept them. She and Ashley both said it looked wrong. Letting it pay for a bid is what makes this possible. **Claude's suggestion:** you can bid with it, but if you don't end up leading, you give it back. Higher Purpose works the same way.
+- **You can't bid with exactly 3 Agency.** So nobody can outbid anybody in the first Round of a Chapter, and that's when 3 of the 4 of them wanted to lead. They settled it by talking, which took a while.
+- **Agency did run low this time.** From the last Round of Scene 1 on, only 1 or 2 of them could pay to lead each Round. Browndog wanted the beam and couldn't afford it: "A bit of a pang, but it forces someone else in, which is probably the point." One more Round in either Scene and they might have run dry.
+- **Being polite took longer than being pushy.** In Scene 2 Round 2 everybody offered the lead to everybody else while the loft burned. Oatcake and Jaffa both picked it as the dullest part, and the GM said it dragged. Part of it is that they type and can't look at each other.
+- **Moral Support is easy to forget.** Beornhard never used it once, and his Support failed 4 times. It lands on somebody else's flip, so there's nothing on your own turn to remind you.
+- **Inquisitive when you fail.** The first line says "successfully", and the next one says it counts if the GM told you something new. The GM allowed it on a failed Support.
+
+### The designer's answers, January 1, 2027
+
+- Heroism can pay for a bid.
+- Moral Support doesn't give +1 when your Support succeeds.
+- Enhancement Magic just lets you Support, the same as usual.
+
+**Cost:** 137 commands and about 5 minutes. Roughly 5 to 6 million tokens, worked out the same way as before.
+
+## The first time, at Difficulty 12
 
 They got the horse out, talked the widow round, found a baby dragon and named it Gravy. Jackal's stew grenade made it sneeze, so the barn caught fire, and they led it out through a dragon-shaped hole. Everybody said they'd play again, which they always say.
 
@@ -50,10 +89,6 @@ That leaves the Knacks out, so the real ones are a bit easier than this.
 - **They shared because they're polite.** At least three of them could pay to lead in every Round, and they gave way because it was somebody's turn. That isn't the rules doing it.
 - **Wounds, Tough It Out, Bodyguard, Catching Your Breath and Death or Glory! didn't get tested.** Tough It Out failed twice because of our table: the GM took the Stamina and started the next Round in one go. At a real table you'd just say it.
 - **Supports nearly always used the same Skill.** Jackal threw something 5 times out of 5. It was funny every time, but it's also her highest number.
-
-### Next time
-
-Play it again at Difficulty 13 and change nothing else, or put the danger in from the first Round. Fix the table first, so there's a moment to answer a loss.
 
 **Cost:** 133 commands between the five, and about 5 minutes. Roughly 5 million tokens, worked out from how long each chat got and not measured. The chats themselves couldn't be saved this time.
 

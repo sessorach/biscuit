@@ -2,8 +2,6 @@
 
 *Adapted from The Noisy Barn by SDGibson, One Page Dungeon Contest 2022, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Converted from [our summary](../flagonquest/table/one-page-dungeons/07-the-noisy-barn.md), and shared under the same license. The widow's secret, the numbers and the endings are ours.*
 
-*Played once, and it was too easy at these numbers. Both Scenes ended in Round 3. See [what happened](README.md).*
-
 For the GM. It's two Scenes, for four new characters. Everybody starts with 3 Agency, and gains 2 when the second Scene starts.
 
 **What's going on:** there's a baby dragon in Widow Jenkins's barn. It hatched last week, it's about as big as a cow, and it's scared. She's been feeding it. She asked the town guard to look into the noise before she knew what it was, and now she'd like everyone to go home.
@@ -12,7 +10,7 @@ For the GM. It's two Scenes, for four new characters. Everybody starts with 3 Ag
 
 ## Scene 1: What's in there?
 
-**Goal:** find out what's making the noise. **Headway:** 6. **Difficulty:** 12.
+**Goal:** find out what's making the noise. **Headway:** 6. **Difficulty:** 13.
 
 These are what's in the way. They can go at them in any order, or come up with something else.
 
@@ -26,7 +24,7 @@ These are what's in the way. They can go at them in any order, or come up with s
 
 ## Scene 2: Before the roof comes down
 
-**Goal:** get the dragon out of the barn, one way or another. **Headway:** 6. **Difficulty:** 12.
+**Goal:** get the dragon out of the barn, one way or another. **Headway:** 6. **Difficulty:** 13.
 
 The barn's old and it's burning. Tell them at the start that it won't last much longer than 5 Rounds, then make it a little worse each time:
 
