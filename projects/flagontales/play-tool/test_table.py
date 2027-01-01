@@ -18,7 +18,7 @@ for g in range(games):
     def need(me):
         with Table(d, me) as t: return t.needed(), t.s
     go("GM", "open hello"); rounds = 0
-    for step in range(2000):
+    for step in range(4000):
         moved = False
         for me in ["GM", *WHO]:
             why, s = need(me)
@@ -35,7 +35,7 @@ for g in range(games):
                     last = [e for e in s["log"] if e.get("kind") in ("result", "dry")][-1]
                     acts = [f"lose {last['leader']} {3 - last['level']} {rng.choice(['stamina', 'willpower'])}"] if last["kind"] == "result" else []
                     everyone_out = all(s["seats"][n]["out"] for n in WHO)
-                    if s["headway"] >= 6 or r["n"] >= 8 or everyone_out: acts += ["endscene x"] + (["finish x"] if s["scene"] == 2 else ["open so?"])
+                    if s["headway"] >= 6 or r["n"] >= 8 or everyone_out: acts += ["endscene x"] + (["finish x"] if s["scene"] == 4 else ["break recap", "open so?"] if s["scene"] == 2 else ["open so?"])
                     else: acts += ["round 12 x"]
                     go(me, *acts)
                     if "round 12 x" in acts:
@@ -43,6 +43,7 @@ for g in range(games):
                         if all(s2["seats"][n]["out"] for n in WHO): go(me, "headway 0") or None
                         if all(s2["seats"][n]["out"] for n in WHO):
                             with Table(d, "GM") as t: t.s["round"]["phase"] = "resolve"
+            elif "out of the Scene" in why: go(me, *(["glory"] if not seat.get("risk") and rng.random() < .5 else []), "wait")
             elif "asked everyone" in why: go(me, "talk hi", "wait")
             elif "New Round" in why: go(me, rng.choice(["want me", "help you"]), "wait")
             elif "all want" in why:

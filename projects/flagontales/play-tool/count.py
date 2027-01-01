@@ -55,3 +55,8 @@ if len(sys.argv) > 2:
             lv = [x for l in r["logs"] for _, x in l]; done3 = sum(sum(x for _, x in l[:3]) >= 6 for l in r["logs"]) / 6000
             led = [x for l in r["logs"] for w, x in l if w is not None]
             print(f"  simulation, best Skill {share:.0%}, Difficulty {d}: succeeds {r['success']:.0%}, Excels {sum(x == 2 for x in led) / len(led):.0%}, 6 Headway in 3 Rounds {done3:.0%}, in 5 {r['headway'][6]:.0%}, dry {r['dry']:.0%}")
+print("\nThe whole game")
+lv = [e["level"] for e in log if e.get("kind") == "result"]; per = collections.Counter(e["scene"] for e in log if e.get("kind") == "round")
+print(f"  Spotlights: {lv.count(0)} failed, {lv.count(1)} succeeded, {lv.count(2)} Excelled. Rounds: {list(per.values())}. Dry Rounds: {[(e['scene'], e['round']) for e in log if e.get('kind') == 'dry']}")
+print(f"  Wounds: {[(name(e['target']), e['scene'], e['round']) for e in log if e.get('wounds')]}. Out: {[(name(e['target']), e['scene']) for e in log if 'OUT OF' in e['text']]}")
+print("  Led:", dict(collections.Counter(name(e["leader"]) for e in log if e.get("kind") == "result")), " Bids:", sum(e.get("kind") == "bid" for e in log), " Breathers:", sum(e.get("kind") == "breathe" for e in log))

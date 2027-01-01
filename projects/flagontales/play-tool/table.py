@@ -16,6 +16,7 @@ HELP = """EVERYBODY
   sheet [name]               a character sheet
   ask <name> <question>      interrupts them. GM works too. Then wait
   answer <name> <words>      answers their question
+  note <words>               a note to yourself for the second half. story reads it back, with the GM's recap
   wait                       ends your bit and hangs on till you're needed
 
 PLAYERS, each Round
@@ -45,6 +46,7 @@ GM
   rally Snap                 up to 3 Agency, if still nobody can
   headway 1                  change it by hand (or -1)
   endscene <how it ended>
+  break <the story so far>   half time, between Scenes. Everybody leaves themselves a note
   finish <how it ended>"""
 
 WINDFALL = {"Gambler", "Distaste", "Inquisitive", "Kind Heart", "Perfectionist", "Higher Purpose", "Bravado", "Heroism"}
@@ -182,7 +184,9 @@ class Table:
         if f["lead"]:
             self.s["headway"] += lv; r["phase"] = "resolve"
             self.log(f"The Spotlight {['fails', 'succeeds', 'EXCELS'][lv]}. Headway {self.s['headway']} of {self.s['goal']}.", kind="result", level=lv, leader=self.me)
-        else: r["luck_from_support"] += lv
+        else:
+            r["luck_from_support"] += lv
+            if lv == 0 and self.char(self.me) == "Beornhard": r["moral"] = 1; self.log("Moral Support: the Spotlight gets +1.", kind="moral")
 
     # --- actions
     def act(self, text):
@@ -281,6 +285,12 @@ class Table:
         paid = self.take(self.me, o["with"]); burned = self.take(self.me, mine)
         self.s["discard"] += paid + burned
         match = sum(suit(c) in (None, SKILLS[name]) for c in paid)
+        for n, c in list(r.get("declared", {}).items()):
+            if n != self.me:
+                back = [x for x in c["cards"] if x in self.seat(n)["hand"]]
+                for x in back: self.seat(n)["hand"].remove(x)
+                self.s["discard"] += back; self.seat(n)["called"][c["name"]] -= len(c["cards"])
+                self.log(f"{self.char(n)} didn't get the Spotlight, so {c['name']} doesn't count, and its Agency goes back.", kind="undeclare", target=n)
         r.update(lead=self.me, phase="support", leadskill=name, leadranks=ranks, match=match, bidluck=len(burned))
         self.log(f"{self.char(self.me)} takes the SPOTLIGHT with {name} {ranks}, paying {' '.join(paid)} (+{match} for matching {SUITS[SKILLS[name]]})"
                  f"{', and Burns a bid of ' + str(len(burned)) if burned else ''}: {o['story']}", kind="lead", skill=name, match=match, had=before)
@@ -305,7 +315,8 @@ class Table:
         o = self.options(text); burned = self.take(self.me, o["cards"]); self.s["discard"] += burned
         notes = [f"{r['luck_from_support']} from Supports"] + ([f"bid {r['bidluck']}"] if r["bidluck"] else []) \
             + ([f"Burned {' '.join(burned)}"] if burned else []) + ([o["why"]] if o["why"] else [])
-        self.flip(r["leadranks"], r["match"] + o["plus"], r["luck_from_support"] + r["bidluck"] + len(burned) + o["good"], o["bad"], notes)
+        notes += ["+1 from Moral Support"] if r.get("moral") else []
+        self.flip(r["leadranks"], r["match"] + r.get("moral", 0) + o["plus"], r["luck_from_support"] + r["bidluck"] + len(burned) + o["good"], o["bad"], notes)
 
     def still_to_go(self):
         r = self.s["round"]
@@ -324,6 +335,7 @@ class Table:
         got = self.gain(self.me, min(room, mine[name] if name in WINDFALL else 1))
         self.seat()["called"][name] = used + len(got)
         self.seat()["lastcall"] = [name, got]
+        if name in ("Heroism", "Higher Purpose") and self.s["round"]["phase"] == "plan" and got: self.s["round"].setdefault("declared", {})[self.me] = {"name": name, "cards": got}
         self.log(f"{self.char(self.me)} CALLS {name}: {why.strip()} (+{len(got)} Agency{'' if got else ', already at the limit this Scene'})", kind="call", aspect=name, gained=len(got))
         return f"(you drew {' '.join(got)})" if got else "(that one's used up for this Scene)"
 
@@ -347,7 +359,9 @@ class Table:
     def hurt(self, n, kind, count):
         p = self.seat(n)[kind]; p["now"] = max(0, p["now"] - count); wounds = 0
         while p["max"] - p["now"] >= 3 and p["max"] > 1: p["max"] -= 3; wounds += 1
-        if p["now"] == 0: self.seat(n)["out"] = True
+        if p["now"] == 0:
+            self.seat(n)["out"] = True
+            if self.seat(n).get("risk"): self.seat(n)["dead"] = True; self.log(f"{self.char(n)} HAS LOST DEATH OR GLORY. Work out how they go.", kind="dead", target=n)
         return wounds
 
     def report(self, n, kind, count, wounds, why=""):
@@ -368,7 +382,7 @@ class Table:
         self.report(self.me, b[0], left, self.hurt(self.me, b[0], left), f" instead, {m[3]}")
 
     def do_glory(self, _):
-        self.player_only(); s = self.seat(); self.need(s["out"], "only if you'd be out of the Scene")
+        self.player_only(); s = self.seat(); self.need(s["out"] and not s.get("risk"), "only if you'd be out of the Scene, and only once"); s["risk"] = True
         for _ in range(2):
             k = min(("stamina", "willpower"), key=lambda k: s[k]["max"]); s[k]["max"] = min(7, s[k]["max"] + 3)
         for k in ("stamina", "willpower"): s[k]["now"] = s[k]["max"]
@@ -392,7 +406,7 @@ class Table:
 
     def do_round(self, text):
         self.gm_only(); d, _, story = text.partition(" "); self.need(d.isdigit(), "like: round 12 The hay's on fire")
-        self.need(self.s["inscene"], "start a scene first"); self.need(self.s["round"]["phase"] in ("open", "resolve", "start"), "this Round isn't over")
+        self.need(self.s["inscene"], "start a scene first"); self.need(self.s["round"]["phase"] in ("open", "resolve", "start", "break"), "this Round isn't over")
         self.s["round"]["n"] += 1; self.s["round"]["difficulty"] = int(d); self.fresh("plan")
         hands = {self.char(n): len(self.seat(n)["hand"]) for n in self.players()}
         self.log(f"--- Round {self.s['round']['n']}, Difficulty {d}: {story}", kind="round", hands=hands)
@@ -428,9 +442,18 @@ class Table:
     def do_endscene(self, text):
         self.gm_only(); self.need(self.s["inscene"], "no Scene going"); self.s["inscene"] = False
         for n in self.players():
-            s = self.seat(n); s["out"] = False; s["before"] = None
+            s = self.seat(n); s["out"] = bool(s.get("dead")); s["told"] = False; s["before"] = None
             for k in ("stamina", "willpower"): s[k]["now"] = s[k]["max"]
         self.log(f"=== The Scene ends. {text} (Stamina and Willpower go back up to their maximums.)", kind="endscene"); self.fresh("open", spoke=self.players())
+
+    def do_break(self, text):
+        self.gm_only(); self.need(not self.s["inscene"], "endscene first"); self.fresh("break"); self.s["recap"] = text; self.log(f"=== HALF TIME. {text}", kind="break")
+
+    def do_note(self, text): self.seat()["note"] = text; return "(kept for the second half)"
+
+    def do_story(self, _):
+        notes = self.seat().get("note")
+        return f"THE STORY SO FAR: {self.s.get('recap', 'nothing yet')}\n\nYOUR NOTE TO YOURSELF: {notes or 'none'}"
 
     def do_finish(self, text): self.gm_only(); self.s["over"] = True; self.log(f"=== THE END. {text}", kind="finish")
 
@@ -440,7 +463,8 @@ class Table:
         if s["over"]: return "It's over. Write your report."
         if any(q["to"] == me for q in s["asks"]): return "Somebody's asked you something. answer them."
         if me == "GM":
-            if r["phase"] == "open" and set(self.players()) <= set(r["spoke"]) and r["version"] == 0 and s["log"][-1]["who"] != "GM": return "Everybody's spoken. Carry on."
+            if r["phase"] == "open" and {n for n in self.players() if not self.seat(n).get("dead")} <= set(r["spoke"]) and r["version"] == 0 and s["log"][-1]["who"] != "GM": return "Everybody's spoken. Carry on."
+            if r["phase"] == "break": return "Half time. note <what you'll need to remember>, then you're done for now."
             if r["phase"] == "resolve": return "The Round's done. Say what happens, take the Stamina or Willpower off, and start the next one."
             if r["phase"] == "plan" and all(n in r["pref"] for n in self.here()) and all(len(self.seat(n)["hand"]) < 3 for n in self.here()) and self.seat()["seen_dry"] != s["tick"]:
                 self.seat()["seen_dry"] = s["tick"]; return "Everybody's spoken, and nobody has 3 Agency."
@@ -448,7 +472,10 @@ class Table:
         seat = self.seat()
         if seat.get("awaiting"): return None
         if seat.get("asked"): seat["asked"] = False; return "You've got your answer."
-        if seat["out"]: return None
+        if r["phase"] == "break": return "Half time. note <what you'll need to remember>, then you're done for now."
+        if seat["out"]:
+            if seat.get("told") or seat.get("dead"): return None
+            seat["told"] = True; return "You're out of the Scene. You can glory if you want to (rules stamina), or just wait till it's over."
         if r["phase"] == "open": return None if me in r["spoke"] else "The GM's asked everyone. talk, then wait."
         if r["phase"] == "plan":
             if me in r["acted"]: return None
@@ -473,10 +500,11 @@ class Table:
         out += [e["text"] for e in lines if not (new and e["who"] == self.me and e.get("kind") in ("talk", "want", "help", "open", "round"))]
         seat["read"] = len(s["log"])
         if s["inscene"]: out.append(f"\n[Scene {s['scene']}, Round {r['n']}. Headway {s['headway']} of {s['goal']}. Difficulty {r['difficulty']}]")
+        who = []
         for n in self.players():
-            p = self.seat(n)
-            out.append(f"  {p['character']} ({n}): {len(p['hand'])} Agency, Stamina {p['stamina']['now']}/{p['stamina']['max']}, Willpower {p['willpower']['now']}/{p['willpower']['max']}"
-                       + (", OUT" if p["out"] else ", Spotlight" if r["lead"] == n else ""))
+            p = self.seat(n); st, w = p["stamina"], p["willpower"]
+            who.append(f"{p['character']} {len(p['hand'])} Agency, St {st['now']}/{st['max']}, Wi {w['now']}/{w['max']}" + (" OUT" if p["out"] else " *" if r["lead"] == n else "") + (" LIFE ON THE LINE" if p.get("risk") else ""))
+        out.append(" | ".join(who))
         if self.me != "GM": out.append(f"Your hand: {' '.join(sorted(seat['hand'], key=lambda c: (c[-1], value(c)))) or 'empty'}")
         return "\n".join(out)
 
