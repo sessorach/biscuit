@@ -6,6 +6,7 @@ A light, narrative tabletop game where you pay Agency to take the lead, and Agen
 |---|---|
 | [The Noisy Barn, as it was played](games/2027-01-01-noisy-barn/STORY.md) | The whole evening, with what they said in private. [Their reports](games/2027-01-01-noisy-barn/reports.md) too |
 | [The same again at Difficulty 13](games/2027-01-01-noisy-barn-13/STORY.md) | Five new ones who didn't know about the first game. [Their reports](games/2027-01-01-noisy-barn-13/reports.md) too |
+| **[The Small Print](games/2027-01-02-the-small-print/README.md)** | Four new characters and a whole story in four sessions, with Quests and Experience. [The adventure](arc/README.md) is there to run too |
 | **[A whole Chapter, nine times](CHAPTER.md)** | Four Scenes at a circus, adjusted till it felt balanced. Start here for the numbers |
 | [Making characters](sessions/2027-01-01-making-characters/README.md) | What they thought of building somebody from the rulebook |
 | [Making characters, second go](sessions/2027-01-01-making-characters-2/README.md) | The same with six new ones. All of them finished, and one built for strength |

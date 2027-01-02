@@ -44,6 +44,8 @@ PLAYERS, each Round
   takeback 6D because On a Roll
   prevent 1 stamina because Tough It Out               takes that much off your last loss, even if the next Round's started
   guard Nance : why          Bodyguard: you take the loss they just had
+  guide KS : how you helped  Guiding Hand, after you Support. The card goes in if the Spotlight's flip fails
+  push stamina : how         nobody has 3 Agency: lose 2 Stamina (or Willpower), go up to 3, and lead this Round
   glory                      Death or Glory!
 Both support and flip also take: good 1, bad 1, plus 1
 
@@ -209,6 +211,10 @@ class Table:
         f["done"] = True
         r, lv = self.s["round"], self.level(self.me)
         if f["lead"]:
+            for n, (card, how) in r.get("guides", {}).items():
+                if lv or card not in self.seat(n)["hand"]: continue
+                self.seat(n)["hand"].remove(card); self.s["discard"].append(card); self.seat(n)["guided"] = self.s["scene"]
+                f["card"], f["replaced"] = card, True; self.show_flip(f"gets a Guiding Hand from {self.char(n)}, who plays {card} in its place ({how})", replaced=True); lv = self.level(self.me)
             self.s["headway"] += lv; r["phase"] = "resolve"
             self.log(f"The Spotlight {['fails', 'succeeds', 'EXCELS'][lv]}. Headway {self.s['headway']} of {self.s['goal']}.", kind="result", level=lv, leader=self.me)
         else:
@@ -426,7 +432,11 @@ class Table:
         r["pref"][self.me] = pref; r["version"] += 1
         if pref == "help": r["bids"].pop(self.me, None)
         self.log(f"{self.char(self.me)} {'wants the Spotlight' if pref == 'want' else 'would rather Support'}: {text}", kind=pref)
-    def do_want(self, text): self.prefer("want", text)
+    def do_want(self, text):
+        self.prefer("want", text)
+        for k in ("stamina", "willpower"):
+            x = self.seat()[k]; short = [c for c in (1, 2, 3) if x["max"] - x["now"] + c >= 3]
+            if short: return f"(You're at {x['now']} of {x['max']} {k.title()}. Losing {short[0]} of it from a Spotlight {'takes you out of the Scene' if x['now'] <= short[0] else 'gives you a Wound'}. Excelling costs 1, succeeding 2, failing 3)" if short[0] < 3 or x['now'] <= 3 else None
     def do_help_(self, text): self.prefer("help", text)
 
     def do_bid(self, text):
@@ -561,6 +571,18 @@ class Table:
         b = self.seat().get("before"); self.need(b and b[0] == m[2].lower(), "you haven't just lost any of that")
         self.seat()[b[0]] = b[1]; self.seat()["out"] = b[3]; left = max(0, b[2] - int(m[1])); self.seat()["before"] = None
         self.report(self.me, b[0], left, self.hurt(self.me, b[0], left), f" instead, {m[3]}")
+
+    def do_guide(self, text):
+        self.player_only(); card, _, how = text.partition(":"); card = card.strip().upper(); r = self.s["round"]
+        self.need("Guiding Hand" in self.seat().get("knacks", {}), "that's for Guiding Hand"); self.need(self.seat().get("guided") != self.s["scene"], "once a Scene")
+        self.need(r["phase"] == "support" and r["lead"] != self.me and self.me in r["acted"], "Support first, and then guide, before the Spotlight flips"); self.need(card in self.seat()["hand"], "that card isn't in your hand")
+        r.setdefault("guides", {})[self.me] = [card, how.strip()]; return f"({card} is ready. If the Spotlight's flip fails, it goes in instead. If it doesn't, you keep it)"
+
+    def do_push(self, text):
+        self.player_only(); kind, _, how = text.partition(":"); kind = kind.strip().lower(); self.need(kind in ("stamina", "willpower"), "like: push stamina : I get back up")
+        self.need(self.s["round"]["phase"] == "plan", "not now"); self.need(not [n for n in self.here() if len(self.seat(n)["hand"]) >= 3], "only when nobody has 3 Agency"); self.need(self.me not in self.s["round"]["acted"], "you've Caught Your Breath this Round")
+        self.need(self.seat()[kind]["now"] > 2, "that'd take you out of the Scene")
+        self.seat()["before"] = None; self.log(f"{self.char(self.me)} PUSHES ON: {how.strip()}", kind="push"); self.report(self.me, kind, 2, self.hurt(self.me, kind, 2)); self.gain(self.me, 3 - len(self.seat()["hand"]))
 
     def do_guard(self, text):
         self.player_only(); who, _, why = text.partition(" "); who = who.strip(":,"); why = why.removeprefix("because ").strip(": "); n = self.find(who); self.need("Bodyguard" in self.seat().get("knacks", {}), "that's for Bodyguard")

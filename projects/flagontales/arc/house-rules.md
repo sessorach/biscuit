@@ -23,3 +23,5 @@ New from Session 4, because the Spotlight hardly ever fails and Supports hardly 
 
 - **Supports are 3 easier than the Spotlight.** If the Difficulty's 17, the Spotlight needs 17 and everybody else needs 14. (The table does this for you.)
 - **Experienced characters face harder things.** That's why it's 17 and 18 this time.
+- **When nobody has 3 Agency, one person can push on.** Lose 2 Stamina or Willpower, go up to 3 Agency, and take the Spotlight this Round: `push stamina : I get back up`. Call anything you'd declare first (Heroism, Higher Purpose), since that might get somebody to 3. You can't do it if it'd take you out of the Scene, and it can give you a Wound. If nobody wants to, everybody Catches Their Breath as usual.
+- **Guiding Hand has a command now.** After you Support, `guide KS : how you helped`. The card goes in if the Spotlight's flip fails, and you keep it if it doesn't.

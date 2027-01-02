@@ -24,7 +24,7 @@ Behind the stone there's a waiting room with gray chairs, and a plant that's bee
 
 **When the Spotlight fails:** the chair won't let go of somebody, or the mouth shuts. **Late trouble:** the clock on the wall skips an hour.
 
-## Scene 2: The archive (Difficulty 17)
+## Scene 2: The archive (Difficulty 18)
 
 **Goal:** find out what the eleventh thing was.
 
@@ -40,7 +40,7 @@ There are miles of shelves, and everything anybody ever loved and lost is on one
 
 **When the Spotlight fails:** it's usually Willpower. They see something on a shelf that they'd forgotten they missed. **Late trouble:** Ms. Fine's heels are coming down the corridor.
 
-## Scene 3: Mr. Print (Difficulty 17)
+## Scene 3: Mr. Print (Difficulty 18)
 
 **Goal:** get Harold out of the basement.
 
