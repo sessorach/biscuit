@@ -16,3 +16,13 @@ Shortened by the host. The full remarks they made while they were playing are in
 - **Snap:** about right. Best: giving the ladder away. Worst: the Spotlight going round in circles. Bought Moral Support. Wanted a way to get a new signature item.
 - **Oatcake:** a bit easy, with seven cards on one flip. Best: Crispin winning with his own face. Didn't know that succeeding at a Spotlight costs 2, because the Spotlight chapter doesn't say so. Bought Distaste 2 and Size Them Up. Wanted a "Precedent" Knack, for citing an old ruling.
 - **Jaffa:** about right. Best: 15 against 15 with both Supports failing. Worst: the politeness pile-up. Bought Intuition 4, saving for Guiding Hand. Wanted something that pays when a friend you set up succeeds.
+
+## Session 2
+
+Difficulty 15, 15, 16, 16. The first failed Spotlight of the arc came in Round 8 of the last Scene.
+
+- **GM:** about right. Supports often fail at 16 and change little. Success still costs 2, so a good climb knocked Nance out. The table took Stamina from Nance in a Round nobody could lead, and it shouldn't have with a life on the line (table bug, fixed).
+- **Figroll:** about right, broke most of the night with one Aspect. Best: paying the till with the page where Lady Pemberton owes a favor. Worst: the Round where everybody wheezed. Higher Purpose is a free Spotlight from empty. Skipped a Support to set up the Quest, which felt clever and a bit against the team. Bought Survivor 1 and Trusty Follower (Pim, a junior clerk).
+- **Snap:** about right. Best: knocked out by a success, then DEATH OR GLORY. It's nearly free on a Chapter's last Scene. Two Wounds in one Scene, one of them from a friendly Bodyguard. Bought Grit 2, Tough It Out and Catchphrase 3. Wanted a Knack for refusing help while obviously injured.
+- **Oatcake:** about right, slightly hard. Best: "clause seven" and a receipt on exactly 16. Worst: polite yielding. Losing Willpower for winning feels like a fine. Bought Heroism 2 and Bodyguard. Wanted a Knack that makes a ruling binding on the GM's characters.
+- **Jaffa:** about right. Best: going on as a second Director Plume, 15 against 16, saved by a held Jack. Worst: wheezing. Failed four Supports out of four in one Scene at 16. Bought Kind Heart 2. Wanted an Aspect that pays when somebody else's Spotlight succeeds because of you.

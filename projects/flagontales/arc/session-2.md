@@ -39,7 +39,7 @@ It's four floors of rich people looking at things. Every wonder has a little bra
 
 **When the Spotlight fails:** they're asked for their opinion of the spoon, loudly, or something priceless wobbles. **Late trouble:** the lights go out, and somebody screams that it's the Magpie.
 
-## Scene 3: The Long Room (Difficulty 15)
+## Scene 3: The Long Room (Difficulty 16)
 
 **Goal:** take the contract.
 
@@ -55,7 +55,7 @@ The contract's a scroll as thick as a tree trunk. It's in a glass case, in a roo
 
 **When the Spotlight fails:** somebody finds they've signed something, a spring trap goes off, or the contract wraps itself round an ankle. **Late trouble:** the scroll starts unrolling by itself, and it's filling up the room.
 
-## Scene 4: Exit through the gift shop (Difficulty 15)
+## Scene 4: Exit through the gift shop (Difficulty 16)
 
 **Goal:** get out of the building with a scroll the size of a tree trunk.
 

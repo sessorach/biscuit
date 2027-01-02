@@ -6,7 +6,7 @@ For the GM. Every Scene takes 7 Headway. Five days to midnight. This is the firs
 
 **What's going on:** the firm knows where they're headed. **Mr. Grimble,** a changeling who works for Ms. Fine, is on board, and he can look like anybody. If the passengers panic and the train turns back, the contract won't get read in time. He shimmers a little at the edges, and he can't work out cutlery.
 
-## Scene 1: All aboard (Difficulty 15)
+## Scene 1: All aboard (Difficulty 14)
 
 **Goal:** get on the train with the contract, and find seats.
 
@@ -22,7 +22,7 @@ The tickets sold out a year ago. The party's contact was supposed to bring their
 
 **When the Spotlight fails:** they're at the back of the line, or under a tuba. **Late trouble:** the train's leaving without them.
 
-## Scene 2: The dining car (Difficulty 15)
+## Scene 2: The dining car (Difficulty 14)
 
 **Goal:** work out which of the passengers isn't who they say they are.
 
@@ -39,7 +39,7 @@ Out of the window there are upside-down mountains, and everyone's delighted. The
 
 **When the Spotlight fails:** there's a scream, somebody important's accused by mistake, or the soup gets on someone. **Late trouble:** there's a third Admiral.
 
-## Scene 3: On the roof (Difficulty 15)
+## Scene 3: On the roof (Difficulty 14)
 
 **Goal:** stop Mr. Grimble before he stops the train.
 
@@ -55,7 +55,7 @@ The train's crossing a bridge that's still being built, by fairies, just in fron
 
 **When the Spotlight fails:** somebody's hanging off the side, there's a hare in the way, or one of them gets hit by the one who isn't them. **Late trouble:** the fairies building the bridge stop for lunch.
 
-## Scene 4: The Head Clerk (Difficulty 15)
+## Scene 4: The Head Clerk (Difficulty 14)
 
 **Goal:** get the Head Clerk to read the small print.
 

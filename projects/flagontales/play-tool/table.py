@@ -208,7 +208,8 @@ class Table:
             self.s["headway"] += lv; r["phase"] = "resolve"
             self.log(f"The Spotlight {['fails', 'succeeds', 'EXCELS'][lv]}. Headway {self.s['headway']} of {self.s['goal']}.", kind="result", level=lv, leader=self.me)
         else:
-            r["luck_from_support"] += lv
+            r["luck_from_support"] += min(lv, self.s.get("support_luck", 2))
+            if lv == 2 and self.s.get("support_luck", 2) == 1: self.gain(self.me, 1); self.log(f"{self.char(self.me)} gains 1 Agency for Excelling at a Support.", kind="excelpay")  # a test rule
             if lv == 0 and "Moral Support" in self.seat().get("knacks", {}): r["moral"] = 1; self.log("Moral Support: the Spotlight gets +1.", kind="moral")
 
     # --- actions
@@ -558,7 +559,7 @@ class Table:
         self.report(self.me, b[0], left, self.hurt(self.me, b[0], left), f" instead, {m[3]}")
 
     def do_guard(self, text):
-        self.player_only(); who, _, why = text.partition(":"); n = self.find(who); self.need("Bodyguard" in self.seat().get("knacks", {}), "that's for Bodyguard")
+        self.player_only(); who, _, why = text.partition(" "); who = who.strip(":,"); why = why.removeprefix("because ").strip(": "); n = self.find(who); self.need("Bodyguard" in self.seat().get("knacks", {}), "that's for Bodyguard")
         b = self.seat(n).get("before"); self.need(b, f"{self.char(n)} hasn't just lost anything"); self.seat(n)[b[0]] = b[1]; self.seat(n)["out"] = b[3]; self.seat(n)["before"] = None; self.seat(n)["told"] = False
         self.log(f"{self.char(self.me)} takes that loss for {self.char(n)}: {why.strip()}", kind="guard", target=n); self.report(self.me, b[0], b[2], self.hurt(self.me, b[0], b[2]))
 
@@ -617,6 +618,7 @@ class Table:
         for n in self.here():
             self.gain(n, pay - (n in rested))
             self.seat(n)["before"] = [kind, dict(self.seat(n)[kind]), 1, self.seat(n)["out"]]
+            if self.seat(n).get("risk"): continue  # your life's on the line, so this doesn't cost you anything
             self.report(n, kind, 1, self.hurt(n, kind, 1))
         self.s["round"]["phase"] = "resolve"
 
