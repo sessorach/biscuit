@@ -1,0 +1,7 @@
+{"name": "Ambrose Dunning", "pronoun": "he",
+ "about": "A crusading debt collector who has sworn that every debt gets paid, whether it's coin, a favor or an apology. He wants the books balanced and will explain at length why yours aren't. Nothing bothers him like \"I'll pay you later\".",
+ "skills": {"Presence": 6},
+ "aspects": {"Higher Purpose": 3},
+ "aspect_notes": {"Higher Purpose": "Every debt gets paid. Counts: the troll owes the miller a new wheel, and Ambrose marches onto the bridge to get it. Doesn't count: crossing the bridge because somebody over there might owe somebody something."},
+ "knacks": {"Living Muse": "Supports with Presence by way of a stern nod or 'I have every confidence you'll repay this.'", "Dazzling Droning Discourse": "Recites terms, clauses and late fees until people give in."},
+ "items": ["The Great Ledger: a brass-bound book of everybody's debts. Good Luck when pressing somebody about what they owe."]}

@@ -1,0 +1,8 @@
+{"name": "Nance Rung", "pronoun": "she",
+ "about": "A window cleaner who treats every problem as a ladder problem, and has brought the ladder. She wants to leave every window she passes clean. Filthy glass bothers her, and so does anyone who says a ladder won't help.",
+ "skills": {"Agility": 5, "Daring": 3, "Charm": 3},
+ "aspects": {"Catchphrase": 2, "Distaste": 1},
+ "aspect_notes": {"Catchphrase": "\"I've got a ladder for that.\" Relates to any problem somebody has just raised. Counts: the drawbridge is up, and she says it while unstrapping the ladder. Doesn't count: saying it into a quiet moment with no problem going.",
+   "Distaste": "Filthy windows and grubby glass. Counts: telling the magistrate what she thinks of his panes, mid-trial. Doesn't count: grumbling about a window that isn't there."},
+ "knacks": {"Signature Move": "\"LADDER UP!\", used with Agility", "Monkey Business": "Mostly done on the ladder", "Bodyguard": "The ladder got in the way"},
+ "items": ["Old Reliable, her ladder: Good Luck when a ladder physically helps with climbing, bridging or reaching (GM to confirm)", "Long-handled squeegee: basic weapon"]}

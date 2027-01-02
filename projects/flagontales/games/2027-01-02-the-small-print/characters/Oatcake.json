@@ -1,0 +1,12 @@
+{"name": "Dame Hortensia Vale", "pronoun": "she",
+ "about": "A retired lawn-games umpire who treats every crisis as a match with rules. She wants fair play and will stop a sword fight to call a foul. Cheating bothers her more than danger does.",
+ "skills": {"Presence": 5, "Intuition": 3, "Grit": 2},
+ "aspects": {"Distaste": 1, "Heroism": 1, "Bravado": 1, "Catchphrase": 1},
+ "aspect_notes": {
+  "Distaste": "Cheating and rule-breaking. Counts: telling a card sharp to his face that he's a disgrace. Doesn't count: grumbling about a cheat who isn't there.",
+  "Heroism": "Counts: wading in when a friend has been grabbed. Doesn't count: getting herself out of trouble.",
+  "Bravado": "Counts: someone says an old woman can't stare down a troll, so she does. Doesn't count: beating a locked door.",
+  "Catchphrase": "'Let's have a clean one.' Said when a contest of any kind is starting: a fight, a bargain, a race. Counts: before a duel. Doesn't count: before breakfast, or just because it's been a while."
+ },
+ "knacks": {"Signature Move": "'FOUL!' A whistle blast and a pointed finger, used with Presence.", "Tough It Out": ""},
+ "items": ["Silver umpire's whistle: Good Luck when stopping people or getting their attention"]}

@@ -30,6 +30,17 @@ PLAYERS, each Round
   call Rage : how it fits    Call an Aspect. ifwin: or ifexcel: in front only does it if your flip did
   breathe <how>              Catch Your Breath and gain 1 Agency
   spend 4D because <why>     a Knack or item that costs Agency
+  draw 1 because <why>       a Knack or item that gives you Agency
+  pay 1 stamina because <why>      a Knack you pay for with Stamina or Willpower
+  heal 1 stamina because <why>     up to your maximum. heal Nance 1 stamina because ... for somebody else
+  unwound Nance stamina because <why>
+  quest                      your Personal Quest, and how it's going
+  progress 1 : why           when you've done it. Everybody sees it, unless your Quest is a secret
+  friend Nance               who you're sharing a Friendship Quest with
+  whisper GM <words>         a private note. Doesn't interrupt anybody
+  buy Agility | buy Aspect Rage | buy Knack Trick Shot : <what you chose for it>     spends Experience on the next rank or Level
+  swap Rage for Vice         at the end of a Chapter: trade one Level of an Aspect
+  item <words>               something you've picked up. unitem <words> gets rid of it
   takeback 6D because On a Roll
   prevent 1 stamina because Tough It Out               takes that much off your last loss, even if the next Round's started
   glory                      Death or Glory!
@@ -47,6 +58,13 @@ GM
   headway 1                  change it by hand (or -1)
   endscene <how it ended>
   break <the story so far>   half time, between Scenes. Everybody leaves themselves a note
+  deal                       flips a Personal Quest for everybody who needs one
+  whisper Nance <words>      a private note back
+  unprogress Nance 1 because <why>
+  handin                     when everybody's done: 5 Experience each, and new Quests
+  redeal Nance               swaps a Quest for a Willpower Wound, or because it's been given away
+  xp 2 because <why>         everybody gains Experience
+  chapter <name>             a new Chapter: hands go back, the deck's shuffled, Wounds are gone
   finish <how it ended>"""
 
 WINDFALL = {"Gambler", "Distaste", "Inquisitive", "Kind Heart", "Perfectionist", "Higher Purpose", "Bravado", "Heroism"}
@@ -62,6 +80,9 @@ class Oops(Exception): pass
 def value(card): return 13 if card.startswith("JK") else FACES.get(card[:-1]) or int(card[:-1])
 def suit(card): return None if card.startswith("JK") else card[-1]
 def new_deck(): return [r + s for s in "CHDS" for r in ["A", *map(str, range(2, 11)), "J", "Q", "K"]] + ["JK1", "JK2"]
+
+
+def me_sees(e, me): return not e.get("to") or me in e["to"]
 
 
 class Table:
@@ -89,7 +110,7 @@ class Table:
 
     def find(self, word):
         for n in self.s["seats"]:
-            if word.lower() in (n.lower(), self.char(n).lower()): return n
+            if word.lower() in (n.lower(), self.char(n).lower(), *self.char(n).lower().split()): return n
         raise Oops(f"nobody here called {word}")
 
     def log(self, text, **data):
@@ -187,7 +208,7 @@ class Table:
             self.log(f"The Spotlight {['fails', 'succeeds', 'EXCELS'][lv]}. Headway {self.s['headway']} of {self.s['goal']}.", kind="result", level=lv, leader=self.me)
         else:
             r["luck_from_support"] += lv
-            if lv == 0 and self.char(self.me) == "Beornhard": r["moral"] = 1; self.log("Moral Support: the Spotlight gets +1.", kind="moral")
+            if lv == 0 and "Moral Support" in self.seat().get("knacks", {}): r["moral"] = 1; self.log("Moral Support: the Spotlight gets +1.", kind="moral")
 
     # --- actions
     def act(self, text):
@@ -211,14 +232,162 @@ class Table:
     def do_say(self, text): self.remark(text); return "(noted)"
 
     def do_rules(self, name):
-        d = os.path.join(self.dir, "rules"); files = sorted(os.listdir(d))
+        d = os.path.join(self.dir, "rules"); files = sorted(f for f in os.listdir(d) if self.me == "GM" or f not in ("adventure.md", "arc.md", "gm-guide.md", "gm-quests.md"))
         if not name: return "Chapters: " + ", ".join(f[:-3] for f in files)
         hit = next((f for f in files if name.lower() in f.lower()), None)
         self.need(hit, "no such chapter. " + ", ".join(f[:-3] for f in files))
         return open(os.path.join(d, hit)).read()
 
     def do_sheet(self, name):
+        n = self.find(name or self.me)
+        if "knacks" in self.seat(n): return self.sheet(n)
         return open(os.path.join(self.dir, "sheets", self.char(self.find(name or self.me)) + ".md")).read()
+
+    def book(self, page, name):
+        t = open(os.path.join(self.dir, "rules", page + ".md")).read(); name = name.split(" (")[0]
+        m = re.search(rf"\n### {re.escape(name)}\n(.*?)(?=\n##|\Z)", t, re.S | re.I)
+        return m and m[1].strip()
+
+    def sheet(self, n):
+        p = self.seat(n); out = [f"# {p['character']} ({p['pronoun']})", p["about"],
+            "**Skills:** " + ", ".join(f"{k} {v} ({SUITS[SKILLS[k]]})" for k, v in p["skills"].items()) + ". Everything else is 0.",
+            "**Items:** " + ("; ".join(p["items"]) or "none"), f"**Experience:** {p['xp']} to spend"]
+        out += ["## Aspects (X is your Level, and that's also the most Agency it can give you each Scene)"]
+        out += [f"### {a}, Level {v}\n{self.book('aspects', a)}\n\n*Yours:* {p['aspect_notes'].get(a, '-')}" for a, v in p["aspects"].items()]
+        out += ["## Knacks"] + [f"### {k}\n{self.book('knacks', k)}\n\n*Yours:* {v or '-'}" for k, v in p["knacks"].items()]
+        return "\n\n".join(out)
+
+    # --- Quests and Experience
+    def chart(self, card):
+        t = open(os.path.join(self.dir, "rules", "quests.md")).read()
+        if card.startswith("JK"): return ("I Have a Bad Feeling Today Isn't Going to Be My Day", "Voted Most Likely to Succeed")[card == "JK2"]
+        part = re.search(rf"\n### {SUITS[card[-1]]}\n(.*?)(?=\n###)", t, re.S)[1]
+        rank = {"A": "Ace", "J": "Jack", "Q": "Queen", "K": "King"}.get(card[:-1], card[:-1])
+        return next(m[2].strip() for m in re.finditer(r"\| \*\*(.+?)\*\* \| (.+?) \|", part) if rank in m[1].split(" or "))
+
+    def give_quest(self, n):
+        had = {self.seat(x)["quest"]["name"] for x in self.players() if self.seat(x).get("quest")} | set(self.seat(n).setdefault("past", []))
+        deck = new_deck(); self.rng.shuffle(deck)
+        card = next(c for c in deck if self.chart(c) not in had); name = self.chart(card)
+        secret = card[:-1] in ("J", "Q", "K"); text = self.book("quests", name)
+        self.seat(n)["quest"] = {"name": name, "card": card, "secret": secret, "friend": card[-1] == "H" and not secret, "with": None, "have": 0,
+                                 "need": int(re.search(r"Total Progress required: (\d+)", text)[1])}
+        self.seat(n)["past"].append(name)
+        self.log(f"The GM slides {self.char(n)} a card. {'It is face down, and nobody else gets to know what it says.' if secret else 'It says: ' + name + '.'}", kind="deal", target=n)
+        self.log(f"(private) {self.char(n)}'s Quest is {name}, and it's a secret. quest reads it.", kind="private", to=[n, "GM"]) if secret else None
+
+    def quest_of(self, n):
+        q = self.seat(n).get("quest"); self.need(q, f"{self.char(n)} hasn't got a Quest")
+        return self.seat(q["with"])["quest"] if q.get("borrowed") else q
+
+    def do_quest(self, who):
+        people = [self.find(who)] if who and self.me == "GM" else self.players() if self.me == "GM" else [self.me]; out = []
+        for n in people:
+            if not self.seat(n).get("quest"): out.append(f"{self.char(n)}: no Quest yet"); continue
+            q = self.quest_of(n)
+            out.append(f"{self.char(n)}: {q['name']}{' (SECRET)' if q['secret'] else ''}{' (Friendship, with ' + self.char(self.seat(n)['quest']['with']) + ')' if self.seat(n)['quest']['with'] else ' (Friendship: pick somebody with friend <name>)' if q['friend'] else ''}. Progress {q['have']} of {q['need']}.\n{self.book('quests', q['name'])}")
+        return "\n\n".join(out)
+
+    def do_deal(self, _):
+        self.gm_only()
+        for n in self.players():
+            if not self.seat(n).get("quest"): self.give_quest(n)
+        return self.do_quest("")
+
+    def do_friend(self, who):
+        n = self.find(who); q = self.seat().get("quest"); self.need(q and q["friend"] and not q["with"], "you haven't got a Friendship Quest to share")
+        self.need(n not in (self.me, "GM"), "somebody else in the party"); self.need(not self.seat(n)["quest"]["with"], f"{self.char(n)} is sharing one already")
+        q["with"] = n; self.seat(n)["quest"] = {"name": q["name"], "secret": False, "friend": True, "with": self.me, "borrowed": True}
+        self.log(f"{self.char(self.me)} and {self.char(n)} share a Friendship Quest: {q['name']}. It replaces {self.char(n)}'s own.", kind="friend")
+
+    def do_progress(self, text):
+        self.player_only(); num, _, why = text.partition(":"); self.need(num.strip().isdigit(), "like: progress 1 : I did the thing")
+        q = self.quest_of(self.me); self.need(not (q["friend"] and not self.seat()["quest"]["with"]), "pick who you're sharing it with first: friend <name>")
+        q["have"] = min(q["need"], q["have"] + int(num)); done = ", and it's DONE" if q["have"] >= q["need"] else ""
+        if q["secret"]:
+            self.log(f"(private) {self.char(self.me)}'s secret Quest: {why.strip()} ({q['have']} of {q['need']}{done})", kind="progress", to=[self.me, "GM"], quest=q["name"], amount=int(num))
+            if done: self.log(f"{self.char(self.me)}'s secret Quest is done.", kind="questdone", target=self.me)
+        else: self.log(f"{self.char(self.me)}'s Quest, {q['name']}: {why.strip()} ({q['have']} of {q['need']}{done})", kind="progress", quest=q["name"], amount=int(num))
+
+    def do_unprogress(self, text):
+        self.gm_only(); who, num, *why = text.split(" ", 2); q = self.quest_of(self.find(who)); q["have"] = max(0, q["have"] - int(num))
+        self.log(f"{'(private) ' if q['secret'] else ''}GM takes {num} Progress back from {self.char(self.find(who))}: {' '.join(why)}", kind="unprogress", **({"to": ["GM", self.find(who)]} if q["secret"] else {}))
+
+    def do_handin(self, _):
+        self.gm_only(); left = [self.char(n) for n in self.players() if self.quest_of(n)["have"] < self.quest_of(n)["need"]]
+        self.need(not left, f"not everybody's done. Still going: {', '.join(left)}")
+        for n in self.players(): self.seat(n)["xp"] += 5; self.seat(n)["quest"] = None
+        self.s["quests_done"] = self.s.get("quests_done", 0) + 1
+        self.log("The party HANDS IN their Quests. Everybody gains 5 Experience, and a new Quest.", kind="handin")
+        for n in self.players(): self.give_quest(n)
+
+    def do_redeal(self, text):
+        self.gm_only(); n = self.find(text.split()[0]); self.need(not self.seat(n)["quest"]["with"], "that one's shared"); self.give_quest(n)
+        return "If it's because they didn't like it, they gain a Willpower Wound too: lose <name> 3 willpower."
+
+    def do_xp(self, text):
+        self.gm_only(); num, _, why = text.partition(" because ")
+        for n in self.players(): self.seat(n)["xp"] += int(num)
+        self.log(f"Everybody gains {num.strip()} Experience: {why}", kind="xp", amount=int(num))
+
+    def do_buy(self, text):
+        self.player_only(); p = self.seat(); head, _, note = text.partition(":"); words = head.split(); kind = words[0].lower(); name = " ".join(words[1:]).strip()
+        if kind == "skill": words = words[1:]; kind = words[0].lower()
+        if kind == "aspect":
+            have = next((a for a in p["aspects"] if a.lower() == name.lower()), None); base = self.book("aspects", name); self.need(base, f"no Aspect called {name}")
+            name = have or name.title(); lv = p["aspects"].get(name, 0) + 1; self.need(lv <= 3, "Aspects stop at Level 3"); cost = 5
+        elif kind == "knack":
+            base = self.book("knacks", name); self.need(base, f"no Knack called {name}"); lv = int(re.search(r"Level (\d)", base)[1]); cost = 2 * lv
+            name = next(m for m in re.findall(r"\n### (.+)", open(os.path.join(self.dir, "rules", "knacks.md")).read()) if m.lower() == name.lower())
+        else:
+            name = " ".join(words).title(); self.need(name in SKILLS, f"'{name}' isn't a Skill. For the others: buy Aspect Rage, buy Knack Trick Shot"); lv = cost = p["skills"].get(name, 0) + 1; self.need(lv <= 10, "Skills stop at 10")
+        self.need(p["xp"] >= cost, f"that costs {cost}, and you have {p['xp']}"); p["xp"] -= cost
+        if kind == "aspect": p["aspects"][name] = lv; p["aspect_notes"].update({name: note.strip()} if note.strip() else {})
+        elif kind == "knack": p["knacks"][name] = note.strip()
+        else: p["skills"][name] = lv
+        self.log(f"{self.char(self.me)} spends {cost} Experience on {name}{'' if kind == 'knack' else ' ' + str(lv)}.", kind="buy", what=name, cost=cost)
+        return f"({p['xp']} Experience left.{' It says: ' + base.split('Requires')[-1].strip(': ') + ' is required, so check you have it.' if kind == 'knack' and 'Requires' in base else ''})"
+
+    def do_swap(self, text):
+        self.player_only(); self.need(not self.s["inscene"], "only between Chapters"); a, _, rest = text.partition(" for "); b, _, note = rest.partition(":"); p = self.seat()
+        a = next((x for x in p["aspects"] if x.lower() == a.strip().lower()), None); self.need(a and self.book("aspects", b.strip()), "like: swap Rage for Vice : pie")
+        b = next((x for x in p["aspects"] if x.lower() == b.strip().lower()), b.strip().title()); self.need(p["aspects"].get(b, 0) < 3, "Aspects stop at Level 3")
+        p["aspects"][a] -= 1; p["aspects"][b] = p["aspects"].get(b, 0) + 1
+        if not p["aspects"][a]: del p["aspects"][a]
+        if note.strip(): p["aspect_notes"][b] = note.strip()
+        self.log(f"{self.char(self.me)} trades a Level of {a} for one of {b}.", kind="swap")
+
+    def do_item(self, text): self.player_only(); self.seat()["items"].append(text); self.log(f"{self.char(self.me)} now has: {text}", kind="item")
+    def do_unitem(self, text):
+        hit = next((i for i in self.seat()["items"] if text.lower() in i.lower()), None); self.need(hit, "you don't have that"); self.seat()["items"].remove(hit); self.log(f"{self.char(self.me)} no longer has: {hit}", kind="item")
+
+    def do_whisper(self, text):
+        who, _, words = text.partition(" "); who = self.find(who); self.need("GM" in (who, self.me), "whispers go to the GM, or from the GM")
+        self.log(f"(private) {self.char(self.me)} to {self.char(who)}: {words}", kind="private", to=[self.me, who])
+
+    def do_draw(self, text):
+        self.player_only(); num, _, why = text.partition(" because "); got = self.gain(self.me, int(num)); self.log(f"{self.char(self.me)} gains {len(got)} Agency: {why}", kind="draw", amount=len(got)); return f"(you drew {' '.join(got)})"
+
+    def do_pay(self, text):
+        self.player_only(); m = re.match(r"(\d+) (stamina|willpower)\s*(.*)", text, re.I); self.need(m, "like: pay 1 stamina because Bloody Power")
+        k = m[2].lower(); self.report(self.me, k, int(m[1]), self.hurt(self.me, k, int(m[1])), f", {m[3]}")
+
+    def do_heal(self, text):
+        m = re.match(r"(?:(\w+) )?(\d+) (stamina|willpower)\s*(.*)", text, re.I); self.need(m, "like: heal Nance 1 stamina because a potion")
+        n = self.find(m[1]) if m[1] else self.me; p = self.seat(n)[m[3].lower()]; p["now"] = min(p["max"], p["now"] + int(m[2])); self.log(f"{self.char(n)} gets {m[2]} {m[3].title()} back, {m[4]}: {p['now']} of {p['max']}", kind="heal")
+
+    def do_unwound(self, text):
+        m = re.match(r"(\w+) (stamina|willpower)\s*(.*)", text, re.I); self.need(m, "like: unwound Nance stamina because Medical Training"); p = self.seat(self.find(m[1]))[m[2].lower()]
+        self.need(p["max"] < 7, "no Wound there"); p["max"] += 3; self.log(f"{self.char(self.find(m[1]))} loses a {m[2].title()} Wound, {m[3]}. Maximum {p['max']}.", kind="heal")
+
+    def do_chapter(self, name):
+        self.gm_only(); self.need(not self.s["inscene"], "endscene first")
+        for n in self.players():
+            p = self.seat(n); p["hand"] = []; p["risk"] = False
+            for k in ("stamina", "willpower"): p[k] = {"now": 7, "max": 7}
+        self.s["deck"], self.s["discard"] = new_deck(), []; self.rng.shuffle(self.s["deck"])
+        self.s["chapter"] = self.s.get("chapter", 0) + 1; self.s["chapterstart"] = self.s["scene"]
+        self.log(f"##### SESSION {self.s['chapter']}: {name}", kind="chapter")
 
     def do_talk(self, text):
         self.log(f"{self.char(self.me)}: {text}", kind="talk")
@@ -330,7 +499,7 @@ class Table:
 
     def do_call(self, text):
         self.player_only(); name, _, why = text.partition(":")
-        mine = self.seat()["aspects"]; name = next((a for a in mine if a.lower() == name.strip().lower()), None)
+        mine = self.seat()["aspects"]; name = next((a for a in mine if a.lower() == name.strip().lower()), None) or next((a for a in mine if a.lower().startswith(name.strip().lower()[:6] or "?")), None)
         self.need(name, f"your Aspects are {', '.join(mine)}")
         used = self.seat()["called"].get(name, 0); room = mine[name] - used
         got = self.gain(self.me, min(room, mine[name] if name in WINDFALL else 1))
@@ -396,14 +565,18 @@ class Table:
         for n in self.players(): self.seat(n)["flip"] = None
         self.s["tick"] += 1; self.answered()
 
-    def do_open(self, text): self.gm_only(); self.fresh("open"); self.log(f"GM: {text}", kind="open")
+    def do_open(self, text): 
+        self.gm_only()
+        if self.s["round"]["phase"] == "break":
+            for x in self.s["seats"].values(): x["used"] = 0
+        self.fresh("open"); self.log(f"GM: {text}", kind="open")
 
     def do_scene(self, text):
         self.gm_only(); goal, _, name = text.partition(" "); self.need(goal.isdigit(), "like: scene 6 What's in there?")
         self.need(not self.s["inscene"], "endscene first")
-        self.s["scene"] += 1; self.s.update(goal=int(goal), headway=0, inscene=True); self.s["round"]["n"] = 0
-        for n in self.players(): self.seat(n)["called"] = {}; self.gain(n, 3 if self.s["scene"] == 1 else 2)
-        self.log(f"=== SCENE {self.s['scene']}: {name} ({goal} Headway). Everybody gains {3 if self.s['scene'] == 1 else 2} Agency.", kind="scene")
+        self.s["scene"] += 1; self.s.update(goal=int(goal), headway=0, inscene=True); self.s["round"]["n"] = 0; first = self.s["scene"] == self.s.get("chapterstart", 0) + 1
+        for n in self.players(): self.seat(n)["called"] = {}; self.gain(n, 3 if first else 2)
+        self.log(f"=== SCENE {self.s['scene']}: {name} ({goal} Headway). Everybody gains {3 if first else 2} Agency.", kind="scene")
 
     def do_round(self, text):
         self.gm_only(); d, _, story = text.partition(" "); self.need(d.isdigit(), "like: round 12 The hay's on fire")
@@ -432,6 +605,7 @@ class Table:
         self.log("NOBODY CAN SPOTLIGHT. Everybody Catches Their Breath, and there's no Headway.", kind="dry")
         for n in self.here():
             self.gain(n, pay - (n in rested))
+            self.seat(n)["before"] = [kind, dict(self.seat(n)[kind]), 1, self.seat(n)["out"]]
             self.report(n, kind, 1, self.hurt(n, kind, 1))
         self.s["round"]["phase"] = "resolve"
 
@@ -449,9 +623,11 @@ class Table:
         self.log(f"=== The Scene ends. {text} (Stamina and Willpower go back up to their maximums.)", kind="endscene"); self.fresh("open", spoke=self.players())
 
     def do_break(self, text):
-        self.gm_only(); self.need(not self.s["inscene"], "endscene first"); self.fresh("break"); self.s["recap"] = text; self.log(f"=== HALF TIME. {text}", kind="break")
+        self.gm_only(); self.need(not self.s["inscene"], "endscene first"); self.fresh("break"); self.s["recap"] = text
+        for x in self.s["seats"].values(): x["noted"] = False
+        self.s["recaps"] = self.s.get("recaps", []) + [text]; self.log(f"=== A BREAK. {text}", kind="break")
 
-    def do_note(self, text): self.seat()["note"] = text; return "(kept for the second half)"
+    def do_note(self, text): self.seat().update(note=text, noted=True); self.s.setdefault("notes", []).append([self.s["scene"], self.me, text]); return "(kept for next time)"
 
     def do_story(self, _):
         notes = self.seat().get("note")
@@ -466,7 +642,7 @@ class Table:
         if any(q["to"] == me for q in s["asks"]): return "Somebody's asked you something. answer them."
         if me == "GM":
             if r["phase"] == "open" and {n for n in self.players() if not self.seat(n).get("dead")} <= set(r["spoke"]) and r["version"] == 0 and s["log"][-1]["who"] != "GM": return "Everybody's spoken. Carry on."
-            if r["phase"] == "break": return "Half time. note <what you'll need to remember>, then you're done for now."
+            if r["phase"] == "break": return None if s["seats"][me].get("noted") else "Time for a break. note <what you'll need to remember>, then you're done for now."
             if r["phase"] == "resolve": return "The Round's done. Say what happens, take the Stamina or Willpower off, and start the next one."
             if r["phase"] == "plan" and self.here() and set(self.here()) <= set(r["acted"]): return "Everybody Caught Their Breath, so nobody's leading. breather stamina (or willpower) finishes the Round."
             if r["phase"] == "plan" and all(n in r["pref"] for n in self.here()) and all(len(self.seat(n)["hand"]) < 3 for n in self.here()) and self.seat()["seen_dry"] != s["tick"]:
@@ -475,7 +651,7 @@ class Table:
         seat = self.seat()
         if seat.get("awaiting"): return None
         if seat.get("asked"): seat["asked"] = False; return "You've got your answer."
-        if r["phase"] == "break": return "Half time. note <what you'll need to remember>, then you're done for now."
+        if r["phase"] == "break": return None if s["seats"][me].get("noted") else "Time for a break. note <what you'll need to remember>, then you're done for now."
         if seat["out"]:
             if seat.get("told") or seat.get("dead"): return None
             seat["told"] = True; return "You're out of the Scene. You can glory if you want to (rules stamina), or just wait till it's over."
@@ -500,6 +676,7 @@ class Table:
         s, r, seat = self.s, self.s["round"], self.seat()
         out = []
         lines = s["log"][seat["read"]:] if new else s["log"][-12:]
+        lines = [e for e in lines if me_sees(e, self.me)]
         out += [e["text"] for e in lines if not (new and e["who"] == self.me and e.get("kind") in ("talk", "want", "help", "open", "round"))]
         seat["read"] = len(s["log"])
         if s["inscene"]: out.append(f"\n[Scene {s['scene']}, Round {r['n']}. Headway {s['headway']} of {s['goal']}. Difficulty {r['difficulty']}]")

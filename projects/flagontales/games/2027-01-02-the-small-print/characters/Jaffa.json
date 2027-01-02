@@ -1,0 +1,11 @@
+{"name": "Crispin Vell", "pronoun": "he",
+ "about": "A bitter theatre understudy and stagehand who waited nineteen years to go on and never did. He wants, though he'd deny it, one scene that's his, and he can't stand people hogging the limelight, but he'll still dress everyone else for their big moment.",
+ "skills": {"Trickery": 5, "Profession": 3, "Intuition": 2},
+ "aspects": {"Cynicism": 2, "Distaste": 1, "Flourish": 1},
+ "aspect_notes": {
+   "Cynicism": "He has seen this show before. Counts: explaining the guard will spot the wrong boots, while lacing you into them. Doesn't count: just saying 'this is a bad idea'.",
+   "Distaste": "Limelight hogs. Counts: a pompous herald milking his announcement, and Crispin tells him so to his face. Doesn't count: a friend simply taking their turn to Spotlight.",
+   "Flourish": "Stagecraft with an audience. Counts: swapping hats with a guard mid-bow while the party watches. Doesn't count: a clean disguise nobody sees, mentioned afterwards."
+ },
+ "knacks": {"Master of Disguise": "Quick changes, learned in the wings. Profession for this character is Stagehand: costumes, props, cues, rigging, everyone else's lines."},
+ "items": ["Greasepaint tin: Good Luck on Trickery to pass as one specific person he's watched"]}
