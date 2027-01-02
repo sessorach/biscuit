@@ -8,7 +8,7 @@ For the GM. Every Scene takes 7 Headway. It's the last day of the month. The fir
 
 **Bring people back.** Anybody they've helped can turn up in this session: the beasts, Gretchen, Bjorn, Wendeline, Mr. Halliwell, the Hendersons, Burr. Even Percival.
 
-## Scene 1: Reception (Difficulty 15)
+## Scene 1: Reception (Difficulty 17)
 
 **Goal:** get into the office, and get a hearing tonight.
 
@@ -24,7 +24,7 @@ Behind the stone there's a waiting room with gray chairs, and a plant that's bee
 
 **When the Spotlight fails:** the chair won't let go of somebody, or the mouth shuts. **Late trouble:** the clock on the wall skips an hour.
 
-## Scene 2: The archive (Difficulty 15)
+## Scene 2: The archive (Difficulty 17)
 
 **Goal:** find out what the eleventh thing was.
 
@@ -40,7 +40,7 @@ There are miles of shelves, and everything anybody ever loved and lost is on one
 
 **When the Spotlight fails:** it's usually Willpower. They see something on a shelf that they'd forgotten they missed. **Late trouble:** Ms. Fine's heels are coming down the corridor.
 
-## Scene 3: Mr. Print (Difficulty 15)
+## Scene 3: Mr. Print (Difficulty 17)
 
 **Goal:** get Harold out of the basement.
 
@@ -56,7 +56,7 @@ Mr. Print's a printing press the size of a church. He's always running, and he p
 
 **When the Spotlight fails:** somebody's sleeve goes into the rollers, or they've got *PROPERTY OF* printed on their forehead. **Late trouble:** Mr. Print starts printing the party's own contracts, and they're very tempting.
 
-## Scene 4: The hearing (Difficulty 16)
+## Scene 4: The hearing (Difficulty 18)
 
 **Goal:** win.
 

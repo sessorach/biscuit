@@ -26,3 +26,13 @@ Difficulty 15, 15, 16, 16. The first failed Spotlight of the arc came in Round 8
 - **Snap:** about right. Best: knocked out by a success, then DEATH OR GLORY. It's nearly free on a Chapter's last Scene. Two Wounds in one Scene, one of them from a friendly Bodyguard. Bought Grit 2, Tough It Out and Catchphrase 3. Wanted a Knack for refusing help while obviously injured.
 - **Oatcake:** about right, slightly hard. Best: "clause seven" and a receipt on exactly 16. Worst: polite yielding. Losing Willpower for winning feels like a fine. Bought Heroism 2 and Bodyguard. Wanted a Knack that makes a ruling binding on the GM's characters.
 - **Jaffa:** about right. Best: going on as a second Director Plume, 15 against 16, saved by a held Jack. Worst: wheezing. Failed four Supports out of four in one Scene at 16. Bought Kind Heart 2. Wanted an Aspect that pays when somebody else's Spotlight succeeds because of you.
+
+## Session 3
+
+Difficulty 14, 15, 16, 16, with Supports worth one Good Luck at most. One Spotlight failed, by 1.
+
+- **GM:** too easy, apart from the roof. Late trouble never showed up. Size Them Up doesn't say what you learn about somebody who isn't a fighter. Couldn't warn anybody about Wounds, because the players decide who leads. Made up how Plink works: one Spotlight for each hoop.
+- **Figroll:** too easy for Spotlights. Best: serving five o'clock as an unpaid debt. Worst: waiting for somebody to take the Spotlight, and every Support being Presence with Droning. Says Distaste 3 is the best buy in the book: 3 Agency a Scene, on any turn, for something the villain was always going to do. Calling Survivor pays the same 1 Agency as waiting for its bonus. Bought Distaste 2, and traded Survivor for a third.
+- **Snap:** about right, leaning easy. Best: squeaking the Head Clerk's window clean with a King. Worst: Supports at 16, which needed a Jack or better. Didn't know Aspects stop at Level 3 until the table said no. Bought Presence 2, Trusty Follower (Grimble holds the ladder) and Agility 6.
+- **Oatcake:** a bit easy. Best: calling FOUL on a racing snail. Worst: having 1 Agency and nothing useful to do with it. A Sudden and Terrible Craving was done in one Scene by wandering off for snacks, and it never cost anything. Bought Intuition 4, Guiding Hand and Bodyguard.
+- **Jaffa:** about right, slightly easy. Best: the closing speech, with everybody spending their last cards to help. Finished a Friendship Quest with one big Support. Bought Guiding Hand, and traded a Level of Cynicism for Flourish.

@@ -1,76 +1,77 @@
-# Session 2: The Longest Document in the World
+# Session 3: The 9:15 to Fairyland
 
-For the GM. Every Scene takes 7 Headway. Ten days to midnight. The contract's in the Museum of Wonders in the city of Great Wanting, and there's a gala on tonight.
+For the GM. Every Scene takes 7 Headway. Five days to midnight. This is the first tourist train into Fairyland, and everybody wants it to go well, apart from the one who doesn't.
 
-**Party Quest:** get hold of the contract. They finish it at the end of Scene 4.
+**Party Quest:** find somebody who can read the small print. They finish it at the end of Scene 4.
 
-**What's going on:** the museum's full of wonders, and every one of them was something that somebody loved, taken by the firm. The church bell from Little Wanting's in here. So is the taste out of the pies, in a jar. **Director Aurelia Plume** thinks they're donations. Somebody else is stealing something tonight too: **the Magpie,** a famous thief who sent the museum a card saying so. The Magpie's really the director's own assistant, **Wendeline,** who wants her grandmother's singing voice back. It's in a music box on the third floor.
+**What's going on:** the firm knows where they're headed. **Mr. Grimble,** a changeling who works for Ms. Fine, is on board, and he can look like anybody. If the passengers panic and the train turns back, the contract won't get read in time. He shimmers a little at the edges, and he can't work out cutlery.
 
-## Scene 1: Black tie (Difficulty 15)
+## Scene 1: All aboard (Difficulty 14)
 
-**Goal:** get into the gala.
+**Goal:** get on the train with the contract, and find seats.
 
-There's a red carpet, a long line of carriages and a very large number of guards, since the Magpie's card is in all the papers. The museum's the tallest building in the city. The whole front of it's glass, and the glass is filthy.
+The tickets sold out a year ago. The party's contact was supposed to bring theirs, and hasn't.
 
-- **The doorman, Mr. Halliwell,** who has a list. He's been on his feet since noon, and the museum hasn't paid him in three months.
-- **The great tenor Fabrizio Boom,** who's arriving, slowly, for everybody's benefit. He's expected on stage at nine, and his understudy's ill.
-- **The side ways in:** a kitchen door with the caterers running in and out, a goods lift, and a window that somebody's left open on the second floor.
+- **Conductor Ada Brisk,** who's been waiting for this day for her whole life, and has a whistle and a rulebook of her own. No ticket, no train. No luggage over four feet, either.
+- **A brass band,** and a mayor who won't stop giving his speech.
+- **The Hendersons,** a family of nine with eleven tickets. Two of the children are missing, and the party might've seen them go under the train.
 
-1. **At 2 Headway** they know how they're doing it, and somebody's looking the other way.
-2. **At 5** they're over the threshold, and one of them has been taken for somebody important.
-3. **At the end** they're in, with a glass of something each.
+1. **At 2 Headway** they've got a way onto the train.
+2. **At 5** so has the contract.
+3. **At the end** the whistle goes, and they're moving. Somebody on the platform waves at them, and it's themselves.
 
-**When the Spotlight fails:** somebody's thrown down the steps in front of everyone, or asked to sing. **Late trouble:** the guards start checking everybody's invitation twice.
+**When the Spotlight fails:** they're at the back of the line, or under a tuba. **Late trouble:** the train's leaving without them.
 
-## Scene 2: Upstairs (Difficulty 15)
+## Scene 2: The dining car (Difficulty 15)
 
-**Goal:** get up to the fifth floor, where the contract is, without being thrown out.
+**Goal:** work out which of the passengers isn't who they say they are.
 
-It's four floors of rich people looking at things. Every wonder has a little brass label that says who donated it, and the answer's always the same firm.
+Out of the window there are upside-down mountains, and everyone's delighted. Then the soup arrives, and it's screaming.
 
-- **The first floor, with the card table.** Lord Ashcombe's taking money off everybody with a marked deck, and he's blocking the stairs.
-- **The second floor, with the lecture.** A professor's explaining the history of the spoon to forty people who can't leave without being rude.
-- **The third floor, with the music box.** There's a young woman with a lockpick in her hair, who's very surprised to see them.
-- **The bell,** which is from home, and hums when anybody from Little Wanting walks past.
+- **Admiral Hornby,** in first class, who can calm anybody down if he's flattered enough first. He tells very long stories, and he's the hero of all of them.
+- **Lady Pomfret,** who's eating soup with a fork and doesn't see a problem with it. She's only odd.
+- **The stowaway,** a fairy child called **Burr,** who's under a table. Burr saw somebody change their face. Burr's very easily frightened, and likes games, but only if they're played properly.
+- **The other Admiral Hornby,** who's just come in from the other end.
 
-1. **At 2 Headway** they're past the first floor.
-2. **At 5** they've met Wendeline, and they know what all of the wonders really are.
-3. **At the end** they're at the door of the Long Room.
+1. **At 2 Headway** the soup's dealt with, and the passengers have sat down again.
+2. **At 5** they know there's a changeling, and what gives him away.
+3. **At the end** they know which one he is. He goes out of the window and up onto the roof.
 
-**When the Spotlight fails:** they're asked for their opinion of the spoon, loudly, or something priceless wobbles. **Late trouble:** the lights go out, and somebody screams that it's the Magpie.
+**When the Spotlight fails:** there's a scream, somebody important's accused by mistake, or the soup gets on someone. **Late trouble:** there's a third Admiral.
 
-## Scene 3: The Long Room (Difficulty 16)
+## Scene 3: On the roof (Difficulty 16)
 
-**Goal:** take the contract.
+**Goal:** stop Mr. Grimble before he stops the train.
 
-The contract's a scroll as thick as a tree trunk. It's in a glass case, in a room as long as a street, and the first forty feet of it are unrolled. The guards don't like to come in here. It whispers.
+The train's crossing a bridge that's still being built, by fairies, just in front of the engine. Grimble's heading along the roof to unhook the carriages.
 
-- **The case.** It has four locks, and it's on a scale. If it gets any lighter, a bell rings.
-- **The contract.** It reads itself out quietly, all the time. If you listen for long enough, you start agreeing with it.
-- **Tuppence the imp,** who sleeps in the inkwell, and is supposed to be guarding it. He's very tired and very lonely.
+- **Mr. Grimble,** who keeps turning into whichever of them is closest. He's good at it, but he can't copy what they'd say.
+- **The knights of the Briar Court,** who ride alongside on giant hares, and think that trains are an insult.
+- **The coupling** between the third and fourth carriages. The Hendersons are in the fourth.
 
-1. **At 2 Headway** the case is open.
-2. **At 5** they've got it off the scale.
-3. **At the end** they've got it. Something's noticed, though, and the doors all lock at once.
+1. **At 2 Headway** they've caught up with him.
+2. **At 5** the knights have gone, or they're helping.
+3. **At the end** he's caught or he's off the train, and it's still in one piece.
 
-**When the Spotlight fails:** somebody finds they've signed something, a spring trap goes off, or the contract wraps itself round an ankle. **Late trouble:** the scroll starts unrolling by itself, and it's filling up the room.
+**When the Spotlight fails:** somebody's hanging off the side, there's a hare in the way, or one of them gets hit by the one who isn't them. **Late trouble:** the fairies building the bridge stop for lunch.
 
-## Scene 4: Exit through the gift shop (Difficulty 16)
+## Scene 4: The Head Clerk (Difficulty 16)
 
-**Goal:** get out of the building with a scroll the size of a tree trunk.
+**Goal:** get the Head Clerk to read the small print.
 
-Every alarm's going. Director Plume's given the order to seal the museum, and two hundred rich people are running in circles.
+The Court of Fairyland's a forest of filing cabinets. **Head Clerk Thistledown** is nine inches tall and has never done anybody a favor, because in Fairyland a favor's the same as money. She'll read it for them if they pay a fair price, win it off her, or do something that amuses her. She's very hard to amuse.
 
-- **Captain Dobbs** and the guards. He's sure that it's the Magpie, and he's very nearly right.
-- **Wendeline,** who's stuck on the third floor with the music box. She'll get caught unless somebody helps.
-- **Everybody's wonders.** The bell's ringing, there's a cloud of tiny glowing fish loose on the second floor, and the gift shop's between them and the street.
+- **The line.** There are nine hundred people in front of them, and some have been there since they were children.
+- **The prices.** She'll take a true secret, a good memory, a name or a promise. She doesn't cheat, and she'll be furious with anyone who does.
+- **The game.** It's called Plink, and it's croquet with live snails. Nobody's beaten her.
+- **Burr,** who turns out to be her niece.
 
-1. **At 2 Headway** they're off the fifth floor.
-2. **At 5** they're down to the gift shop, and Wendeline's fate is settled one way or the other.
-3. **At the end** they're away over the rooftops or through the streets, and they have the contract.
+1. **At 2 Headway** she's seeing them.
+2. **At 5** they've agreed on a price, or a game.
+3. **At the end** she reads it. It takes her nine minutes and she laughs twice.
 
-**When the Spotlight fails:** the scroll gets away down the stairs, or somebody goes through a display of souvenir plates. **Late trouble:** the glass front of the building starts to crack, from the top down.
+**When the Spotlight fails:** they're sent to the back of the line, or they've paid for something they didn't mean to buy. **Late trouble:** the office closes at five, and it's been four fifty-nine for a while.
 
 ## How it ends
 
-They unroll some of it on a kitchen table. The big letters are easy. The small print is *very* small, and it moves when you look at it. Tuppence knows, if anybody's made friends with him, and so does Wendeline: only fairies can read small print, because they invented it. The Queen of Fairyland's Head Clerk could do it. There's a train.
+There are two things in the small print. **Clause 9,001:** *anybody named in this contract may ask for a hearing, at the firm's office, at any time before midnight on the last day.* And **clause 9,002:** *the contract's void if the firm has broken it.* They took one thing a year that somebody loved. Thistledown's counted, and there are eleven on the list, in ten years. Somebody took one extra. The list doesn't say what or whose, and the firm will certainly say it's a mistake.

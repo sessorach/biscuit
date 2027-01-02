@@ -22,7 +22,7 @@ The tickets sold out a year ago. The party's contact was supposed to bring their
 
 **When the Spotlight fails:** they're at the back of the line, or under a tuba. **Late trouble:** the train's leaving without them.
 
-## Scene 2: The dining car (Difficulty 14)
+## Scene 2: The dining car (Difficulty 15)
 
 **Goal:** work out which of the passengers isn't who they say they are.
 
@@ -39,7 +39,7 @@ Out of the window there are upside-down mountains, and everyone's delighted. The
 
 **When the Spotlight fails:** there's a scream, somebody important's accused by mistake, or the soup gets on someone. **Late trouble:** there's a third Admiral.
 
-## Scene 3: On the roof (Difficulty 14)
+## Scene 3: On the roof (Difficulty 16)
 
 **Goal:** stop Mr. Grimble before he stops the train.
 
@@ -55,7 +55,7 @@ The train's crossing a bridge that's still being built, by fairies, just in fron
 
 **When the Spotlight fails:** somebody's hanging off the side, there's a hare in the way, or one of them gets hit by the one who isn't them. **Late trouble:** the fairies building the bridge stop for lunch.
 
-## Scene 4: The Head Clerk (Difficulty 14)
+## Scene 4: The Head Clerk (Difficulty 16)
 
 **Goal:** get the Head Clerk to read the small print.
 

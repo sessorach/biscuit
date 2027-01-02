@@ -188,14 +188,18 @@ class Table:
     def total(self, n):
         f = self.seat(n)["flip"]; return value(f["card"]) + f["bonus"]
 
+    def target(self, n):
+        """What they've got to beat. support_easier is a test rule: Supports flip against a lower number."""
+        return self.s["round"]["difficulty"] - (0 if self.seat(n)["flip"]["lead"] else self.s.get("support_easier", 0))
+
     def level(self, n):
-        t, d = self.total(n), self.s["round"]["difficulty"]
+        t, d = self.total(n), self.target(n)
         best = 1 if self.s.get("plain_replace") and self.seat(n)["flip"]["replaced"] else 2  # a test rule: a card from your hand can't Excel
         return min(best, 2 if t >= d + 3 else 1 if t >= d else 0)
 
     def show_flip(self, what, **data):
         f = self.seat()["flip"]
-        self.log(f"{self.char(self.me)} {what}: {value(f['card'])} + {f['bonus']} = {self.total(self.me)} against {self.s['round']['difficulty']}. "
+        self.log(f"{self.char(self.me)} {what}: {value(f['card'])} + {f['bonus']} = {self.total(self.me)} against {self.target(self.me)}. "
                  f"{['Fails', 'Succeeds', 'EXCELS'][self.level(self.me)]}.", kind="flip", level=self.level(self.me), total=self.total(self.me), **data)
 
     def settle(self):
@@ -561,7 +565,8 @@ class Table:
     def do_guard(self, text):
         self.player_only(); who, _, why = text.partition(" "); who = who.strip(":,"); why = why.removeprefix("because ").strip(": "); n = self.find(who); self.need("Bodyguard" in self.seat().get("knacks", {}), "that's for Bodyguard")
         b = self.seat(n).get("before"); self.need(b, f"{self.char(n)} hasn't just lost anything"); self.seat(n)[b[0]] = b[1]; self.seat(n)["out"] = b[3]; self.seat(n)["before"] = None; self.seat(n)["told"] = False
-        self.log(f"{self.char(self.me)} takes that loss for {self.char(n)}: {why.strip()}", kind="guard", target=n); self.report(self.me, b[0], b[2], self.hurt(self.me, b[0], b[2]))
+        self.log(f"{self.char(self.me)} takes that loss for {self.char(n)}: {why.strip()}", kind="guard", target=n)
+        self.seat()["before"] = [b[0], dict(self.seat()[b[0]]), b[2], self.seat()["out"]]; self.report(self.me, b[0], b[2], self.hurt(self.me, b[0], b[2]))
 
     def do_glory(self, _):
         self.player_only(); s = self.seat(); self.need(s["out"] and not s.get("risk"), "only if you'd be out of the Scene, and only once"); s["risk"] = True
@@ -692,7 +697,7 @@ class Table:
         lines = [e for e in lines if me_sees(e, self.me)]
         out += [e["text"] for e in lines if not (new and e["who"] == self.me and e.get("kind") in ("talk", "want", "help", "open", "round"))]
         seat["read"] = len(s["log"])
-        if s["inscene"]: out.append(f"\n[Scene {s['scene']}, Round {r['n']}. Headway {s['headway']} of {s['goal']}. Difficulty {r['difficulty']}]")
+        if s["inscene"]: out.append(f"\n[Scene {s['scene']}, Round {r['n']}. Headway {s['headway']} of {s['goal']}. Difficulty {r['difficulty']}{f", or {r['difficulty'] - s['support_easier']} for Supports" if s.get('support_easier') else ''}]")
         who = []
         for n in self.players():
             p = self.seat(n); st, w = p["stamina"], p["willpower"]
