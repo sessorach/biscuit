@@ -1,76 +1,76 @@
-# Session 1: It's Probably Rats
+# Session 2: The Longest Document in the World
 
-For the GM. Every Scene takes 7 Headway. The milk in Little Wanting has gone sour three days running, and something's screeching in Dogwood Forest every night. Baron Oddo Pell has put up a poster: **forty crowns for the head of the beast.** It's his first poster, and he's spelled "beast" with two Es and a 5. The party's in the pub, the Wanting Duck, for reasons of their own.
+For the GM. Every Scene takes 7 Headway. Ten days to midnight. The contract's in the Museum of Wonders in the city of Great Wanting, and there's a gala on tonight.
 
-**Party Quest:** find out what's wrong in Little Wanting. They finish it at the end of Scene 4.
+**Party Quest:** get hold of the contract. They finish it at the end of Scene 4.
 
-**What's going on:** there are two beasts. A trapper called **Gretchen Moss** caught the baby for the Baron, in a cage. It bit through the cage and ran off, and it's hiding in **Widow Jenkins's** barn. The mother's out in the forest looking for it. Her screech is what sours the milk. The Baron needs the baby by tonight, because Ms. Fine's coming to collect it. He's told nobody why.
+**What's going on:** the museum's full of wonders, and every one of them was something that somebody loved, taken by the firm. The church bell from Little Wanting's in here. So is the taste out of the pies, in a jar. **Director Aurelia Plume** thinks they're donations. Somebody else is stealing something tonight too: **the Magpie,** a famous thief who sent the museum a card saying so. The Magpie's really the director's own assistant, **Wendeline,** who wants her grandmother's singing voice back. It's in a music box on the third floor.
 
-## Scene 1: The Wanting Duck (Difficulty 14)
+## Scene 1: Black tie (Difficulty 15)
 
-**Goal:** get the job, and get some idea of what they're up against.
+**Goal:** get into the gala.
 
-The pub's packed, and everybody has an opinion about the beast. The windows haven't been cleaned since the old king died.
+There's a red carpet, a long line of carriages and a very large number of guards, since the Magpie's card is in all the papers. The museum's the tallest building in the city. The whole front of it's glass, and the glass is filthy.
 
-- **Sir Percival Gallant,** a monster hunter in a white cape, who's standing on a table telling the story of how he's already as good as killed it. He wants the forty crowns and the whole room's attention, and he'll challenge anybody who looks like a rival to any contest they like. He cheats.
-- **Bjorn Always-Wrong,** who's seen the beast and has drawn it. Nobody believes him, because he's never been right about anything. He also owes the whole pub money.
-- **The landlady, Mrs. Ott,** who's out of milk, out of patience, and about to throw everybody out.
+- **The doorman, Mr. Halliwell,** who has a list. He's been on his feet since noon, and the museum hasn't paid him in three months.
+- **The great tenor Fabrizio Boom,** who's arriving, slowly, for everybody's benefit. He's expected on stage at nine, and his understudy's ill.
+- **The side ways in:** a kitchen door with the caterers running in and out, a goods lift, and a window that somebody's left open on the second floor.
 
-1. **At 2 Headway** they've got the room listening to them and not to Percival.
-2. **At 5** they know that Gretchen the trapper went into the forest two days ago and hasn't come back, and they've seen Bjorn's drawing. It has too many legs and a kind face.
-3. **At the end** the job's theirs. Something screeches outside, very close, and every glass in the pub cracks.
+1. **At 2 Headway** they know how they're doing it, and somebody's looking the other way.
+2. **At 5** they're over the threshold, and one of them has been taken for somebody important.
+3. **At the end** they're in, with a glass of something each.
 
-**When the Spotlight fails:** Percival gets a cheer, a stool gets thrown, or somebody gets laughed at. **Late trouble:** it's a brawl now, and the Baron's guard is at the door.
+**When the Spotlight fails:** somebody's thrown down the steps in front of everyone, or asked to sing. **Late trouble:** the guards start checking everybody's invitation twice.
 
-## Scene 2: Widow Jenkins has rats (Difficulty 14)
+## Scene 2: Upstairs (Difficulty 15)
 
-**Goal:** find out what's in the barn.
+**Goal:** get up to the fifth floor, where the contract is, without being thrown out.
 
-The screeching's circling one place, and that's the widow's barn at the edge of the wood. She's standing in the door with a pitchfork. She says it's rats. She isn't a good liar.
+It's four floors of rich people looking at things. Every wonder has a little brass label that says who donated it, and the answer's always the same firm.
 
-- **Widow Jenkins.** She hasn't had any company since her husband went, and she's been feeding it stew. She'll stand there all night unless somebody talks her round, scares her or gets past her.
-- **The horse,** which is loose in there, and in a panic.
-- **The baby.** It's the size of a cow, it has six legs and a kind face, and it's frightened. It copies any noise it hears, badly. It's in the hayloft, which isn't built for it.
+- **The first floor, with the card table.** Lord Ashcombe's taking money off everybody with a marked deck, and he's blocking the stairs.
+- **The second floor, with the lecture.** A professor's explaining the history of the spoon to forty people who can't leave without being rude.
+- **The third floor, with the music box.** There's a young woman with a lockpick in her hair, who's very surprised to see them.
+- **The bell,** which is from home, and hums when anybody from Little Wanting walks past.
 
-1. **At 2 Headway** they're in the barn.
-2. **At 5** they've found it, along with a broken steel collar with a label: *PROPERTY OF S., F. & P. ONE (1) BELOVED ITEM. DUE TONIGHT.*
-3. **At the end** it trusts at least one of them. Then it hears its mother, and answers her.
+1. **At 2 Headway** they're past the first floor.
+2. **At 5** they've met Wendeline, and they know what all of the wonders really are.
+3. **At the end** they're at the door of the Long Room.
 
-**When the Spotlight fails:** the horse kicks somebody, the ladder to the loft gives way, or it screeches back at whoever's nearest. **Late trouble:** the floor of the loft goes.
+**When the Spotlight fails:** they're asked for their opinion of the spoon, loudly, or something priceless wobbles. **Late trouble:** the lights go out, and somebody screams that it's the Magpie.
 
-## Scene 3: Dogwood Forest (Difficulty 14)
+## Scene 3: The Long Room (Difficulty 15)
 
-**Goal:** get the baby back to its mother before the Baron's hunt finds it.
+**Goal:** take the contract.
 
-It's getting dark. Percival's out here with dogs, torches and nine of the Baron's guards, and he's singing so that everybody knows where he is. The baby's trying to help, which is the worst part.
+The contract's a scroll as thick as a tree trunk. It's in a glass case, in a room as long as a street, and the first forty feet of it are unrolled. The guards don't like to come in here. It whispers.
 
-- **The brambles,** which grab at anything that bleeds, and **the crystal trees,** which show you a copy of yourself that's a second ahead of you.
-- **The hunt.** The guards would rather be at home. Percival wouldn't.
-- **Gretchen Moss,** the trapper, who's stuck in her own cage with a broken ankle. She's sorry about all of it, and she knows the Baron was the one who hired her.
+- **The case.** It has four locks, and it's on a scale. If it gets any lighter, a bell rings.
+- **The contract.** It reads itself out quietly, all the time. If you listen for long enough, you start agreeing with it.
+- **Tuppence the imp,** who sleeps in the inkwell, and is supposed to be guarding it. He's very tired and very lonely.
 
-1. **At 2 Headway** they're off the path and the dogs have lost them.
-2. **At 5** they've found Gretchen, and she's told them about the Baron.
-3. **At the end** the mother steps out of the trees. She's the size of a house.
+1. **At 2 Headway** the case is open.
+2. **At 5** they've got it off the scale.
+3. **At the end** they've got it. Something's noticed, though, and the doors all lock at once.
 
-**When the Spotlight fails:** the brambles get somebody, the baby copies a hunting horn, or an arrow goes through a hat. **Late trouble:** Percival sets the brambles on fire.
+**When the Spotlight fails:** somebody finds they've signed something, a spring trap goes off, or the contract wraps itself round an ankle. **Late trouble:** the scroll starts unrolling by itself, and it's filling up the room.
 
-## Scene 4: Payment due (Difficulty 15)
+## Scene 4: Exit through the gift shop (Difficulty 15)
 
-**Goal:** get mother and baby safely away from everybody who wants them.
+**Goal:** get out of the building with a scroll the size of a tree trunk.
 
-It's a clearing with a standing stone in it. The mother doesn't know who's a friend. Percival and the hunt come out of the trees on one side and the Baron comes out on the other, in a very large hat, wringing his hands. At the stone there's a tall woman in a gray suit with a briefcase, looking at her watch.
+Every alarm's going. Director Plume's given the order to seal the museum, and two hundred rich people are running in circles.
 
-- **The mother,** who'll flatten anybody between her and the baby, and some people who aren't.
-- **Percival,** who can finally have a proper audience.
-- **The Baron,** who begs them to hand it over, and won't say why.
-- **Ms. Fine,** who doesn't lift a finger. She's only here to collect. She answers questions truthfully, if they ask the right ones.
+- **Captain Dobbs** and the guards. He's sure that it's the Magpie, and he's very nearly right.
+- **Wendeline,** who's stuck on the third floor with the music box. She'll get caught unless somebody helps.
+- **Everybody's wonders.** The bell's ringing, there's a cloud of tiny glowing fish loose on the second floor, and the gift shop's between them and the street.
 
-1. **At 2 Headway** nobody's shooting at anybody.
-2. **At 5** the baby's with its mother.
-3. **At the end** they're away into the forest. Ms. Fine closes her briefcase, says "Then that's a missed payment," and thanks them. She tells the Baron that the firm will take possession of Little Wanting, and everyone who was in it tonight, at midnight on the last day of the month. That includes the party.
+1. **At 2 Headway** they're off the fifth floor.
+2. **At 5** they're down to the gift shop, and Wendeline's fate is settled one way or the other.
+3. **At the end** they're away over the rooftops or through the streets, and they have the contract.
 
-**When the Spotlight fails:** somebody gets trodden on, or has an arrow in them, or finds out what the mother's screech is like from up close. **Late trouble:** the stone opens, and there's an office behind it.
+**When the Spotlight fails:** the scroll gets away down the stairs, or somebody goes through a display of souvenir plates. **Late trouble:** the glass front of the building starts to crack, from the top down.
 
 ## How it ends
 
-The Baron sits down in the mud and tells them about the hats. He doesn't have the contract. The firm lent it to the Museum of Wonders in the city, where it's on show as the Longest Document in the World. Nobody's ever read the whole thing, and there might be a way out of it in there.
+They unroll some of it on a kitchen table. The big letters are easy. The small print is *very* small, and it moves when you look at it. Tuppence knows, if anybody's made friends with him, and so does Wendeline: only fairies can read small print, because they invented it. The Queen of Fairyland's Head Clerk could do it. There's a train.

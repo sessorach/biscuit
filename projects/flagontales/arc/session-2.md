@@ -6,7 +6,7 @@ For the GM. Every Scene takes 7 Headway. Ten days to midnight. The contract's in
 
 **What's going on:** the museum's full of wonders, and every one of them was something that somebody loved, taken by the firm. The church bell from Little Wanting's in here. So is the taste out of the pies, in a jar. **Director Aurelia Plume** thinks they're donations. Somebody else is stealing something tonight too: **the Magpie,** a famous thief who sent the museum a card saying so. The Magpie's really the director's own assistant, **Wendeline,** who wants her grandmother's singing voice back. It's in a music box on the third floor.
 
-## Scene 1: Black tie (Difficulty 14)
+## Scene 1: Black tie (Difficulty 15)
 
 **Goal:** get into the gala.
 
@@ -22,7 +22,7 @@ There's a red carpet, a long line of carriages and a very large number of guards
 
 **When the Spotlight fails:** somebody's thrown down the steps in front of everyone, or asked to sing. **Late trouble:** the guards start checking everybody's invitation twice.
 
-## Scene 2: Upstairs (Difficulty 14)
+## Scene 2: Upstairs (Difficulty 15)
 
 **Goal:** get up to the fifth floor, where the contract is, without being thrown out.
 

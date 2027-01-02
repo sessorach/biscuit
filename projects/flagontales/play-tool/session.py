@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Write everybody's instructions for the next Scene.  python3 session.py <game folder> <session> <scene> [house rules file]"""
-import os, shutil, sys
+import json, os, shutil, sys
 here = os.path.dirname(os.path.abspath(__file__)); folder, ses, sc = os.path.abspath(sys.argv[1]), sys.argv[2], sys.argv[3]
 house = open(sys.argv[4]).read() if len(sys.argv) > 4 else ""
 arc = os.path.join(here, "..", "arc")
@@ -17,3 +17,7 @@ for who in ("gm", "player"):
         t = "\n".join(out)
     t = t.replace("HOUSE", house.strip()).replace("TABLE", folder).replace("SESSIONNUMBER", ses).replace("SCENENUMBER", sc)
     open(os.path.join(folder, who + ".md"), "w").write(t)
+
+p = os.path.join(folder, "state.json"); s = json.load(open(p))
+for x in s["seats"].values(): x["noted"] = "fresh"
+json.dump(s, open(p, "w"))

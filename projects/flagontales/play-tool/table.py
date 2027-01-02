@@ -43,6 +43,7 @@ PLAYERS, each Round
   item <words>               something you've picked up. unitem <words> gets rid of it
   takeback 6D because On a Roll
   prevent 1 stamina because Tough It Out               takes that much off your last loss, even if the next Round's started
+  guard Nance : why          Bodyguard: you take the loss they just had
   glory                      Death or Glory!
 Both support and flip also take: good 1, bad 1, plus 1
 
@@ -416,6 +417,7 @@ class Table:
     def prefer(self, pref, text):
         self.player_only(); r = self.s["round"]
         self.need(r["phase"] == "plan", "the party isn't choosing a Spotlight right now")
+        self.need(pref == "help" or self.me not in r["acted"], "you've Caught Your Breath, and that was your turn. You can lead next Round")
         r["pref"][self.me] = pref; r["version"] += 1
         if pref == "help": r["bids"].pop(self.me, None)
         self.log(f"{self.char(self.me)} {'wants the Spotlight' if pref == 'want' else 'would rather Support'}: {text}", kind=pref)
@@ -443,6 +445,7 @@ class Table:
         waiting = [self.char(n) for n in self.here() if n not in r["pref"]]
         self.need(not waiting, f"hear everybody out first. Still waiting on {', '.join(waiting)}")
         self.need(not self.seat()["out"], "you're out of the Scene")
+        self.need(self.me not in r["acted"], "you've Caught Your Breath, and that was your turn. You can lead next Round")
         rivals = [n for n in self.here() if n != self.me and r["pref"][n] == "want"]
         mine = r["bids"].get(self.me, [])
         for n in rivals:
@@ -499,6 +502,7 @@ class Table:
 
     def do_call(self, text):
         self.player_only(); name, _, why = text.partition(":")
+        self.need(self.s["inscene"], "Aspects only pay during a Scene, and this is the quiet bit in between")
         mine = self.seat()["aspects"]; name = next((a for a in mine if a.lower() == name.strip().lower()), None) or next((a for a in mine if a.lower().startswith(name.strip().lower()[:6] or "?")), None)
         self.need(name, f"your Aspects are {', '.join(mine)}")
         used = self.seat()["called"].get(name, 0); room = mine[name] - used
@@ -543,13 +547,20 @@ class Table:
         self.gm_only(); m = re.match(r"(\w+) (\d+) (stamina|willpower)", text, re.I); self.need(m, "like: lose Snap 2 stamina")
         n, c, kind = self.find(m[1]), int(m[2]), m[3].lower(); self.need(n != "GM", "players only")
         self.seat(n)["before"] = [kind, dict(self.seat(n)[kind]), c, self.seat(n)["out"]]
-        self.report(n, kind, c, self.hurt(n, kind, c))
+        r, last = self.s["round"], next((e for e in reversed(self.s["log"]) if e.get("kind") in ("result", "round")), {})
+        why = f" (that's what it takes to Spotlight and {['fail', 'succeed', 'Excel'][last['level']]})" if last.get("leader") == n and c == 3 - last["level"] and r["phase"] == "resolve" else ""
+        self.report(n, kind, c, self.hurt(n, kind, c), why)
 
     def do_prevent(self, text):
         m = re.match(r"(\d+) (stamina|willpower)\s*(.*)", text, re.I); self.need(m, "like: prevent 1 stamina because Tough It Out")
         b = self.seat().get("before"); self.need(b and b[0] == m[2].lower(), "you haven't just lost any of that")
         self.seat()[b[0]] = b[1]; self.seat()["out"] = b[3]; left = max(0, b[2] - int(m[1])); self.seat()["before"] = None
         self.report(self.me, b[0], left, self.hurt(self.me, b[0], left), f" instead, {m[3]}")
+
+    def do_guard(self, text):
+        self.player_only(); who, _, why = text.partition(":"); n = self.find(who); self.need("Bodyguard" in self.seat().get("knacks", {}), "that's for Bodyguard")
+        b = self.seat(n).get("before"); self.need(b, f"{self.char(n)} hasn't just lost anything"); self.seat(n)[b[0]] = b[1]; self.seat(n)["out"] = b[3]; self.seat(n)["before"] = None; self.seat(n)["told"] = False
+        self.log(f"{self.char(self.me)} takes that loss for {self.char(n)}: {why.strip()}", kind="guard", target=n); self.report(self.me, b[0], b[2], self.hurt(self.me, b[0], b[2]))
 
     def do_glory(self, _):
         self.player_only(); s = self.seat(); self.need(s["out"] and not s.get("risk"), "only if you'd be out of the Scene, and only once"); s["risk"] = True
@@ -601,7 +612,7 @@ class Table:
         self.gm_only(); kind = kind.lower(); self.need(kind in ("stamina", "willpower"), "breather stamina, or breather willpower")
         self.need(self.s["round"]["phase"] == "plan", "only when nobody can Spotlight")
         rested = self.s["round"]["acted"]; pay = self.s.get("dry_gain", 1)  # the book says 1. Anything else is a test rule
-        self.need(not [n for n in self.here() if len(self.seat(n)["hand"]) >= 3] or set(self.here()) <= set(rested), "somebody still has 3 Agency")
+        self.need(not [n for n in self.here() if len(self.seat(n)["hand"]) >= 3 and n not in rested], "somebody still has 3 Agency")
         self.log("NOBODY CAN SPOTLIGHT. Everybody Catches Their Breath, and there's no Headway.", kind="dry")
         for n in self.here():
             self.gain(n, pay - (n in rested))
@@ -642,16 +653,16 @@ class Table:
         if any(q["to"] == me for q in s["asks"]): return "Somebody's asked you something. answer them."
         if me == "GM":
             if r["phase"] == "open" and {n for n in self.players() if not self.seat(n).get("dead")} <= set(r["spoke"]) and r["version"] == 0 and s["log"][-1]["who"] != "GM": return "Everybody's spoken. Carry on."
-            if r["phase"] == "break": return None if s["seats"][me].get("noted") else "Time for a break. note <what you'll need to remember>, then you're done for now."
+            if r["phase"] == "break": return {"fresh": None, True: "That's it till next time. Stop here, and write your last message."}[s["seats"][me]["noted"]] if s["seats"][me].get("noted") else "Time for a break. note <what you'll need to remember>, then you're done for now."
             if r["phase"] == "resolve": return "The Round's done. Say what happens, take the Stamina or Willpower off, and start the next one."
             if r["phase"] == "plan" and self.here() and set(self.here()) <= set(r["acted"]): return "Everybody Caught Their Breath, so nobody's leading. breather stamina (or willpower) finishes the Round."
-            if r["phase"] == "plan" and all(n in r["pref"] for n in self.here()) and all(len(self.seat(n)["hand"]) < 3 for n in self.here()) and self.seat()["seen_dry"] != s["tick"]:
+            if r["phase"] == "plan" and all(n in r["pref"] for n in self.here()) and all(len(self.seat(n)["hand"]) < 3 or n in r["acted"] for n in self.here()) and self.seat()["seen_dry"] != s["tick"]:
                 self.seat()["seen_dry"] = s["tick"]; return "Everybody's spoken, and nobody has 3 Agency."
             return None
         seat = self.seat()
         if seat.get("awaiting"): return None
         if seat.get("asked"): seat["asked"] = False; return "You've got your answer."
-        if r["phase"] == "break": return None if s["seats"][me].get("noted") else "Time for a break. note <what you'll need to remember>, then you're done for now."
+        if r["phase"] == "break": return {"fresh": None, True: "That's it till next time. Stop here, and write your last message."}[s["seats"][me]["noted"]] if s["seats"][me].get("noted") else "Time for a break. note <what you'll need to remember>, then you're done for now."
         if seat["out"]:
             if seat.get("told") or seat.get("dead"): return None
             seat["told"] = True; return "You're out of the Scene. You can glory if you want to (rules stamina), or just wait till it's over."
